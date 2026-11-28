@@ -382,7 +382,9 @@ jobs:
               desktop_navigation_only = (
                   "#site-content nav#nav.mobile-collapsed{display:none!important}" in html
                   and "navigation must collapse after selecting another section" in responsive_test
-                  and "navigation must restore after upward scrolling" in responsive_test
+                  and "navigation reopen toggle must remain visible" in responsive_test
+                  and "navigation must restore after toggle activation" in responsive_test
+                  and ".mobile-nav-toggle.nav-toggle-visible" in html
               )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
