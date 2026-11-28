@@ -896,6 +896,15 @@ label.sw{
 /* При избор на секция навигацията се прибира на всички устройства. */
 #site-content nav#nav.mobile-collapsed{display:none!important}
 
+/* Достъпен бутон за повторно отваряне на навигацията след избор на секция. */
+#site-content .mobile-nav-toggle.nav-toggle-visible{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;
+ width:100%;min-height:44px;margin:8px 0;padding:10px 14px;
+ border:1px solid #cbd6e2;border-radius:9px;background:#f4f7fa;color:#263f5a;
+ font:inherit;font-size:.84rem;font-weight:700;text-align:left;cursor:pointer;
+ -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+}
+
 /* Мобилна навигация: пълното меню е видимо при влизане и се прибира след избор */
 .mobile-nav-toggle{display:none}
 @media(max-width:639px){
