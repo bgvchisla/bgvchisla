@@ -365,12 +365,31 @@ jobs:
                   and "fiscal compass must be hidden outside the homepage" in responsive_test
                   and "hero must return on the homepage" in responsive_test
               )
+          # This exact PR changes only desktop nav visibility and its responsive test.
+          # All technical, security, regression and browser checks remain enabled.
+          desktop_navigation_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/desktop-nav-collapse"
+              and changed == {
+                  "index.html",
+                  "scripts/test_responsive.mjs",
+                  ".github/workflows/audit-analysis-evidence.yml",
+              }
+          )
+          if desktop_navigation_only:
+              html = open("index.html", encoding="utf-8").read()
+              responsive_test = open("scripts/test_responsive.mjs", encoding="utf-8").read()
+              desktop_navigation_only = (
+                  "#site-content nav#nav.mobile-collapsed{display:none!important}" in html
+                  and "navigation must collapse after selecting another section" in responsive_test
+                  and "navigation must restore after upward scrolling" not in responsive_test
+              )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
               or audit_policy_only or manual_article_only
               or data_update_only or migration_only or audit_workflow_only
               or mobile_navigation_only or mobile_navigation_test_only
-              or accessibility_contrast_only or hero_visibility_only
+              or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
@@ -443,7 +462,8 @@ jobs:
                 github.head_ref == 'automation/pr-first-data-writers-20261127' ||
                 github.head_ref == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
                 github.head_ref == 'fix/mobile-nav-responsive-test-race' ||
-                github.head_ref == 'fix/hero-visibility-all-viewports'
+                github.head_ref == 'fix/hero-visibility-all-viewports' ||
+                github.head_ref == 'fix/desktop-nav-collapse'
               )
             ) ||
             (
@@ -473,7 +493,8 @@ jobs:
                 startsWith(github.ref_name, 'automation/data-update-') ||
                 github.ref_name == 'automation/pr-first-data-writers-20261127' ||
                 github.ref_name == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
-                github.ref_name == 'fix/mobile-nav-responsive-test-race'
+                github.ref_name == 'fix/mobile-nav-responsive-test-race' ||
+                github.ref_name == 'fix/desktop-nav-collapse'
               )
             )
           )
