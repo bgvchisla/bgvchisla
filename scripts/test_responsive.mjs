@@ -218,12 +218,13 @@ try {
     });
     assert.ok(navToggleVisible, viewport.name + ": navigation reopen toggle must remain visible");
     await page.locator("#mobile-nav-toggle").click();
-    await page.waitForFunction(() => {
+    const restoredNav = await page.waitForFunction(() => {
       const nav = document.querySelector("#site-content nav#nav");
       return !!nav && getComputedStyle(nav).display !== "none" &&
         !nav.classList.contains("mobile-collapsed");
     }, null, { timeout: 5000 });
-    assert.ok(true, viewport.name + ": navigation must restore after toggle activation");
+    assert.ok(await restoredNav.jsonValue(),
+      viewport.name + ": navigation must restore after toggle activation");
     await page.evaluate(() => document.querySelector('#site-content nav#nav button[data-i="0"]').click());
     await page.waitForFunction(() =>
       !document.querySelector("#site-content")?.classList.contains("section-hero-hidden") &&
