@@ -205,6 +205,26 @@ try {
       viewport.name + ": debt counter must be hidden outside the homepage");
     assert.equal(nonHomeHeroState.compassVisible, false,
       viewport.name + ": fiscal compass must be hidden outside the homepage");
+    const collapsedNav = await page.locator("#site-content nav#nav").evaluate(element =>
+      getComputedStyle(element).display === "none" &&
+      element.classList.contains("mobile-collapsed")
+    );
+    assert.ok(collapsedNav, viewport.name + ": navigation must collapse after selecting another section");
+    const navToggleVisible = await page.locator("#mobile-nav-toggle").evaluate(element => {
+      const style = getComputedStyle(element);
+      const rect = element.getBoundingClientRect();
+      return style.display !== "none" && style.visibility === "visible" &&
+        rect.width > 0 && rect.height > 0;
+    });
+    assert.ok(navToggleVisible, viewport.name + ": navigation reopen toggle must remain visible");
+    await page.locator("#mobile-nav-toggle").click();
+    const restoredNav = await page.waitForFunction(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      return !!nav && getComputedStyle(nav).display !== "none" &&
+        !nav.classList.contains("mobile-collapsed");
+    }, null, { timeout: 5000 });
+    assert.ok(await restoredNav.jsonValue(),
+      viewport.name + ": navigation must restore after toggle activation");
     await page.evaluate(() => document.querySelector('#site-content nav#nav button[data-i="0"]').click());
     await page.waitForFunction(() =>
       !document.querySelector("#site-content")?.classList.contains("section-hero-hidden") &&
