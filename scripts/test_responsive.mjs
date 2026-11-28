@@ -212,17 +212,19 @@ try {
       );
       assert.ok(collapsedNav, viewport.name + ": navigation must collapse after selecting another section");
       // The existing desktop interaction restores the menu on upward scrolling.
-      await page.evaluate(() => {
+      await page.evaluate(async () => {
         window.scrollTo(0, document.documentElement.scrollHeight);
-        window.dispatchEvent(new Event("scroll"));
+        await new Promise(resolve => requestAnimationFrame(resolve));
         window.scrollTo(0, 0);
-        window.dispatchEvent(new Event("scroll"));
+        await new Promise(resolve => requestAnimationFrame(resolve));
       });
-      await page.waitForFunction(() => {
+      const restoredNav = await page.waitForFunction(() => {
         const nav = document.querySelector("#site-content nav#nav");
         return !!nav && getComputedStyle(nav).display !== "none" &&
           !nav.classList.contains("mobile-collapsed");
       }, null, { timeout: 5000 });
+      assert.ok(await restoredNav.jsonValue(),
+        viewport.name + ": navigation must restore after upward scrolling");
     }
     await page.evaluate(() => document.querySelector('#site-content nav#nav button[data-i="0"]').click());
     await page.waitForFunction(() =>
