@@ -205,6 +205,25 @@ try {
       viewport.name + ": debt counter must be hidden outside the homepage");
     assert.equal(nonHomeHeroState.compassVisible, false,
       viewport.name + ": fiscal compass must be hidden outside the homepage");
+    if (!viewport.mobile) {
+      const collapsedNav = await page.locator("#site-content nav#nav").evaluate(element =>
+        getComputedStyle(element).display === "none" &&
+        element.classList.contains("mobile-collapsed")
+      );
+      assert.ok(collapsedNav, viewport.name + ": navigation must collapse after selecting another section");
+      // The existing desktop interaction restores the menu on upward scrolling.
+      await page.evaluate(() => {
+        window.scrollTo(0, document.documentElement.scrollHeight);
+        window.dispatchEvent(new Event("scroll"));
+        window.scrollTo(0, 0);
+        window.dispatchEvent(new Event("scroll"));
+      });
+      await page.waitForFunction(() => {
+        const nav = document.querySelector("#site-content nav#nav");
+        return !!nav && getComputedStyle(nav).display !== "none" &&
+          !nav.classList.contains("mobile-collapsed");
+      }, null, { timeout: 5000 });
+    }
     await page.evaluate(() => document.querySelector('#site-content nav#nav button[data-i="0"]').click());
     await page.waitForFunction(() =>
       !document.querySelector("#site-content")?.classList.contains("section-hero-hidden") &&
