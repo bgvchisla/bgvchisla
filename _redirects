@@ -1,11 +1,3 @@
-# Legacy English URLs: keep the real privacy policy; retire nonexistent pages.
+# Legacy English URLs: preserve the real privacy policy; return Gone for retired pages.
 /en/privacy-policy /privacy 301
 /en/privacy-policy/ /privacy 301
-/en/about /404.html 410
-/en/about/ /404.html 410
-/en/contact /404.html 410
-/en/contact/ /404.html 410
-/en/disclaimer /404.html 410
-/en/disclaimer/ /404.html 410
-/en/terms-of-service /404.html 410
-/en/terms-of-service/ /404.html 410
