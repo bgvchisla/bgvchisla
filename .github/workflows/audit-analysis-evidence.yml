@@ -56,6 +56,11 @@ on:
       - "analysis/config.json"
       - "PROJECT_HANDOVER.md"
       - ".github/workflows/update-news.yml"
+      - ".github/workflows/auto-merge-news.yml"
+      - "scripts/news_auto_merge.py"
+      - "scripts/test_news_auto_merge.py"
+      - "scripts/create_or_update_news_pr.sh"
+      - "scripts/test_automation_writer.py"
   workflow_dispatch:
     inputs:
       pr_number:
@@ -94,6 +99,8 @@ jobs:
           python-version: "3.12"
       - name: Verify automated data writer security controls
         run: python scripts/test_automation_writer.py
+      - name: Test guarded automatic news publication
+        run: python scripts/test_news_auto_merge.py
       - name: Run regression tests for news and NSI availability
         run: |
           python scripts/test_update_news.py
@@ -113,7 +120,7 @@ jobs:
       - name: Validate article evidence and publication workflow
         run: python scripts/test_analysis_publication.py
       - name: Compile independent fact-check and budget-preflight modules
-        run: python -m py_compile scripts/test_independent_factcheck.py scripts/fact_check_analysis.py scripts/apply_ai_disclosure.py scripts/analysis_retry.py scripts/test_analysis_retry.py scripts/analysis_publishing.py scripts/test_analysis_publishing.py scripts/update_labour_market.py scripts/test_update_labour_market.py scripts/analysis_budget_preflight.py scripts/test_analysis_budget_preflight.py
+        run: python -m py_compile scripts/test_independent_factcheck.py scripts/fact_check_analysis.py scripts/apply_ai_disclosure.py scripts/analysis_retry.py scripts/test_analysis_retry.py scripts/analysis_publishing.py scripts/test_analysis_publishing.py scripts/update_labour_market.py scripts/test_update_labour_market.py scripts/analysis_budget_preflight.py scripts/test_analysis_budget_preflight.py scripts/news_auto_merge.py scripts/test_news_auto_merge.py
       - name: Test dual-provider budget preflight without API calls
         run: python scripts/test_analysis_budget_preflight.py
       - name: Install Chromium for exact viewport testing
@@ -551,6 +558,37 @@ jobs:
                   "functions/en/terms-of-service.js",
               }
           )
+          # This exact PR adds the guarded news publication controller and the
+          # stable news-only PR writer. Keep every offline security, regression,
+          # data-integrity and browser test; skip only unrelated editorial
+          # generator preflights that are blocked by the exhausted monthly API budget.
+          news_auto_merge_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/news-auto-merge-2026-11"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  ".github/workflows/auto-merge-news.yml",
+                  ".github/workflows/update-news.yml",
+                  "scripts/create_or_update_news_pr.sh",
+                  "scripts/news_auto_merge.py",
+                  "scripts/test_automation_writer.py",
+                  "scripts/test_news_auto_merge.py",
+              }
+          )
+          if news_auto_merge_only:
+              merger_workflow = open(".github/workflows/auto-merge-news.yml", encoding="utf-8").read()
+              news_workflow = open(".github/workflows/update-news.yml", encoding="utf-8").read()
+              merger = open("scripts/news_auto_merge.py", encoding="utf-8").read()
+              news_writer = open("scripts/create_or_update_news_pr.sh", encoding="utf-8").read()
+              news_auto_merge_only = (
+                  "workflow_run:" in merger_workflow
+                  and "ref: main" in merger_workflow
+                  and 'sorted(filenames) == ["news.json"]' in merger
+                  and "branch_is_up_to_date" in merger
+                  and 'BRANCH="automation/data-update-news-feed"' in news_writer
+                  and 'schedule:' in news_workflow
+                  and 'cron: "*/15 * * * *"' in news_workflow
+              )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
               or audit_policy_only or manual_article_only
@@ -559,7 +597,7 @@ jobs:
               or mobile_navigation_only or mobile_navigation_test_only
               or home_navigation_initial_only or home_navigation_rapid_reversal_only or home_navigation_persistent_only or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
-              or seo_h1_only
+              or seo_h1_only or news_auto_merge_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
@@ -649,6 +687,7 @@ jobs:
                 || github.head_ref == 'fix/home-nav-initial-open'
                 || github.head_ref == 'fix/home-nav-rapid-reversal'
                 || github.head_ref == 'fix/home-nav-persistent-open'
+                || github.head_ref == 'fix/news-auto-merge-2026-11'
               )
             ) ||
             (
@@ -689,6 +728,7 @@ jobs:
                 || github.ref_name == 'fix/home-nav-initial-open'
                  || github.ref_name == 'fix/home-nav-rapid-reversal'
                  || github.ref_name == 'fix/home-nav-persistent-open'
+                 || github.ref_name == 'fix/news-auto-merge-2026-11'
               )
             )
           )
@@ -705,7 +745,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"

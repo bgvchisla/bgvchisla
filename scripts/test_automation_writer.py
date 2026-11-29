@@ -27,8 +27,10 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   for workflow in WRITERS:
    with self.subTest(workflow=workflow):
     s=(ROOT/workflow).read_text(encoding="utf-8")
-    for required in (APP_TOKEN_ACTION,APP_CLIENT_VARIABLE,APP_PRIVATE_KEY,TOKEN_FALLBACK,"permission-contents: write","permission-pull-requests: write","pull-requests: write","scripts/create_data_update_pr.sh"):
+    for required in (APP_TOKEN_ACTION,APP_CLIENT_VARIABLE,APP_PRIVATE_KEY,TOKEN_FALLBACK,"permission-contents: write","permission-pull-requests: write","pull-requests: write"):
      self.assertIn(required,s)
+    expected_helper = "scripts/create_or_update_news_pr.sh" if workflow.endswith("update-news.yml") else "scripts/create_data_update_pr.sh"
+    self.assertIn(expected_helper,s)
     self.assertIn("GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}",s)
  def test_writers_never_push_main_or_dispatch_deployment(self):
   for workflow in WRITERS:
@@ -47,8 +49,57 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   for workflow,output in WRITERS.items():
    with self.subTest(workflow=workflow):
     s=(ROOT/workflow).read_text(encoding="utf-8")
-    self.assertIn(f"scripts/create_data_update_pr.sh {output}",s)
+    expected = (
+     "scripts/create_or_update_news_pr.sh news.json"
+     if workflow.endswith("update-news.yml")
+     else f"scripts/create_data_update_pr.sh {output}"
+    )
+    self.assertIn(expected,s)
     self.assertIn(output,h)
+ def test_news_auto_merge_is_exact_sha_scoped_and_uses_trusted_main_code(self):
+  workflow=(ROOT/".github/workflows/auto-merge-news.yml").read_text(encoding="utf-8")
+  controller=(ROOT/"scripts/news_auto_merge.py").read_text(encoding="utf-8")
+  for required in (
+   'workflow_run:', 'workflows: ["Audit editorial evidence for analyses"]',
+   'types: [completed]', "github.event.workflow_run.conclusion == 'success'",
+   "github.event.workflow_run.event == 'pull_request'",
+   "ref: main", "persist-credentials: false", "run: python scripts/news_auto_merge.py",
+   "permission-contents: write", "permission-pull-requests: write",
+  ):
+   self.assertIn(required,workflow)
+  for required in (
+   'sorted(filenames) == ["news.json"]', '"audit", "editorial-approval"',
+   'compare/main...{expected_sha}', 'branch_is_up_to_date(comparison, main_sha)',
+   'expected_head_sha=', '"--squash"', '"--delete-branch"',
+   'pr.get("merged") is not True', 'NEWS_BRANCH_PREFIX',
+  ):
+   self.assertIn(required,controller)
+  self.assertNotIn("pull_request:", workflow.split("\npermissions:",1)[0])
+  self.assertNotIn("--admin",controller)
+
+ def test_news_feed_uses_one_stable_branch_and_safe_lease_updates(self):
+  workflow=(ROOT/".github/workflows/update-news.yml").read_text(encoding="utf-8")
+  helper=(ROOT/"scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
+  self.assertIn('group: production-data-refresh',workflow)
+  self.assertIn('scripts/create_or_update_news_pr.sh news.json',workflow)
+  for required in (
+   'BRANCH="automation/data-update-news-feed"',
+   'git fetch origin main',
+   'git switch --force-create "$BRANCH" origin/main',
+   'git push "--force-with-lease=refs/heads/$BRANCH:$REMOTE_SHA"',
+   'gh pr list', 'gh pr create', 'news.json',
+  ):
+   self.assertIn(required,helper)
+  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" ]]',helper)
+
+ def test_news_auto_merge_preflight_skip_is_exact_and_offline(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/news-auto-merge-2026-11"',s)
+  self.assertIn('and changed == {',s)
+  self.assertIn('or seo_h1_only or news_auto_merge_only',s)
+  self.assertIn('and "branch_is_up_to_date" in merger',s)
+  self.assertIn('and \'cron: "*/15 * * * *"\' in news_workflow',s)
+
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)
