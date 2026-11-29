@@ -306,6 +306,7 @@ jobs:
               event_name == "pull_request"
               and head_branch == "fix/section-nav-scroll-flicker"
               and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
                   "index.html",
                   "scripts/test_responsive.mjs",
               }
