@@ -360,8 +360,11 @@ try {
         !el.classList.contains("mobile-collapsed")
       ), "390px: homepage navigation did not reopen on upward scrolling");
 
-      // Downward scrolling on the homepage must collapse it again.
-      await page.mouse.wheel(0, 120);
+      // Downward scroll is deterministic; verify movement before asserting nav state.
+      const beforeDownScroll = await page.evaluate(() => window.scrollY);
+      await page.evaluate(() => window.scrollBy(0, 120));
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
         document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
