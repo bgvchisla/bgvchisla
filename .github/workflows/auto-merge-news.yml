@@ -1,0 +1,48 @@
+name: Auto-merge validated news updates
+
+on:
+  workflow_run:
+    workflows: ["Audit editorial evidence for analyses"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+# Serialize with the 15-minute news collector. This prevents it from rewriting
+# the stable news branch while the protected merge is being evaluated.
+concurrency:
+  group: production-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  merge-validated-news:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      startsWith(github.event.workflow_run.head_branch, 'automation/data-update-')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create scoped automation App token
+        id: automation_token
+        if: vars.BGVCHISLA_AUTOMATION_APP_CLIENT_ID != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        with:
+          client-id: ${{ vars.BGVCHISLA_AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BGVCHISLA_AUTOMATION_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Checkout trusted main-branch automation code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ steps.automation_token.outputs.token || github.token }}
+          persist-credentials: false
+
+      - name: Run exact-commit news PR eligibility and merge guard
+        env:
+          GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/news_auto_merge.py
