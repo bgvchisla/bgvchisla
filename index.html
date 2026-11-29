@@ -1608,6 +1608,8 @@ navRoot.parentNode.insertBefore(navToggle,navRoot);
 var navHelp=document.createElement("span");navHelp.id="nav-help";navHelp.className="sr-only";navHelp.textContent="Изберете раздел, за да видите съответните данни.";
 navRoot.parentNode.insertBefore(navHelp,navRoot);
 function setNavCollapsed(collapsed){
+ // The homepage summary keeps its full section navigation open at all times.
+ if(collapsed&&isHomeSection())collapsed=false;
  navRoot.classList.toggle("mobile-collapsed",collapsed);
  navToggle.classList.toggle("nav-toggle-visible",collapsed);
  navToggle.classList.toggle("mobile-visible",collapsed);
@@ -1653,6 +1655,13 @@ window.addEventListener("scroll",function(){
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
   lastScrollY=currentY;
+  // Scrolling within "Накратко" must never hide the section buttons.
+  if(isHomeSection()){
+   navUserScrollIntent=false;navIntentExpiresAt=0;
+   navScrollDown=0;navScrollUp=0;
+   if(navRoot.classList.contains("mobile-collapsed"))setNavCollapsed(false);
+   return;
+  }
   if(!navUserScrollIntent||Date.now()>navIntentExpiresAt){
    navUserScrollIntent=false;navIntentExpiresAt=0;
    navScrollDown=0;navScrollUp=0;
