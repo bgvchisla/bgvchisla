@@ -1632,7 +1632,7 @@ window.addEventListener("scroll",function(){
   var collapsed=navRoot.classList.contains("mobile-collapsed");
   if(delta>1&&!collapsed){
    var navRect=navRoot.getBoundingClientRect();
-   var heading=document.querySelector("#s0 h2");
+   var heading=document.querySelector("#site-content section.on h2");
    var headingVisible=!!(heading&&heading.getClientRects().length);
    var shouldCollapse=false;
    if(headingVisible){
