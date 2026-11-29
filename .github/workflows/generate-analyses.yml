@@ -102,6 +102,12 @@ jobs:
       - name: Free evidence and budget preflight
         run: python scripts/generate_analysis.py --lane "${{ steps.plan.outputs.lane }}" --dry-run
 
+      # Reserve the worst-case cost of BOTH paid providers before spending on GPT.
+      # This prevents a generated draft from being stranded when Gemini cannot be funded.
+      - name: Verify both provider budgets before paid generation
+        if: steps.plan.outputs.mode == 'publish'
+        run: python scripts/analysis_budget_preflight.py
+
       - name: Require both API keys and explicit publishing gate
         if: steps.plan.outputs.mode == 'publish'
         env:
