@@ -207,23 +207,17 @@ try {
       el.classList.contains("mobile-collapsed")), false,
       viewport.name + ": programmatic/restored scroll must not collapse homepage navigation");
     await page.evaluate(() => window.scrollTo(0, 0));
-    await page.waitForTimeout(100);
+    await page.waitForFunction(() => window.scrollY === 0, null, { timeout: 5000 });
 
-    // A real wheel intent followed by downward movement collapses the menu.
-    await page.evaluate(() => {
-      window.dispatchEvent(new WheelEvent("wheel", { deltaY: 80, bubbles: true }));
-      window.scrollTo(0, 100);
-    });
+    // Native Playwright wheel input must collapse the menu on downward scroll.
+    await page.mouse.wheel(0, 140);
     await page.waitForFunction(() =>
       document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
       null, { timeout: 5000 }
     );
     await page.waitForTimeout(500);
-    // Upward user intent on the homepage reveals it again.
-    await page.evaluate(() => {
-      window.dispatchEvent(new WheelEvent("wheel", { deltaY: -100, bubbles: true }));
-      window.scrollTo(0, 0);
-    });
+    // Native upward wheel input on the homepage reveals it again.
+    await page.mouse.wheel(0, -180);
     await page.waitForFunction(() =>
       !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
       null, { timeout: 5000 }
