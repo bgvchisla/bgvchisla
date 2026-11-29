@@ -92,6 +92,14 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
    self.assertIn(required,helper)
   self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" ]]',helper)
 
+ def test_news_auto_merge_preflight_skip_is_exact_and_offline(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/news-auto-merge-2026-11"',s)
+  self.assertIn('and changed == {',s)
+  self.assertIn('or seo_h1_only or news_auto_merge_only',s)
+  self.assertIn('and "branch_is_up_to_date" in merger',s)
+  self.assertIn('and \'cron: "*/15 * * * *"\' in news_workflow',s)
+
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)
