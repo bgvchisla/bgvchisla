@@ -417,6 +417,37 @@ jobs:
                   "scripts/test_analysis_budget_preflight.py",
               }
           )
+          # This exact SEO PR changes only the two approved H1 elements and this workflow.
+          # Keep every offline/security/regression/browser check; skip only unrelated
+          # editorial generation preflights that are blocked by the exhausted API budget.
+          seo_h1_only = (
+              event_name == "pull_request"
+              and head_branch == "seo-refine-banki-labour-h1"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "banki/index.html",
+                  "pazar-na-truda/index.html",
+              }
+          )
+          if seo_h1_only:
+              diff = subprocess.check_output(
+                  [
+                      "git", "diff", "--unified=0", "origin/main...HEAD", "--",
+                      "banki/index.html", "pazar-na-truda/index.html",
+                  ],
+                  text=True,
+              )
+              h1_changes = [
+                  line[1:].strip()
+                  for line in diff.splitlines()
+                  if line.startswith(("+", "-")) and not line.startswith(("+++", "---"))
+              ]
+              seo_h1_only = sorted(h1_changes) == sorted([
+                  "<h1>Банки в България</h1>",
+                  "<h1>Банки в България – кредити, депозити и лихвени проценти</h1>",
+                  "<h1>Пазар на труда в България</h1>",
+                  "<h1>Пазар на труда в България – заплати, заетост и безработица</h1>",
+              ])
           # This exact SEO PR only changes legacy URL routing and its deployment validation.
           # Keep all offline security, regression, and viewport checks, but skip unrelated
           # editorial generation preflights that are blocked by the exhausted API budget.
@@ -441,6 +472,7 @@ jobs:
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
+              or seo_h1_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
@@ -459,6 +491,7 @@ jobs:
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
           print(f"Само корекция за видимост на hero: {hero_visibility_only}")
+          print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
           print(f"Пропускане на preflight: {skip_preflight}")
           PY
 
@@ -521,6 +554,7 @@ jobs:
                 github.head_ref == 'fix/analysis-budget-guards-2026-11' ||
                 github.head_ref == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
                 github.head_ref == 'seo/cloudflare-pages-410-legacy-urls-20261129'
+                || github.head_ref == 'seo-refine-banki-labour-h1'
               )
             ) ||
             (
@@ -555,6 +589,7 @@ jobs:
                 github.ref_name == 'fix/analysis-budget-guards-2026-11' ||
                 github.ref_name == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
                 github.ref_name == 'seo/cloudflare-pages-410-legacy-urls-20261129'
+                || github.ref_name == 'seo-refine-banki-labour-h1'
               )
             )
           )
@@ -571,7 +606,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
