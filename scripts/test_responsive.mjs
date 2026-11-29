@@ -199,6 +199,30 @@ try {
       viewport.name + ": homepage navigation must start expanded");
     assert.equal(initialHomeNavState.visible, true,
       viewport.name + ": homepage navigation must be visible on initial load");
+
+    // Browser scroll restoration/layout compensation must not count as user intent.
+    await page.evaluate(() => window.scrollTo(0, 180));
+    await page.waitForTimeout(100);
+    assert.equal(await page.locator("#site-content nav#nav").evaluate(el =>
+      el.classList.contains("mobile-collapsed")), false,
+      viewport.name + ": programmatic/restored scroll must not collapse homepage navigation");
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForFunction(() => window.scrollY === 0, null, { timeout: 5000 });
+
+    // Native Playwright wheel input must collapse the menu on downward scroll.
+    await page.mouse.wheel(0, 140);
+    await page.waitForFunction(() =>
+      document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+      null, { timeout: 5000 }
+    );
+    await page.waitForTimeout(500);
+    // Native upward wheel input on the homepage reveals it again.
+    await page.mouse.wheel(0, -180);
+    await page.waitForFunction(() =>
+      !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+      null, { timeout: 5000 }
+    );
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.evaluate(() => {
       const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
       if (!button) throw new Error("Section navigation button 1 is missing");
@@ -223,8 +247,7 @@ try {
         "; consoleErrors=" + JSON.stringify(pageConsoleErrors) + "; " + error.message);
     }
     const nonHomeHeroState = await page.evaluate(() => {
-      const hero = document.querySelector("#site-content .hero");
-      const debt = document.querySelector("#site-content #debt");
+      const hero = document.querySelector("#site-content .hero");      const debt = document.querySelector("#site-content #debt");
       const compass = document.querySelector("#site-content .fiscal-compass");
       return {
         heroDisplay: hero ? getComputedStyle(hero).display : null,
@@ -304,19 +327,50 @@ try {
     }
 
     if (viewport.name === "mobile-390x844") {
-      // Exercise automatic scroll collapse/reopen independently of section clicks.
-      const collapseAt = await page.evaluate(() => {
-        const nav = document.querySelector("#site-content nav#nav");
-        const heading = document.querySelector("#site-content main section.on h2");
-        if (!nav || !heading) throw new Error("Missing active navigation or section heading");
-        return Math.max(0, heading.getBoundingClientRect().top -
-          nav.getBoundingClientRect().top + window.scrollY + 12);
+      // Capture the event order and navigation state around the second scroll sequence.
+      await page.evaluate(() => {
+        window.__navEventTrace = [];
+        const record = (phase, event) => window.__navEventTrace.push({
+          phase, type: event.type, key: event.key || null, target: event.target?.tagName || null,
+          defaultPrevented: event.defaultPrevented, scrollY: window.scrollY,
+          intent: window.navUserScrollIntent, lastScrollY: window.lastScrollY,
+          down: window.navScrollDown, up: window.navScrollUp,
+          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        });
+        window.addEventListener("keydown", event => record("capture", event), true);
+        window.addEventListener("keydown", event => record("bubble", event));
+        window.addEventListener("scroll", event => record("scroll-capture", event), true);
       });
-      await page.evaluate(y => window.scrollTo(0, y), collapseAt);
+      // Previous wheel/toggle interactions may leave the production cooldown active.
+      // Start this independent keyboard scenario only after both guards have expired.
       await page.waitForFunction(() =>
-        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
+        Date.now() >= (window.navAutoCooldownUntil || 0) &&
+        Date.now() >= (window.navManualOverrideUntil || 0),
+      null, { timeout: 5000 });
+      const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
+      await page.keyboard.press("PageDown");
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeCollapseScroll, { timeout: 5000 });
+      try {
+        await page.waitForFunction(() =>
+          document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          null, { timeout: 5000 }
+        );
+      } catch (error) {
+        const diagnostic = await page.evaluate(() => ({
+          trace: window.__navEventTrace,
+          scrollY: window.scrollY, intent: window.navUserScrollIntent,
+          lastScrollY: window.lastScrollY, down: window.navScrollDown, up: window.navScrollUp,
+          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          activeSection: document.querySelector("#site-content main section.on")?.id || null,
+          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        }));
+        throw new Error("Downward scroll did not collapse navigation; " + JSON.stringify(diagnostic) +
+          "; original: " + error.message);
+      }
       await page.waitForTimeout(300);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         el.classList.contains("mobile-collapsed")
@@ -333,7 +387,7 @@ try {
       // Dispatch a deterministic browser scroll rather than relying on pointer position
       // for wheel targeting; the page scroll event and production handler remain real.
       const beforeUpScroll = await page.evaluate(() => window.scrollY);
-      await page.evaluate(() => window.scrollBy(0, -120));
+      await page.keyboard.press("PageUp");
       await page.waitForFunction(previousY => window.scrollY < previousY,
         beforeUpScroll, { timeout: 5000 });
       try {
@@ -365,7 +419,7 @@ try {
 
       // Downward scroll is deterministic; verify movement before asserting nav state.
       const beforeDownScroll = await page.evaluate(() => window.scrollY);
-      await page.evaluate(() => window.scrollBy(0, 120));
+      await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
         beforeDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
@@ -390,9 +444,16 @@ try {
         !el.classList.contains("mobile-collapsed")
       ), "390px: residual scroll momentum overrode the manual expand action");
 
-      // Once the manual override expires, a fresh downward scroll may collapse it.
-      await page.waitForTimeout(1150);
-      await page.evaluate(() => window.scrollBy(0, 36));
+      // Once both production guards expire, use a real keyboard scroll action.
+      // Programmatic scrollBy does not register user intent and is correctly ignored.
+      await page.waitForFunction(() =>
+        Date.now() >= (window.navManualOverrideUntil || 0) &&
+        Date.now() >= (window.navAutoCooldownUntil || 0),
+      null, { timeout: 5000 });
+      const beforeFreshDownScroll = await page.evaluate(() => window.scrollY);
+      await page.keyboard.press("PageDown");
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeFreshDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
         document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
@@ -473,8 +534,7 @@ try {
         scrollWidth: document.documentElement.scrollWidth,
         titleVisible: !!document.querySelector("article h1") || !!document.querySelector("h1"),
         sourceCount: document.querySelectorAll(".source-list li").length,
-        articleWidth: document.querySelector("article")?.getBoundingClientRect().width ?? 0,
-      }));
+        articleWidth: document.querySelector("article")?.getBoundingClientRect().width ?? 0,      }));
       assert.equal(articleMetrics.clientWidth, viewport.width,
         viewport.name + ": article viewport width mismatch");
       assert.ok(articleMetrics.scrollWidth <= articleMetrics.clientWidth + 1,

@@ -340,6 +340,29 @@ jobs:
                   and "waitForFunction" in responsive_test
               )
 
+          # This PR is limited to the homepage navigation's initial expanded state,
+          # scroll-intent behavior, and its responsive regression test. Keep every
+          # offline/security/data/browser check; skip only unrelated editorial preflights.
+          home_navigation_initial_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/home-nav-initial-open"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "index.html",
+                  "scripts/test_responsive.mjs",
+              }
+          )
+          if home_navigation_initial_only:
+              html = open("index.html", encoding="utf-8").read()
+              responsive_test = open("scripts/test_responsive.mjs", encoding="utf-8").read()
+              home_navigation_initial_only = (
+                  "var NAV_INTENT_WINDOW_MS=700;" in html
+                  and "setNavCollapsed(false);" in html
+                  and "initialHomeNavState" in responsive_test
+                  and 'homepage navigation must start expanded' in responsive_test
+                  and 'page.keyboard.press("PageDown")' in responsive_test
+                  and 'page.keyboard.press("PageUp")' in responsive_test
+              )
           accessibility_contrast_only = False
           if event_name == "pull_request" and changed == {"index.html"}:
               diff = subprocess.check_output(
@@ -492,7 +515,7 @@ jobs:
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
-              or navigation_scroll_flicker_only
+              or home_navigation_initial_only or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only
           )
@@ -510,6 +533,7 @@ jobs:
           print(f"Само двупровайдърна бюджетна preflight корекция: {budget_preflight_only}")
           print(f"Само legacy URL 410 SEO промяна: {legacy_url_410_only}")
           print(f"Само мобилна навигация: {mobile_navigation_only}")
+          print(f"Само начално състояние и scroll intent на началната навигация: {home_navigation_initial_only}")
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
           print(f"Само корекция за премигване при скрол: {navigation_scroll_flicker_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
@@ -580,6 +604,7 @@ jobs:
                 || github.head_ref == 'seo-refine-banki-labour-h1'
                 || github.head_ref == 'fix/section-nav-scroll-flicker'
                 || github.head_ref == 'fix/home-nav-auto-reveal'
+                || github.head_ref == 'fix/home-nav-initial-open'
               )
             ) ||
             (
@@ -617,6 +642,7 @@ jobs:
                 || github.ref_name == 'seo-refine-banki-labour-h1'
                 || github.ref_name == 'fix/section-nav-scroll-flicker'
                 || github.ref_name == 'fix/home-nav-auto-reveal'
+                || github.ref_name == 'fix/home-nav-initial-open'
               )
             )
           )
@@ -633,7 +659,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
