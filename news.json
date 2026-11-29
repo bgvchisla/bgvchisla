@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T22:54:23.715135+00:00",
-  "last_checked_at": "2026-11-29T22:54:23.715146+00:00",
+  "updated_at": "2026-11-29T23:33:08.745384+00:00",
+  "last_checked_at": "2026-11-29T23:33:08.745394+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -449,13 +449,13 @@
       "published": "2026-11-29T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -993,25 +993,6 @@
     },
     {
       "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
-      "summary": "European Commission Press release Brussels, 28 Nov 2026 Today, the European Commission is consulting the Technical Committee on Motor Vehicles (TCMV), composed of representatives of the Member States, on amendments to the type-approval rules (Euro 6 and Euro 7",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
-      "published": "2026-11-27T23:00:00+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 68,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
       "source": "ООН – Женева",
       "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
       "summary": "The Committee against Torture today concluded its consideration of the initial report of Angola, with Committee Experts praising Angola for incorporating human rights education into the curriculum of the national police, including the prohibition of torture, w",
@@ -1065,44 +1046,6 @@
         "strategic_significance": 32,
         "timeliness": 30,
         "source_reliability": 98
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
-      "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
-      "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T20:33:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Spain’s right sweeps Sánchez out of power",
-      "summary": "Center-right leader Alberto Núñez Feijóo is set to be the next prime minister, but will need support from the far-right Vox party.",
-      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-29T20:22:31+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 92
       }
     },
     {
@@ -1222,6 +1165,44 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
+      "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+      "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
+      "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T20:33:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Spain’s right sweeps Sánchez out of power",
+      "summary": "Center-right leader Alberto Núñez Feijóo is set to be the next prime minister, but will need support from the far-right Vox party.",
+      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-29T20:22:31+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
       "summary": "The operation comes as part of the mutual \"Mecca Defense Alliance\" agreement between Saudi Arabia, Pakistan and Turkey amid ongoing Houthi attacks. It is Pakistan's first such known deployment under the agreement.",
       "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
@@ -1331,6 +1312,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Why are there so many systems for tracking inequality and deprivation?",
+      "summary": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
+      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T13:51:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     }
   ],
