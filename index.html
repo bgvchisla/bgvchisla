@@ -1683,7 +1683,7 @@ function activateSection(index){
  });
  navToggle.querySelector(".mobile-nav-current").textContent=navButtons[index].querySelector(".nav-title").textContent+" · Всички раздели";
  document.getElementById("site-content").classList.toggle("section-hero-hidden",index!==0);
- navManualOverrideUntil=Date.now()+1200;
+ navManualOverrideUntil=index===0?0:Date.now()+1200;
  navScrollDown=0;navScrollUp=0;
  setNavCollapsed(index!==0);
 }
