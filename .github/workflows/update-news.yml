@@ -9,6 +9,7 @@ on:
     paths:
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
+      - "scripts/create_or_update_news_pr.sh"
       - ".github/workflows/update-news.yml"
 
 permissions:
@@ -71,4 +72,4 @@ jobs:
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_WORKFLOW: ${{ github.workflow }}
           APP_SLUG: ${{ steps.automation_token.outputs.app-slug }}
-        run: bash scripts/create_data_update_pr.sh news.json "Update Bulgarian and international news"
+        run: bash scripts/create_or_update_news_pr.sh news.json "Update Bulgarian and international news"
