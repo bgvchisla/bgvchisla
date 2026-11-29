@@ -76,6 +76,15 @@ def is_eligible_news_pr(
     )
 
 
+def branch_is_up_to_date(comparison: dict[str, Any], expected_main_sha: str) -> bool:
+    """Confirm the current main commit is an ancestor of the exact PR head."""
+    base_commit = comparison.get("base_commit") or {}
+    return (
+        comparison.get("behind_by") == 0
+        and base_commit.get("sha") == expected_main_sha
+    )
+
+
 def required_checks_succeeded(check_runs: list[dict[str, Any]], expected_sha: str) -> bool:
     """Use the latest exact-SHA result for each ruleset-required check."""
     latest: dict[str, dict[str, Any]] = {}
@@ -214,7 +223,10 @@ def run() -> int:
     if not main_sha:
         raise RuntimeError("Could not resolve the current main commit.")
 
-    if (pr.get("base") or {}).get("sha") != main_sha:
+    comparison = _gh_json(
+        f"repos/{repository}/compare/main...{expected_sha}"
+    )
+    if not branch_is_up_to_date(comparison, main_sha):
         _update_branch(repository, number, expected_sha)
         return 0
 
@@ -253,10 +265,13 @@ def run() -> int:
         refreshed_main = _gh_json(f"repos/{repository}/git/ref/heads/main")
         refreshed_main_sha = (refreshed_main.get("object") or {}).get("sha")
         refreshed_head_sha = (refreshed_pr.get("head") or {}).get("sha")
+        refreshed_comparison = _gh_json(
+            f"repos/{repository}/compare/main...{expected_sha}"
+        )
         if (
             refreshed_main_sha
-            and (refreshed_pr.get("base") or {}).get("sha") != refreshed_main_sha
             and refreshed_head_sha == expected_sha
+            and not branch_is_up_to_date(refreshed_comparison, refreshed_main_sha)
         ):
             _update_branch(repository, number, expected_sha)
             return 0
