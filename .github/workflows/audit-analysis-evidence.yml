@@ -393,7 +393,6 @@ jobs:
               event_name == "pull_request"
               and head_branch == "fix/analysis-budget-guards-2026-11"
               and changed == {
-                  "analysis/config.json",
                   "analysis/README.md",
                   "scripts/test_analysis_publication.py",
                   "scripts/test_independent_factcheck.py",
