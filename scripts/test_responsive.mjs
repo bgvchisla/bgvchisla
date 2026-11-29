@@ -247,8 +247,7 @@ try {
         "; consoleErrors=" + JSON.stringify(pageConsoleErrors) + "; " + error.message);
     }
     const nonHomeHeroState = await page.evaluate(() => {
-      const hero = document.querySelector("#site-content .hero");
-      const debt = document.querySelector("#site-content #debt");
+      const hero = document.querySelector("#site-content .hero");      const debt = document.querySelector("#site-content #debt");
       const compass = document.querySelector("#site-content .fiscal-compass");
       return {
         heroDisplay: hero ? getComputedStyle(hero).display : null,
@@ -329,14 +328,10 @@ try {
 
     if (viewport.name === "mobile-390x844") {
       // Exercise automatic scroll collapse/reopen independently of section clicks.
-      const collapseAt = await page.evaluate(() => {
-        const nav = document.querySelector("#site-content nav#nav");
-        const heading = document.querySelector("#site-content main section.on h2");
-        if (!nav || !heading) throw new Error("Missing active navigation or section heading");
-        return Math.max(0, heading.getBoundingClientRect().top -
-          nav.getBoundingClientRect().top + window.scrollY + 12);
-      });
-      await page.evaluate(y => window.scrollTo(0, y), collapseAt);
+      const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
+      await page.mouse.wheel(0, 260);
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeCollapseScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
         document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
@@ -357,7 +352,7 @@ try {
       // Dispatch a deterministic browser scroll rather than relying on pointer position
       // for wheel targeting; the page scroll event and production handler remain real.
       const beforeUpScroll = await page.evaluate(() => window.scrollY);
-      await page.evaluate(() => window.scrollBy(0, -120));
+      await page.mouse.wheel(0, -120);
       await page.waitForFunction(previousY => window.scrollY < previousY,
         beforeUpScroll, { timeout: 5000 });
       try {
@@ -389,7 +384,7 @@ try {
 
       // Downward scroll is deterministic; verify movement before asserting nav state.
       const beforeDownScroll = await page.evaluate(() => window.scrollY);
-      await page.evaluate(() => window.scrollBy(0, 120));
+      await page.mouse.wheel(0, 120);
       await page.waitForFunction(previousY => window.scrollY > previousY,
         beforeDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
@@ -497,8 +492,7 @@ try {
         scrollWidth: document.documentElement.scrollWidth,
         titleVisible: !!document.querySelector("article h1") || !!document.querySelector("h1"),
         sourceCount: document.querySelectorAll(".source-list li").length,
-        articleWidth: document.querySelector("article")?.getBoundingClientRect().width ?? 0,
-      }));
+        articleWidth: document.querySelector("article")?.getBoundingClientRect().width ?? 0,      }));
       assert.equal(articleMetrics.clientWidth, viewport.width,
         viewport.name + ": article viewport width mismatch");
       assert.ok(articleMetrics.scrollWidth <= articleMetrics.clientWidth + 1,
