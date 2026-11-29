@@ -367,7 +367,13 @@ try {
           { timeout: 2000 }
           );
         }
-        await page.locator("#site-content nav#nav button[data-i=\"" + index + "\"]").click();
+        await page.evaluate(index => {
+          const button = document.querySelector('#site-content nav#nav button[data-i="' + index + '"]');
+          if (!button) throw new Error("Navigation button " + index + " is missing");
+          // Dispatch directly: scrolling the test viewport to an off-screen menu
+          // button is not a user interaction and correctly triggers auto-collapse.
+          button.click();
+        }, index);
         await page.waitForFunction(i => {
           const section = document.getElementById("s" + i);
           return !!section && section.classList.contains("on");
