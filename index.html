@@ -1615,40 +1615,48 @@ function setNavCollapsed(collapsed){
  navToggle.setAttribute("aria-label",collapsed?"Отвори всички раздели":"Прибери списъка с раздели");
  navToggle.querySelector(".mobile-nav-chevron").textContent=collapsed?"⌄":"⌃";
 }
-var navManualOverrideUntil=0;
+var navManualOverrideUntil=0,navAutoCooldownUntil=0;
+var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0,navScrollUp=0;
+function isHomeSection(){
+ return !!document.querySelector("#site-content main section#s0.on");
+}
 navToggle.addEventListener("click",function(){
  navManualOverrideUntil=Date.now()+1200;
- navScrollDown=0;
+ navScrollDown=0;navScrollUp=0;
  lastScrollY=window.scrollY||0;
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
-/* Еднопосочно автоматично прибиране при скролиране надолу.
-   Не отваряме менюто автоматично при обратна delta: display:none променя
-   височината на документа и браузърът може да компенсира scrollY (anchoring).
-   Това движение не бива да задейства повторно показване и да създава цикъл. */
-var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0;
+/* Автоматичното показване при скрол нагоре е разрешено само в „Накратко“.
+   Кратък защитен интервал след промяна на display:none игнорира scroll
+   anchoring/layout compensation и не допуска цикъл на прибиране/показване. */
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
   navScrollFrame=0;
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
-  if(Date.now()<navManualOverrideUntil){
-   lastScrollY=currentY;
-   navScrollDown=0;
+  lastScrollY=currentY;
+  if(Date.now()<navManualOverrideUntil||Date.now()<navAutoCooldownUntil){
+   navScrollDown=0;navScrollUp=0;
    return;
   }
   if(delta>0){
-   navScrollDown+=delta;
-   if(navScrollDown>=24&&!navRoot.classList.contains("mobile-collapsed")){
+   navScrollDown+=delta;navScrollUp=0;
+   if(navScrollDown>=32&&!navRoot.classList.contains("mobile-collapsed")){
     setNavCollapsed(true);
-    navScrollDown=0;
+    navScrollDown=0;navScrollUp=0;
+    navAutoCooldownUntil=Date.now()+450;
+    lastScrollY=window.scrollY||0;
    }
   }else if(delta<0){
-   /* Кратките обратни движения не отменят достигнатия праг. */
-   navScrollDown=0;
+   navScrollUp+=-delta;navScrollDown=0;
+   if(isHomeSection()&&navScrollUp>=32&&navRoot.classList.contains("mobile-collapsed")){
+    setNavCollapsed(false);
+    navScrollDown=0;navScrollUp=0;
+    navAutoCooldownUntil=Date.now()+450;
+    lastScrollY=window.scrollY||0;
+   }
   }
-  lastScrollY=window.scrollY||0;
  });
 },{passive:true});
 navRoot.innerHTML=T.map(function(t,i){
@@ -1658,6 +1666,8 @@ navRoot.innerHTML=T.map(function(t,i){
 }).join("");
 var navButtons=Array.from(navRoot.querySelectorAll("button[data-i]"));
 var pageSections=Array.from(document.querySelectorAll("#site-content section[id^='s']"));
+/* Началната страница винаги започва с отворена навигация. */
+setNavCollapsed(!isHomeSection());
 function activateSection(index){
  if(!Number.isInteger(index)||index<0||index>=T.length)return;
  var target=$("s"+index);
@@ -1673,7 +1683,9 @@ function activateSection(index){
  });
  navToggle.querySelector(".mobile-nav-current").textContent=navButtons[index].querySelector(".nav-title").textContent+" · Всички раздели";
  document.getElementById("site-content").classList.toggle("section-hero-hidden",index!==0);
- setNavCollapsed(true);
+ navManualOverrideUntil=index===0?0:Date.now()+1200;
+ navScrollDown=0;navScrollUp=0;
+ setNavCollapsed(index!==0);
 }
 navButtons.forEach(function(button){
  button.addEventListener("click",function(event){

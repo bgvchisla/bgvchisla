@@ -187,6 +187,18 @@ try {
       element.getBoundingClientRect().height > 0
     );
     assert.ok(homeHeroVisible, viewport.name + ": homepage hero must be visible");
+    const initialHomeNavState = await page.evaluate(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      return {
+        collapsed: !!nav?.classList.contains("mobile-collapsed"),
+        visible: !!nav && getComputedStyle(nav).display !== "none" &&
+          nav.getBoundingClientRect().width > 0 && nav.getBoundingClientRect().height > 0,
+      };
+    });
+    assert.equal(initialHomeNavState.collapsed, false,
+      viewport.name + ": homepage navigation must start expanded");
+    assert.equal(initialHomeNavState.visible, true,
+      viewport.name + ": homepage navigation must be visible on initial load");
     await page.evaluate(() => {
       const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
       if (!button) throw new Error("Section navigation button 1 is missing");
@@ -310,14 +322,58 @@ try {
         el.classList.contains("mobile-collapsed")
       ), "390px: navigation did not remain collapsed after downward scrolling");
 
-      // Reverse scroll and scroll anchoring must not auto-expand the menu again.
+      // Small reverse movement must not trigger a false reveal.
       await page.evaluate(() => window.scrollBy(0, -18));
-      await page.waitForTimeout(350);
+      await page.waitForTimeout(500);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         el.classList.contains("mobile-collapsed")
       ), "390px: navigation reopened after a short upward/layout-compensation movement");
 
-      // The explicit toggle remains the only way to reopen the full menu.
+      // On the homepage only, deliberate upward scrolling reveals the menu.
+      // Dispatch a deterministic browser scroll rather than relying on pointer position
+      // for wheel targeting; the page scroll event and production handler remain real.
+      const beforeUpScroll = await page.evaluate(() => window.scrollY);
+      await page.evaluate(() => window.scrollBy(0, -120));
+      await page.waitForFunction(previousY => window.scrollY < previousY,
+        beforeUpScroll, { timeout: 5000 });
+      try {
+        await page.waitForFunction(() =>
+          !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          null, { timeout: 5000 }
+        );
+      } catch (error) {
+        const diagnostic = await page.evaluate(() => ({
+          scrollY: window.scrollY,
+          lastScrollY: window.lastScrollY,
+          deltaAccumulatedUp: window.navScrollUp,
+          deltaAccumulatedDown: window.navScrollDown,
+          homeSectionActive: !!document.querySelector("#site-content main section#s0.on"),
+          activeSection: document.querySelector("#site-content main section.on")?.id || null,
+          navCollapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          manualOverrideRemaining: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldownRemaining: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        }));
+        throw new Error("390px: homepage navigation did not reopen on upward scrolling; " +
+          JSON.stringify(diagnostic) + "; original: " + error.message);
+      }
+      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
+        !el.classList.contains("mobile-collapsed")
+      ), "390px: homepage navigation did not reopen on upward scrolling");
+
+      // Let the production anti-jitter cooldown expire before testing the next direction.
+      await page.waitForTimeout(500);
+
+      // Downward scroll is deterministic; verify movement before asserting nav state.
+      const beforeDownScroll = await page.evaluate(() => window.scrollY);
+      await page.evaluate(() => window.scrollBy(0, 120));
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeDownScroll, { timeout: 5000 });
+      await page.waitForFunction(() =>
+        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+        null, { timeout: 5000 }
+      );
+
+      // The explicit toggle remains available after automatic collapse.
       await page.locator("#mobile-nav-toggle").evaluate(el => el.click());
       await page.waitForFunction(() =>
         !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
