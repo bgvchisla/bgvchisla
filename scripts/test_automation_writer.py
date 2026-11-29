@@ -69,7 +69,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
    self.assertIn(required,workflow)
   for required in (
    'sorted(filenames) == ["news.json"]', '"audit", "editorial-approval"',
-   'pr.get("base") or {}).get("sha") != main_sha',
+   'compare/main...{expected_sha}', 'branch_is_up_to_date(comparison, main_sha)',
    '"expected_head_sha="', '"--squash"', '"--delete-branch"',
    'pr.get("merged") is not True', 'NEWS_BRANCH_PREFIX',
   ):
