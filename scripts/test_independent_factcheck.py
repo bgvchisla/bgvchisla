@@ -339,8 +339,8 @@ def validate_static() -> None:
     assert config["minimum_retrieved_sources"] >= 4
     assert config["minimum_official_retrieved_domains"] >= 2
     assert config["maximum_source_urls_per_call"] <= 20
-    assert config["maximum_review_input_tokens"] == 70000
-    assert config["maximum_review_output_tokens"] == 5000
+    assert config["maximum_review_input_tokens"] == 400000
+    assert config["maximum_review_output_tokens"] == 48000
     assert len(config["official_source_domains"]) >= 10
 
     assert "automation/fix-chart-numeric-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
