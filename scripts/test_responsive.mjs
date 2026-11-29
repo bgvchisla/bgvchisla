@@ -326,6 +326,21 @@ try {
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         !el.classList.contains("mobile-collapsed")
       ), "390px: manual navigation toggle did not reopen the menu");
+
+      // Residual downward movement must not immediately undo the manual choice.
+      await page.evaluate(() => window.scrollBy(0, 36));
+      await page.waitForTimeout(180);
+      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
+        !el.classList.contains("mobile-collapsed")
+      ), "390px: residual scroll momentum overrode the manual expand action");
+
+      // Once the manual override expires, a fresh downward scroll may collapse it.
+      await page.waitForTimeout(1150);
+      await page.evaluate(() => window.scrollBy(0, 36));
+      await page.waitForFunction(() =>
+        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+        null, { timeout: 5000 }
+      );
       await page.evaluate(() => window.scrollTo(0, 0));
 
       for (let index = 0; index < 16; index += 1) {
