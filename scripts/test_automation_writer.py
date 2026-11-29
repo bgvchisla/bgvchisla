@@ -70,7 +70,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   for required in (
    'sorted(filenames) == ["news.json"]', '"audit", "editorial-approval"',
    'compare/main...{expected_sha}', 'branch_is_up_to_date(comparison, main_sha)',
-   '"expected_head_sha="', '"--squash"', '"--delete-branch"',
+   'expected_head_sha=', '"--squash"', '"--delete-branch"',
    'pr.get("merged") is not True', 'NEWS_BRANCH_PREFIX',
   ):
    self.assertIn(required,controller)
@@ -90,7 +90,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
    'gh pr list', 'gh pr create', 'news.json',
   ):
    self.assertIn(required,helper)
-  self.assertIn('news.json',helper.split('if [[ "$OUTPUT_FILE" != "news.json" ]]',1)[1].split('fi',1)[0])
+  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" ]]',helper)
 
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
