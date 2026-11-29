@@ -343,6 +343,12 @@ try {
         window.addEventListener("keydown", event => record("bubble", event));
         window.addEventListener("scroll", event => record("scroll-capture", event), true);
       });
+      // Previous wheel/toggle interactions may leave the production cooldown active.
+      // Start this independent keyboard scenario only after both guards have expired.
+      await page.waitForFunction(() =>
+        Date.now() >= (window.navAutoCooldownUntil || 0) &&
+        Date.now() >= (window.navManualOverrideUntil || 0),
+      null, { timeout: 5000 });
       const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
       await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
