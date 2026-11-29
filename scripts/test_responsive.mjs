@@ -329,7 +329,7 @@ try {
     if (viewport.name === "mobile-390x844") {
       // Exercise automatic scroll collapse/reopen independently of section clicks.
       const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
-      await page.mouse.wheel(0, 260);
+      await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
         beforeCollapseScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
@@ -352,7 +352,7 @@ try {
       // Dispatch a deterministic browser scroll rather than relying on pointer position
       // for wheel targeting; the page scroll event and production handler remain real.
       const beforeUpScroll = await page.evaluate(() => window.scrollY);
-      await page.mouse.wheel(0, -120);
+      await page.keyboard.press("PageUp");
       await page.waitForFunction(previousY => window.scrollY < previousY,
         beforeUpScroll, { timeout: 5000 });
       try {
@@ -384,7 +384,7 @@ try {
 
       // Downward scroll is deterministic; verify movement before asserting nav state.
       const beforeDownScroll = await page.evaluate(() => window.scrollY);
-      await page.mouse.wheel(0, 120);
+      await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
         beforeDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
