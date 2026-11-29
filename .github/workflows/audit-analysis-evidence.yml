@@ -253,7 +253,7 @@ jobs:
               and manual_article_files.issubset(changed)
               and changed.issubset(manual_article_files | article_pages)
           )
-          head_branch = os.environ.get("GITHUB_HEAD_REF", "")
+          head_branch = os.environ.get("GITHUB_HEAD_REF", "") or os.environ.get("GITHUB_REF_NAME", "")
           data_update_only = (
               event_name == "pull_request"
               and head_branch.startswith("automation/data-update-")
