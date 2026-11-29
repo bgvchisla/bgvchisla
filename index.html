@@ -1618,31 +1618,35 @@ function setNavCollapsed(collapsed){
 navToggle.addEventListener("click",function(){
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
-/* Автоматично прибиране надолу и разгъване при връщане към менюто. */
-var navStartY=0,navCollapseY=0,lastScrollY=window.scrollY||0,navScrollFrame=0;
-function measureNavRange(){
- var scrollY=window.scrollY||0;
- var navRect=navRoot.getBoundingClientRect();
- var heading=document.querySelector("#s0 h2");
- if(!heading)return;
- navStartY=navRect.top+scrollY;
- var headingY=heading.getBoundingClientRect().top+scrollY;
- /* Прибиране точно когато заглавието „Накратко“ достигне първоначалната горна линия на менюто. */
- navCollapseY=headingY-navStartY+4;
-}
-window.addEventListener("resize",function(){
- if(!navRoot.classList.contains("mobile-collapsed"))measureNavRange();
-},{passive:true});
+/* Автоматично прибиране надолу и разгъване при връщане към менюто.
+   Използваме реалните позиции на елементите, а не запазен праг в document space:
+   скриването на менюто променя височината на страницата и старият праг може да
+   предизвика повторно превключване при scroll anchoring. */
+var lastScrollY=window.scrollY||0,navScrollFrame=0;
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
   navScrollFrame=0;
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
-  if(delta>3&&currentY>=navCollapseY){
-   if(!navRoot.classList.contains("mobile-collapsed"))setNavCollapsed(true);
-  }else if(delta< -3&&currentY<navStartY-32){
-   if(navRoot.classList.contains("mobile-collapsed"))setNavCollapsed(false);
+  var collapsed=navRoot.classList.contains("mobile-collapsed");
+  if(delta>1&&!collapsed){
+   var navRect=navRoot.getBoundingClientRect();
+   var heading=document.querySelector("#s0 h2");
+   var headingVisible=!!(heading&&heading.getClientRects().length);
+   var shouldCollapse=false;
+   if(headingVisible){
+    /* Запазва досегашното правило: „Накратко“ достига горната линия на менюто. */
+    shouldCollapse=heading.getBoundingClientRect().top<=navRect.top+4;
+   }else{
+    /* При друг активен раздел прибираме менюто, когато то излезе от екрана. */
+    shouldCollapse=navRect.bottom<=0;
+   }
+   if(shouldCollapse)setNavCollapsed(true);
+  }else if(delta< -1&&collapsed){
+   /* Бутонът за повторно отваряне е стабилна отправна точка след скриването. */
+   var toggleRect=navToggle.getBoundingClientRect();
+   if(toggleRect.top>=-4&&toggleRect.top<=80)setNavCollapsed(false);
   }
   lastScrollY=currentY;
  });
