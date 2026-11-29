@@ -1617,18 +1617,31 @@ function setNavCollapsed(collapsed){
 }
 var navManualOverrideUntil=0,navAutoCooldownUntil=0;
 var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0,navScrollUp=0;
+var navUserScrollIntent=false;
 function isHomeSection(){
  return !!document.querySelector("#site-content main section#s0.on");
 }
+/* Само реално входно действие на потребителя разрешава автоматична промяна.
+   Така browser scroll restoration и scroll anchoring не прибират менюто при зареждане. */
+function markNavScrollIntent(){navUserScrollIntent=true;}
+window.addEventListener("wheel",markNavScrollIntent,{passive:true});
+window.addEventListener("touchmove",markNavScrollIntent,{passive:true});
+window.addEventListener("pointerdown",markNavScrollIntent,{passive:true});
+window.addEventListener("keydown",function(event){
+ if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey)return;
+ var target=event.target;
+ if(target&&((target.isContentEditable)||/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)))return;
+ if(["ArrowDown","PageDown"," ","End","ArrowUp","PageUp","Home"].includes(event.key))markNavScrollIntent();
+},{passive:true});
 navToggle.addEventListener("click",function(){
  navManualOverrideUntil=Date.now()+1200;
+ navUserScrollIntent=false;
  navScrollDown=0;navScrollUp=0;
  lastScrollY=window.scrollY||0;
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
 /* Автоматичното показване при скрол нагоре е разрешено само в „Накратко“.
-   Кратък защитен интервал след промяна на display:none игнорира scroll
-   anchoring/layout compensation и не допуска цикъл на прибиране/показване. */
+   Scroll events без предхождащо входно действие се игнорират. */
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
@@ -1636,6 +1649,11 @@ window.addEventListener("scroll",function(){
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
   lastScrollY=currentY;
+  if(!navUserScrollIntent){
+   navScrollDown=0;navScrollUp=0;
+   return;
+  }
+  navUserScrollIntent=false;
   if(Date.now()<navManualOverrideUntil||Date.now()<navAutoCooldownUntil){
    navScrollDown=0;navScrollUp=0;
    return;
@@ -1666,8 +1684,8 @@ navRoot.innerHTML=T.map(function(t,i){
 }).join("");
 var navButtons=Array.from(navRoot.querySelectorAll("button[data-i]"));
 var pageSections=Array.from(document.querySelectorAll("#site-content section[id^='s']"));
-/* Началната страница винаги започва с отворена навигация. */
-setNavCollapsed(!isHomeSection());
+/* При всяко ново зареждане навигацията започва отворена. */
+setNavCollapsed(false);
 function activateSection(index){
  if(!Number.isInteger(index)||index<0||index>=T.length)return;
  var target=$("s"+index);
