@@ -22,7 +22,11 @@ try {
     });
     const page = await context.newPage();
     const pageErrors = [];
+    const pageConsoleErrors = [];
     page.on("pageerror", error => pageErrors.push(error.message));
+    page.on("console", message => {
+      if (message.type() === "error") pageConsoleErrors.push(message.text());
+    });
 
     const response = await page.goto(SITE_URL, { waitUntil: "domcontentloaded", timeout: 45000 });
     assert.ok(response && response.ok(), viewport.name + ": homepage HTTP response failed");
@@ -183,11 +187,29 @@ try {
       element.getBoundingClientRect().height > 0
     );
     assert.ok(homeHeroVisible, viewport.name + ": homepage hero must be visible");
-    await page.evaluate(() => document.querySelector('#site-content nav#nav button[data-i="1"]').click());
-    await page.waitForFunction(() =>
-      document.querySelector("#site-content")?.classList.contains("section-hero-hidden") &&
-      document.querySelector("#site-content main section.on")?.id === "s1"
-    , null, { timeout: 5000 });
+    await page.evaluate(() => {
+      const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
+      if (!button) throw new Error("Section navigation button 1 is missing");
+      button.click();
+    });
+    try {
+      await page.waitForFunction(() =>
+        document.querySelector("#site-content")?.classList.contains("section-hero-hidden") &&
+        document.querySelector("#site-content main section.on")?.id === "s1"
+      , null, { timeout: 5000 });
+    } catch (error) {
+      const state = await page.evaluate(() => ({
+        navClasses: document.querySelector("#site-content nav#nav")?.className ?? null,
+        toggleClasses: document.querySelector("#mobile-nav-toggle")?.className ?? null,
+        siteClasses: document.querySelector("#site-content")?.className ?? null,
+        activeSection: document.querySelector("#site-content main section.on")?.id ?? null,
+        buttonCount: document.querySelectorAll("#site-content nav#nav button[data-i]").length,
+        buttonPressed: document.querySelector('#site-content nav#nav button[data-i="1"]')?.getAttribute("aria-pressed") ?? null,
+      }));
+      throw new Error(viewport.name + ": section 1 activation failed; state=" +
+        JSON.stringify(state) + "; pageErrors=" + JSON.stringify(pageErrors) +
+        "; consoleErrors=" + JSON.stringify(pageConsoleErrors) + "; " + error.message);
+    }
     const nonHomeHeroState = await page.evaluate(() => {
       const hero = document.querySelector("#site-content .hero");
       const debt = document.querySelector("#site-content #debt");
@@ -598,6 +620,8 @@ try {
 
     assert.equal(pageErrors.length, 0,
       viewport.name + ": uncaught browser errors: " + pageErrors.join("; "));
+    assert.equal(pageConsoleErrors.length, 0,
+      viewport.name + ": browser console errors: " + pageConsoleErrors.join("; "));
     console.log(JSON.stringify({
       viewport: viewport.name,
       measured: {
