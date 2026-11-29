@@ -310,19 +310,22 @@ try {
         el.classList.contains("mobile-collapsed")
       ), "390px: navigation did not remain collapsed after downward scrolling");
 
-      const reopenAt = await page.evaluate(() => {
-        const toggle = document.querySelector("#mobile-nav-toggle");
-        return Math.max(0, toggle.getBoundingClientRect().top + window.scrollY - 40);
-      });
-      await page.evaluate(y => window.scrollTo(0, y), reopenAt);
+      // Reverse scroll and scroll anchoring must not auto-expand the menu again.
+      await page.evaluate(() => window.scrollBy(0, -18));
+      await page.waitForTimeout(350);
+      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
+        el.classList.contains("mobile-collapsed")
+      ), "390px: navigation reopened after a short upward/layout-compensation movement");
+
+      // The explicit toggle remains the only way to reopen the full menu.
+      await page.locator("#mobile-nav-toggle").evaluate(el => el.click());
       await page.waitForFunction(() =>
         !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
       );
-      await page.waitForTimeout(300);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         !el.classList.contains("mobile-collapsed")
-      ), "390px: navigation did not remain expanded after upward scrolling");
+      ), "390px: manual navigation toggle did not reopen the menu");
       await page.evaluate(() => window.scrollTo(0, 0));
 
       for (let index = 0; index < 16; index += 1) {
