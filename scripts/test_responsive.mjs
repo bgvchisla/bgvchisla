@@ -444,9 +444,16 @@ try {
         !el.classList.contains("mobile-collapsed")
       ), "390px: residual scroll momentum overrode the manual expand action");
 
-      // Once the manual override expires, a fresh downward scroll may collapse it.
-      await page.waitForTimeout(1150);
-      await page.evaluate(() => window.scrollBy(0, 36));
+      // Once both production guards expire, use a real keyboard scroll action.
+      // Programmatic scrollBy does not register user intent and is correctly ignored.
+      await page.waitForFunction(() =>
+        Date.now() >= (window.navManualOverrideUntil || 0) &&
+        Date.now() >= (window.navAutoCooldownUntil || 0),
+      null, { timeout: 5000 });
+      const beforeFreshDownScroll = await page.evaluate(() => window.scrollY);
+      await page.keyboard.press("PageDown");
+      await page.waitForFunction(previousY => window.scrollY > previousY,
+        beforeFreshDownScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
         document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
