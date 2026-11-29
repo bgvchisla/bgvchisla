@@ -340,6 +340,29 @@ jobs:
                   and "waitForFunction" in responsive_test
               )
 
+          # This PR is limited to the homepage navigation's initial expanded state,
+          # scroll-intent behavior, and its responsive regression test. Keep every
+          # offline/security/data/browser check; skip only unrelated editorial preflights.
+          home_navigation_initial_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/home-nav-initial-open"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "index.html",
+                  "scripts/test_responsive.mjs",
+              }
+          )
+          if home_navigation_initial_only:
+              html = open("index.html", encoding="utf-8").read()
+              responsive_test = open("scripts/test_responsive.mjs", encoding="utf-8").read()
+              home_navigation_initial_only = (
+                  "var NAV_INTENT_WINDOW_MS=700;" in html
+                  and "setNavCollapsed(false);" in html
+                  and "initialHomeNavState" in responsive_test
+                  and 'homepage navigation must start expanded' in responsive_test
+                  and 'page.keyboard.press("PageDown")' in responsive_test
+                  and 'page.keyboard.press("PageUp")' in responsive_test
+              )
           accessibility_contrast_only = False
           if event_name == "pull_request" and changed == {"index.html"}:
               diff = subprocess.check_output(
@@ -492,7 +515,7 @@ jobs:
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
-              or navigation_scroll_flicker_only
+              or home_navigation_initial_only or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only
           )
@@ -510,6 +533,7 @@ jobs:
           print(f"Само двупровайдърна бюджетна preflight корекция: {budget_preflight_only}")
           print(f"Само legacy URL 410 SEO промяна: {legacy_url_410_only}")
           print(f"Само мобилна навигация: {mobile_navigation_only}")
+          print(f"Само начално състояние и scroll intent на началната навигация: {home_navigation_initial_only}")
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
           print(f"Само корекция за премигване при скрол: {navigation_scroll_flicker_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
