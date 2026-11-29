@@ -1615,7 +1615,7 @@ function setNavCollapsed(collapsed){
  navToggle.setAttribute("aria-label",collapsed?"Отвори всички раздели":"Прибери списъка с раздели");
  navToggle.querySelector(".mobile-nav-chevron").textContent=collapsed?"⌄":"⌃";
 }
-var navManualOverrideUntil=0,navAutoCooldownUntil=0;
+var navManualOverrideUntil=0;
 var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0,navScrollUp=0;
 var navUserScrollIntent=false,navIntentExpiresAt=0;
 var NAV_INTENT_WINDOW_MS=700;
@@ -1630,7 +1630,7 @@ function isHomeSection(){
    Така browser scroll restoration и scroll anchoring не прибират менюто при зареждане. */
 window.addEventListener("wheel",markNavScrollIntent,{passive:true});
 window.addEventListener("touchmove",markNavScrollIntent,{passive:true});
-window.addEventListener("pointerdown",markNavScrollIntent,{passive:true});
+
 window.addEventListener("keydown",function(event){
  if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey)return;
  var target=event.target;
@@ -1658,7 +1658,7 @@ window.addEventListener("scroll",function(){
    navScrollDown=0;navScrollUp=0;
    return;
   }
-  if(Date.now()<navManualOverrideUntil||Date.now()<navAutoCooldownUntil){
+  if(Date.now()<navManualOverrideUntil){
    navScrollDown=0;navScrollUp=0;
    return;
   }
@@ -1667,7 +1667,6 @@ window.addEventListener("scroll",function(){
    if(navScrollDown>=32&&!navRoot.classList.contains("mobile-collapsed")){
     setNavCollapsed(true);
     navScrollDown=0;navScrollUp=0;
-    navAutoCooldownUntil=Date.now()+450;
     lastScrollY=window.scrollY||0;
    }
   }else if(delta<0){
@@ -1675,7 +1674,6 @@ window.addEventListener("scroll",function(){
    if(isHomeSection()&&navScrollUp>=32&&navRoot.classList.contains("mobile-collapsed")){
     setNavCollapsed(false);
     navScrollDown=0;navScrollUp=0;
-    navAutoCooldownUntil=Date.now()+450;
     lastScrollY=window.scrollY||0;
    }
   }
