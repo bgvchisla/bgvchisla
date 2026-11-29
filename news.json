@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T18:28:44.223781+00:00",
-  "last_checked_at": "2026-11-29T18:28:44.223795+00:00",
+  "updated_at": "2026-11-29T19:26:44.863706+00:00",
+  "last_checked_at": "2026-11-29T19:26:44.863718+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -18,7 +18,7 @@
         "national_impact": 61,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -31,13 +31,13 @@
       "published": "2026-11-29T15:30:18+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 49,
+      "priority_score": 48,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -126,13 +126,13 @@
       "published": "2026-11-29T16:07:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -631,25 +631,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Министърът на транспорта е разпоредил проверка на дейността на летищния и наземните оператори на Летище „Васил Левски“, съобщи министерството за БТА",
-      "summary": "Министърът на транспорта и съобщенията Георги Пеев е разпоредил по-рано днес на Главна дирекция \"Гражданска въздухоплавателна администрация\" да извърши проверка на дейността на летищния оператор и на трите наземни оператора на Летище „Васил Левски“ - София във",
-      "url": "https://www.bta.bg/bg/news/economy/1257048-ministarat-na-transporta-e-razporedil-proverka-na-deynostta-na-letishtniya-i-naz",
-      "published": "2026-11-29T16:10:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
@@ -746,6 +727,25 @@
     },
     {
       "section": "bulgaria",
+      "source": "БТА",
+      "title": "Министърът на транспорта е разпоредил проверка на дейността на летищния и наземните оператори на Летище „Васил Левски“, съобщи министерството за БТА",
+      "summary": "Министърът на транспорта и съобщенията Георги Пеев е разпоредил по-рано днес на Главна дирекция \"Гражданска въздухоплавателна администрация\" да извърши проверка на дейността на летищния оператор и на трите наземни оператора на Летище „Васил Левски“ - София във",
+      "url": "https://www.bta.bg/bg/news/economy/1257048-ministarat-na-transporta-e-razporedil-proverka-na-deynostta-na-letishtniya-i-naz",
+      "published": "2026-11-29T16:10:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Задава се дигиталното евро, но готова ли е България?",
       "summary": "По-малко от година след присъединяването на България към еврозоната на дневен ред в обществения дебат идва процесът по въвеждане на дигиталното евро. Според европейските институции то представлява следващия етап от развитието на единната валута. При приемане н",
@@ -772,13 +772,13 @@
       "published": "2026-11-28T19:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 33,
+      "priority_score": 32,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 95
       }
     },
@@ -917,25 +917,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of th",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "published": "2026-11-28T18:44:41+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
       "summary": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
@@ -979,6 +960,25 @@
       "summary": "Общо 47 влака на Българските държавни железници (БДЖ) се движат със закъснение заради зимната обстановка в страната, съобщиха за БТА от пресцентъра на железницата. Възстановено е движението по ж.п. линията в участъка Зверино - Мездра, казаха още от БДЖ и допъл",
       "url": "https://www.bta.bg/bg/news/bulgaria/1257078-obshto-47-vlaka-na-bdzh-se-dvizhat-sas-zakasnenie-zaradi-zimnata-obstanovka-v-st",
       "published": "2026-11-29T17:43:57+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общо 47 влака на БДЖ се движат със закъснение заради зимната обстановка в страната",
+      "summary": "Общо 47 влака на Българските държавни железници (БДЖ) се движат със закъснение заради зимната обстановка в страната, съобщиха за БТА от пресцентъра на железницата. Възстановено е движението по ж.п. линията в участъка Зверино - Мездра, казаха още от БДЖ и допъл",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257099-obshto-47-vlaka-na-bdzh-se-dvizhat-sas-zakasnenie-zaradi-zimnata-obstanovka-v-st",
+      "published": "2026-11-29T17:43:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1046,6 +1046,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of th",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "published": "2026-11-28T18:44:41+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 68,
+        "source_reliability": 94
       }
     },
     {
@@ -1164,25 +1183,6 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-      "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
-      "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
-      "published": "2026-11-29T15:36:40+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
@@ -1236,6 +1236,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+      "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
+      "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+      "published": "2026-11-29T15:36:40+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Why are there so many systems for tracking inequality and deprivation?",
-      "summary": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
-      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T13:51:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
