@@ -1615,7 +1615,11 @@ function setNavCollapsed(collapsed){
  navToggle.setAttribute("aria-label",collapsed?"Отвори всички раздели":"Прибери списъка с раздели");
  navToggle.querySelector(".mobile-nav-chevron").textContent=collapsed?"⌄":"⌃";
 }
+var navManualOverrideUntil=0;
 navToggle.addEventListener("click",function(){
+ navManualOverrideUntil=Date.now()+1200;
+ navScrollDown=0;
+ lastScrollY=window.scrollY||0;
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
 /* Еднопосочно автоматично прибиране при скролиране надолу.
@@ -1629,6 +1633,11 @@ window.addEventListener("scroll",function(){
   navScrollFrame=0;
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
+  if(Date.now()<navManualOverrideUntil){
+   lastScrollY=currentY;
+   navScrollDown=0;
+   return;
+  }
   if(delta>0){
    navScrollDown+=delta;
    if(navScrollDown>=24&&!navRoot.classList.contains("mobile-collapsed")){
