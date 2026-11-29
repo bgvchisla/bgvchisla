@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from news_auto_merge import (
     candidate_from_event,
     is_eligible_news_pr,
+    branch_is_up_to_date,
     required_checks_succeeded,
 )
 
@@ -134,6 +135,29 @@ class PRScopeTests(unittest.TestCase):
                 self.assertFalse(
                     is_eligible_news_pr(pr, filenames, REPOSITORY, candidate)
                 )
+
+
+class BranchFreshnessTests(unittest.TestCase):
+    def test_requires_current_main_to_be_an_ancestor_of_the_pr_head(self):
+        current_main = "b" * 40
+        self.assertTrue(
+            branch_is_up_to_date(
+                {"behind_by": 0, "base_commit": {"sha": current_main}},
+                current_main,
+            )
+        )
+        self.assertFalse(
+            branch_is_up_to_date(
+                {"behind_by": 2, "base_commit": {"sha": current_main}},
+                current_main,
+            )
+        )
+        self.assertFalse(
+            branch_is_up_to_date(
+                {"behind_by": 0, "base_commit": {"sha": "c" * 40}},
+                current_main,
+            )
+        )
 
 
 class RequiredCheckTests(unittest.TestCase):
