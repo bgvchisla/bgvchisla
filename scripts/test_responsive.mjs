@@ -201,7 +201,11 @@ try {
       viewport.name + ": homepage navigation must be visible on initial load");
 
     // Browser scroll restoration/layout compensation must not count as user intent.
-    await page.evaluate(() => window.scrollTo(0, 180));
+    // A plain pointer press must not turn a later layout/restoration scroll into user scroll intent.
+    await page.evaluate(() => {
+      document.body.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true }));
+      window.scrollTo(0, 180);
+    });
     await page.waitForTimeout(100);
     assert.equal(await page.locator("#site-content nav#nav").evaluate(el =>
       el.classList.contains("mobile-collapsed")), false,
@@ -215,8 +219,7 @@ try {
       document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
       null, { timeout: 5000 }
     );
-    await page.waitForTimeout(500);
-    // Native upward wheel input on the homepage reveals it again.
+    // Reverse direction immediately: upward intent must not be discarded by an auto-collapse cooldown.
     await page.mouse.wheel(0, -180);
     await page.waitForFunction(() =>
       !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
