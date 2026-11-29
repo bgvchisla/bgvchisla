@@ -520,7 +520,7 @@ jobs:
                 github.head_ref == 'fix/desktop-nav-collapse' ||
                 github.head_ref == 'fix/analysis-budget-guards-2026-11' ||
                 github.head_ref == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
-                github.head_ref == 'seo/legacy-url-410-20261129'
+                github.head_ref == 'seo/cloudflare-pages-410-legacy-urls-20261129'
               )
             ) ||
             (
@@ -554,7 +554,7 @@ jobs:
                 github.ref_name == 'fix/desktop-nav-collapse' ||
                 github.ref_name == 'fix/analysis-budget-guards-2026-11' ||
                 github.ref_name == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
-                github.ref_name == 'seo/legacy-url-410-20261129'
+                github.ref_name == 'seo/cloudflare-pages-410-legacy-urls-20261129'
               )
             )
           )
