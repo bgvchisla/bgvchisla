@@ -1615,36 +1615,40 @@ function setNavCollapsed(collapsed){
  navToggle.setAttribute("aria-label",collapsed?"Отвори всички раздели":"Прибери списъка с раздели");
  navToggle.querySelector(".mobile-nav-chevron").textContent=collapsed?"⌄":"⌃";
 }
+var navManualOverrideUntil=0;
 navToggle.addEventListener("click",function(){
+ navManualOverrideUntil=Date.now()+1200;
+ navScrollDown=0;
+ lastScrollY=window.scrollY||0;
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
-/* Автоматично прибиране надолу и разгъване при връщане към менюто. */
-var navStartY=0,navCollapseY=0,lastScrollY=window.scrollY||0,navScrollFrame=0;
-function measureNavRange(){
- var scrollY=window.scrollY||0;
- var navRect=navRoot.getBoundingClientRect();
- var heading=document.querySelector("#s0 h2");
- if(!heading)return;
- navStartY=navRect.top+scrollY;
- var headingY=heading.getBoundingClientRect().top+scrollY;
- /* Прибиране точно когато заглавието „Накратко“ достигне първоначалната горна линия на менюто. */
- navCollapseY=headingY-navStartY+4;
-}
-window.addEventListener("resize",function(){
- if(!navRoot.classList.contains("mobile-collapsed"))measureNavRange();
-},{passive:true});
+/* Еднопосочно автоматично прибиране при скролиране надолу.
+   Не отваряме менюто автоматично при обратна delta: display:none променя
+   височината на документа и браузърът може да компенсира scrollY (anchoring).
+   Това движение не бива да задейства повторно показване и да създава цикъл. */
+var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0;
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
   navScrollFrame=0;
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
-  if(delta>3&&currentY>=navCollapseY){
-   if(!navRoot.classList.contains("mobile-collapsed"))setNavCollapsed(true);
-  }else if(delta< -3&&currentY<navStartY-32){
-   if(navRoot.classList.contains("mobile-collapsed"))setNavCollapsed(false);
+  if(Date.now()<navManualOverrideUntil){
+   lastScrollY=currentY;
+   navScrollDown=0;
+   return;
   }
-  lastScrollY=currentY;
+  if(delta>0){
+   navScrollDown+=delta;
+   if(navScrollDown>=24&&!navRoot.classList.contains("mobile-collapsed")){
+    setNavCollapsed(true);
+    navScrollDown=0;
+   }
+  }else if(delta<0){
+   /* Кратките обратни движения не отменят достигнатия праг. */
+   navScrollDown=0;
+  }
+  lastScrollY=window.scrollY||0;
  });
 },{passive:true});
 navRoot.innerHTML=T.map(function(t,i){
@@ -1652,7 +1656,6 @@ navRoot.innerHTML=T.map(function(t,i){
  var ariaCurrent=i===0?' aria-current="page"':'';
  return '<button type="button" data-i="'+i+'" aria-controls="s'+i+'" class="'+(i?"":"on")+'" aria-pressed="'+(i?"false":"true")+'"'+ariaCurrent+'><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+m[2]+'"/></svg></span><span class="nav-copy"><span class="nav-title">'+t+'</span><span class="nav-sub">'+m[1]+'</span></span><span class="nav-arrow" aria-hidden="true">↗</span></button>';
 }).join("");
-measureNavRange();
 var navButtons=Array.from(navRoot.querySelectorAll("button[data-i]"));
 var pageSections=Array.from(document.querySelectorAll("#site-content section[id^='s']"));
 function activateSection(index){

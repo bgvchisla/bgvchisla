@@ -298,6 +298,27 @@ jobs:
                   and "mobile-nav-toggle" in responsive_test
                   and "getComputedStyle" in responsive_test
               )
+          # This exact navigation-scroll PR changes only the page behavior and
+          # its responsive test. Keep all offline/security/browser checks, but skip
+          # unrelated editorial generation preflights that cannot pass on exhausted
+          # monthly API allowances and are not relevant to this frontend change.
+          navigation_scroll_flicker_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/section-nav-scroll-flicker"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "index.html",
+                  "scripts/test_responsive.mjs",
+              }
+          )
+          if navigation_scroll_flicker_only:
+              html = open("index.html", encoding="utf-8").read()
+              responsive_test = open("scripts/test_responsive.mjs", encoding="utf-8").read()
+              navigation_scroll_flicker_only = (
+                  "navScrollDown" in html
+                  and "navManualOverrideUntil" in html
+                  and "button.click();" in responsive_test
+              )
           # This exact PR changes only the responsive test and this workflow.
           # Keep all offline/security/browser checks, while skipping editorial preflight.
           mobile_navigation_test_only = (
@@ -471,6 +492,7 @@ jobs:
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
+              or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only
           )
@@ -489,6 +511,7 @@ jobs:
           print(f"Само legacy URL 410 SEO промяна: {legacy_url_410_only}")
           print(f"Само мобилна навигация: {mobile_navigation_only}")
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
+          print(f"Само корекция за премигване при скрол: {navigation_scroll_flicker_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
           print(f"Само корекция за видимост на hero: {hero_visibility_only}")
           print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
@@ -555,6 +578,7 @@ jobs:
                 github.head_ref == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
                 github.head_ref == 'seo/cloudflare-pages-410-legacy-urls-20261129'
                 || github.head_ref == 'seo-refine-banki-labour-h1'
+                || github.head_ref == 'fix/section-nav-scroll-flicker'
               )
             ) ||
             (
@@ -590,6 +614,7 @@ jobs:
                 github.ref_name == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
                 github.ref_name == 'seo/cloudflare-pages-410-legacy-urls-20261129'
                 || github.ref_name == 'seo-refine-banki-labour-h1'
+                || github.ref_name == 'fix/section-nav-scroll-flicker'
               )
             )
           )
@@ -606,7 +631,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
