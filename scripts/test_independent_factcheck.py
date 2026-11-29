@@ -193,7 +193,7 @@ class BillingAccountingTests(unittest.TestCase):
         self.assertEqual(ledger["billed_input_tokens"], 195404)
         self.assertEqual(ledger["billed_output_tokens"], 15468)
 
-    def test_reservation_covers_observed_url_context_input_and_high_reasoning_output(self):
+    def test_reservation_uses_documented_token_caps(self):
         config = json.loads(CONFIG.read_text(encoding="utf-8"))
         ledger = {"calls": 3, "spent_usd": 0.62260725, "reserved_usd": 0.0}
         now = dt.datetime(2026, 11, 24, tzinfo=dt.timezone.utc)
@@ -201,13 +201,23 @@ class BillingAccountingTests(unittest.TestCase):
             "month": "2026-11", "spent_usd": 0.077601
         }):
             reserve = reserve_budget(config, ledger, now)
-        self.assertEqual(reserve, 0.48)
-        self.assertGreater(reserve, 0.34762425)
+        self.assertEqual(reserve, 0.07125)
+        self.assertGreater(reserve, 0.07)
         self.assertLess(ledger["spent_usd"] + reserve, config["review_monthly_budget_usd"])
         self.assertLess(
             0.077601 + ledger["spent_usd"] + reserve,
             config["monthly_total_budget_usd"],
         )
+
+    def test_existing_november_spend_blocks_another_gemini_request(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        ledger = {"calls": 7, "spent_usd": 1.48622925, "reserved_usd": 0.0}
+        now = dt.datetime(2026, 11, 29, tzinfo=dt.timezone.utc)
+        with patch("fact_check_analysis.read_json", return_value={
+            "month": "2026-11", "spent_usd": 0.084408
+        }):
+            with self.assertRaisesRegex(RuntimeError, "отделния месечен бюджет на Gemini"):
+                reserve_budget(config, ledger, now)
 
 
 class RetrievalMetadataTests(unittest.TestCase):
@@ -329,8 +339,8 @@ def validate_static() -> None:
     assert config["minimum_retrieved_sources"] >= 4
     assert config["minimum_official_retrieved_domains"] >= 2
     assert config["maximum_source_urls_per_call"] <= 20
-    assert config["maximum_review_input_tokens"] == 400000
-    assert config["maximum_review_output_tokens"] == 48000
+    assert config["maximum_review_input_tokens"] == 70000
+    assert config["maximum_review_output_tokens"] == 5000
     assert len(config["official_source_domains"]) >= 10
 
     assert "automation/fix-chart-numeric-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
