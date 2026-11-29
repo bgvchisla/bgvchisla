@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from news_auto_merge import (
     candidate_from_event,
+    github_head_filter,
     is_eligible_news_pr,
     resolve_candidate_pr,
     branch_is_up_to_date,
@@ -77,6 +78,20 @@ def successful_checks():
             "completed_at": "2026-11-29T18:00:01Z",
         },
     ]
+
+
+class GitHubHeadFilterTests(unittest.TestCase):
+    def test_uses_owner_not_owner_and_repository_name(self):
+        self.assertEqual(
+            github_head_filter("bgvchisla/bgvchisla", "automation/data-update-news-feed"),
+            "bgvchisla%3Aautomation%2Fdata-update-news-feed",
+        )
+
+    def test_rejects_missing_owner_or_branch(self):
+        for repository, branch in (("", "main"), ("owner/repo", "")):
+            with self.subTest(repository=repository, branch=branch):
+                with self.assertRaises(ValueError):
+                    github_head_filter(repository, branch)
 
 
 class CandidateSelectionTests(unittest.TestCase):

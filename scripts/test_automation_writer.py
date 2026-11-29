@@ -77,6 +77,13 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertNotIn("pull_request:", workflow.split("\npermissions:",1)[0])
   self.assertNotIn("--admin",controller)
 
+ def test_github_head_filter_uses_owner_branch_not_full_repository(self):
+  controller=(ROOT/"scripts/news_auto_merge.py").read_text(encoding="utf-8")
+  tests=(ROOT/"scripts/test_news_auto_merge.py").read_text(encoding="utf-8")
+  self.assertIn('owner = repository.split("/", 1)[0]',controller)
+  self.assertIn('encoded_head = github_head_filter(repository, branch)',controller)
+  self.assertIn('"bgvchisla%3Aautomation%2Fdata-update-news-feed"',tests)
+
  def test_news_workflow_run_resolves_pr_from_exact_branch_and_sha(self):
   controller=(ROOT/"scripts/news_auto_merge.py").read_text(encoding="utf-8")
   tests=(ROOT/"scripts/test_news_auto_merge.py").read_text(encoding="utf-8")
