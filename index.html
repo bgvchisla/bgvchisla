@@ -1619,9 +1619,9 @@ navToggle.addEventListener("click",function(){
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
 /* Автоматично прибиране надолу и разгъване при връщане към менюто.
-   Използваме реалните позиции на елементите, а не запазен праг в document space:
-   скриването на менюто променя височината на страницата и старият праг може да
-   предизвика повторно превключване при scroll anchoring. */
+   Прагът се пресмята динамично в координатите на документа: менюто и заглавието
+   се движат заедно по екрана, затова сравнението на техните viewport позиции
+   само по себе си не може да задейства прибиране. */
 var lastScrollY=window.scrollY||0,navScrollFrame=0;
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
@@ -1636,15 +1636,17 @@ window.addEventListener("scroll",function(){
    var headingVisible=!!(heading&&heading.getClientRects().length);
    var shouldCollapse=false;
    if(headingVisible){
-    /* Запазва досегашното правило: „Накратко“ достига горната линия на менюто. */
-    shouldCollapse=heading.getBoundingClientRect().top<=navRect.top+4;
+    var headingRect=heading.getBoundingClientRect();
+    var navDocumentTop=navRect.top+currentY;
+    var headingDocumentTop=headingRect.top+currentY;
+    /* Прибиране, когато заглавието на активния раздел достигне първоначалната
+       вертикална линия на менюто. Прагът се обновява при всяко движение. */
+    shouldCollapse=currentY>=headingDocumentTop-navDocumentTop+4;
    }else{
-    /* При друг активен раздел прибираме менюто, когато то излезе от екрана. */
     shouldCollapse=navRect.bottom<=0;
    }
    if(shouldCollapse)setNavCollapsed(true);
   }else if(delta< -1&&collapsed){
-   /* Бутонът за повторно отваряне е стабилна отправна точка след скриването. */
    var toggleRect=navToggle.getBoundingClientRect();
    if(toggleRect.top>=-4&&toggleRect.top<=80)setNavCollapsed(false);
   }
