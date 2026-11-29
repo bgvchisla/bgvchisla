@@ -77,6 +77,15 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertNotIn("pull_request:", workflow.split("\npermissions:",1)[0])
   self.assertNotIn("--admin",controller)
 
+ def test_news_workflow_run_resolves_pr_from_exact_branch_and_sha(self):
+  controller=(ROOT/"scripts/news_auto_merge.py").read_text(encoding="utf-8")
+  tests=(ROOT/"scripts/test_news_auto_merge.py").read_text(encoding="utf-8")
+  self.assertIn("resolve_candidate_pr",controller)
+  self.assertIn('pulls?state=open&head={encoded_head}&base=main',controller)
+  self.assertIn("head.get(\"sha\") == candidate[\"sha\"]",controller)
+  self.assertIn("test_accepts_successful_audit_even_when_webhook_omits_pull_requests",tests)
+  self.assertIn("test_rejects_ambiguous_multiple_exact_matches",tests)
+
  def test_news_feed_uses_one_stable_branch_and_safe_lease_updates(self):
   workflow=(ROOT/".github/workflows/update-news.yml").read_text(encoding="utf-8")
   helper=(ROOT/"scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
