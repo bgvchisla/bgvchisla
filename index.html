@@ -1617,13 +1617,17 @@ function setNavCollapsed(collapsed){
 }
 var navManualOverrideUntil=0,navAutoCooldownUntil=0;
 var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0,navScrollUp=0;
-var navUserScrollIntent=false;
+var navUserScrollIntent=false,navIntentExpiresAt=0;
+var NAV_INTENT_WINDOW_MS=700;
+function markNavScrollIntent(){
+ navUserScrollIntent=true;
+ navIntentExpiresAt=Date.now()+NAV_INTENT_WINDOW_MS;
+}
 function isHomeSection(){
  return !!document.querySelector("#site-content main section#s0.on");
 }
 /* Само реално входно действие на потребителя разрешава автоматична промяна.
    Така browser scroll restoration и scroll anchoring не прибират менюто при зареждане. */
-function markNavScrollIntent(){navUserScrollIntent=true;}
 window.addEventListener("wheel",markNavScrollIntent,{passive:true});
 window.addEventListener("touchmove",markNavScrollIntent,{passive:true});
 window.addEventListener("pointerdown",markNavScrollIntent,{passive:true});
@@ -1635,7 +1639,7 @@ window.addEventListener("keydown",function(event){
 },{passive:true});
 navToggle.addEventListener("click",function(){
  navManualOverrideUntil=Date.now()+1200;
- navUserScrollIntent=false;
+ navUserScrollIntent=false;navIntentExpiresAt=0;
  navScrollDown=0;navScrollUp=0;
  lastScrollY=window.scrollY||0;
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
@@ -1649,11 +1653,11 @@ window.addEventListener("scroll",function(){
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
   lastScrollY=currentY;
-  if(!navUserScrollIntent){
+  if(!navUserScrollIntent||Date.now()>navIntentExpiresAt){
+   navUserScrollIntent=false;navIntentExpiresAt=0;
    navScrollDown=0;navScrollUp=0;
    return;
   }
-  navUserScrollIntent=false;
   if(Date.now()<navManualOverrideUntil||Date.now()<navAutoCooldownUntil){
    navScrollDown=0;navScrollUp=0;
    return;
