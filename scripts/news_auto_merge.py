@@ -10,6 +10,7 @@ import json
 import os
 import subprocess
 import sys
+from urllib.parse import quote
 from typing import Any
 
 AUDIT_WORKFLOW_NAME = "Audit editorial evidence for analyses"
@@ -19,7 +20,12 @@ REQUIRED_CHECKS = ("audit", "editorial-approval")
 
 
 def candidate_from_event(event: dict[str, Any], repository: str) -> dict[str, Any] | None:
-    """Return the single exact internal news-automation PR represented by an event."""
+    """Identify a successful internal news audit by exact head branch and SHA.
+
+    GitHub's workflow_run webhook may omit its pull_requests array even when
+    the REST workflow-run resource later exposes it. Resolve the open PR by
+    the exact branch/SHA through the API instead of depending on that array.
+    """
     run = event.get("workflow_run") or {}
     if (
         run.get("name") != AUDIT_WORKFLOW_NAME
@@ -28,29 +34,36 @@ def candidate_from_event(event: dict[str, Any], repository: str) -> dict[str, An
     ):
         return None
 
-    pull_requests = run.get("pull_requests") or []
-    if len(pull_requests) != 1:
-        return None
-
-    reference = pull_requests[0]
-    head = reference.get("head") or {}
-    head_repo = head.get("repo") or {}
-    number = reference.get("number")
     sha = run.get("head_sha")
     branch = run.get("head_branch")
-
-    if head_repo.get("full_name") != repository:
-        return None
     if not isinstance(branch, str) or not branch.startswith(NEWS_BRANCH_PREFIX):
-        return None
-    if head.get("ref") != branch or head.get("sha") != sha:
-        return None
-    if not isinstance(number, int) or number < 1:
         return None
     if not isinstance(sha, str) or len(sha) != 40:
         return None
 
-    return {"number": number, "sha": sha, "branch": branch}
+    return {"sha": sha, "branch": branch}
+
+
+def resolve_candidate_pr(
+    pull_requests: list[dict[str, Any]],
+    repository: str,
+    candidate: dict[str, Any],
+) -> dict[str, Any] | None:
+    """Find exactly one open main PR for the event's internal branch and SHA."""
+    matches = []
+    for pr in pull_requests:
+        head = pr.get("head") or {}
+        base = pr.get("base") or {}
+        head_repo = head.get("repo") or {}
+        if (
+            pr.get("state") == "open"
+            and base.get("ref") == "main"
+            and head_repo.get("full_name") == repository
+            and head.get("ref") == candidate["branch"]
+            and head.get("sha") == candidate["sha"]
+        ):
+            matches.append(pr)
+    return matches[0] if len(matches) == 1 else None
 
 
 def is_eligible_news_pr(
@@ -198,9 +211,22 @@ def run() -> int:
         print("No eligible news PR in this audit completion event; nothing to do.")
         return 0
 
-    number = candidate["number"]
     expected_sha = candidate["sha"]
     branch = candidate["branch"]
+    encoded_head = quote(f"{repository}:{branch}", safe="")
+    pull_requests = _gh_json(
+        f"repos/{repository}/pulls?state=open&head={encoded_head}&base=main&per_page=100"
+    )
+    pr = resolve_candidate_pr(pull_requests, repository, candidate)
+    if pr is None:
+        print(
+            f"No single open internal news PR matches branch {branch} "
+            f"and exact audit SHA {expected_sha}; refusing to merge."
+        )
+        return 0
+    number = pr.get("number")
+    if not isinstance(number, int) or number < 1:
+        raise RuntimeError("The resolved news PR has no valid PR number.")
     pr = _gh_json(f"repos/{repository}/pulls/{number}")
     files_payload = _gh_json(
         f"repos/{repository}/pulls/{number}/files?per_page=100"

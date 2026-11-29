@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from news_auto_merge import (
     candidate_from_event,
     is_eligible_news_pr,
+    resolve_candidate_pr,
     branch_is_up_to_date,
     required_checks_succeeded,
 )
@@ -83,7 +84,7 @@ class CandidateSelectionTests(unittest.TestCase):
         candidate = candidate_from_event(audit_event(), REPOSITORY)
         self.assertEqual(
             candidate,
-            {"number": 175, "sha": SHA, "branch": BRANCH},
+            {"sha": SHA, "branch": BRANCH},
         )
 
     def test_rejects_failed_or_unrelated_workflow_runs(self):
@@ -97,18 +98,56 @@ class CandidateSelectionTests(unittest.TestCase):
                     candidate_from_event(audit_event(**overrides), REPOSITORY)
                 )
 
-    def test_rejects_forks_wrong_branches_and_ambiguous_pr_events(self):
-        forked = audit_event()
-        forked["workflow_run"]["pull_requests"][0]["head"]["repo"]["full_name"] = "someone/fork"
-        wrong_branch = audit_event()
-        wrong_branch["workflow_run"]["head_branch"] = "fix/unrelated"
-        multiple = audit_event()
-        multiple["workflow_run"]["pull_requests"].append(
-            multiple["workflow_run"]["pull_requests"][0]
+    def test_accepts_successful_audit_even_when_webhook_omits_pull_requests(self):
+        event = audit_event()
+        event["workflow_run"].pop("pull_requests")
+        self.assertEqual(
+            candidate_from_event(event, REPOSITORY),
+            {"sha": SHA, "branch": BRANCH},
         )
-        for event in (forked, wrong_branch, multiple):
-            with self.subTest(event=event):
-                self.assertIsNone(candidate_from_event(event, REPOSITORY))
+
+    def test_rejects_forks_wrong_branches_and_invalid_shas(self):
+        cases = [
+            {"conclusion": "failure"},
+            {"event": "schedule"},
+            {"name": "Update institutional news feeds"},
+            {"head_branch": "fix/unrelated"},
+            {"head_sha": "not-a-commit-sha"},
+        ]
+        for overrides in cases:
+            with self.subTest(overrides=overrides):
+                self.assertIsNone(
+                    candidate_from_event(audit_event(**overrides), REPOSITORY)
+                )
+
+
+class CandidatePRResolutionTests(unittest.TestCase):
+    def test_resolves_exact_internal_open_news_branch_and_sha(self):
+        candidate = {"sha": SHA, "branch": BRANCH}
+        pr = eligible_pr()
+        pr["number"] = 180
+        resolved = resolve_candidate_pr([pr], REPOSITORY, candidate)
+        self.assertIs(resolved, pr)
+
+    def test_rejects_wrong_sha_forks_closed_prs_and_wrong_base(self):
+        candidate = {"sha": SHA, "branch": BRANCH}
+        cases = [
+            eligible_pr(head={"ref": BRANCH, "sha": "c" * 40, "repo": {"full_name": REPOSITORY}}),
+            eligible_pr(head={"ref": BRANCH, "sha": SHA, "repo": {"full_name": "someone/fork"}}),
+            eligible_pr(state="closed"),
+            eligible_pr(base={"ref": "develop", "sha": "b" * 40}),
+        ]
+        self.assertIsNone(resolve_candidate_pr(cases, REPOSITORY, candidate))
+
+    def test_rejects_ambiguous_multiple_exact_matches(self):
+        candidate = {"sha": SHA, "branch": BRANCH}
+        self.assertIsNone(
+            resolve_candidate_pr(
+                [eligible_pr(), eligible_pr()],
+                REPOSITORY,
+                candidate,
+            )
+        )
 
 
 class PRScopeTests(unittest.TestCase):
