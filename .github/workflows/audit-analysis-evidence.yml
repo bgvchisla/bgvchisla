@@ -298,6 +298,25 @@ jobs:
                   and "mobile-nav-toggle" in responsive_test
                   and "getComputedStyle" in responsive_test
               )
+          # This exact navigation-scroll PR changes only the page behavior and
+          # its responsive test. Keep all offline/security/browser checks, but skip
+          # unrelated editorial generation preflights that cannot pass on exhausted
+          # monthly API allowances and are not relevant to this frontend change.
+          navigation_scroll_flicker_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/section-nav-scroll-flicker"
+              and changed == {
+                  "index.html",
+                  "scripts/test_responsive.mjs",
+              }
+          )
+          if navigation_scroll_flicker_only:
+              html = open("index.html", encoding="utf-8").read()
+              responsive_test = open("scripts/test_responsive.mjs", encoding="utf-8").read()
+              navigation_scroll_flicker_only = (
+                  "navScrollDelta" in html
+                  and "button.click();" in responsive_test
+              )
           # This exact PR changes only the responsive test and this workflow.
           # Keep all offline/security/browser checks, while skipping editorial preflight.
           mobile_navigation_test_only = (
@@ -471,6 +490,7 @@ jobs:
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
+              or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only
           )
@@ -489,6 +509,7 @@ jobs:
           print(f"Само legacy URL 410 SEO промяна: {legacy_url_410_only}")
           print(f"Само мобилна навигация: {mobile_navigation_only}")
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
+          print(f"Само корекция за премигване при скрол: {navigation_scroll_flicker_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
           print(f"Само корекция за видимост на hero: {hero_visibility_only}")
           print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
