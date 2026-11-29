@@ -90,7 +90,7 @@ jobs:
               print(f"PAGE/ROUTING OK: {name}")
           PY
           for file in functions/en/*.js; do
-            node --check "$file"
+            node --input-type=module --check < "$file"
           done
 
       - name: Prepare complete production artifact
@@ -128,7 +128,6 @@ jobs:
               p = root / name
               assert p.is_file() and p.stat().st_size > 0, f"Missing routing artifact: {p}"
           redirects = (root / "_redirects").read_text(encoding="utf-8")
-          assert "/en/privacy-policy/ /privacy 301" in redirects
           assert "/en/privacy-policy/ /privacy 301" in redirects
           for retired in ["/en/about", "/en/contact", "/en/disclaimer", "/en/terms-of-service"]:
               assert not any(line.split() and line.split()[0] == retired for line in redirects.splitlines()), f"Retired URL must be handled by Pages Function: {retired}"
