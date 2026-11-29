@@ -15,6 +15,7 @@ on:
       - "advertise.html"
       - "404.html"
       - "_redirects"
+      - "_routes.json"
       - "functions/**"
       - "tseni-i-inflatsia/**"
       - "inflation.json"
@@ -80,7 +81,7 @@ jobs:
               "economy-charts.js", "tseni-i-inflatsia/index.html",
               "dalg-i-byudzhet/index.html", "banki/index.html",
               "pazar-na-truda/index.html", "analizi/index.html",
-              "404.html", "_redirects",
+              "404.html", "_redirects", "_routes.json",
               "functions/en/about.js", "functions/en/contact.js",
               "functions/en/disclaimer.js", "functions/en/terms-of-service.js"
           ]
@@ -99,7 +100,7 @@ jobs:
           mkdir -p public/assets public/analizi public/pazar-na-truda
           mkdir -p public/tseni-i-inflatsia public/dalg-i-byudzhet public/banki
           cp -R assets/. public/assets/
-          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects 404.html public/
+          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
           cp -R analizi/. public/analizi/
           cp -R pazar-na-truda/. public/pazar-na-truda/
           cp -R tseni-i-inflatsia/. public/tseni-i-inflatsia/
@@ -124,9 +125,15 @@ jobs:
               assert p.is_file() and p.stat().st_size > 0, f"Missing artifact: {p}"
               with p.open(encoding="utf-8") as f:
                   json.load(f)
-          for name in ["404.html", "_redirects"]:
+          for name in ["404.html", "_redirects", "_routes.json"]:
               p = root / name
               assert p.is_file() and p.stat().st_size > 0, f"Missing routing artifact: {p}"
+          routes = json.loads((root / "_routes.json").read_text(encoding="utf-8"))
+          assert routes == {
+              "version": 1,
+              "include": ["/en/about", "/en/contact", "/en/disclaimer", "/en/terms-of-service"],
+              "exclude": []
+          }, "Pages Functions must run only for the four retired English URLs"
           redirects = (root / "_redirects").read_text(encoding="utf-8")
           assert "/en/privacy-policy/ /privacy 301" in redirects
           for retired in ["/en/about", "/en/contact", "/en/disclaimer", "/en/terms-of-service"]:
