@@ -1618,31 +1618,28 @@ function setNavCollapsed(collapsed){
 navToggle.addEventListener("click",function(){
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
-/* Автоматично скриване при движение надолу и показване при движение нагоре.
-   Малък натрупващ се праг от 8 px филтрира микродвиженията и предотвратява
-   премигване при инерционно скролиране. */
-var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDelta=0;
+/* Еднопосочно автоматично прибиране при скролиране надолу.
+   Не отваряме менюто автоматично при обратна delta: display:none променя
+   височината на документа и браузърът може да компенсира scrollY (anchoring).
+   Това движение не бива да задейства повторно показване и да създава цикъл. */
+var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDown=0;
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
   navScrollFrame=0;
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
-  var collapsed=navRoot.classList.contains("mobile-collapsed");
   if(delta>0){
-   navScrollDelta=Math.max(0,navScrollDelta)+delta;
-   if(navScrollDelta>=8&&!collapsed){
+   navScrollDown+=delta;
+   if(navScrollDown>=24&&!navRoot.classList.contains("mobile-collapsed")){
     setNavCollapsed(true);
-    navScrollDelta=0;
+    navScrollDown=0;
    }
   }else if(delta<0){
-   navScrollDelta=Math.min(0,navScrollDelta)+delta;
-   if(navScrollDelta<=-8&&collapsed){
-    setNavCollapsed(false);
-    navScrollDelta=0;
-   }
+   /* Кратките обратни движения не отменят достигнатия праг. */
+   navScrollDown=0;
   }
-  lastScrollY=currentY;
+  lastScrollY=window.scrollY||0;
  });
 },{passive:true});
 navRoot.innerHTML=T.map(function(t,i){
