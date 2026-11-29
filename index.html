@@ -1666,6 +1666,8 @@ navRoot.innerHTML=T.map(function(t,i){
 }).join("");
 var navButtons=Array.from(navRoot.querySelectorAll("button[data-i]"));
 var pageSections=Array.from(document.querySelectorAll("#site-content section[id^='s']"));
+/* Началната страница винаги започва с отворена навигация. */
+setNavCollapsed(!isHomeSection());
 function activateSection(index){
  if(!Number.isInteger(index)||index<0||index>=T.length)return;
  var target=$("s"+index);
