@@ -327,15 +327,44 @@ try {
     }
 
     if (viewport.name === "mobile-390x844") {
-      // Exercise automatic scroll collapse/reopen independently of section clicks.
+      // Capture the event order and navigation state around the second scroll sequence.
+      await page.evaluate(() => {
+        window.__navEventTrace = [];
+        const record = (phase, event) => window.__navEventTrace.push({
+          phase, type: event.type, key: event.key || null, target: event.target?.tagName || null,
+          defaultPrevented: event.defaultPrevented, scrollY: window.scrollY,
+          intent: window.navUserScrollIntent, lastScrollY: window.lastScrollY,
+          down: window.navScrollDown, up: window.navScrollUp,
+          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        });
+        window.addEventListener("keydown", event => record("capture", event), true);
+        window.addEventListener("keydown", event => record("bubble", event));
+        window.addEventListener("scroll", event => record("scroll-capture", event), true);
+      });
       const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
       await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
         beforeCollapseScroll, { timeout: 5000 });
-      await page.waitForFunction(() =>
-        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
+      try {
+        await page.waitForFunction(() =>
+          document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          null, { timeout: 5000 }
+        );
+      } catch (error) {
+        const diagnostic = await page.evaluate(() => ({
+          trace: window.__navEventTrace,
+          scrollY: window.scrollY, intent: window.navUserScrollIntent,
+          lastScrollY: window.lastScrollY, down: window.navScrollDown, up: window.navScrollUp,
+          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          activeSection: document.querySelector("#site-content main section.on")?.id || null,
+          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        }));
+        throw new Error("Downward scroll did not collapse navigation; " + JSON.stringify(diagnostic) +
+          "; original: " + error.message);
+      }
       await page.waitForTimeout(300);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         el.classList.contains("mobile-collapsed")
