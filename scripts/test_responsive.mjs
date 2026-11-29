@@ -213,18 +213,41 @@ try {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForFunction(() => window.scrollY === 0, null, { timeout: 5000 });
 
-    // Native Playwright wheel input must collapse the menu on downward scroll.
+    // The homepage navigation stays expanded during both downward and upward scrolling.
     await page.mouse.wheel(0, 140);
-    await page.waitForFunction(() =>
-      document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-      null, { timeout: 5000 }
-    );
-    // Reverse direction immediately: upward intent must not be discarded by an auto-collapse cooldown.
+    await page.waitForTimeout(100);
+    const homeNavAfterDown = await page.evaluate(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      const toggle = document.querySelector("#mobile-nav-toggle");
+      return {
+        collapsed: !!nav?.classList.contains("mobile-collapsed"),
+        visible: !!nav && getComputedStyle(nav).display !== "none" &&
+          nav.getBoundingClientRect().width > 0 && nav.getBoundingClientRect().height > 0,
+        toggleVisible: !!toggle && getComputedStyle(toggle).display !== "none" &&
+          getComputedStyle(toggle).visibility === "visible",
+      };
+    });
+    assert.equal(homeNavAfterDown.collapsed, false,
+      viewport.name + ": homepage navigation must stay expanded after downward scroll");
+    assert.equal(homeNavAfterDown.visible, true,
+      viewport.name + ": homepage section buttons must remain visible after downward scroll");
+    assert.equal(homeNavAfterDown.toggleVisible, false,
+      viewport.name + ": the collapsed-menu toggle must stay hidden on the homepage");
+
     await page.mouse.wheel(0, -180);
-    await page.waitForFunction(() =>
-      !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-      null, { timeout: 5000 }
-    );
+    await page.waitForTimeout(100);
+    const homeNavAfterUp = await page.evaluate(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      return {
+        collapsed: !!nav?.classList.contains("mobile-collapsed"),
+        visible: !!nav && getComputedStyle(nav).display !== "none" &&
+          nav.getBoundingClientRect().width > 0 && nav.getBoundingClientRect().height > 0,
+      };
+    });
+    assert.equal(homeNavAfterUp.collapsed, false,
+      viewport.name + ": homepage navigation must stay expanded after upward scroll");
+    assert.equal(homeNavAfterUp.visible, true,
+      viewport.name + ": homepage section buttons must remain visible after upward scroll");
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.evaluate(() => {
       const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
@@ -330,137 +353,27 @@ try {
     }
 
     if (viewport.name === "mobile-390x844") {
-      // Capture the event order and navigation state around the second scroll sequence.
-      await page.evaluate(() => {
-        window.__navEventTrace = [];
-        const record = (phase, event) => window.__navEventTrace.push({
-          phase, type: event.type, key: event.key || null, target: event.target?.tagName || null,
-          defaultPrevented: event.defaultPrevented, scrollY: window.scrollY,
-          intent: window.navUserScrollIntent, lastScrollY: window.lastScrollY,
-          down: window.navScrollDown, up: window.navScrollUp,
-          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
-          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
-        });
-        window.addEventListener("keydown", event => record("capture", event), true);
-        window.addEventListener("keydown", event => record("bubble", event));
-        window.addEventListener("scroll", event => record("scroll-capture", event), true);
-      });
-      // Previous wheel/toggle interactions may leave the production cooldown active.
-      // Start this independent keyboard scenario only after both guards have expired.
-      await page.waitForFunction(() =>
-        Date.now() >= (window.navAutoCooldownUntil || 0) &&
-        Date.now() >= (window.navManualOverrideUntil || 0),
-      null, { timeout: 5000 });
-      const beforeCollapseScroll = await page.evaluate(() => window.scrollY);
+      // Keyboard scrolling on the homepage must also leave all section buttons expanded.
+      const beforeKeyboardDown = await page.evaluate(() => window.scrollY);
       await page.keyboard.press("PageDown");
       await page.waitForFunction(previousY => window.scrollY > previousY,
-        beforeCollapseScroll, { timeout: 5000 });
-      try {
-        await page.waitForFunction(() =>
-          document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-          null, { timeout: 5000 }
-        );
-      } catch (error) {
-        const diagnostic = await page.evaluate(() => ({
-          trace: window.__navEventTrace,
-          scrollY: window.scrollY, intent: window.navUserScrollIntent,
-          lastScrollY: window.lastScrollY, down: window.navScrollDown, up: window.navScrollUp,
-          collapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-          activeSection: document.querySelector("#site-content main section.on")?.id || null,
-          manual: Math.max(0, window.navManualOverrideUntil - Date.now()),
-          cooldown: Math.max(0, window.navAutoCooldownUntil - Date.now())
-        }));
-        throw new Error("Downward scroll did not collapse navigation; " + JSON.stringify(diagnostic) +
-          "; original: " + error.message);
-      }
-      await page.waitForTimeout(300);
+        beforeKeyboardDown, { timeout: 5000 });
+      await page.waitForTimeout(100);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
-        el.classList.contains("mobile-collapsed")
-      ), "390px: navigation did not remain collapsed after downward scrolling");
+        !el.classList.contains("mobile-collapsed") &&
+        getComputedStyle(el).display !== "none"
+      ), "390px: PageDown hid the permanently expanded homepage navigation");
 
-      // Small reverse movement must not trigger a false reveal.
-      await page.evaluate(() => window.scrollBy(0, -18));
-      await page.waitForTimeout(500);
-      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
-        el.classList.contains("mobile-collapsed")
-      ), "390px: navigation reopened after a short upward/layout-compensation movement");
-
-      // On the homepage only, deliberate upward scrolling reveals the menu.
-      // Dispatch a deterministic browser scroll rather than relying on pointer position
-      // for wheel targeting; the page scroll event and production handler remain real.
-      const beforeUpScroll = await page.evaluate(() => window.scrollY);
+      const beforeKeyboardUp = await page.evaluate(() => window.scrollY);
       await page.keyboard.press("PageUp");
       await page.waitForFunction(previousY => window.scrollY < previousY,
-        beforeUpScroll, { timeout: 5000 });
-      try {
-        await page.waitForFunction(() =>
-          !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-          null, { timeout: 5000 }
-        );
-      } catch (error) {
-        const diagnostic = await page.evaluate(() => ({
-          scrollY: window.scrollY,
-          lastScrollY: window.lastScrollY,
-          deltaAccumulatedUp: window.navScrollUp,
-          deltaAccumulatedDown: window.navScrollDown,
-          homeSectionActive: !!document.querySelector("#site-content main section#s0.on"),
-          activeSection: document.querySelector("#site-content main section.on")?.id || null,
-          navCollapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-          manualOverrideRemaining: Math.max(0, window.navManualOverrideUntil - Date.now()),
-          cooldownRemaining: Math.max(0, window.navAutoCooldownUntil - Date.now())
-        }));
-        throw new Error("390px: homepage navigation did not reopen on upward scrolling; " +
-          JSON.stringify(diagnostic) + "; original: " + error.message);
-      }
+        beforeKeyboardUp, { timeout: 5000 });
+      await page.waitForTimeout(100);
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
-        !el.classList.contains("mobile-collapsed")
-      ), "390px: homepage navigation did not reopen on upward scrolling");
+        !el.classList.contains("mobile-collapsed") &&
+        getComputedStyle(el).display !== "none"
+      ), "390px: PageUp changed the permanently expanded homepage navigation");
 
-      // Let the production anti-jitter cooldown expire before testing the next direction.
-      await page.waitForTimeout(500);
-
-      // Downward scroll is deterministic; verify movement before asserting nav state.
-      const beforeDownScroll = await page.evaluate(() => window.scrollY);
-      await page.keyboard.press("PageDown");
-      await page.waitForFunction(previousY => window.scrollY > previousY,
-        beforeDownScroll, { timeout: 5000 });
-      await page.waitForFunction(() =>
-        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
-
-      // The explicit toggle remains available after automatic collapse.
-      await page.locator("#mobile-nav-toggle").evaluate(el => el.click());
-      await page.waitForFunction(() =>
-        !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
-      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
-        !el.classList.contains("mobile-collapsed")
-      ), "390px: manual navigation toggle did not reopen the menu");
-
-      // Residual downward movement must not immediately undo the manual choice.
-      await page.evaluate(() => window.scrollBy(0, 36));
-      await page.waitForTimeout(180);
-      assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
-        !el.classList.contains("mobile-collapsed")
-      ), "390px: residual scroll momentum overrode the manual expand action");
-
-      // Once both production guards expire, use a real keyboard scroll action.
-      // Programmatic scrollBy does not register user intent and is correctly ignored.
-      await page.waitForFunction(() =>
-        Date.now() >= (window.navManualOverrideUntil || 0) &&
-        Date.now() >= (window.navAutoCooldownUntil || 0),
-      null, { timeout: 5000 });
-      const beforeFreshDownScroll = await page.evaluate(() => window.scrollY);
-      await page.keyboard.press("PageDown");
-      await page.waitForFunction(previousY => window.scrollY > previousY,
-        beforeFreshDownScroll, { timeout: 5000 });
-      await page.waitForFunction(() =>
-        document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
       await page.evaluate(() => window.scrollTo(0, 0));
 
       for (let index = 0; index < 16; index += 1) {
