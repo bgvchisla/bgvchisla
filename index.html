@@ -1618,11 +1618,10 @@ function setNavCollapsed(collapsed){
 navToggle.addEventListener("click",function(){
  setNavCollapsed(!navRoot.classList.contains("mobile-collapsed"));
 });
-/* Автоматично прибиране надолу и разгъване при връщане към менюто.
-   Прагът се пресмята динамично в координатите на документа: менюто и заглавието
-   се движат заедно по екрана, затова сравнението на техните viewport позиции
-   само по себе си не може да задейства прибиране. */
-var lastScrollY=window.scrollY||0,navScrollFrame=0;
+/* Автоматично скриване при движение надолу и показване при движение нагоре.
+   Малък натрупващ се праг от 8 px филтрира микродвиженията и предотвратява
+   премигване при инерционно скролиране. */
+var lastScrollY=window.scrollY||0,navScrollFrame=0,navScrollDelta=0;
 window.addEventListener("scroll",function(){
  if(navScrollFrame)return;
  navScrollFrame=window.requestAnimationFrame(function(){
@@ -1630,25 +1629,18 @@ window.addEventListener("scroll",function(){
   var currentY=window.scrollY||0;
   var delta=currentY-lastScrollY;
   var collapsed=navRoot.classList.contains("mobile-collapsed");
-  if(delta>1&&!collapsed){
-   var navRect=navRoot.getBoundingClientRect();
-   var heading=document.querySelector("#site-content section.on h2");
-   var headingVisible=!!(heading&&heading.getClientRects().length);
-   var shouldCollapse=false;
-   if(headingVisible){
-    var headingRect=heading.getBoundingClientRect();
-    var navDocumentTop=navRect.top+currentY;
-    var headingDocumentTop=headingRect.top+currentY;
-    /* Прибиране, когато заглавието на активния раздел достигне първоначалната
-       вертикална линия на менюто. Прагът се обновява при всяко движение. */
-    shouldCollapse=currentY>=headingDocumentTop-navDocumentTop+4;
-   }else{
-    shouldCollapse=navRect.bottom<=0;
+  if(delta>0){
+   navScrollDelta=Math.max(0,navScrollDelta)+delta;
+   if(navScrollDelta>=8&&!collapsed){
+    setNavCollapsed(true);
+    navScrollDelta=0;
    }
-   if(shouldCollapse)setNavCollapsed(true);
-  }else if(delta< -1&&collapsed){
-   var toggleRect=navToggle.getBoundingClientRect();
-   if(toggleRect.top>=-4&&toggleRect.top<=80)setNavCollapsed(false);
+  }else if(delta<0){
+   navScrollDelta=Math.min(0,navScrollDelta)+delta;
+   if(navScrollDelta<=-8&&collapsed){
+    setNavCollapsed(false);
+    navScrollDelta=0;
+   }
   }
   lastScrollY=currentY;
  });
