@@ -213,18 +213,41 @@ try {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForFunction(() => window.scrollY === 0, null, { timeout: 5000 });
 
-    // Native Playwright wheel input must collapse the menu on downward scroll.
+    // The homepage navigation stays expanded during both downward and upward scrolling.
     await page.mouse.wheel(0, 140);
-    await page.waitForFunction(() =>
-      document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-      null, { timeout: 5000 }
-    );
-    // Reverse direction immediately: upward intent must not be discarded by an auto-collapse cooldown.
+    await page.waitForTimeout(100);
+    const homeNavAfterDown = await page.evaluate(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      const toggle = document.querySelector("#mobile-nav-toggle");
+      return {
+        collapsed: !!nav?.classList.contains("mobile-collapsed"),
+        visible: !!nav && getComputedStyle(nav).display !== "none" &&
+          nav.getBoundingClientRect().width > 0 && nav.getBoundingClientRect().height > 0,
+        toggleVisible: !!toggle && getComputedStyle(toggle).display !== "none" &&
+          getComputedStyle(toggle).visibility === "visible",
+      };
+    });
+    assert.equal(homeNavAfterDown.collapsed, false,
+      viewport.name + ": homepage navigation must stay expanded after downward scroll");
+    assert.equal(homeNavAfterDown.visible, true,
+      viewport.name + ": homepage section buttons must remain visible after downward scroll");
+    assert.equal(homeNavAfterDown.toggleVisible, false,
+      viewport.name + ": the collapsed-menu toggle must stay hidden on the homepage");
+
     await page.mouse.wheel(0, -180);
-    await page.waitForFunction(() =>
-      !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-      null, { timeout: 5000 }
-    );
+    await page.waitForTimeout(100);
+    const homeNavAfterUp = await page.evaluate(() => {
+      const nav = document.querySelector("#site-content nav#nav");
+      return {
+        collapsed: !!nav?.classList.contains("mobile-collapsed"),
+        visible: !!nav && getComputedStyle(nav).display !== "none" &&
+          nav.getBoundingClientRect().width > 0 && nav.getBoundingClientRect().height > 0,
+      };
+    });
+    assert.equal(homeNavAfterUp.collapsed, false,
+      viewport.name + ": homepage navigation must stay expanded after upward scroll");
+    assert.equal(homeNavAfterUp.visible, true,
+      viewport.name + ": homepage section buttons must remain visible after upward scroll");
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.evaluate(() => {
       const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
