@@ -480,7 +480,7 @@ jobs:
                 github.head_ref == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
                 github.head_ref == 'fix/mobile-nav-responsive-test-race' ||
                 github.head_ref == 'fix/hero-visibility-all-viewports' ||
-                github.head_ref == 'fix/desktop-nav-collapse'
+                github.head_ref == 'fix/desktop-nav-collapse' ||
                 github.head_ref == 'fix/analysis-budget-guards-2026-11'
               )
             ) ||
@@ -512,7 +512,7 @@ jobs:
                 github.ref_name == 'automation/pr-first-data-writers-20261127' ||
                 github.ref_name == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
                 github.ref_name == 'fix/mobile-nav-responsive-test-race' ||
-                github.ref_name == 'fix/desktop-nav-collapse'
+                github.ref_name == 'fix/desktop-nav-collapse' ||
                 github.ref_name == 'fix/analysis-budget-guards-2026-11'
               )
             )
