@@ -304,7 +304,7 @@ jobs:
           # monthly API allowances and are not relevant to this frontend change.
           navigation_scroll_flicker_only = (
               event_name == "pull_request"
-              and head_branch == "fix/section-nav-scroll-flicker"
+              and head_branch in {"fix/section-nav-scroll-flicker", "fix/home-nav-auto-reveal"}
               and changed == {
                   ".github/workflows/audit-analysis-evidence.yml",
                   "index.html",
