@@ -19,6 +19,28 @@ CONFIG = ROOT / "analysis" / "config.json"
 
 class EditorialPublicationTests(unittest.TestCase):
 
+    def test_analysis_budget_policy_matches_documented_reserves(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        self.assertEqual(config["max_api_calls_per_month"], 14)
+        self.assertEqual(config["maximum_review_input_tokens"], 400000)
+        self.assertEqual(config["maximum_review_output_tokens"], 48000)
+        current_reserve = (
+            config["maximum_review_input_tokens"] * config["review_input_usd_per_million_until_2026_12_31"]
+            + config["maximum_review_output_tokens"] * config["review_output_usd_per_million_until_2026_12_31"]
+        ) / 1_000_000
+        future_reserve = (
+            config["maximum_review_input_tokens"] * config["review_input_usd_per_million_from_2027_01_01"]
+            + config["maximum_review_output_tokens"] * config["review_output_usd_per_million_from_2027_01_01"]
+        ) / 1_000_000
+        self.assertAlmostEqual(current_reserve, 0.48)
+        self.assertAlmostEqual(future_reserve, 0.96)
+        readme = (ROOT / "analysis" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Максимум 14 заявки месечно.", readme)
+        self.assertIn("400 000 входящи + 48 000 изходящи", readme)
+        self.assertIn("$0.48", readme)
+        self.assertIn("$0.96", readme)
+
+
     def test_labour_market_resource_is_linked_and_uses_official_data(self):
         page_path = ROOT / "pazar-na-truda" / "index.html"
         data_path = ROOT / "labour-market.json"

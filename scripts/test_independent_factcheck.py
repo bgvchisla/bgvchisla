@@ -193,7 +193,7 @@ class BillingAccountingTests(unittest.TestCase):
         self.assertEqual(ledger["billed_input_tokens"], 195404)
         self.assertEqual(ledger["billed_output_tokens"], 15468)
 
-    def test_reservation_covers_observed_url_context_input_and_high_reasoning_output(self):
+    def test_reservation_uses_documented_token_caps(self):
         config = json.loads(CONFIG.read_text(encoding="utf-8"))
         ledger = {"calls": 3, "spent_usd": 0.62260725, "reserved_usd": 0.0}
         now = dt.datetime(2026, 11, 24, tzinfo=dt.timezone.utc)
@@ -202,12 +202,22 @@ class BillingAccountingTests(unittest.TestCase):
         }):
             reserve = reserve_budget(config, ledger, now)
         self.assertEqual(reserve, 0.48)
-        self.assertGreater(reserve, 0.34762425)
+        self.assertGreater(reserve, 0.47)
         self.assertLess(ledger["spent_usd"] + reserve, config["review_monthly_budget_usd"])
         self.assertLess(
             0.077601 + ledger["spent_usd"] + reserve,
             config["monthly_total_budget_usd"],
         )
+
+    def test_existing_november_spend_blocks_another_gemini_request(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        ledger = {"calls": 7, "spent_usd": 1.48622925, "reserved_usd": 0.0}
+        now = dt.datetime(2026, 11, 29, tzinfo=dt.timezone.utc)
+        with patch("fact_check_analysis.read_json", return_value={
+            "month": "2026-11", "spent_usd": 0.084408
+        }):
+            with self.assertRaisesRegex(RuntimeError, "отделния месечен бюджет на Gemini"):
+                reserve_budget(config, ledger, now)
 
 
 class RetrievalMetadataTests(unittest.TestCase):
