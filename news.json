@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T21:15:27.696050+00:00",
-  "last_checked_at": "2026-11-29T21:15:27.696055+00:00",
+  "updated_at": "2026-11-29T22:02:08.902914+00:00",
+  "last_checked_at": "2026-11-29T22:02:08.902927+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -50,13 +50,13 @@
       "published": "2026-11-29T09:30:25+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 42,
+      "priority_score": 41,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -329,10 +329,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Обявиха отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ във Велико Търново",
-      "summary": "Отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ бяха обявени в Музикално-драматичния театър „Константин Кисимов“ във Велико Търново. Наградата за най-добро представление беше присъдена на „Приклю",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257109-obyaviha-otlichenite-spektakli-aktyori-i-rezhisyor-v-parvoto-izdanie-na-natsion",
-      "published": "2026-11-29T19:47:25+00:00",
+      "title": "Дунав поиска отлагане на мача с ЦСКА заради заледения терен и очакваните минусови температури",
+      "summary": "Ръководството на Дунав поиска от Българския футболен съюз (БФС) отлагане за пролетта на предстоящия домакински мач с ЦСКА заради заледения терен на Градския стадион в Русе и очакваните екстремно ниски температури. Това съобщи за БТА председателят на Управителн",
+      "url": "https://www.bta.bg/bg/news/sport/1257128-dunav-poiska-otlagane-na-macha-s-tsska-zaradi-zaledeniya-teren-i-ochakvanite-min",
+      "published": "2026-11-29T21:00:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -593,25 +593,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 27th, 2026 – Midday",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-midday",
-      "published": "2026-11-27T11:00:15+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 50,
-        "source_reliability": 91
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Българска народна банка",
       "title": "УС на БНБ прие решение на основание чл. 9, ал. 1 във връзка с § 2 от заключителните разпоредби на Наредба № 50 на БНБ от 13 ноември 2025 г. за назначаване на регистрирани одитори и външни независими експерти по чл. 46, ал. 1, т. 3 от Закона за лицата, обслужващи кредити, и купувачите на кредити, както и изискванията към тях, за обявяване на процедура за вписване в списъка на външните независими ек",
@@ -652,25 +633,6 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-      "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
-      "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T09:32:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
       "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
       "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
       "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
@@ -684,6 +646,44 @@
         "household_business_impact": 42,
         "strategic_significance": 0,
         "timeliness": 50,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T21:25:49+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
+      "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
+      "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T09:32:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -822,25 +822,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are use",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "published": "2026-11-29T10:00:06+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Economic.bg",
       "title": "Защо европейците бързат да инсталират соларни панели?",
       "summary": "Зимата е студена, мрачна и сива. И все пак за много европейци тя е чудесен момент да преминат към слънчева енергия, пише euronews. Докато мнозина са съсредоточени върху предстоящите празници, експерти от сектора призовават собствениците на жилища, които обмисл",
@@ -932,6 +913,25 @@
         "strategic_significance": 0,
         "timeliness": 50,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Обявиха отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ във Велико Търново",
+      "summary": "Отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ бяха обявени в Музикално-драматичния театър „Константин Кисимов“ във Велико Търново. Наградата за най-добро представление беше присъдена на „Приклю",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257109-obyaviha-otlichenite-spektakli-aktyori-i-rezhisyor-v-parvoto-izdanie-na-natsion",
+      "published": "2026-11-29T19:47:25+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -1087,6 +1087,25 @@
       }
     },
     {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Spain’s right sweeps Sánchez out of power",
+      "summary": "Center-right leader Alberto Núñez Feijóo is set to be the next prime minister, but will need support from the far-right Vox party.",
+      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-29T20:22:31+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
       "section": "bulgaria",
       "source": "БТА",
       "title": "Общо 47 влака на БДЖ се движат със закъснение заради зимната обстановка в страната",
@@ -1141,25 +1160,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Влакът, който престояваше на гара Елисейна, е продължил пътуването си и вече наближава Варна",
-      "summary": "Влакът, който престояваше на гара Елисейна, е продължил към Варна, потвърдиха за БТА от Българските държавни железници. Композицията е продължила пътуването си в 13:01 часа и вече наближава Варна. За влак с 200 пътници, който престоява на гара Елисейна заради",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257058-vlakat-koyto-prestoyavashe-na-gara-eliseyna-e-prodalzhil-patuvaneto-si-i-veche",
-      "published": "2026-11-29T16:41:54+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
       }
     },
     {
@@ -1335,9 +1335,14 @@
     }
   ],
   "feed_status": {
-    "ok": 21,
+    "ok": 20,
     "total": 21,
-    "failures": []
+    "failures": [
+      {
+        "feed": "commission-press",
+        "error": "The read operation timed out"
+      }
+    ]
   },
   "notice": "Показваме заглавия и кратки описания от RSS/Atom емисиите. Пълният материал се чете на сайта на източника."
 }
