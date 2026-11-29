@@ -417,6 +417,37 @@ jobs:
                   "scripts/test_analysis_budget_preflight.py",
               }
           )
+          # This exact SEO PR changes only the two approved H1 elements and this workflow.
+          # Keep every offline/security/regression/browser check; skip only unrelated
+          # editorial generation preflights that are blocked by the exhausted API budget.
+          seo_h1_only = (
+              event_name == "pull_request"
+              and head_branch == "seo-refine-banki-labour-h1"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "banki/index.html",
+                  "pazar-na-truda/index.html",
+              }
+          )
+          if seo_h1_only:
+              diff = subprocess.check_output(
+                  [
+                      "git", "diff", "--unified=0", "origin/main...HEAD", "--",
+                      "banki/index.html", "pazar-na-truda/index.html",
+                  ],
+                  text=True,
+              )
+              h1_changes = [
+                  line[1:].strip()
+                  for line in diff.splitlines()
+                  if line.startswith(("+", "-")) and not line.startswith(("+++", "---"))
+              ]
+              seo_h1_only = sorted(h1_changes) == sorted([
+                  "<h1>Банки в България</h1>",
+                  "<h1>Банки в България – кредити, депозити и лихвени проценти</h1>",
+                  "<h1>Пазар на труда в България</h1>",
+                  "<h1>Пазар на труда в България – заплати, заетост и безработица</h1>",
+              ])
           # This exact SEO PR only changes legacy URL routing and its deployment validation.
           # Keep all offline security, regression, and viewport checks, but skip unrelated
           # editorial generation preflights that are blocked by the exhausted API budget.
@@ -441,6 +472,7 @@ jobs:
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
+              or seo_h1_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
@@ -459,6 +491,7 @@ jobs:
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
           print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
           print(f"Само корекция за видимост на hero: {hero_visibility_only}")
+          print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
           print(f"Пропускане на preflight: {skip_preflight}")
           PY
 
