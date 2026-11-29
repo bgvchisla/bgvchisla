@@ -336,10 +336,26 @@ try {
       await page.evaluate(() => window.scrollBy(0, -120));
       await page.waitForFunction(previousY => window.scrollY < previousY,
         beforeUpScroll, { timeout: 5000 });
-      await page.waitForFunction(() =>
-        !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
-        null, { timeout: 5000 }
-      );
+      try {
+        await page.waitForFunction(() =>
+          !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          null, { timeout: 5000 }
+        );
+      } catch (error) {
+        const diagnostic = await page.evaluate(() => ({
+          scrollY: window.scrollY,
+          lastScrollY: window.lastScrollY,
+          deltaAccumulatedUp: window.navScrollUp,
+          deltaAccumulatedDown: window.navScrollDown,
+          homeSectionActive: !!document.querySelector("#site-content main section#s0.on"),
+          activeSection: document.querySelector("#site-content main section.on")?.id || null,
+          navCollapsed: document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+          manualOverrideRemaining: Math.max(0, window.navManualOverrideUntil - Date.now()),
+          cooldownRemaining: Math.max(0, window.navAutoCooldownUntil - Date.now())
+        }));
+        throw new Error("390px: homepage navigation did not reopen on upward scrolling; " +
+          JSON.stringify(diagnostic) + "; original: " + error.message);
+      }
       assert.ok(await page.locator("#site-content nav#nav").evaluate(el =>
         !el.classList.contains("mobile-collapsed")
       ), "390px: homepage navigation did not reopen on upward scrolling");
