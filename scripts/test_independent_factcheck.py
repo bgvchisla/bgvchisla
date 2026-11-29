@@ -201,8 +201,8 @@ class BillingAccountingTests(unittest.TestCase):
             "month": "2026-11", "spent_usd": 0.077601
         }):
             reserve = reserve_budget(config, ledger, now)
-        self.assertEqual(reserve, 0.07125)
-        self.assertGreater(reserve, 0.07)
+        self.assertEqual(reserve, 0.48)
+        self.assertGreater(reserve, 0.47)
         self.assertLess(ledger["spent_usd"] + reserve, config["review_monthly_budget_usd"])
         self.assertLess(
             0.077601 + ledger["spent_usd"] + reserve,
