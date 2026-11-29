@@ -199,6 +199,35 @@ try {
       viewport.name + ": homepage navigation must start expanded");
     assert.equal(initialHomeNavState.visible, true,
       viewport.name + ": homepage navigation must be visible on initial load");
+
+    // Browser scroll restoration/layout compensation must not count as user intent.
+    await page.evaluate(() => window.scrollTo(0, 180));
+    await page.waitForTimeout(100);
+    assert.equal(await page.locator("#site-content nav#nav").evaluate(el =>
+      el.classList.contains("mobile-collapsed")), false,
+      viewport.name + ": programmatic/restored scroll must not collapse homepage navigation");
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(100);
+
+    // A real wheel intent followed by downward movement collapses the menu.
+    await page.evaluate(() => {
+      window.dispatchEvent(new WheelEvent("wheel", { deltaY: 80, bubbles: true }));
+      window.scrollTo(0, 100);
+    });
+    await page.waitForFunction(() =>
+      document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+      null, { timeout: 5000 }
+    );
+    // Upward user intent on the homepage reveals it again.
+    await page.evaluate(() => {
+      window.dispatchEvent(new WheelEvent("wheel", { deltaY: -100, bubbles: true }));
+      window.scrollTo(0, 0);
+    });
+    await page.waitForFunction(() =>
+      !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
+      null, { timeout: 5000 }
+    );
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.evaluate(() => {
       const button = document.querySelector('#site-content nav#nav button[data-i="1"]');
       if (!button) throw new Error("Section navigation button 1 is missing");
