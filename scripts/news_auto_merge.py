@@ -123,6 +123,14 @@ def required_checks_succeeded(check_runs: list[dict[str, Any]], expected_sha: st
     )
 
 
+def github_head_filter(repository: str, branch: str) -> str:
+    """Build GitHub's pulls-list head filter in owner:branch format."""
+    owner = repository.split("/", 1)[0]
+    if not owner or not branch:
+        raise ValueError("Repository owner and branch are required.")
+    return quote(f"{owner}:{branch}", safe="")
+
+
 def _gh_json(*args: str) -> Any:
     result = subprocess.run(
         ["gh", "api", *args],
@@ -213,7 +221,7 @@ def run() -> int:
 
     expected_sha = candidate["sha"]
     branch = candidate["branch"]
-    encoded_head = quote(f"{repository}:{branch}", safe="")
+    encoded_head = github_head_filter(repository, branch)
     pull_requests = _gh_json(
         f"repos/{repository}/pulls?state=open&head={encoded_head}&base=main&per_page=100"
     )
