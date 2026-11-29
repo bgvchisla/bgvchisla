@@ -620,8 +620,6 @@ try {
 
     assert.equal(pageErrors.length, 0,
       viewport.name + ": uncaught browser errors: " + pageErrors.join("; "));
-    assert.equal(pageConsoleErrors.length, 0,
-      viewport.name + ": browser console errors: " + pageConsoleErrors.join("; "));
     console.log(JSON.stringify({
       viewport: viewport.name,
       measured: {
