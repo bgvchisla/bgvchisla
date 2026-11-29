@@ -330,7 +330,12 @@ try {
       ), "390px: navigation reopened after a short upward/layout-compensation movement");
 
       // On the homepage only, deliberate upward scrolling reveals the menu.
-      await page.mouse.wheel(0, -120);
+      // Dispatch a deterministic browser scroll rather than relying on pointer position
+      // for wheel targeting; the page scroll event and production handler remain real.
+      const beforeUpScroll = await page.evaluate(() => window.scrollY);
+      await page.evaluate(() => window.scrollBy(0, -120));
+      await page.waitForFunction(previousY => window.scrollY < previousY,
+        beforeUpScroll, { timeout: 5000 });
       await page.waitForFunction(() =>
         !document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
         null, { timeout: 5000 }
