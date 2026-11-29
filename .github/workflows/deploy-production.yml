@@ -15,6 +15,7 @@ on:
       - "advertise.html"
       - "404.html"
       - "_redirects"
+      - "functions/**"
       - "tseni-i-inflatsia/**"
       - "inflation.json"
       - "dalg-i-byudzhet/**"
@@ -79,13 +80,18 @@ jobs:
               "economy-charts.js", "tseni-i-inflatsia/index.html",
               "dalg-i-byudzhet/index.html", "banki/index.html",
               "pazar-na-truda/index.html", "analizi/index.html",
-              "404.html", "_redirects"
+              "404.html", "_redirects",
+              "functions/en/about.js", "functions/en/contact.js",
+              "functions/en/disclaimer.js", "functions/en/terms-of-service.js"
           ]
           for name in pages:
               p = Path(name)
               assert p.is_file() and p.stat().st_size > 0, f"Missing/empty: {name}"
               print(f"PAGE/ROUTING OK: {name}")
           PY
+          for file in functions/en/*.js; do
+            node --check "$file"
+          done
 
       - name: Prepare complete production artifact
         run: |
@@ -123,7 +129,18 @@ jobs:
               assert p.is_file() and p.stat().st_size > 0, f"Missing routing artifact: {p}"
           redirects = (root / "_redirects").read_text(encoding="utf-8")
           assert "/en/privacy-policy/ /privacy 301" in redirects
-          assert "/en/disclaimer/ /404.html 410" in redirects
+          assert "/en/privacy-policy/ /privacy 301" in redirects
+          for retired in ["/en/about", "/en/contact", "/en/disclaimer", "/en/terms-of-service"]:
+              assert not any(line.split() and line.split()[0] == retired for line in redirects.splitlines()), f"Retired URL must be handled by Pages Function: {retired}"
+          function_paths = [
+              "functions/en/about.js", "functions/en/contact.js",
+              "functions/en/disclaimer.js", "functions/en/terms-of-service.js"
+          ]
+          for name in function_paths:
+              p = Path(name)
+              assert p.is_file() and p.stat().st_size > 0, f"Missing Pages Function: {name}"
+              source = p.read_text(encoding="utf-8")
+              assert "status: 410" in source and "export function onRequest" in source, f"Invalid Gone handler: {name}"
           ET.parse(root / "sitemap.xml")
           d = json.loads((root / "labour-market.json").read_text(encoding="utf-8"))
           assert d.get("schema_version") == 1
