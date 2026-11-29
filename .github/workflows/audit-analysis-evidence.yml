@@ -390,7 +390,7 @@ jobs:
           # while skipping only the editorial preflights that are blocked by the
           # exhausted monthly API allowances. No usage ledger is part of this scope.
           budget_policy_only = (
-              event_name == "pull_request"
+              event_name in {"pull_request", "workflow_dispatch"}
               and head_branch == "fix/analysis-budget-guards-2026-11"
               and changed == {
                   "analysis/README.md",
