@@ -218,6 +218,7 @@ try {
       document.querySelector("#site-content nav#nav")?.classList.contains("mobile-collapsed"),
       null, { timeout: 5000 }
     );
+    await page.waitForTimeout(500);
     // Upward user intent on the homepage reveals it again.
     await page.evaluate(() => {
       window.dispatchEvent(new WheelEvent("wheel", { deltaY: -100, bubbles: true }));
