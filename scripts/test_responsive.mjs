@@ -360,6 +360,9 @@ try {
         !el.classList.contains("mobile-collapsed")
       ), "390px: homepage navigation did not reopen on upward scrolling");
 
+      // Let the production anti-jitter cooldown expire before testing the next direction.
+      await page.waitForTimeout(500);
+
       // Downward scroll is deterministic; verify movement before asserting nav state.
       const beforeDownScroll = await page.evaluate(() => window.scrollY);
       await page.evaluate(() => window.scrollBy(0, 120));
