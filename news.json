@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T02:51:34.797106+00:00",
-  "last_checked_at": "2026-11-30T02:51:34.797118+00:00",
+  "updated_at": "2026-11-30T03:55:11.480138+00:00",
+  "last_checked_at": "2026-11-30T03:55:11.480150+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -12,13 +12,13 @@
       "published": "2026-11-29T15:30:18+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 48,
+      "priority_score": 47,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -39,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 29th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+      "published": "2026-11-29T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -95,25 +114,6 @@
         "household_business_impact": 25,
         "strategic_significance": 32,
         "timeliness": 50,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-      "published": "2026-11-29T17:00:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -215,25 +215,6 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Switzerland votes to ease strict restrictions on arms exports",
-      "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s",
-      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
-      "published": "2026-11-29T18:02:14+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
       "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
       "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
       "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
@@ -290,21 +271,40 @@
     },
     {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
-      "summary": "A cyberattack on the Department for Work and Pensions has taken several services offline.",
-      "url": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-29T12:47:18+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
+      "source": "BBC News – Свят",
+      "title": "Why Spain's election is so important",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:41:47+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
       "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
         "timeliness": 82,
-        "source_reliability": 92
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Bank for International Settlements (BIS)",
+      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
+      "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+      "published": "2026-11-25T00:00:00+00:00",
+      "feed_id": "bis-press",
+      "publisher": "BIS",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 30,
+        "source_reliability": 99
       }
     },
     {
@@ -329,19 +329,19 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч.",
-      "summary": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч. на 30 ноември. Това става ясно от информация, публикувана на сайта на авиокомпания „България Еър“ (Bulgaria Air). От 21:00 ч. на 29 ноември до утре сутрин летището няма да приема",
-      "url": "https://www.bta.bg/bg/news/economy/1257140-ochakva-se-letishte-vasil-levski-sofiya-da-vazstanovi-rabotata-si-okolo-11-0",
-      "published": "2026-11-29T22:27:49+00:00",
+      "title": "Жълт код за студено време е обявен за почти цяла България",
+      "summary": "Жълт код за студено време е обявен за почти цяла България с изключение на областите Бургас и Благоевград, съобщава на сайта ни Националният институт по метеорология и хидрология. Минималните температури ще се понижат значително, ще бъдат предимно между минус 9",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257108-zhalt-kod-za-studeno-vreme-e-obyaven-za-pochti-tsyala-balgariya",
+      "published": "2026-11-30T03:18:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 28,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 100,
         "source_reliability": 90
       }
     },
@@ -651,25 +651,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:41:47+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Germany news: Christmas tree fires prompt safety warning",
       "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions.",
@@ -765,25 +746,6 @@
     },
     {
       "section": "europe",
-      "source": "Bank for International Settlements (BIS)",
-      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
-      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
-      "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
-      "published": "2026-11-25T00:00:00+00:00",
-      "feed_id": "bis-press",
-      "publisher": "BIS",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 30,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
       "source": "Economic.bg",
       "title": "Защо европейците бързат да инсталират соларни панели?",
       "summary": "Зимата е студена, мрачна и сива. И все пак за много европейци тя е чудесен момент да преминат към слънчева енергия, пише euronews. Докато мнозина са съсредоточени върху предстоящите празници, експерти от сектора призовават собствениците на жилища, които обмисл",
@@ -818,6 +780,25 @@
         "strategic_significance": 54,
         "timeliness": 10,
         "source_reliability": 98
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Costa bets his legacy on EU fear",
+      "summary": "The European Council president needs to persuade the EU’s 27 leaders to compromise on the bloc’s next 7-year budget. It’s quite a gamble.",
+      "url": "https://www.politico.eu/article/antonio-costa-bets-his-entire-legacy-on-eu-fear/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T03:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
       }
     },
     {
@@ -975,6 +956,25 @@
     {
       "section": "bulgaria",
       "source": "БТА",
+      "title": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч.",
+      "summary": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч. на 30 ноември. Това става ясно от информация, публикувана на сайта на авиокомпания „България Еър“ (Bulgaria Air). От 21:00 ч. на 29 ноември до утре сутрин летището няма да приема",
+      "url": "https://www.bta.bg/bg/news/economy/1257140-ochakva-se-letishte-vasil-levski-sofiya-da-vazstanovi-rabotata-si-okolo-11-0",
+      "published": "2026-11-29T22:27:49+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
       "title": "Дунав поиска отлагане на мача с ЦСКА заради заледения терен и очакваните минусови температури",
       "summary": "Ръководството на Дунав поиска от Българския футболен съюз (БФС) отлагане за пролетта на предстоящия домакински мач с ЦСКА заради заледения терен на Градския стадион в Русе и очакваните екстремно ниски температури. Това съобщи за БТА председателят на Управителн",
       "url": "https://www.bta.bg/bg/news/sport/1257128-dunav-poiska-otlagane-na-macha-s-tsska-zaradi-zaledeniya-teren-i-ochakvanite-min",
@@ -1088,25 +1088,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T16:18:58+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "Russia charges air force deputy chief with taking large bribe",
       "summary": "Yuri Grekhov, 64, who oversaw procurement of aircraft, missiles and air defence systems and has been under EU sanctions since 2022, is a serving officer, unlike most of the more than a dozen senior defence figures detained since Andrei Belousov replaced Sergei",
@@ -1179,44 +1160,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-      "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
-      "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
-      "published": "2026-11-29T15:36:40+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-      "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government",
-      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "published": "2026-11-29T14:58:55+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -1297,25 +1240,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-      "summary": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records",
-      "url": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
-      "published": "2026-11-26T10:00:52+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 50,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "World Trade Organization (WTO)",
       "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
       "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report on G20 trade measures.",
@@ -1331,6 +1255,82 @@
         "strategic_significance": 32,
         "timeliness": 10,
         "source_reliability": 98
+      }
+    },
+    {
+      "section": "europe",
+      "source": "World Trade Organization (WTO)",
+      "title": "Members briefed on food export restrictions history, safeguard mechanism",
+      "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was the latest in a series",
+      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
+      "published": "2026-11-23T00:00:00+00:00",
+      "feed_id": "wto-news",
+      "publisher": "СТО",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 10,
+        "source_reliability": 98
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Продължава почистването на София с 31 снегорина, съобщиха от Столичната община",
+      "summary": "През деня на терен работиха 172 снегопочистващи машини, като към момента дейностите продължават с 31 машини. Останалата специализирана техника е в готовност за работа при необходимост, съобщиха от пресцентъра на Столичната община по данни към 18:00 часа. В Соф",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257068-prodalzhava-pochistvaneto-na-sofiya-s-31-snegorina-saobshtiha-ot-stolichnata-ob",
+      "published": "2026-11-29T17:02:29+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 26,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+      "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
+      "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+      "published": "2026-11-29T15:36:40+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 26,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government",
+      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "published": "2026-11-29T14:58:55+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 26,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 94
       }
     }
   ],
