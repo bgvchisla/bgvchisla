@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T05:00:58.974187+00:00",
-  "last_checked_at": "2026-11-30T05:00:58.974199+00:00",
+  "updated_at": "2026-11-30T06:23:58.009616+00:00",
+  "last_checked_at": "2026-11-30T06:23:58.009621+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -43,21 +43,21 @@
     },
     {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Building security into the energy transition",
-      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
-      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 30th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
+      "published": "2026-11-30T06:00:32+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
       "priority_score": 40,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 48,
         "national_impact": 34,
-        "household_business_impact": 25,
+        "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 92
+        "source_reliability": 91
       }
     },
     {
@@ -77,6 +77,25 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Building security into the energy transition",
+      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
+      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
       }
     },
     {
@@ -119,25 +138,6 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-      "published": "2026-11-29T17:00:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "How East Germany boosted Vietnam's coffee industry",
       "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
@@ -145,32 +145,13 @@
       "published": "2026-11-29T05:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 38,
+      "priority_score": 37,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "How permanent crisis fuels an appetite for radical change",
-      "summary": "The crises themselves might not threaten democracy, but feelings of powerlessness and longing for easy solutions certainly do. But new research has identified ways out of this so-callled \"Krisenmodus\" or crisis mode.",
-      "url": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T05:15:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 37,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 95
       }
     },
@@ -194,6 +175,44 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общинският съвет в Банско ще обсъди отпускането на безлихвени заеми за училище и общинско дружество",
+      "summary": "Отпускането на безлихвен заем за Гимназията по туризъм „Алеко Константинов“ в Банско и за общинското дружество „Топлоснабдяване Банско“ ЕООД са сред предложенията, които ще разгледат общинските съветници в планинската община. Това е посочено в проекта за дневе",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257038-obshtinskiyat-savet-v-bansko-shte-obsadi-otpuskaneto-na-bezlihveni-zaemi-za-uchi",
+      "published": "2026-11-30T05:18:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Капиталовите разходи на община Угърчин се актуализират до над 10,3 млн. евро",
+      "summary": "Актуализация на капиталовите разходи по бюджета на община Угърчин за 2026 г. ще разгледа Общинският съвет. Докладната записка е част от дневния ред на заседанието, публикуван на сайта на общинската администрация. Предложението, чийто вносител е кметът Станимир",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1256507-kapitalovite-razhodi-na-obshtina-ugarchin-se-aktualizirat-do-nad-10-3-mln-evro",
+      "published": "2026-11-30T05:10:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
@@ -210,6 +229,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "How permanent crisis fuels an appetite for radical change",
+      "summary": "The crises themselves might not threaten democracy, but feelings of powerlessness and longing for easy solutions certainly do. But new research has identified ways out of this so-callled \"Krisenmodus\" or crisis mode.",
+      "url": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T05:15:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 68,
+        "source_reliability": 95
       }
     },
     {
@@ -248,25 +286,6 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Дискусия за приемното родителство ще се състои в Националния пресклуб на Българската телеграфна агенция в Ловеч",
-      "summary": "Приемното родителство ще бъде тема на дискусия в Националния пресклуб на Българската телеграфна агенция (БТА) в Ловеч. Срещата ще започне в 10:30 часа. Форумът е част от съвместната инициатива на БТА и Агенцията за социално подпомагане (АСП) „Приеми ме“. В дис",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257054-diskusiya-za-priemnoto-roditelstvo-shte-se-sastoi-v-natsionalniya-presklub-na-ba",
-      "published": "2026-11-30T04:59:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -328,31 +347,12 @@
     },
     {
       "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общинският съвет в Тунджа ще обсъжда участие на Общината в проект за ранно откриване на пожари чрез сателитни данни",
-      "summary": "Общинският съвет в Тунджа ще обсъжда участие на Общината като партньор в проект за ранно откриване на пожари чрез сателитни данни. Помещения за лекарски и стоматологични кабинети по селата да се отдават под наем вече за срок от 10 години, а не чрез едногодишни",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1256889-obshtinskiyat-savet-v-tundzha-shte-obsazhda-uchastie-na-obshtinata-v-proekt-za-r",
-      "published": "2026-11-30T04:51:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "\"Газпром\" ще превръща ненужни компресорни станции в електроцентрали",
+      "source": "Investor.bg – Финанси",
+      "title": "Частните пазари са по-достъпни от всякога за инвеститорите, но излизането от тях е трудно",
       "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/440226-gazprom-shte-prevrashta-nenuzhni-kompresorni-stantsii-v-elektrotsentrali",
-      "published": "2026-11-29T13:24:21+00:00",
-      "feed_id": "investor-economy",
+      "url": "https://www.investor.bg/a/538-pazari/440180-chastnite-pazari-sa-po-dostapni-ot-vsyakoga-za-investitorite-no-izlizaneto-ot-tyah-e-trudno",
+      "published": "2026-11-29T06:48:00+00:00",
+      "feed_id": "investor-finance",
       "publisher": "investor.bg",
       "priority_score": 26,
       "priority_breakdown": {
@@ -443,6 +443,25 @@
     {
       "section": "europe",
       "source": "Euronews",
+      "title": "Latest news bulletin | November 29th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+      "published": "2026-11-29T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
       "title": "Latest news bulletin | November 29th, 2026 – Midday",
       "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
@@ -468,13 +487,13 @@
       "published": "2026-11-29T06:00:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 38,
+      "priority_score": 37,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 91
       }
     },
@@ -517,25 +536,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 28th, 2026 – Morning",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-morning",
-      "published": "2026-11-28T06:00:33+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 37,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 91
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Металът за 58 000 долара, който свързва AI гигантите и престъпния свят",
@@ -552,6 +552,25 @@
         "strategic_significance": 32,
         "timeliness": 68,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 28th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-morning",
+      "published": "2026-11-28T06:00:33+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 50,
+        "source_reliability": 91
       }
     },
     {
@@ -609,6 +628,63 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Настаненият в болница „Норд“ български гражданин, пострадал при сблъсъците на футболния мач в Марсилия, е опериран и остава в реанимация",
+      "summary": "Настаненият в болница „Норд“ български гражданин, пострадал при сблъсъците на футболния мач в Марсилия, е опериран и остава в реанимация. Министрите на здравеопазването на България и Франция са в постоянен контакт след трагедията на стадион „Велодром“ в Марсил",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257168-nastaneniyat-v-bolnitsa-nord-balgarski-grazhdanin-postradal-pri-sblasatsite-n",
+      "published": "2026-11-30T06:11:55+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "При катастрофи в страната през изминалото денонощие са пострадали 16 души, няма загинали",
+      "summary": "През изминалото денонощие в страната са регистрирани 13 тежки пътнотранспортни произшествия, при които са пострадали 16 души, загинали няма, съобщи МВР на сайта си. В София са станали една тежка и 37 леки катастрофи, има един пострадал. От началото на месеца п",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257162-pri-katastrofi-v-stranata-prez-izminaloto-denonoshtie-sa-postradali-16-dushi-ny",
+      "published": "2026-11-30T05:37:20+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Дискусия за приемното родителство ще се състои в Националния пресклуб на Българската телеграфна агенция в Ловеч",
+      "summary": "Приемното родителство ще бъде тема на дискусия в Националния пресклуб на Българската телеграфна агенция (БТА) в Ловеч. Срещата ще започне в 10:30 часа. Форумът е част от съвместната инициатива на БТА и Агенцията за социално подпомагане (АСП) „Приеми ме“. В дис",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257054-diskusiya-za-priemnoto-roditelstvo-shte-se-sastoi-v-natsionalniya-presklub-na-ba",
+      "published": "2026-11-30T04:59:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -821,6 +897,25 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общинският съвет в Червен бряг ще обсъди финансовото състояние на общинските дружества и готовността за зимата",
+      "summary": "Общинският съвет в Червен бряг ще обсъди финансовото състояние на общинските дружества и готовността за зимата. Материалите за сесията са публикувани на официалния сайт на Общината. В предварителния дневен ред са включени 20 точки, сред които отчетите на общин",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1256321-obshtinskiyat-savet-v-cherven-bryag-shte-obsadi-finansovoto-sastoyanie-na-obshti",
+      "published": "2026-11-30T05:03:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
       "section": "europe",
       "source": "Euronews",
       "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
@@ -861,10 +956,48 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Националният исторически музей показва праисторическа пластика в изложбата „Когато глината получи душа“",
-      "summary": "В Националния исторически музей (НИМ) днес, 30 ноември, ще бъде открита изложбата „Когато глината получи душа. Праисторическа пластика от фонда на Националния исторически музей“, съобщиха от културната институция. Експозицията представя за първи път в нов конт",
-      "url": "https://www.bta.bg/bg/news/lik/1257083-natsionalniyat-istoricheski-muzey-pokazva-praistoricheska-plastika-v-izlozhbata-",
-      "published": "2026-11-30T04:20:00+00:00",
+      "title": "Френското посолство ще връчи на Лили Иванова Ордена за изкуство и литература, степен „Офицер“",
+      "summary": "Посолството на Франция в България ще връчи днес Ордена за изкуство и литература, степен „Офицер“, на певицата Лили Иванова. Церемонията по връчването ще се състои във френското посолство от 18:00 ч. Певицата обяви новината на 30 юни на страницата си във Фейсбу",
+      "url": "https://www.bta.bg/bg/news/lik/1256855-frenskoto-posolstvo-shte-vrachi-na-lili-ivanova-ordena-za-izkustvo-i-literatura-",
+      "published": "2026-11-30T06:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Защо дългогодишните стимули на Фед може да са направили следващата рецесия по-опасна?",
+      "summary": "",
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/439711-zashto-dalgogodishnite-stimuli-na-fed-mozhe-da-sa-napravili-sledvashtata-retsesiya-po-opasna",
+      "published": "2026-11-30T05:33:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "„Някъде в София“, „Градски пай“ и Demento Mori са сред новите български заглавия тази седмица",
+      "summary": "„Някъде в София“, „Градски пай“ и Demento Mori са сред новите български заглавия тази седмица, съобщиха от издателствата. Доц. д-р Йосиф Аврамов ще представи книгата си „Съвременна финансова грамотност“ в столичния литературен клуб „Перото“. Премиерата ще се с",
+      "url": "https://www.bta.bg/bg/news/lik/1256274--nyakade-v-sofiya-gradski-pay-i-demento-mori-sa-sred-novite-balgarski-zaglav",
+      "published": "2026-11-30T05:30:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -880,10 +1013,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Четвъртата международна конференция „Контакт на езици и култури 2026“ ще се състои в Софийския университет",
-      "summary": "Четвъртата международна научно-приложна конференция „Контакт на езици и култури 2026“ на тема „Българският език в европейски контекст“ ще се проведе от днес, 30 ноември, до 2 декември в София, съобщиха организаторите. Форумът се организира от Катедрата „Българ",
-      "url": "https://www.bta.bg/bg/news/lik/1257082-chetvartata-mezhdunarodna-konferentsiya-kontakt-na-ezitsi-i-kulturi-2026-shte-",
-      "published": "2026-11-30T04:10:00+00:00",
+      "title": "Четирима души са пострадали пожари в страната, пожарникарите са потушили 64 пожара и са извършили 775 спасителни дейности",
+      "summary": "През изминалото денонощие звената на противопожарните служби в страната са реагирали на 864 сигнала за произшествия. Ликвидирани са 64 пожара. При пожарите са пострадали четирима души, съобщиха от Главна дирекция „Пожарна безопасност и защита на населението\" -",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257161-chetirima-dushi-sa-postradali-pozhari-v-stranata-pozharnikarite-sa-potushili-64",
+      "published": "2026-11-30T05:24:50+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -899,10 +1032,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Регионалният министър Иван Шишков ще посети днес областите Ямбол и Сливен за срещи по инициативата „Регионите говорят“",
-      "summary": "Министърът на регионалното развитие и благоустройството Иван Шишков ще посети днес областите Ямбол и Сливен, където ще проведе срещи от инициативата на Министерството на регионалното развитие и благоустройството (МРРБ) „Регионите говорят“. Посещението на минис",
-      "url": "https://www.bta.bg/bg/news/economy/1256590-regionalniyat-ministar-ivan-shishkov-shte-poseti-dnes-oblastite-yambol-i-sliven-",
-      "published": "2026-11-30T04:00:00+00:00",
+      "title": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София",
+      "summary": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София от днес, 30 ноември, до 7 декември, информират от екипа на смолянския фестивал. Начало ще даде премиерният за България азербайджански документален филм „В търсене на Сатир Е",
+      "url": "https://www.bta.bg/bg/news/lik/1257092-rodopskiyat-mezhdunaroden-dokumentalen-filmov-festival-rife-gostuva-za-parvi-pat",
+      "published": "2026-11-30T05:20:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -918,29 +1051,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Президентът Илияна Йотова ще участва в церемонията „Студент на годината на УНСС“ за 2026 година",
-      "summary": "Президентът Илияна Йотова ще участва днес в церемонията по връчването на наградите „Студент на годината на УНСС“ за 2026 година. Събитието се организира от Студентския съвет при Университета за национално и световно стопанство (УНСС) и отличава постиженията на",
-      "url": "https://www.bta.bg/bg/news/lik/1256933-prezidentat-iliyana-yotova-shte-uchastva-v-tseremoniyata-student-na-godinata-na",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Жълт код за студено време е обявен за почти цяла България",
-      "summary": "Жълт код за студено време е обявен за почти цяла България с изключение на областите Бургас и Благоевград, съобщава на сайта ни Националният институт по метеорология и хидрология. Минималните температури ще се понижат значително, ще бъдат предимно между минус 9",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257108-zhalt-kod-za-studeno-vreme-e-obyaven-za-pochti-tsyala-balgariya",
-      "published": "2026-11-30T03:18:00+00:00",
+      "title": "Общинският съвет в Тунджа ще обсъжда участие на Общината в проект за ранно откриване на пожари чрез сателитни данни",
+      "summary": "Общинският съвет в Тунджа ще обсъжда участие на Общината като партньор в проект за ранно откриване на пожари чрез сателитни данни. Помещения за лекарски и стоматологични кабинети по селата да се отдават под наем вече за срок от 10 години, а не чрез едногодишни",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1256889-obshtinskiyat-savet-v-tundzha-shte-obsazhda-uchastie-na-obshtinata-v-proekt-za-r",
+      "published": "2026-11-30T04:51:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1049,6 +1163,44 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Заради снегонавявания има затворени пътища от общинската мрежа във Варненска област",
+      "summary": "Заради снегонавявания има затворени пътища от общинската мрежа във Варненския регион, съобщиха от Областната администрация в крайморския град. Няма селища без ток и вода. Затворен за движение е пътят Николаевка – Войводино – Дръндар. Автомобили не могат да мин",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257158-zaradi-snegonavyavaniya-ima-zatvoreni-patishta-ot-obshtinskata-mrezha-vav-varnen",
+      "published": "2026-11-30T05:27:15+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaig",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "published": "2026-11-30T05:00:30+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
       "section": "europe",
       "source": "POLITICO Europe",
       "title": "Why investing in rare diseases makes a difference",
@@ -1087,63 +1239,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч.",
-      "summary": "Очаква се летище „Васил Левски“ – София да възстанови работата си около 11:00 ч. на 30 ноември. Това става ясно от информация, публикувана на сайта на авиокомпания „България Еър“ (Bulgaria Air). От 21:00 ч. на 29 ноември до утре сутрин летището няма да приема",
-      "url": "https://www.bta.bg/bg/news/economy/1257140-ochakva-se-letishte-vasil-levski-sofiya-da-vazstanovi-rabotata-si-okolo-11-0",
-      "published": "2026-11-29T22:27:49+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Дунав поиска отлагане на мача с ЦСКА заради заледения терен и очакваните минусови температури",
-      "summary": "Ръководството на Дунав поиска от Българския футболен съюз (БФС) отлагане за пролетта на предстоящия домакински мач с ЦСКА заради заледения терен на Градския стадион в Русе и очакваните екстремно ниски температури. Това съобщи за БТА председателят на Управителн",
-      "url": "https://www.bta.bg/bg/news/sport/1257128-dunav-poiska-otlagane-na-macha-s-tsska-zaradi-zaledeniya-teren-i-ochakvanite-min",
-      "published": "2026-11-29T21:00:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Обявиха отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ във Велико Търново",
-      "summary": "Отличените спектакли, актьори и режисьор в първото издание на националния театрален фестивал „Кисимови празници“ бяха обявени в Музикално-драматичния театър „Константин Кисимов“ във Велико Търново. Наградата за най-добро представление беше присъдена на „Приклю",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257109-obyaviha-otlichenite-spektakli-aktyori-i-rezhisyor-v-parvoto-izdanie-na-natsion",
-      "published": "2026-11-29T19:47:25+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Китай подсилва експортната си мощ с повече отвъдгранични фабрики и инвестиции",
@@ -1160,25 +1255,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Russia charges air force deputy chief with taking large bribe",
-      "summary": "Yuri Grekhov, 64, who oversaw procurement of aircraft, missiles and air defence systems and has been under EU sanctions since 2022, is a serving officer, unlike most of the more than a dozen senior defence figures detained since Andrei Belousov replaced Sergei",
-      "url": "https://www.euronews.com/2026/11/28/russia-charges-air-force-deputy-chief-with-taking-large-bribe",
-      "published": "2026-11-28T06:00:07+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 68,
-        "source_reliability": 91
       }
     },
     {
@@ -1207,25 +1283,6 @@
       "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
       "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
       "published": "2026-11-29T20:33:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
-      "summary": "The operation comes as part of the mutual \"Mecca Defense Alliance\" agreement between Saudi Arabia, Pakistan and Turkey amid ongoing Houthi attacks. It is Pakistan's first such known deployment under the agreement.",
-      "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T17:06:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
       "priority_score": 27,
@@ -1275,74 +1332,12 @@
         "timeliness": 68,
         "source_reliability": 94
       }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
-      "summary": "European Commission Press release Brussels, 28 Nov 2026 Today, the European Commission is consulting the Technical Committee on Motor Vehicles (TCMV), composed of representatives of the Member States, on amendments to the type-approval rules (Euro 6 and Euro 7",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
-      "published": "2026-11-27T23:00:00+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 50,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Daily News 26/ 11/ 2026",
-      "summary": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-      "published": "2026-11-26T10:51:28+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 50,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "World Trade Organization (WTO)",
-      "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
-      "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report on G20 trade measures.",
-      "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
-      "published": "2026-11-23T00:00:00+00:00",
-      "feed_id": "wto-news",
-      "publisher": "СТО",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 10,
-        "source_reliability": 98
-      }
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 21,
     "total": 21,
-    "failures": [
-      {
-        "feed": "commission-press",
-        "error": "HTTP Error 500: Internal Server Error"
-      }
-    ]
+    "failures": []
   },
   "notice": "Показваме заглавия и кратки описания от RSS/Atom емисиите. Пълният материал се чете на сайта на източника."
 }
