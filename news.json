@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T14:19:12.798491+00:00",
-  "last_checked_at": "2026-11-30T14:19:12.798503+00:00",
+  "updated_at": "2026-11-30T15:35:00.630088+00:00",
+  "last_checked_at": "2026-11-30T15:35:00.630103+00:00",
   "items": [
     {
       "section": "europe",
@@ -24,21 +24,21 @@
     },
     {
       "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Последен ден за избор на пенсионен подфонд",
-      "summary": "Днес, 30 ноември, е последният ден, в който осигурените лица могат да направят избор за смяна на пенсионния си подфонд. През 2027 г. предстои въвеждането на т. нар. мултифондова система, с която спестяванията на работещите за втора пенсия ще бъдат инвестирани",
-      "url": "https://www.economic.bg/bg/a/view/posleden-den-za-izbor-na-pensionen-podfond",
-      "published": "2026-11-30T08:00:39+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 48,
+      "source": "Investor.bg – Финанси",
+      "title": "Малко над 1% от осигурените са направили самостоятелен избор на подфонд за втора пенсия",
+      "summary": "",
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/440275-malko-nad-1-ot-osigurenite-sa-napravili-samostoyatelen-izbor-na-podfond-za-vtora-pensiya",
+      "published": "2026-11-30T15:20:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 49,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
+        "timeliness": 100,
+        "source_reliability": 87
       }
     },
     {
@@ -58,6 +58,63 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Последен ден за избор на пенсионен подфонд",
+      "summary": "Днес, 30 ноември, е последният ден, в който осигурените лица могат да направят избор за смяна на пенсионния си подфонд. През 2027 г. предстои въвеждането на т. нар. мултифондова система, с която спестяванията на работещите за втора пенсия ще бъдат инвестирани",
+      "url": "https://www.economic.bg/bg/a/view/posleden-den-za-izbor-na-pensionen-podfond",
+      "published": "2026-11-30T08:00:39+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 48,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 61,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
+      "summary": "Heavy snowfall disrupts road, rail and air transport across Bulgaria, leaving hundreds of communities without electricity and forcing flight cancellations.",
+      "url": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria",
+      "published": "2026-11-30T14:31:49+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Russia extends gas supply deal with Türkiye as EU phases out Russian imports",
+      "summary": "Russia’s Gazprom and Türkiye’s BOTAŞ have extended their gas supply agreement by three years, Moscow said. Russian LNG producer Novatek is also set to begin deliveries to Türkiye in January as Russia seeks alternative markets ahead of the EU's import ban.",
+      "url": "https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports",
+      "published": "2026-11-30T14:19:03+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
       }
     },
     {
@@ -81,25 +138,6 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 30th, 2026 – Midday",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday",
-      "published": "2026-11-30T11:00:15+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Инфлацията в еврозоната ще бъде в центъра на вниманието и тази седмица",
       "summary": "",
@@ -115,44 +153,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 30th, 2026 – Morning",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
-      "published": "2026-11-30T06:00:32+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Building security into the energy transition",
-      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
-      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 92
       }
     },
     {
@@ -232,6 +232,44 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Държавата не припознава Разградска област като приоритетен регион, смята народният представител Джипо Джипов",
+      "summary": "Държавата не припознава Разградска област като приоритетен регион, каза пред журналисти народният представител от „Демократична България“ Джипо Джипов. По думите му това личи от средствата, предвидени за областта в проекта на държавния бюджет за 2027 г., в кой",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257707-darzhavata-ne-pripoznava-razgradska-oblast-kato-prioriteten-region-smyata-narod",
+      "published": "2026-11-30T15:00:39+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Народно събрание",
+      "title": "Заместник-председателят на Народното събрание Иван Ангелов: България и Грузия ще си взаимодействат в приоритетни области като транспортната свързаност, енергетиката, развитието на IT сектора и дигитализацията",
+      "summary": "",
+      "url": "https://www.parliament.bg/bg/news/6692",
+      "published": "2026-11-30T00:00:00+00:00",
+      "feed_id": "parliament-news",
+      "publisher": "Народно събрание",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 98
+      }
+    },
+    {
       "section": "europe",
       "source": "Съвет на Европейския съюз",
       "title": "Media advisory - Transport, Telecommunications and Energy Council (Transport and Telecommunications) of 30 November and 1 December 2026",
@@ -251,22 +289,22 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Втори ден продължава работата по отстраняването на авариите с тока и водата в област Хасково",
-      "summary": "Втори ден продължава работата по възстановяването на електрозахранването и водоподаването в засегнатите от снеговалежа населени места в област Хасково. Областният управител Тодор Иванов е организирал осигуряването на тежка техника за достъп до повреден електро",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257659-vtori-den-prodalzhava-rabotata-po-otstranyavaneto-na-avariite-s-toka-i-vodata-v-",
-      "published": "2026-11-30T14:09:15+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Baby boomers flood into retirement – How to save Germany's pension system",
+      "summary": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
+      "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T14:40:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 35,
       "priority_breakdown": {
         "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 42,
+        "national_impact": 34,
+        "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 90
+        "source_reliability": 95
       }
     },
     {
@@ -309,21 +347,21 @@
     },
     {
       "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ЯЦБ предупреди, че месечната базисна инфлация може да надхвърли 3% през 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440255-yatsb-predupredi-che-mesechnata-bazisna-inflatsiya-mozhe-da-nadhvarli-3-prez-2027-g",
-      "published": "2026-11-30T13:13:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
+      "source": "БТА",
+      "title": "Военнослужещи и специализирана техника се включиха в изтеглянето на автомобили в област Ямбол, съобщиха от Министерството на отбраната",
+      "summary": "Общо 19 военнослужещи със седем броя специализирана техника от 42-и механизиран батальон от състава на Втора Тунджанска механизирана бригада се включиха в изтеглянето на закъсали автомобили в област Ямбол. Това съобщиха от пресцентъра на Министерството на отбр",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257746-voennosluzheshti-i-spetsializirana-tehnika-se-vklyuchiha-v-izteglyaneto-na-avtom",
+      "published": "2026-11-30T14:47:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
       "priority_score": 34,
       "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 87
+        "source_reliability": 90
       }
     },
     {
@@ -347,44 +385,6 @@
     },
     {
       "section": "bulgaria",
-      "source": "БТА",
-      "title": "Удължава се срокът за участие в благотворителния конкурс за детска рисунка „Нарисувай ми Коледа“",
-      "summary": "Срокът за участие в националния благотворителен конкурс за детска рисунка „Нарисувай ми Коледа“ се удължава до 3 декември включително. Инициативата на Georgia Racheva art gallery подкрепя дейността на Възстановителния център за деца с онкохематологични заболяв",
-      "url": "https://www.bta.bg/bg/news/lik/1257704-udalzhava-se-srokat-za-uchastie-v-blagotvoritelniya-konkurs-za-detska-risunka-n",
-      "published": "2026-11-30T14:18:20+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Народно събрание",
-      "title": "Председателят на парламента Михаела Доцова и българският патриарх Даниил откриха в Народното събрание благотворителната изложба-базар „Деца рисуват за деца“",
-      "summary": "",
-      "url": "https://www.parliament.bg/bg/news/6687",
-      "published": "2026-11-26T00:00:00+00:00",
-      "feed_id": "parliament-news",
-      "publisher": "Народно събрание",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 30,
-        "source_reliability": 98
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Седмични новини: Още километри от „Струма“ се строят; Спорните данъчни закони са приети",
       "summary": "Брюксел затяга процедурата по свръхдефицит срещу България, а Фискалният съвет настоява за допълнителни бюджетни мерки за до 2 млрд. евро. Парламентът прие данък „Свръхпечалба“ за няколко сектора, нови данъчни облекчения за родители и промени в облагането на им",
@@ -392,13 +392,13 @@
       "published": "2026-11-29T15:30:18+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 47,
+      "priority_score": 46,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 85
       }
     },
@@ -411,14 +411,33 @@
       "published": "2026-11-30T11:53:57+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 44,
+      "priority_score": 43,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 30th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday",
+      "published": "2026-11-30T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -441,22 +460,22 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Подкрепяният от семейство Тръмп криптофонд е напълно изпразнен",
-      "summary": "Токенът WLFI на подкрепяната от Тръмп криптокомпания World Liberty Financial загуби над 50% от стойността си през уикенда. До неделя в кредитния пул на Dolomite за USD1, в който имаше депозити за около 105 млн. долара, бяха налични за теглене по-малко от 10 до",
-      "url": "https://www.economic.bg/bg/a/view/podkrepjanijat-ot-semejstvo-trymp-kriptofond-e-napylno-izpraznen",
-      "published": "2026-11-30T12:17:12+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 38,
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 30th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
+      "published": "2026-11-30T06:00:32+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 39,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 48,
         "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 85
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -495,6 +514,25 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Подкрепяният от семейство Тръмп криптофонд е напълно изпразнен",
+      "summary": "Токенът WLFI на подкрепяната от Тръмп криптокомпания World Liberty Financial загуби над 50% от стойността си през уикенда. До неделя в кредитния пул на Dolomite за USD1, в който имаше депозити за около 105 млн. долара, бяха налични за теглене по-малко от 10 до",
+      "url": "https://www.economic.bg/bg/a/view/podkrepjanijat-ot-semejstvo-trymp-kriptofond-e-napylno-izpraznen",
+      "published": "2026-11-30T12:17:12+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 37,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 85
       }
     },
     {
@@ -571,25 +609,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T11:35:34+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -709,6 +728,25 @@
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
+      "title": "ЯЦБ предупреди, че месечната базисна инфлация може да надхвърли 3% през 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440255-yatsb-predupredi-che-mesechnata-bazisna-inflatsiya-mozhe-da-nadhvarli-3-prez-2027-g",
+      "published": "2026-11-30T13:13:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
       "title": "Енергийна общност с битов абонат, избиращ доставката на ток, вече функционира в Габрово",
       "summary": "",
       "url": "https://www.investor.bg/a/461-bloomberg-tv/440252-energiyna-obshtnost-s-bitov-abonat-izbirasht-dostavkata-na-tok-veche-funktsionira-v-gabrovo",
@@ -721,7 +759,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -740,8 +778,27 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T11:35:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -759,7 +816,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -780,25 +837,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Людмила Петкова обясни защо данък „свръхпечалба“ има за банките, но не за хазарта",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/440236-lyudmila-petkova-obyasni-zashto-danak-svrahpechalba-ima-za-bankite-no-ne-za-hazarta",
-      "published": "2026-11-30T07:57:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     },
     {
@@ -860,44 +898,6 @@
     },
     {
       "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
-      "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
-      "url": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-30T12:35:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Производствените цени в България отчитат над 19% годишен ръст през октомври",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440256-proizvodstvenite-tseni-v-balgariya-otchitat-nad-19-godishen-rast-prez-oktomvri",
-      "published": "2026-11-30T11:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "BIS Research",
       "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
       "summary": "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a sign-restricted Bayesian SVAR that distinguishes domestic Chinese disturbances from global shocks, and t",
@@ -913,6 +913,44 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Възложила съм изключително важна проверка за спазването на стандарта за спешна медицинска помощ, обяви министър Катя Ивкова",
+      "summary": "Възложила съм изключително важна проверка за спазването на стандарта за спешна медицинска помощ. Тя касае не само проверка в „Пирогов“, но във всичките спешни отделения в страната. Това съобщи здравният министър Катя Ивкова на брифинг в Министерството на здрав",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257806-vazlozhila-sam-izklyuchitelno-vazhna-proverka-za-spazvaneto-na-standarta-za-spes",
+      "published": "2026-11-30T15:15:52+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+      "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
+      "url": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T12:35:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -955,25 +993,6 @@
     },
     {
       "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-      "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
-      "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T09:32:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Why Spain's election is so important",
       "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
@@ -987,25 +1006,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany news: Christmas tree fires prompt safety warning",
-      "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions.",
-      "url": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T08:34:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 95
       }
@@ -1125,6 +1125,44 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общинският съвет в Кайнарджа прие ВиК инвестиции за над 26 700 евро",
+      "summary": "Общинският съвет в Кайнарджа прие инвестиции в публични активи на общината, извършени от „Водоснабдяване и канализация“ ООД – Силистра през 2026 г., на обща стойност 26 752,22 евро. Инвестициите обхващат 15 актива в различни населени места, сред които водопров",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257771-obshtinskiyat-savet-v-kaynardzha-prie-vik-investitsii-za-nad-26-700-evro",
+      "published": "2026-11-30T14:50:35+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общинският съвет в Угърчин актуализира капиталовите разходи по бюджета на общината до над 10,3 млн. евро",
+      "summary": "Общинският съвет в Угърчин прие решение, с което актуализира капиталовите разходи по бюджета на общината. Общият им размер към 30 ноември достигна малко над 10,3 млн. евро, или с около 890 000 евро повече спрямо уточнения план към края на септември. Според док",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257757-obshtinskiyat-savet-v-ugarchin-aktualizira-kapitalovite-razhodi-po-byudzheta-na-",
+      "published": "2026-11-30T14:43:51+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
@@ -1165,10 +1203,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Най-ниските температури през декември у нас ще са между минус 19 и минус 14 градуса, а най-високите - между 12 и 17 градуса, съобщават от НИМХ",
-      "summary": "Най-ниските температури през декември у нас ще бъдат между минус 19 и минус 14 градуса, а най-високите - между 12 и 17 градуса, съобщи за БТА Марияна Попова - синоптик в Националния институт по метеорология и хидрология (НИМХ). По думите й тази година през дек",
-      "url": "https://www.bta.bg/bg/news/lik/1257697-nay-niskite-temperaturi-prez-dekemvri-u-nas-shte-sa-mezhdu-minus-19-i-minus-14-g",
-      "published": "2026-11-30T13:57:21+00:00",
+      "title": "Трима лекоатлети от Видин са номинирани в анкетата „Атлет и Атлетка на България“ за 2026 година",
+      "summary": "Трима състезатели от Видин са сред номинираните в категорията „Любимец на феновете“ в традиционната анкета на списание „Атлетика“ за определяне на „Атлет и Атлетка на България“ за 2026 година. Това съобщи за БТА старши треньорът и председател на Управителния с",
+      "url": "https://www.bta.bg/bg/news/sport/1257775-trima-lekoatleti-ot-vidin-sa-nominirani-v-anketata-atlet-i-atletka-na-balgariya",
+      "published": "2026-11-30T15:07:33+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1184,10 +1222,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Образуваното досъдебно производство е за опит за убийство на двама българи на стадиона в Марсилия, предстоят разпити на свидетели",
-      "summary": "През последните дни в Софийската градска прокуратура (СГП) постъпиха няколко сигнала за инцидента в Марсилия, при който пострадаха много български граждани. След запознаване с всички събрани материали днес Градска прокуратура образува досъдебно производство за",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257689-obrazuvanoto-dosadebno-proizvodstvo-e-za-opit-za-ubiystvo-na-dvama-balgari-na-st",
-      "published": "2026-11-30T13:55:00+00:00",
+      "title": "Община Тунджа ще участва като партньор в проект за ранно откриване на пожари чрез сателитни данни, реши Общинският съвет",
+      "summary": "Общинският съвет в Тунджа (Ямболско) одобри участие на общината като партньор в проект за ранно откриване на пожари чрез сателитни данни. За финансиране ще се кандидатства пред Европейската космическа агенция от „Уайзър Технолоджи“ (Wiser Technology), които са",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257773-obshtina-tundzha-shte-uchastva-kato-partnyor-v-proekt-za-ranno-otkrivane-na-pozh",
+      "published": "2026-11-30T15:02:05+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1203,10 +1241,29 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Читалище „Братство 1869“ в Кюстендил организира коледна програма под надслов „Зимна феерия под Хисарлъка 2026“",
-      "summary": "Читалище „Братство 1869“ в Кюстендил организира коледна програма под надслов „Зимна феерия под Хисарлъка 2026“, съобщават от читалището. Сред акцентите в програмата е първото издание на Националния конкурс за млади виолисти „Проф. Стефан Сугарев“, който ще се",
-      "url": "https://www.bta.bg/bg/news/lik/1257674-chitalishte-bratstvo-1869-v-kyustendil-organizira-koledna-programa-pod-nadslov",
-      "published": "2026-11-30T13:44:38+00:00",
+      "title": "Кадер Тарханин ще изнесе първия си концерт в България на 3 декември",
+      "summary": "Туарегският блус музикант Кадер Тарханин (Мали / Алжир) ще изнесе първия си концерт в България на 3 декември в клуб Mixtape 5 в София, съобщават организаторите от „Аларма пънк джаз“. Музиката на Тарханин съчетава пустинен блус, традиционни сахарски ритми и рок",
+      "url": "https://www.bta.bg/bg/news/lik/1257730-kader-tarhanin-shte-iznese-parviya-si-kontsert-v-balgariya-na-3-dekemvri",
+      "published": "2026-11-30T14:53:53+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "На фона на цялата стихия се справихме доста добре, каза в Сливен министър Иван Шишков за пътната обстановка в страната след снеговалежите",
+      "summary": "На фона на обилните снеговалежи и усложнената зимна обстановка пътните служби в страната са се справили добре, като в почистването и поддържането на пътната мрежа са участвали над 1000 машини денонощно. Това заяви министърът на регионалното развитие и благоуст",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257756-na-fona-na-tsyalata-stihiya-se-spravihme-dosta-dobre-kaza-v-sliven-ministar-iva",
+      "published": "2026-11-30T14:43:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1236,25 +1293,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Външният дълг на България расте с над 25% до близо 72 млрд. евро в края на септември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/440265-vanshniyat-dalg-na-balgariya-raste-s-nad-25-do-blizo-72-mlrd-evro-v-kraya-na-septemvri",
-      "published": "2026-11-30T12:18:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 87
       }
     },
     {
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Цената на петрола е напът да отбележи първия си месечен спад от юни насам*",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/440235-tsenata-na-petrola-e-napat-da-otbelezhi-parviya-si-mesechen-spad-ot-yuni-nasam",
-      "published": "2026-11-30T07:32:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Защо дългогодишните стимули на Фед може да са направили следващата рецесия по-опасна?",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/439711-zashto-dalgogodishnite-stimuli-na-fed-mozhe-da-sa-napravili-sledvashtata-retsesiya-po-opasna",
-      "published": "2026-11-30T05:33:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
