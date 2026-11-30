@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T10:53:34.415650+00:00",
-  "last_checked_at": "2026-11-30T10:53:34.415654+00:00",
+  "updated_at": "2026-11-30T11:50:53.979840+00:00",
+  "last_checked_at": "2026-11-30T11:50:53.979850+00:00",
   "items": [
     {
       "section": "europe",
@@ -12,13 +12,13 @@
       "published": "2026-11-29T23:00:00+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
-      "priority_score": 53,
+      "priority_score": 52,
       "priority_breakdown": {
         "economic_significance": 68,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 54,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 99
       }
     },
@@ -31,13 +31,13 @@
       "published": "2026-11-30T08:00:39+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 49,
+      "priority_score": 48,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -96,6 +96,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 30th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday",
+      "published": "2026-11-30T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
       }
     },
     {
@@ -175,6 +194,25 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Строителството и здравеопазването са увеличили най-силно заетостта у нас през 2025 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/517-pazar-na-truda/440262-stroitelstvoto-i-zdraveopazvaneto-sa-uvelichili-nay-silno-zaetostta-u-nas-prez-2025-g",
+      "published": "2026-11-30T11:19:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
       "section": "europe",
       "source": "Европейска комисия",
       "title": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
@@ -183,33 +221,14 @@
       "published": "2026-11-29T23:00:00+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
-      "priority_score": 38,
+      "priority_score": 37,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-      "published": "2026-11-29T17:00:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 82,
-        "source_reliability": 91
+        "source_reliability": 99
       }
     },
     {
@@ -290,25 +309,6 @@
     },
     {
       "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Инфлацията и външният дълг ще са на фокус през седмицата",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440237-inflatsiyata-i-vanshniyat-dalg-shte-sa-na-fokus-prez-sedmitsata",
-      "published": "2026-11-30T07:59:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "Народно събрание",
       "title": "Михаела Доцова: Убедена съм, че между 52-рото Народно събрание и президентството ще се осъществява конструктивен диалог в защита на държавността и на интересите на България",
       "summary": "",
@@ -329,10 +329,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Софийският университет е домакин на международна конференция за обучението по български език",
-      "summary": "Съвременните подходи към преподаването на български език и литература, езиковата политика и стандартизацията на обучението са сред темите на четвъртата международна научно-приложна конференция „Контакт на езици и култури 2026“, която беше открита днес в Софийс",
-      "url": "https://www.bta.bg/bg/news/lik/1257426-sofiyskiyat-universitet-e-domakin-na-mezhdunarodna-konferentsiya-za-obuchenieto-",
-      "published": "2026-11-30T10:39:05+00:00",
+      "title": "Церемонията по връчването на Ордена за изкуство и литература на Лили Иванова се отлага за 2027 г.",
+      "summary": "Церемонията по връчването на Ордена за изкуство и литература, степен „Офицер“, на певицата Лили Иванова, която бе насрочена за днес, се отлага за 2027 г., съобщиха от посолството на Франция в България. Певицата обяви новината за награждаването си на 30 юни на",
+      "url": "https://www.bta.bg/bg/news/lik/1257500-tseremoniyata-po-vrachvaneto-na-ordena-za-izkustvo-i-literatura-na-lili-ivanova-",
+      "published": "2026-11-30T11:31:20+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -348,10 +348,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Коледното изложение на минерали, скъпоценни камъни и фосили в Националния музей „Земята и хората“ ще се проведе от 4 до 6 декември",
-      "summary": "Коледното изложение на минерали, скъпоценни камъни и фосили ще се състои от 4 до 6 декември в Националния музей „Земята и хората“ в София. В него ще участват фирми и колекционери на минерали и фосили, както и творци с авторски изделия от минерали, природни кар",
-      "url": "https://www.bta.bg/bg/news/lik/1257423-kolednoto-izlozhenie-na-minerali-skapotsenni-kamani-i-fosili-v-natsionalniya-mu",
-      "published": "2026-11-30T10:22:22+00:00",
+      "title": "УНСС преминава към онлайн обучение заради липсата на отопление в студентските общежития",
+      "summary": "Университетът за национално и световно стопанство (УНСС) преминава към онлайн обучение от 2 до 23 декември заради липсата на отопление в студентските общежития със заповед на ректора проф. д-р Димитър Димитров, съобщиха от висшето училище. Според нея присъстве",
+      "url": "https://www.bta.bg/bg/news/lik/1257491-unss-preminava-kam-onlayn-obuchenie-zaradi-lipsata-na-otoplenie-v-studentskite-o",
+      "published": "2026-11-30T11:02:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -411,13 +411,13 @@
       "published": "2026-11-28T11:00:35+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 68,
+        "timeliness": 50,
         "source_reliability": 85
       }
     },
@@ -462,10 +462,10 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Midday",
+      "title": "Latest news bulletin | November 29th, 2026 – Evening",
       "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
-      "published": "2026-11-29T11:00:15+00:00",
+      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+      "published": "2026-11-29T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 38,
@@ -475,6 +475,25 @@
         "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 82,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 29th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
+      "published": "2026-11-29T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 37,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 68,
         "source_reliability": 91
       }
     },
@@ -517,25 +536,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 28th, 2026 – Midday",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday",
-      "published": "2026-11-28T11:00:15+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 37,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 91
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Металът за 58 000 долара, който свързва AI гигантите и престъпния свят",
@@ -556,21 +556,21 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:17:10+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
+      "source": "Европейска комисия",
+      "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
+      "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+      "published": "2026-11-30T09:23:13+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
       "priority_score": 35,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 32,
+        "strategic_significance": 76,
         "timeliness": 100,
-        "source_reliability": 95
+        "source_reliability": 99
       }
     },
     {
@@ -590,6 +590,25 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 28th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday",
+      "published": "2026-11-28T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 50,
+        "source_reliability": 91
       }
     },
     {
@@ -650,6 +669,82 @@
       }
     },
     {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Русия внася рекордни количества горива, а добивът на петрол е на 17-годишно дъно",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/440245-rusiya-vnasya-rekordni-kolichestva-goriva-a-dobivat-na-petrol-e-na-17-godishno-dano",
+      "published": "2026-11-30T11:40:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Инфлацията в Италия остава на най-високото ниво сред водещите европейски икономики",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440261-inflatsiyata-v-italiya-ostava-na-nay-visokoto-nivo-sred-vodeshtite-evropeyski-ikonomiki",
+      "published": "2026-11-30T11:21:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Цените на петрола са напът към първия месечен спад от юни насам",
+      "summary": "Цените на петрола се повишиха в понеделник, но остават на път да отчетат първия си месечен спад от юни насам, след като страните от ОПЕК и техните партньори не успяха да постигнат съгласие по ключови въпроси през уикенда, предаде CNBC. Фючърсите на петрола сор",
+      "url": "https://www.economic.bg/bg/a/view/cenite-na-petrola-sa-napyt-kym-pyrvija-mesechen-spad-ot-uni-nasa",
+      "published": "2026-11-30T11:01:11+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Производствените цени в България отчитат над 19% годишен ръст през октомври",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440256-proizvodstvenite-tseni-v-balgariya-otchitat-nad-19-godishen-rast-prez-oktomvri",
+      "published": "2026-11-30T11:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
       "title": "Людмила Петкова обясни защо данък „свръхпечалба“ има за банките, но не за хазарта",
@@ -664,7 +759,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -765,30 +860,11 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T14:09:46+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Европейска комисия",
-      "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
-      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to dr",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
-      "published": "2026-11-30T08:27:09+00:00",
+      "title": "Daily News 30 / 11 / 2026",
+      "summary": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
+      "published": "2026-11-30T10:59:20+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
       "priority_score": 32,
@@ -879,6 +955,44 @@
     },
     {
       "section": "europe",
+      "source": "Европейска комисия",
+      "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to dr",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+      "published": "2026-11-30T08:27:09+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616",
+      "published": "2026-11-30T07:57:22+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
@@ -951,6 +1065,25 @@
         "strategic_significance": 54,
         "timeliness": 10,
         "source_reliability": 98
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:17:10+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -1031,12 +1164,12 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
+      "source": "Investor.bg – Финанси",
       "title": "Защо дългогодишните стимули на Фед може да са направили следващата рецесия по-опасна?",
       "summary": "",
       "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/439711-zashto-dalgogodishnite-stimuli-na-fed-mozhe-da-sa-napravili-sledvashtata-retsesiya-po-opasna",
       "published": "2026-11-30T05:33:00+00:00",
-      "feed_id": "investor-economy",
+      "feed_id": "investor-finance",
       "publisher": "investor.bg",
       "priority_score": 29,
       "priority_breakdown": {
@@ -1108,12 +1241,31 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Служители, отговарящи за почистването от снега в райони на Кюстендил, ще бъдат санкционирани, каза кметът Огнян Атанасов",
-      "summary": "Служители, отговарящи за почистването от снега в райони на Кюстендил, ще бъдат санкционирани, каза пред журналисти кметът а общината Огнян Атанасов. Към момента пътищата са проходими при зимни условия и няма бедстващи хора на територията на община Кюстендил, д",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257424-sluzhiteli-otgovaryashti-za-pochistvaneto-ot-snega-v-rayoni-na-kyustendil-shte",
-      "published": "2026-11-30T10:18:55+00:00",
+      "title": "Малко приемни родители предпочитат да се грижат за по-големи деца, каза началникът на отдел „Закрила на детето“ - Ловеч",
+      "summary": "В Ловеч има 14 утвърдени приемни родители, а настанените деца са 12. Има нужда от приемни семейства, които да се грижат за деца на над петгодишна възраст. Това каза Симона Иванова, началник на отдел „Закрила на детето“ към Дирекция „Социално подпомагане“ – Лов",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257488-malko-priemni-roditeli-predpochitat-da-se-grizhat-za-po-golemi-detsa-kaza-nacha",
+      "published": "2026-11-30T11:08:07+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Meta agrees to EU demands on reporting illegal content",
+      "summary": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
+      "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T11:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
       "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1121,7 +1273,26 @@
         "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 90
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:07:27+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -1160,177 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
-      "summary": "IS swept through Syria and Iraq in 2014, committing massacres and forcing women and girls into sexual slavery. Supporters travelled from Europe and elsewhere to join its ranks.",
-      "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
-      "published": "2026-11-30T08:23:35+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Spain's conservatives celebrate election gains in Madrid",
-      "summary": "Supporters of Spain's Popular Party and Vox celebrate in Madrid as partial election results point to a parliamentary majority for the two parties.",
-      "url": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
-      "published": "2026-11-30T07:33:59+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T06:28:29+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaig",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "published": "2026-11-30T05:00:30+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Why investing in rare diseases makes a difference",
-      "summary": "Science is moving faster than rare disease policy. Patients are paying the price.",
-      "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Who controls Europe’s satellite future",
-      "summary": "IRIS² is designed to strengthen Europe’s satellite connectivity. But its strategic value will depend just as much on who manages the infrastructure behind it.",
-      "url": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to ta",
-      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-      "published": "2026-11-30T01:47:56+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Argentina fails to block oil drilling off Falkland Islands",
-      "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an off",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-      "published": "2026-11-28T13:22:10+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "30% от посещенията на чужденци в България са транзитни (Графика)",
-      "summary": "Транзитните преминавания през страната ни формират 30.7% от всички посещения на чужди граждани през октомври 2026 г. Това показват предварителните данни на Националния статистически институт (НСИ), публикувани в петък. Този дял се равнява на 280.1 хил. пътуван",
-      "url": "https://www.economic.bg/bg/a/view/30-ot-poseshtenijata-na-chujdenci-v-bylgarija-sa-tranzitni",
-      "published": "2026-11-28T09:30:31+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 50,
-        "source_reliability": 85
       }
     }
   ],
