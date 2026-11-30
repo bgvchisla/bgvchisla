@@ -1,27 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T18:39:44.376609+00:00",
-  "last_checked_at": "2026-11-30T18:39:44.376620+00:00",
+  "updated_at": "2026-11-30T19:46:47.225971+00:00",
+  "last_checked_at": "2026-11-30T19:46:47.225984+00:00",
   "items": [
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Вечерни новини: Инфлацията се забавя; Екостандартът Евро 7 вече действа",
-      "summary": "Инфлацията в България се забавя за първи път от юли насам до 5.9%, но икономическата несигурност продължава да тежи на бизнеса. Междувременно „Булгаргаз“ започва да огласява стойността на всяка нова фактура към „Топлофикация София“, чиито задължения към достав",
-      "url": "https://www.economic.bg/bg/a/view/vecherni-novini-inflacijata-se-zabavja-ekostandartyt-evro-7-veche-dejstva",
-      "published": "2026-11-30T16:00:00+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 49,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 61,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 85
-      }
-    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -39,6 +20,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Вечерни новини: Инфлацията се забавя; Екостандартът Евро 7 вече действа",
+      "summary": "Инфлацията в България се забавя за първи път от юли насам до 5.9%, но икономическата несигурност продължава да тежи на бизнеса. Междувременно „Булгаргаз“ започва да огласява стойността на всяка нова фактура към „Топлофикация София“, чиито задължения към достав",
+      "url": "https://www.economic.bg/bg/a/view/vecherni-novini-inflacijata-se-zabavja-ekostandartyt-evro-7-veche-dejstva",
+      "published": "2026-11-30T16:00:00+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 48,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 61,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 85
       }
     },
     {
@@ -107,13 +107,13 @@
       "published": "2026-11-30T16:02:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 43,
+      "priority_score": 42,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -145,13 +145,13 @@
       "published": "2026-11-30T16:37:18+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -347,13 +347,13 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Русия внася рекордни количества горива, а добивът на петрол е на 17-годишно дъно",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/440245-rusiya-vnasya-rekordni-kolichestva-goriva-a-dobivat-na-petrol-e-na-17-godishno-dano",
-      "published": "2026-11-30T11:40:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
+      "source": "BBC News – Свят",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T11:35:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
       "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
@@ -361,7 +361,7 @@
         "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 92,
-        "source_reliability": 87
+        "source_reliability": 95
       }
     },
     {
@@ -745,25 +745,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T11:35:34+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Цените на петрола са напът към първия месечен спад от юни насам",
@@ -856,25 +837,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Прокуратурата възложи проверка на INSAIT след публикации за финансирането му",
-      "summary": "Дебатът за публичното финансиране на INSAIT стигна до прокуратурата. Националната полиция има два месеца да докладва по възложената проверка. Как се стигна дотук, какво казват институтът и Мартин Вечев и кои въпроси остават открити?",
-      "url": "https://www.economic.bg/bg/a/view/prokuraturata-vyzloji-proverka-na-insait-sled-publikacii-za-finansiraneto-mu",
-      "published": "2026-11-30T16:08:10+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 85
       }
     },
     {
@@ -994,8 +956,8 @@
     {
       "section": "europe",
       "source": "POLITICO Europe",
-      "title": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
-      "summary": "Poland would go to war if any of the Baltic countries were threatened, two senior officials told Poland's Onet news portal.",
+      "title": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+      "summary": "Poland could send troops even without waiting for NATO to trigger its common defense clause, two senior officials told Poland's Onet news portal.",
       "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published": "2026-11-30T18:33:15+00:00",
       "feed_id": "politico-europe",
@@ -1008,6 +970,25 @@
         "strategic_significance": 54,
         "timeliness": 100,
         "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Economic.bg",
+      "title": "Прокуратурата възложи проверка на INSAIT след публикации за финансирането му",
+      "summary": "Дебатът за публичното финансиране на INSAIT стигна до прокуратурата. Националната полиция има два месеца да докладва по възложената проверка. Как се стигна дотук, какво казват институтът и Мартин Вечев и кои въпроси остават открити?",
+      "url": "https://www.economic.bg/bg/a/view/prokuraturata-vyzloji-proverka-na-insait-sled-publikacii-za-finansiraneto-mu",
+      "published": "2026-11-30T16:08:10+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 85
       }
     },
     {
@@ -1146,10 +1127,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Есета на двама ученици спечелиха специалната награда на БАН в конкурс, посветен на Христо Ботев",
-      "summary": "Есета на двама ученици бяха отличени със специалната награда на Българската академия на науките (БАН) в националния конкурс за ученици и студенти „150 години безсмъртие“, посветен на Христо Ботев, съобщиха от БАН. Наградите бяха връчени на заключителното събит",
-      "url": "https://www.bta.bg/bg/news/lik/1257936-eseta-na-dvama-uchenitsi-specheliha-spetsialnata-nagrada-na-ban-v-konkurs-posve",
-      "published": "2026-11-30T17:39:36+00:00",
+      "title": "Кампанията „Едно дете чака магия“ сбъдна за три дни близо 4300 детски желания за книги",
+      "summary": "Кампанията „Едно дете чака магия. Стани магьосник – подари му книга!“ сбъдна 4278 детски желания за три дни след началото на седмото си издание. Това съобщиха от пресцентъра на „Национална мрежа за деца“ (НМД). Инициативата стартира на 28 ноември с рекорден сп",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257975-kampaniyata-edno-dete-chaka-magiya-sbadna-za-tri-dni-blizo-4300-detski-zhelani",
+      "published": "2026-11-30T19:38:20+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1165,10 +1146,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Над 130 души, пострадали заради заледявания, са потърсили помощ в \"Пирогов\", съобщиха от лечебното заведение",
-      "summary": "Над 130 души, пострадали заради заледявания, са потърсили днес помощ в \"Пирогов\", информираха от лечебното заведение. Данните са за периода от 8:30 часа сутринта до 18:30 часа. Дежурният екип от спешния травматологичен кабинет съобщава за множество случаи на п",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257892-nad-130-dushi-postradali-zaradi-zaledyavaniya-sa-potarsili-pomosht-v-pirogov-",
-      "published": "2026-11-30T16:55:44+00:00",
+      "title": "Есета на двама ученици спечелиха специалната награда на БАН в конкурс, посветен на Христо Ботев",
+      "summary": "Есета на двама ученици бяха отличени със специалната награда на Българската академия на науките (БАН) в националния конкурс за ученици и студенти „150 години безсмъртие“, посветен на Христо Ботев, съобщиха от БАН. Наградите бяха връчени на заключителното събит",
+      "url": "https://www.bta.bg/bg/news/lik/1257936-eseta-na-dvama-uchenitsi-specheliha-spetsialnata-nagrada-na-ban-v-konkurs-posve",
+      "published": "2026-11-30T17:39:36+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1196,7 +1177,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1258,63 +1239,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Yettel с Master Business Award за дигитална и AI трансформация",
-      "summary": "Yettel е носителят на ноемврийското отличие Master Business Awards на Economic.bg в категорията „Дигитална и AI трансформация“. Компанията получава наградата за цялостната дигитализация на клиентските си процеси и последователното внедряване на изкуствен интел",
-      "url": "https://www.economic.bg/bg/a/view/yettel-s-master-business-award-za-digitalna-i-ai-transformacija",
-      "published": "2026-11-30T07:45:31+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of th",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "published": "2026-11-28T18:44:41+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 68,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "ООН – Женева",
-      "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
-      "summary": "The Committee against Torture today concluded its consideration of the initial report of Angola, with Committee Experts praising Angola for incorporating human rights education into the curriculum of the national police, including the prohibition of torture, w",
-      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/experts-committee-against-torture-praise-angola-training",
-      "published": "2026-11-26T19:22:12+00:00",
-      "feed_id": "un-geneva-press",
-      "publisher": "ООН",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 50,
-        "source_reliability": 96
-      }
-    },
-    {
       "section": "europe",
       "source": "BIS Research",
       "title": "Inflation expectations in the context of climate change and the green transition",
@@ -1331,6 +1255,82 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Електрозахранването в населените места в област Враца е възстановено",
+      "summary": "Няма населени места без ток в област Враца, този следобед е отстранена аварията и в с. Стояновци, съобщи за БТА областният управител Росен Михайлов. Във Враца, където валя най-много сняг, работата по снегопочистването и обработката на уличната мрежа продължава",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257750-elektrozahranvaneto-v-naselenite-mesta-v-oblast-vratsa-e-vazstanoveno",
+      "published": "2026-11-30T18:42:56+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T18:41:40+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Poland’s Nawrocki vetoes two bills on abortion restrictions",
+      "summary": "Prime Minister Donald Tusk has campaigned heavily on abortion rights issues.",
+      "url": "https://www.politico.eu/article/poland-karol-nawrocki-vetoes-two-bills-easing-abortion-restrictions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T18:27:05+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Fact check: Old far-right videos falsely linked to Spain vote",
+      "summary": "Social media posts shared videos allegedly showing far-right supporters celebrating Spain's election results with Nazi salutes. But those videos were recorded before the vote and are now being circulated out of context.",
+      "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T18:24:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     }
   ],
