@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T06:23:58.009616+00:00",
-  "last_checked_at": "2026-11-30T06:23:58.009621+00:00",
+  "updated_at": "2026-11-30T08:10:05.111792+00:00",
+  "last_checked_at": "2026-11-30T08:10:05.111806+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -31,10 +31,48 @@
       "published": "2026-11-29T07:00:03+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 53,
+      "priority_score": 51,
       "priority_breakdown": {
         "economic_significance": 68,
         "national_impact": 61,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 68,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+      "summary": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our daily political email , free app or daily news podcast The New South Wales Labor premier, Chris Min",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
+      "published": "2026-11-30T07:31:31+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 48,
+      "priority_breakdown": {
+        "economic_significance": 68,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Economic.bg",
+      "title": "Около 3.7 млн. работни места са застрашени в европейската индустрия",
+      "summary": "Около 3.7 млн. работни места в европейските индустриални компании са пряко застрашени заради финансовите затруднения на предприятията, сочи нов доклад на консултантската компания McKinsey & Company, пише Euronews. Под риск са и над 500 млрд. евро добавена стой",
+      "url": "https://www.economic.bg/bg/a/view/okolo-3-7-mln-rabotni-mesta-sa-zastrasheni-v-evropejskata-industrija",
+      "published": "2026-11-29T09:30:25+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
         "household_business_impact": 42,
         "strategic_significance": 0,
         "timeliness": 82,
@@ -62,63 +100,6 @@
     },
     {
       "section": "europe",
-      "source": "Economic.bg",
-      "title": "Около 3.7 млн. работни места са застрашени в европейската индустрия",
-      "summary": "Около 3.7 млн. работни места в европейските индустриални компании са пряко застрашени заради финансовите затруднения на предприятията, сочи нов доклад на консултантската компания McKinsey & Company, пише Euronews. Под риск са и над 500 млрд. евро добавена стой",
-      "url": "https://www.economic.bg/bg/a/view/okolo-3-7-mln-rabotni-mesta-sa-zastrasheni-v-evropejskata-industrija",
-      "published": "2026-11-29T09:30:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 41,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Building security into the energy transition",
-      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
-      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Икономист: Натрупаният стрес и несигурност сред бизнеса се отразява на заетостта и инвестициите",
-      "summary": "",
-      "url": "https://www.investor.bg/a/461-bloomberg-tv/440190-ikonomist-natrupaniyat-stres-i-nesigurnost-sred-biznesa-se-otrazyava-na-zaetostta-i-investitsiite",
-      "published": "2026-11-27T16:27:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 68,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 50,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths",
       "summary": "After a series of Russian strikes and with the onset of winter cold, Ukraine was forced to halt all electricity exports, while imports reached their highest level since mid-June.",
@@ -134,6 +115,25 @@
         "strategic_significance": 32,
         "timeliness": 50,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Building security into the energy transition",
+      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
+      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 92
       }
     },
     {
@@ -177,29 +177,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Общинският съвет в Банско ще обсъди отпускането на безлихвени заеми за училище и общинско дружество",
-      "summary": "Отпускането на безлихвен заем за Гимназията по туризъм „Алеко Константинов“ в Банско и за общинското дружество „Топлоснабдяване Банско“ ЕООД са сред предложенията, които ще разгледат общинските съветници в планинската община. Това е посочено в проекта за дневе",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257038-obshtinskiyat-savet-v-bansko-shte-obsadi-otpuskaneto-na-bezlihveni-zaemi-za-uchi",
-      "published": "2026-11-30T05:18:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Капиталовите разходи на община Угърчин се актуализират до над 10,3 млн. евро",
-      "summary": "Актуализация на капиталовите разходи по бюджета на община Угърчин за 2026 г. ще разгледа Общинският съвет. Докладната записка е част от дневния ред на заседанието, публикуван на сайта на общинската администрация. Предложението, чийто вносител е кметът Станимир",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1256507-kapitalovite-razhodi-na-obshtina-ugarchin-se-aktualizirat-do-nad-10-3-mln-evro",
-      "published": "2026-11-30T05:10:00+00:00",
+      "title": "Общинският съвет в Кайнарджа ще обсъди промени в бюджета и инвестиции във водопроводната мрежа",
+      "summary": "Промените в общинския бюджет, инвестициите във ВиК и управлението на общинска собственост ще разгледа Общинският съвет в Кайнарджа на днешното си редовно заседание. Точките са включени в дневния ред на сесията, публикуван на интернет страницата на администраци",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257235-obshtinskiyat-savet-v-kaynardzha-shte-obsadi-promeni-v-byudzheta-i-investitsii-v",
+      "published": "2026-11-30T07:53:31+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 35,
@@ -213,14 +194,14 @@
       }
     },
     {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
-      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-      "published": "2026-11-30T04:11:36+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Продължава обработката на пътната мрежа в община Търговище, разчистват се навявания в няколко направления",
+      "summary": "През нощта екипите на общинското предприятие БКС продължиха обработката против заледяване на пътната мрежа в град Търговище и между населените места в общината. Опесъчени са участъци по направлението Дралфа – Миладиновци, както и в района на село Пресяк, съобщ",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257220-prodalzhava-obrabotkata-na-patnata-mrezha-v-obshtina-targovishte-razchistvat-se",
+      "published": "2026-11-30T07:47:01+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
       "priority_score": 35,
       "priority_breakdown": {
         "economic_significance": 28,
@@ -228,7 +209,7 @@
         "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 94
+        "source_reliability": 90
       }
     },
     {
@@ -289,12 +270,50 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Инфлацията и външният дълг ще са на фокус през седмицата",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440237-inflatsiyata-i-vanshniyat-dalg-shte-sa-na-fokus-prez-sedmitsata",
+      "published": "2026-11-30T07:59:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Людмила Петкова обясни защо данък „свръхпечалба“ има за банките, но не за хазарта",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/440236-lyudmila-petkova-obyasni-zashto-danak-svrahpechalba-ima-za-bankite-no-ne-za-hazarta",
+      "published": "2026-11-30T07:57:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-      "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
-      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-      "published": "2026-11-26T00:39:10+00:00",
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "published": "2026-11-30T04:11:36+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 34,
@@ -302,8 +321,8 @@
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 30,
+        "strategic_significance": 0,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -343,25 +362,6 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 98
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Частните пазари са по-достъпни от всякога за инвеститорите, но излизането от тях е трудно",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/440180-chastnite-pazari-sa-po-dostapni-ot-vsyakoga-za-investitorite-no-izlizaneto-ot-tyah-e-trudno",
-      "published": "2026-11-29T06:48:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     },
     {
@@ -555,6 +555,44 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Училището в Самуил да получи общински автобус за безплатен превоз на ученици, ще обсъди на заседание Общинският съвет",
+      "summary": "Общинският съвет в Самуил ще обсъди предложение за предоставянето на автобус на училището в общинския център за осигуряване на безплатен превоз на ученици от VIII до XII клас. Предложението е на зам.-кмета на общината Севим Рамаданова и е включено в дневния ре",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257198-uchilishteto-v-samuil-da-poluchi-obshtinski-avtobus-za-bezplaten-prevoz-na-uchen",
+      "published": "2026-11-30T07:35:37+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Предложения, свързани с капиталовите разходи и управлението на отпадъците, са в дневния ред на заседанието на Общинския съвет в Цар Калоян",
+      "summary": "Предложения, свързани с капиталовите разходи и управлението на отпадъците, са в дневния ред на заседанието на Общинския съвет в Цар Калоян, съобщават на сайта си от общинската администрация. Общинските съветници ще обсъдят осигуряването на допълнителни 36 880",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257193-predlozheniya-svarzani-s-kapitalovite-razhodi-i-upravlenieto-na-otpadatsite-sa",
+      "published": "2026-11-30T07:33:23+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
       "section": "europe",
       "source": "Euronews",
       "title": "Latest news bulletin | November 28th, 2026 – Morning",
@@ -631,63 +669,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Настаненият в болница „Норд“ български гражданин, пострадал при сблъсъците на футболния мач в Марсилия, е опериран и остава в реанимация",
-      "summary": "Настаненият в болница „Норд“ български гражданин, пострадал при сблъсъците на футболния мач в Марсилия, е опериран и остава в реанимация. Министрите на здравеопазването на България и Франция са в постоянен контакт след трагедията на стадион „Велодром“ в Марсил",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257168-nastaneniyat-v-bolnitsa-nord-balgarski-grazhdanin-postradal-pri-sblasatsite-n",
-      "published": "2026-11-30T06:11:55+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "При катастрофи в страната през изминалото денонощие са пострадали 16 души, няма загинали",
-      "summary": "През изминалото денонощие в страната са регистрирани 13 тежки пътнотранспортни произшествия, при които са пострадали 16 души, загинали няма, съобщи МВР на сайта си. В София са станали една тежка и 37 леки катастрофи, има един пострадал. От началото на месеца п",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257162-pri-katastrofi-v-stranata-prez-izminaloto-denonoshtie-sa-postradali-16-dushi-ny",
-      "published": "2026-11-30T05:37:20+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Дискусия за приемното родителство ще се състои в Националния пресклуб на Българската телеграфна агенция в Ловеч",
-      "summary": "Приемното родителство ще бъде тема на дискусия в Националния пресклуб на Българската телеграфна агенция (БТА) в Ловеч. Срещата ще започне в 10:30 часа. Форумът е част от съвместната инициатива на БТА и Агенцията за социално подпомагане (АСП) „Приеми ме“. В дис",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257054-diskusiya-za-priemnoto-roditelstvo-shte-se-sastoi-v-natsionalniya-presklub-na-ba",
-      "published": "2026-11-30T04:59:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
@@ -704,6 +685,25 @@
         "strategic_significance": 0,
         "timeliness": 50,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+      "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
+      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+      "published": "2026-11-26T00:39:10+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 30,
+        "source_reliability": 94
       }
     },
     {
@@ -783,63 +783,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Задава се дигиталното евро, но готова ли е България?",
-      "summary": "По-малко от година след присъединяването на България към еврозоната на дневен ред в обществения дебат идва процесът по въвеждане на дигиталното евро. Според европейските институции то представлява следващия етап от развитието на единната валута. При приемане н",
-      "url": "https://www.economic.bg/bg/a/view/zadava-se-digitalnoto-evro-no-gotova-li-e-bylgarija",
-      "published": "2026-11-29T08:00:05+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "UK pensions department confirms cyberattack",
-      "summary": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal data was compromised.",
-      "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-28T19:16:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T18:01:05+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "europe",
       "source": "Bank for International Settlements (BIS)",
       "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
@@ -856,6 +799,25 @@
         "strategic_significance": 54,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Задава се дигиталното евро, но готова ли е България?",
+      "summary": "По-малко от година след присъединяването на България към еврозоната на дневен ред в обществения дебат идва процесът по въвеждане на дигиталното евро. Според европейските институции то представлява следващия етап от развитието на единната валута. При приемане н",
+      "url": "https://www.economic.bg/bg/a/view/zadava-se-digitalnoto-evro-no-gotova-li-e-bylgarija",
+      "published": "2026-11-29T08:00:05+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 68,
+        "source_reliability": 85
       }
     },
     {
@@ -899,10 +861,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Общинският съвет в Червен бряг ще обсъди финансовото състояние на общинските дружества и готовността за зимата",
-      "summary": "Общинският съвет в Червен бряг ще обсъди финансовото състояние на общинските дружества и готовността за зимата. Материалите за сесията са публикувани на официалния сайт на Общината. В предварителния дневен ред са включени 20 точки, сред които отчетите на общин",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1256321-obshtinskiyat-savet-v-cherven-bryag-shte-obsadi-finansovoto-sastoyanie-na-obshti",
-      "published": "2026-11-30T05:03:00+00:00",
+      "title": "Общинският съвет в Ситово ще обсъди зимната подготовка, инвестициите във ВиК и общинския дълг",
+      "summary": "Зимната подготовка, удължаването на срока на общинския дълг и промени в социалните услуги ще разгледа Общинският съвет в Ситово на днешното си редовно заседание. Точките са включени в дневния ред на сесията, публикуван на интернет страницата на администрацията",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257224-obshtinskiyat-savet-v-sitovo-shte-obsadi-zimnata-podgotovka-investitsiite-vav-v",
+      "published": "2026-11-30T07:50:37+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 30,
@@ -913,25 +875,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
-      "summary": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
-      "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
-      "published": "2026-11-27T12:53:58+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 50,
-        "source_reliability": 91
       }
     },
     {
@@ -955,11 +898,49 @@
     },
     {
       "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Yettel с Master Business Award за дигитална и AI трансформация",
+      "summary": "Yettel е носителят на ноемврийското отличие Master Business Awards на Economic.bg в категорията „Дигитална и AI трансформация“. Компанията получава наградата за цялостната дигитализация на клиентските си процеси и последователното внедряване на изкуствен интел",
+      "url": "https://www.economic.bg/bg/a/view/yettel-s-master-business-award-za-digitalna-i-ai-transformacija",
+      "published": "2026-11-30T07:45:31+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Цената на петрола е напът да отбележи първия си месечен спад от юни насам*",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440235-tsenata-na-petrola-e-napat-da-otbelezhi-parviya-si-mesechen-spad-ot-yuni-nasam",
+      "published": "2026-11-30T07:32:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
       "source": "БТА",
-      "title": "Френското посолство ще връчи на Лили Иванова Ордена за изкуство и литература, степен „Офицер“",
-      "summary": "Посолството на Франция в България ще връчи днес Ордена за изкуство и литература, степен „Офицер“, на певицата Лили Иванова. Церемонията по връчването ще се състои във френското посолство от 18:00 ч. Певицата обяви новината на 30 юни на страницата си във Фейсбу",
-      "url": "https://www.bta.bg/bg/news/lik/1256855-frenskoto-posolstvo-shte-vrachi-na-lili-ivanova-ordena-za-izkustvo-i-literatura-",
-      "published": "2026-11-30T06:00:00+00:00",
+      "title": "Лоши са условията за туризъм и не се препоръчват преходи дори в ниските части на планините, съобщиха от Планинската спасителна служба на БЧК",
+      "summary": "Лоши са условията за туризъм и не се препоръчват преходи дори в ниските части на планините поради големия сняг, съобщиха за БТА от Планинската спасителна служба (ПСС) на Българския Червен кръст (БЧК). Температурите варират от -13 до -5 градуса, а снежната покр",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257219-loshi-sa-usloviyata-za-turizam-i-ne-se-preporachvat-prehodi-dori-v-niskite-chast",
+      "published": "2026-11-30T07:31:43+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -988,101 +969,6 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "„Някъде в София“, „Градски пай“ и Demento Mori са сред новите български заглавия тази седмица",
-      "summary": "„Някъде в София“, „Градски пай“ и Demento Mori са сред новите български заглавия тази седмица, съобщиха от издателствата. Доц. д-р Йосиф Аврамов ще представи книгата си „Съвременна финансова грамотност“ в столичния литературен клуб „Перото“. Премиерата ще се с",
-      "url": "https://www.bta.bg/bg/news/lik/1256274--nyakade-v-sofiya-gradski-pay-i-demento-mori-sa-sred-novite-balgarski-zaglav",
-      "published": "2026-11-30T05:30:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Четирима души са пострадали пожари в страната, пожарникарите са потушили 64 пожара и са извършили 775 спасителни дейности",
-      "summary": "През изминалото денонощие звената на противопожарните служби в страната са реагирали на 864 сигнала за произшествия. Ликвидирани са 64 пожара. При пожарите са пострадали четирима души, съобщиха от Главна дирекция „Пожарна безопасност и защита на населението\" -",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257161-chetirima-dushi-sa-postradali-pozhari-v-stranata-pozharnikarite-sa-potushili-64",
-      "published": "2026-11-30T05:24:50+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София",
-      "summary": "Родопският международен документален филмов фестивал RIFE гостува за първи път в София от днес, 30 ноември, до 7 декември, информират от екипа на смолянския фестивал. Начало ще даде премиерният за България азербайджански документален филм „В търсене на Сатир Е",
-      "url": "https://www.bta.bg/bg/news/lik/1257092-rodopskiyat-mezhdunaroden-dokumentalen-filmov-festival-rife-gostuva-za-parvi-pat",
-      "published": "2026-11-30T05:20:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общинският съвет в Тунджа ще обсъжда участие на Общината в проект за ранно откриване на пожари чрез сателитни данни",
-      "summary": "Общинският съвет в Тунджа ще обсъжда участие на Общината като партньор в проект за ранно откриване на пожари чрез сателитни данни. Помещения за лекарски и стоматологични кабинети по селата да се отдават под наем вече за срок от 10 години, а не чрез едногодишни",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1256889-obshtinskiyat-savet-v-tundzha-shte-obsazhda-uchastie-na-obshtinata-v-proekt-za-r",
-      "published": "2026-11-30T04:51:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Поскъпването на газа оставя някои германски производители напълно уязвими",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/439310-poskapvaneto-na-gaza-ostavya-nyakoi-germanski-proizvoditeli-napalno-uyazvimi",
-      "published": "2026-11-29T13:45:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1163,31 +1049,31 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Заради снегонавявания има затворени пътища от общинската мрежа във Варненска област",
-      "summary": "Заради снегонавявания има затворени пътища от общинската мрежа във Варненския регион, съобщиха от Областната администрация в крайморския град. Няма селища без ток и вода. Затворен за движение е пътят Николаевка – Войводино – Дръндар. Автомобили не могат да мин",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257158-zaradi-snegonavyavaniya-ima-zatvoreni-patishta-ot-obshtinskata-mrezha-vav-varnen",
-      "published": "2026-11-30T05:27:15+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Spain's conservatives celebrate election gains in Madrid",
+      "summary": "Supporters of Spain's Popular Party and Vox celebrate in Madrid as partial election results point to a parliamentary majority for the two parties.",
+      "url": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
+      "published": "2026-11-30T07:33:59+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
       "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 90
+        "source_reliability": 91
       }
     },
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaig",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "published": "2026-11-30T05:00:30+00:00",
+      "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards North Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both countries reported, p",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "published": "2026-11-30T06:14:53+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 28,
@@ -1198,44 +1084,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Why investing in rare diseases makes a difference",
-      "summary": "Science is moving faster than rare disease policy. Patients are paying the price.",
-      "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Who controls Europe’s satellite future",
-      "summary": "IRIS² is designed to strengthen Europe’s satellite connectivity. But its strategic value will depend just as much on who manages the infrastructure behind it.",
-      "url": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T04:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 92
       }
     },
     {
@@ -1255,6 +1103,63 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaig",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "published": "2026-11-30T05:00:30+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Why investing in rare diseases makes a difference",
+      "summary": "Science is moving faster than rare disease policy. Patients are paying the price.",
+      "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Who controls Europe’s satellite future",
+      "summary": "IRIS² is designed to strengthen Europe’s satellite connectivity. But its strategic value will depend just as much on who manages the infrastructure behind it.",
+      "url": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 92
       }
     },
     {
@@ -1331,6 +1236,101 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Russia charges air force deputy chief with taking large bribe",
+      "summary": "Yuri Grekhov, 64, who oversaw procurement of aircraft, missiles and air defence systems and has been under EU sanctions since 2022, is a serving officer, unlike most of the more than a dozen senior defence figures detained since Andrei Belousov replaced Sergei",
+      "url": "https://www.euronews.com/2026/11/28/russia-charges-air-force-deputy-chief-with-taking-large-bribe",
+      "published": "2026-11-28T06:00:07+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 50,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
+      "summary": "European Commission Press release Brussels, 28 Nov 2026 Today, the European Commission is consulting the Technical Committee on Motor Vehicles (TCMV), composed of representatives of the Member States, on amendments to the type-approval rules (Euro 6 and Euro 7",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
+      "published": "2026-11-27T23:00:00+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 50,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Daily News 26/ 11/ 2026",
+      "summary": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
+      "published": "2026-11-26T10:51:28+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 50,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "World Trade Organization (WTO)",
+      "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
+      "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report on G20 trade measures.",
+      "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
+      "published": "2026-11-23T00:00:00+00:00",
+      "feed_id": "wto-news",
+      "publisher": "СТО",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 10,
+        "source_reliability": 98
+      }
+    },
+    {
+      "section": "europe",
+      "source": "World Trade Organization (WTO)",
+      "title": "Members briefed on food export restrictions history, safeguard mechanism",
+      "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was the latest in a series",
+      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
+      "published": "2026-11-23T00:00:00+00:00",
+      "feed_id": "wto-news",
+      "publisher": "СТО",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 10,
+        "source_reliability": 98
       }
     }
   ],
