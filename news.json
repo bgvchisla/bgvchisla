@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T03:55:11.480138+00:00",
-  "last_checked_at": "2026-11-30T03:55:11.480150+00:00",
+  "updated_at": "2026-11-30T05:00:58.974187+00:00",
+  "last_checked_at": "2026-11-30T05:00:58.974199+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -43,21 +43,21 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
-      "published": "2026-11-29T17:00:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
+      "source": "POLITICO Europe",
+      "title": "Building security into the energy transition",
+      "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
+      "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 40,
       "priority_breakdown": {
-        "economic_significance": 48,
+        "economic_significance": 28,
         "national_impact": 34,
-        "household_business_impact": 0,
+        "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
+        "timeliness": 100,
+        "source_reliability": 92
       }
     },
     {
@@ -119,6 +119,25 @@
     },
     {
       "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 29th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+      "published": "2026-11-29T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
       "title": "How East Germany boosted Vietnam's coffee industry",
       "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
@@ -175,6 +194,25 @@
       }
     },
     {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "published": "2026-11-30T04:11:36+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
       "section": "bulgaria",
       "source": "Българска народна банка",
       "title": "УС на БНБ прие решение на основание чл. 9, ал. 1 във връзка с § 2 от заключителните разпоредби на Наредба № 50 на БНБ от 13 ноември 2025 г. за назначаване на регистрирани одитори и външни независими експерти по чл. 46, ал. 1, т. 3 от Закона за лицата, обслужващи кредити, и купувачите на кредити, както и изискванията към тях, за обявяване на процедура за вписване в списъка на регистрираните одитори",
@@ -213,6 +251,25 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Дискусия за приемното родителство ще се състои в Националния пресклуб на Българската телеграфна агенция в Ловеч",
+      "summary": "Приемното родителство ще бъде тема на дискусия в Националния пресклуб на Българската телеграфна агенция (БТА) в Ловеч. Срещата ще започне в 10:30 часа. Форумът е част от съвместната инициатива на БТА и Агенцията за социално подпомагане (АСП) „Приеми ме“. В дис",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257054-diskusiya-za-priemnoto-roditelstvo-shte-se-sastoi-v-natsionalniya-presklub-na-ba",
+      "published": "2026-11-30T04:59:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
@@ -232,25 +289,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Възстановено е движението по основните пътни артерии в страната, съобщиха от АПИ",
-      "summary": "Близо хиляда машини поетапно възстановиха движението по основните пътни артерии от републиканската пътна мрежа, съобщиха от Агенция \"Пътна инфраструктура\". Отворена за движение и почистена до асфалт е автомагистрала (АМ) „Тракия“ в цялата си дължина. По АМ „Хе",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257081-vazstanoveno-e-dvizhenieto-po-osnovnite-patni-arterii-v-stranata-saobshtiha-ot-",
-      "published": "2026-11-29T18:02:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Switzerland votes to ease strict arms export rules",
@@ -267,44 +305,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:41:47+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Bank for International Settlements (BIS)",
-      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
-      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
-      "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
-      "published": "2026-11-25T00:00:00+00:00",
-      "feed_id": "bis-press",
-      "publisher": "BIS",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 30,
-        "source_reliability": 99
       }
     },
     {
@@ -329,10 +329,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Жълт код за студено време е обявен за почти цяла България",
-      "summary": "Жълт код за студено време е обявен за почти цяла България с изключение на областите Бургас и Благоевград, съобщава на сайта ни Националният институт по метеорология и хидрология. Минималните температури ще се понижат значително, ще бъдат предимно между минус 9",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257108-zhalt-kod-za-studeno-vreme-e-obyaven-za-pochti-tsyala-balgariya",
-      "published": "2026-11-30T03:18:00+00:00",
+      "title": "Общинският съвет в Тунджа ще обсъжда участие на Общината в проект за ранно откриване на пожари чрез сателитни данни",
+      "summary": "Общинският съвет в Тунджа ще обсъжда участие на Общината като партньор в проект за ранно откриване на пожари чрез сателитни данни. Помещения за лекарски и стоматологични кабинети по селата да се отдават под наем вече за срок от 10 години, а не чрез едногодишни",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1256889-obshtinskiyat-savet-v-tundzha-shte-obsazhda-uchastie-na-obshtinata-v-proekt-za-r",
+      "published": "2026-11-30T04:51:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -651,6 +651,25 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why Spain's election is so important",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:41:47+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Germany news: Christmas tree fires prompt safety warning",
       "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions.",
@@ -746,6 +765,25 @@
     },
     {
       "section": "europe",
+      "source": "Bank for International Settlements (BIS)",
+      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
+      "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+      "published": "2026-11-25T00:00:00+00:00",
+      "feed_id": "bis-press",
+      "publisher": "BIS",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 30,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
       "source": "Economic.bg",
       "title": "Защо европейците бързат да инсталират соларни панели?",
       "summary": "Зимата е студена, мрачна и сива. И все пак за много европейци тя е чудесен момент да преминат към слънчева енергия, пише euronews. Докато мнозина са съсредоточени върху предстоящите празници, експерти от сектора призовават собствениците на жилища, които обмисл",
@@ -784,25 +822,6 @@
     },
     {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Costa bets his legacy on EU fear",
-      "summary": "The European Council president needs to persuade the EU’s 27 leaders to compromise on the bloc’s next 7-year budget. It’s quite a gamble.",
-      "url": "https://www.politico.eu/article/antonio-costa-bets-his-entire-legacy-on-eu-fear/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T03:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
       "summary": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
@@ -837,6 +856,101 @@
         "strategic_significance": 0,
         "timeliness": 50,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Националният исторически музей показва праисторическа пластика в изложбата „Когато глината получи душа“",
+      "summary": "В Националния исторически музей (НИМ) днес, 30 ноември, ще бъде открита изложбата „Когато глината получи душа. Праисторическа пластика от фонда на Националния исторически музей“, съобщиха от културната институция. Експозицията представя за първи път в нов конт",
+      "url": "https://www.bta.bg/bg/news/lik/1257083-natsionalniyat-istoricheski-muzey-pokazva-praistoricheska-plastika-v-izlozhbata-",
+      "published": "2026-11-30T04:20:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Четвъртата международна конференция „Контакт на езици и култури 2026“ ще се състои в Софийския университет",
+      "summary": "Четвъртата международна научно-приложна конференция „Контакт на езици и култури 2026“ на тема „Българският език в европейски контекст“ ще се проведе от днес, 30 ноември, до 2 декември в София, съобщиха организаторите. Форумът се организира от Катедрата „Българ",
+      "url": "https://www.bta.bg/bg/news/lik/1257082-chetvartata-mezhdunarodna-konferentsiya-kontakt-na-ezitsi-i-kulturi-2026-shte-",
+      "published": "2026-11-30T04:10:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Регионалният министър Иван Шишков ще посети днес областите Ямбол и Сливен за срещи по инициативата „Регионите говорят“",
+      "summary": "Министърът на регионалното развитие и благоустройството Иван Шишков ще посети днес областите Ямбол и Сливен, където ще проведе срещи от инициативата на Министерството на регионалното развитие и благоустройството (МРРБ) „Регионите говорят“. Посещението на минис",
+      "url": "https://www.bta.bg/bg/news/economy/1256590-regionalniyat-ministar-ivan-shishkov-shte-poseti-dnes-oblastite-yambol-i-sliven-",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Президентът Илияна Йотова ще участва в церемонията „Студент на годината на УНСС“ за 2026 година",
+      "summary": "Президентът Илияна Йотова ще участва днес в церемонията по връчването на наградите „Студент на годината на УНСС“ за 2026 година. Събитието се организира от Студентския съвет при Университета за национално и световно стопанство (УНСС) и отличава постиженията на",
+      "url": "https://www.bta.bg/bg/news/lik/1256933-prezidentat-iliyana-yotova-shte-uchastva-v-tseremoniyata-student-na-godinata-na",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Жълт код за студено време е обявен за почти цяла България",
+      "summary": "Жълт код за студено време е обявен за почти цяла България с изключение на областите Бургас и Благоевград, съобщава на сайта ни Националният институт по метеорология и хидрология. Минималните температури ще се понижат значително, ще бъдат предимно между минус 9",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257108-zhalt-kod-za-studeno-vreme-e-obyaven-za-pochti-tsyala-balgariya",
+      "published": "2026-11-30T03:18:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -936,13 +1050,32 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to ta",
-      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-      "published": "2026-11-30T01:47:56+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "source": "POLITICO Europe",
+      "title": "Why investing in rare diseases makes a difference",
+      "summary": "Science is moving faster than rare disease policy. Patients are paying the price.",
+      "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Who controls Europe’s satellite future",
+      "summary": "IRIS² is designed to strengthen Europe’s satellite connectivity. But its strategic value will depend just as much on who manages the infrastructure behind it.",
+      "url": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T04:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
       "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -950,7 +1083,7 @@
         "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 94
+        "source_reliability": 92
       }
     },
     {
@@ -1011,63 +1144,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общо 47 влака на БДЖ се движат със закъснение заради зимната обстановка в страната",
-      "summary": "Общо 47 влака на Българските държавни железници (БДЖ) се движат със закъснение заради зимната обстановка в страната, съобщиха за БТА от пресцентъра на железницата. Възстановено е движението по ж.п. линията в участъка Зверино - Мездра, казаха още от БДЖ и допъл",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257078-obshto-47-vlaka-na-bdzh-se-dvizhat-sas-zakasnenie-zaradi-zimnata-obstanovka-v-st",
-      "published": "2026-11-29T17:43:57+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общо 47 влака на БДЖ се движат със закъснение заради зимната обстановка в страната",
-      "summary": "Общо 47 влака на Българските държавни железници (БДЖ) се движат със закъснение заради зимната обстановка в страната, съобщиха за БТА от пресцентъра на железницата. Възстановено е движението по ж.п. линията в участъка Зверино - Мездра, казаха още от БДЖ и допъл",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257099-obshto-47-vlaka-na-bdzh-se-dvizhat-sas-zakasnenie-zaradi-zimnata-obstanovka-v-st",
-      "published": "2026-11-29T17:43:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Светът е в \"небалансирана многополюсност\" и нито може да продължи напред, нито да се върне",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/439932-svetat-e-v-nebalansirana-mnogopolyusnost-i-nito-mozhe-da-prodalzhi-napred-nito-da-se-varne",
-      "published": "2026-11-29T16:45:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Китай подсилва експортната си мощ с повече отвъдгранични фабрики и инвестиции",
@@ -1107,6 +1183,25 @@
     },
     {
       "section": "europe",
+      "source": "The Guardian – World",
+      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to ta",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "published": "2026-11-30T01:47:56+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
       "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
@@ -1122,25 +1217,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Spain’s right sweeps Sánchez out of power",
-      "summary": "Center-right leader Alberto Núñez Feijóo is set to be the next prime minister, but will need support from the far-right Vox party.",
-      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-29T20:22:31+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 92
       }
     },
     {
@@ -1164,21 +1240,21 @@
     },
     {
       "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-      "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
-      "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-28T17:28:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Светът е в \"небалансирана многополюсност\" и нито може да продължи напред, нито да се върне",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/439932-svetat-e-v-nebalansirana-mnogopolyusnost-i-nito-mozhe-da-prodalzhi-napred-nito-da-se-varne",
+      "published": "2026-11-29T16:45:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
       "priority_score": 27,
       "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
+        "economic_significance": 0,
+        "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 95
+        "timeliness": 82,
+        "source_reliability": 87
       }
     },
     {
@@ -1256,88 +1332,17 @@
         "timeliness": 10,
         "source_reliability": 98
       }
-    },
-    {
-      "section": "europe",
-      "source": "World Trade Organization (WTO)",
-      "title": "Members briefed on food export restrictions history, safeguard mechanism",
-      "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was the latest in a series",
-      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
-      "published": "2026-11-23T00:00:00+00:00",
-      "feed_id": "wto-news",
-      "publisher": "СТО",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 10,
-        "source_reliability": 98
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Продължава почистването на София с 31 снегорина, съобщиха от Столичната община",
-      "summary": "През деня на терен работиха 172 снегопочистващи машини, като към момента дейностите продължават с 31 машини. Останалата специализирана техника е в готовност за работа при необходимост, съобщиха от пресцентъра на Столичната община по данни към 18:00 часа. В Соф",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257068-prodalzhava-pochistvaneto-na-sofiya-s-31-snegorina-saobshtiha-ot-stolichnata-ob",
-      "published": "2026-11-29T17:02:29+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
-      "summary": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
-      "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
-      "published": "2026-11-29T15:36:40+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-      "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government",
-      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "published": "2026-11-29T14:58:55+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 21,
+    "ok": 20,
     "total": 21,
-    "failures": []
+    "failures": [
+      {
+        "feed": "commission-press",
+        "error": "HTTP Error 500: Internal Server Error"
+      }
+    ]
   },
   "notice": "Показваме заглавия и кратки описания от RSS/Atom емисиите. Пълният материал се чете на сайта на източника."
 }
