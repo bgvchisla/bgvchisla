@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T11:50:53.979840+00:00",
-  "last_checked_at": "2026-11-30T11:50:53.979850+00:00",
+  "updated_at": "2026-11-30T12:53:47.618694+00:00",
+  "last_checked_at": "2026-11-30T12:53:47.618708+00:00",
   "items": [
     {
       "section": "europe",
@@ -81,21 +81,40 @@
     },
     {
       "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Инфлацията в България леко се забавя през ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440247-inflatsiyata-v-balgariya-leko-se-zabavya-prez-noemvri",
-      "published": "2026-11-30T09:19:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 41,
+      "source": "БТА",
+      "title": "Служителите на „Статистически изследвания – Сливен“ протестираха с искане за увеличение на заплатите",
+      "summary": "Служителите на отдел „Статистически изследвания – Сливен“ проведоха едночасова ефективна стачка в знак на несъгласие с политиката по доходите в системата на Националния статистически институт (НСИ). Това съобщиха от отдела. Основното искане на протестиращите е",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257569-sluzhitelite-na-statisticheski-izsledvaniya-sliven-protestiraha-s-iskane-za-",
+      "published": "2026-11-30T12:34:49+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 44,
       "priority_breakdown": {
         "economic_significance": 28,
-        "national_impact": 61,
+        "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 87
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Над 2,6 милиона евро са осигурени за възстановяване на щети от бедствия по инфраструктурата във Великотърновска област",
+      "summary": "Над 2,6 млн. евро са осигурени за възстановяване на щети от бедствия по инфраструктурата във Великотърновска област, съобщиха от пресцентъра на областната администрация. Целевите средства са отпуснати с решение на Министерския съвет. Съгласно актуализираното р",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257548-nad-2-6-miliona-evro-sa-osigureni-za-vazstanovyavane-na-shteti-ot-bedstviya-po-i",
+      "published": "2026-11-30T12:46:02+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -119,25 +138,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Инфлацията в еврозоната ще бъде в центъра на вниманието и тази седмица",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/440238-inflatsiyata-v-evrozonata-shte-bade-v-tsentara-na-vnimanieto-i-tazi-sedmitsa",
-      "published": "2026-11-30T09:25:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Economic.bg",
       "title": "Около 3.7 млн. работни места са застрашени в европейската индустрия",
       "summary": "Около 3.7 млн. работни места в европейските индустриални компании са пряко застрашени заради финансовите затруднения на предприятията, сочи нов доклад на консултантската компания McKinsey & Company, пише Euronews. Под риск са и над 500 млрд. евро добавена стой",
@@ -153,6 +153,25 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Инфлацията в еврозоната ще бъде в центъра на вниманието и тази седмица",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440238-inflatsiyata-v-evrozonata-shte-bade-v-tsentara-na-vnimanieto-i-tazi-sedmitsa",
+      "published": "2026-11-30T09:25:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 87
       }
     },
     {
@@ -309,6 +328,25 @@
     },
     {
       "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Енергийна общност с битов абонат, избиращ доставката на ток, вече функционира в Габрово",
+      "summary": "",
+      "url": "https://www.investor.bg/a/461-bloomberg-tv/440252-energiyna-obshtnost-s-bitov-abonat-izbirasht-dostavkata-na-tok-veche-funktsionira-v-gabrovo",
+      "published": "2026-11-30T12:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
       "source": "Народно събрание",
       "title": "Михаела Доцова: Убедена съм, че между 52-рото Народно събрание и президентството ще се осъществява конструктивен диалог в защита на държавността и на интересите на България",
       "summary": "",
@@ -324,44 +362,6 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 98
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Церемонията по връчването на Ордена за изкуство и литература на Лили Иванова се отлага за 2027 г.",
-      "summary": "Церемонията по връчването на Ордена за изкуство и литература, степен „Офицер“, на певицата Лили Иванова, която бе насрочена за днес, се отлага за 2027 г., съобщиха от посолството на Франция в България. Певицата обяви новината за награждаването си на 30 юни на",
-      "url": "https://www.bta.bg/bg/news/lik/1257500-tseremoniyata-po-vrachvaneto-na-ordena-za-izkustvo-i-literatura-na-lili-ivanova-",
-      "published": "2026-11-30T11:31:20+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "УНСС преминава към онлайн обучение заради липсата на отопление в студентските общежития",
-      "summary": "Университетът за национално и световно стопанство (УНСС) преминава към онлайн обучение от 2 до 23 декември заради липсата на отопление в студентските общежития със заповед на ректора проф. д-р Димитър Димитров, съобщиха от висшето училище. Според нея присъстве",
-      "url": "https://www.bta.bg/bg/news/lik/1257491-unss-preminava-kam-onlayn-obuchenie-zaradi-lipsata-na-otoplenie-v-studentskite-o",
-      "published": "2026-11-30T11:02:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -405,39 +405,39 @@
     {
       "section": "bulgaria",
       "source": "Economic.bg",
-      "title": "Заплатите в България купуват повече от няколко други държави в ЕС (Графики)",
-      "summary": "Средната заплата при пълно работно време в Люксембург е била над пет пъти по-висока от тази в България през 2025 г., сочат данни на Евростат, цитирани от Euronews. Когато се вземат предвид местните цени, Гърция заема последното място, а покупателната способнос",
-      "url": "https://www.economic.bg/bg/a/view/zaplatite-v-bylgarija-kupuvat-poveche-ot-njakolko-drugi-dyrjavi-v-es",
-      "published": "2026-11-28T11:00:35+00:00",
+      "title": "Инфлацията в България се забави за пръв път от юли насам (Графика)",
+      "summary": "Националният статистически институт (НСИ) отчете забавяне на инфлацията в България през юли, показват експресните оценки за ноември. Те са предварителни и дават пръв поглед за това какво се е случило с цените през месеца, като подлежат на по-нататъшна ревизия,",
+      "url": "https://www.economic.bg/bg/a/view/inflacijata-v-bylgarija-se-zabavi-za-pryv-pyt-ot-uli-nasam",
+      "published": "2026-11-30T11:53:57+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 40,
+      "priority_score": 44,
       "priority_breakdown": {
         "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 42,
+        "national_impact": 74,
+        "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 50,
+        "timeliness": 100,
         "source_reliability": 85
       }
     },
     {
       "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Нов проект дава думата на българските граждани за бъдещето на европейските пари",
-      "summary": "Как инвестициите по кохезионната политика на Европейския съюз променят България и как гражданите могат да участват в определянето на бъдещите им приоритети? „Бранд Медия България“ стартира проекта „Citizens to Brussels. Cohesion to Bulgaria“ (C2B), съфинансира",
-      "url": "https://www.economic.bg/bg/a/view/nov-proekt-dava-dumata-na-bylgarskite-grajdani-za-bydeshteto-na-evropejskite-pari",
-      "published": "2026-11-30T09:39:11+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 39,
+      "source": "БТА",
+      "title": "Общинският съвет в Девин актуализира бюджета на общината за 2026 г.",
+      "summary": "Общинският съвет в Девин прие актуализация на бюджета на общината за 2026 г. Промените са във връзка с очакваното преизпълнение на част от собствените приходи и необходимостта от осигуряване на допълнителни средства за различни дейности до края на бюджетната г",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257574-obshtinskiyat-savet-v-devin-aktualizira-byudzheta-na-obshtinata-za-2026-g-",
+      "published": "2026-11-30T12:33:37+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 40,
       "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 74,
-        "household_business_impact": 0,
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 85
+        "source_reliability": 90
       }
     },
     {
@@ -455,7 +455,45 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Подкрепяният от семейство Тръмп криптофонд е напълно изпразнен",
+      "summary": "Токенът WLFI на подкрепяната от Тръмп криптокомпания World Liberty Financial загуби над 50% от стойността си през уикенда. До неделя в кредитния пул на Dolomite за USD1, в който имаше депозити за около 105 млн. долара, бяха налични за теглене по-малко от 10 до",
+      "url": "https://www.economic.bg/bg/a/view/podkrepjanijat-ot-semejstvo-trymp-kriptofond-e-napylno-izpraznen",
+      "published": "2026-11-30T12:17:12+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
         "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Нов проект дава думата на българските граждани за бъдещето на европейските пари",
+      "summary": "Как инвестициите по кохезионната политика на Европейския съюз променят България и как гражданите могат да участват в определянето на бъдещите им приоритети? „Бранд Медия България“ стартира проекта „Citizens to Brussels. Cohesion to Bulgaria“ (C2B), съфинансира",
+      "url": "https://www.economic.bg/bg/a/view/nov-proekt-dava-dumata-na-bylgarskite-grajdani-za-bydeshteto-na-evropejskite-pari",
+      "published": "2026-11-30T09:39:11+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -537,21 +575,59 @@
     },
     {
       "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Металът за 58 000 долара, който свързва AI гигантите и престъпния свят",
-      "summary": "Докато технологичните гиганти наливат милиарди в изкуствен интелект, в Амазония се разгаря нова златна треска. Само че този път не става дума за злато, а за калай – трудно заменим метал в съвременната електроника, чиито рекордни цени отварят нови бизнес възмож",
-      "url": "https://www.economic.bg/bg/a/view/metalyt-za-58-000-dolara-kojto-svyrzva-ai-gigantite-i-prestypnija-svjat",
-      "published": "2026-11-28T12:30:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 36,
+      "source": "БТА",
+      "title": "Общинският съвет в Генерал Тошево прие становище против добива на газ в находище „Спасово“",
+      "summary": "Общинският съвет на Генерал Тошево прие становище относно доклада за оценка на въздействието върху околната среда на инвестиционното предложение за разработване и усвояване на газовото находище „Спасово“ в блок „Добруджа“. Документът е внесен от председателя н",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257595-obshtinskiyat-savet-v-general-toshevo-prie-stanovishte-protiv-dobiva-na-gaz-v-na",
+      "published": "2026-11-30T12:41:06+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 85
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Болницата в Девин ще придобие нов автомобил чрез финансов лизинг",
+      "summary": "Общинският съвет в Девин даде съгласие Многопрофилната болница за активно лечение (МБАЛ) в града да придобие нов лек автомобил чрез договор за финансов лизинг на стойност до 25 000 евро с ДДС. Средствата за закупуването му ще бъдат осигурени от собствени прихо",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257566-bolnitsata-v-devin-shte-pridobie-nov-avtomobil-chrez-finansov-lizing",
+      "published": "2026-11-30T12:29:47+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T11:35:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -569,7 +645,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 76,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -590,6 +666,25 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Металът за 58 000 долара, който свързва AI гигантите и престъпния свят",
+      "summary": "Докато технологичните гиганти наливат милиарди в изкуствен интелект, в Амазония се разгаря нова златна треска. Само че този път не става дума за злато, а за калай – трудно заменим метал в съвременната електроника, чиито рекордни цени отварят нови бизнес възмож",
+      "url": "https://www.economic.bg/bg/a/view/metalyt-za-58-000-dolara-kojto-svyrzva-ai-gigantite-i-prestypnija-svjat",
+      "published": "2026-11-28T12:30:25+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 50,
+        "source_reliability": 85
       }
     },
     {
@@ -666,6 +761,25 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Бащата на Сияна - Николай Попов и пострадали в пътни произшествия представиха информация за предполагаеми манипулации на съдебни експертизи",
+      "summary": "Бащата на загиналата в катастрофа през март м. г. Сияна - Николай Попов, и потърпевши в транспортни произшествия представиха данни за предполагаеми манипулации на съдебни експертизи по дела за катастрофи. В Националния пресклуб на Българската телеграфна агенци",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257516-bashtata-na-siyana-nikolay-popov-i-postradali-v-patni-proizshestviya-predstavi",
+      "published": "2026-11-30T12:23:05+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -822,13 +936,13 @@
     },
     {
       "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
-      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Romania's sixth and final payment request for €6 billion under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621",
-      "published": "2026-11-30T09:41:04+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
+      "source": "Deutsche Welle",
+      "title": "EU sanctions cut off Russian amber. Can Poland's jewelry industry adapt?",
+      "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
+      "url": "https://www.dw.com/en/eu-sanctions-cut-off-russian-amber-can-poland-s-jewelry-industry-adapt/a-80001352?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T12:35:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -836,26 +950,7 @@
         "household_business_impact": 25,
         "strategic_significance": 32,
         "timeliness": 100,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
-      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the Commission greenlighted Italy's tenth and final payment request for €28.4 billion under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619",
-      "published": "2026-11-30T09:37:47+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 99
+        "source_reliability": 95
       }
     },
     {
@@ -874,6 +969,44 @@
         "household_business_impact": 0,
         "strategic_significance": 54,
         "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Romania's sixth and final payment request for €6 billion under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621",
+      "published": "2026-11-30T09:41:04+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the Commission greenlighted Italy's tenth and final payment request for €28.4 billion under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619",
+      "published": "2026-11-30T09:37:47+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -992,25 +1125,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T21:25:49+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Задава се дигиталното евро, но готова ли е България?",
@@ -1106,18 +1220,37 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Промишлената активност в Китай се свива за втори пореден месец",
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Президентът Илияна Йотова връчи наградата от конкурса „Студент на годината на УНСС“ за 2026 година на Мартина Рангелова",
+      "summary": "Президентът Илияна Йотова връчи наградата от 23-ото издание на конкурса „Студент на годината на УНСС“ за 2026 г. на Мартина Рангелова. Събитието се състоя на тържествена церемония в аула „Максима“ на Университета за национално и световно стопанство (УНСС). „Ис",
+      "url": "https://www.bta.bg/bg/news/lik/1257590-prezidentat-iliyana-yotova-vrachi-nagradata-ot-konkursa-student-na-godinata-na-",
+      "published": "2026-11-30T12:24:56+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Външният дълг на България расте с над 25% до близо 72 млрд. евро в края на септември",
       "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440243-promishlenata-aktivnost-v-kitay-se-sviva-za-vtori-poreden-mesets",
-      "published": "2026-11-30T08:53:00+00:00",
-      "feed_id": "investor-economy",
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/440265-vanshniyat-dalg-na-balgariya-raste-s-nad-25-do-blizo-72-mlrd-evro-v-kraya-na-septemvri",
+      "published": "2026-11-30T12:18:00+00:00",
+      "feed_id": "investor-finance",
       "publisher": "investor.bg",
       "priority_score": 29,
       "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
+        "economic_significance": 0,
+        "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
@@ -1197,139 +1330,6 @@
         "household_business_impact": 0,
         "strategic_significance": 54,
         "timeliness": 68,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "ООН – Женева",
-      "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
-      "summary": "The Committee against Torture today concluded its consideration of the initial report of Angola, with Committee Experts praising Angola for incorporating human rights education into the curriculum of the national police, including the prohibition of torture, w",
-      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/experts-committee-against-torture-praise-angola-training",
-      "published": "2026-11-26T19:22:12+00:00",
-      "feed_id": "un-geneva-press",
-      "publisher": "ООН",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 50,
-        "source_reliability": 96
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BIS Research",
-      "title": "Inflation expectations in the context of climate change and the green transition",
-      "summary": "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit perceptions of climate change, the green transition and climate policies, and their expected effects on long",
-      "url": "https://www.bis.org/publications/working-paper-1399-inflation-expectations-context-climate-change-and-green-transition",
-      "published": "2026-11-26T00:00:00+00:00",
-      "feed_id": "bis-research",
-      "publisher": "BIS",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 30,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Малко приемни родители предпочитат да се грижат за по-големи деца, каза началникът на отдел „Закрила на детето“ - Ловеч",
-      "summary": "В Ловеч има 14 утвърдени приемни родители, а настанените деца са 12. Има нужда от приемни семейства, които да се грижат за деца на над петгодишна възраст. Това каза Симона Иванова, началник на отдел „Закрила на детето“ към Дирекция „Социално подпомагане“ – Лов",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257488-malko-priemni-roditeli-predpochitat-da-se-grizhat-za-po-golemi-detsa-kaza-nacha",
-      "published": "2026-11-30T11:08:07+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Meta agrees to EU demands on reporting illegal content",
-      "summary": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
-      "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T11:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:07:27+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU",
-      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Slovakia's ninth and final payment request for €647 million under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620",
-      "published": "2026-11-30T09:39:21+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries has reported, possibly leaving as soon as Mo",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "published": "2026-11-30T09:13:58+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
         "source_reliability": 94
       }
     }
