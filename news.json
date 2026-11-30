@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T22:47:24.613715+00:00",
-  "last_checked_at": "2026-11-30T22:47:24.613728+00:00",
+  "updated_at": "2026-11-30T23:49:00.963992+00:00",
+  "last_checked_at": "2026-11-30T23:49:00.964004+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -328,21 +328,21 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T11:35:34+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
+      "source": "Европейска комисия",
+      "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
+      "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+      "published": "2026-11-30T09:23:13+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
       "priority_score": 34,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
+        "household_business_impact": 0,
+        "strategic_significance": 76,
+        "timeliness": 82,
+        "source_reliability": 99
       }
     },
     {
@@ -430,13 +430,13 @@
       "published": "2026-11-30T20:43:50+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -468,13 +468,13 @@
       "published": "2026-11-30T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -745,44 +745,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Цените на петрола са напът към първия месечен спад от юни насам",
-      "summary": "Цените на петрола се повишиха в понеделник, но остават на път да отчетат първия си месечен спад от юни насам, след като страните от ОПЕК и техните партньори не успяха да постигнат съгласие по ключови въпроси през уикенда, предаде CNBC. Фючърсите на петрола сор",
-      "url": "https://www.economic.bg/bg/a/view/cenite-na-petrola-sa-napyt-kym-pyrvija-mesechen-spad-ot-uni-nasa",
-      "published": "2026-11-30T11:01:11+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
-      "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
-      "published": "2026-11-30T09:23:13+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 76,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
@@ -818,6 +780,44 @@
         "strategic_significance": 32,
         "timeliness": 30,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T11:35:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Цените на петрола са напът към първия месечен спад от юни насам",
+      "summary": "Цените на петрола се повишиха в понеделник, но остават на път да отчетат първия си месечен спад от юни насам, след като страните от ОПЕК и техните партньори не успяха да постигнат съгласие по ключови въпроси през уикенда, предаде CNBC. Фючърсите на петрола сор",
+      "url": "https://www.economic.bg/bg/a/view/cenite-na-petrola-sa-napyt-kym-pyrvija-mesechen-spad-ot-uni-nasa",
+      "published": "2026-11-30T11:01:11+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 85
       }
     },
     {
@@ -1031,25 +1031,6 @@
     },
     {
       "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Daily News 30 / 11 / 2026",
-      "summary": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
-      "published": "2026-11-30T10:59:20+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
       "source": "World Trade Organization (WTO)",
       "title": "EU launches safeguard investigation into certain composite input materials",
       "summary": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials.",
@@ -1088,21 +1069,21 @@
     },
     {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "There’s never a good time to leave, Lagarde tells MEPs",
-      "summary": "Christine Lagarde's successor will inherit the European Central Bank at a time of economic uncertainty in Europe.",
-      "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T20:01:04+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
+      "source": "Европейска комисия",
+      "title": "Daily News 30 / 11 / 2026",
+      "summary": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
+      "published": "2026-11-30T10:59:20+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
       "priority_score": 30,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 92
+        "strategic_significance": 54,
+        "timeliness": 82,
+        "source_reliability": 99
       }
     },
     {
@@ -1141,6 +1122,25 @@
         "strategic_significance": 54,
         "timeliness": 82,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "There’s never a good time to leave, Lagarde tells MEPs",
+      "summary": "Christine Lagarde's successor will inherit the European Central Bank at a time of economic uncertainty in Europe.",
+      "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T20:01:04+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 92
       }
     },
     {
