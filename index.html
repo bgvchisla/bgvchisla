@@ -1868,14 +1868,15 @@ function sortNewsByEditorialPriority(items){
     var pb=Number(b.priority_score);
     if(!Number.isFinite(pa))pa=0;
     if(!Number.isFinite(pb))pb=0;
-    if(pb!==pa)return pb-pa;
     var ta=a.published?Date.parse(a.published):NaN;
     var tb=b.published?Date.parse(b.published):NaN;
     var hasA=Number.isFinite(ta);
     var hasB=Number.isFinite(tb);
-    if(!hasA)return hasB?1:0;
-    if(!hasB)return -1;
-    return tb-ta;
+    if(!hasA&&hasB)return 1;
+    if(!hasB&&hasA)return -1;
+    if(hasA&&hasB&&tb!==ta)return tb-ta;
+    if(pb!==pa)return pb-pa;
+    return 0;
   }
   var ranked=items.slice().sort(compare);
   var freshLead=ranked.find(function(item){return isFreshLeadNews(item,Date.now())});
