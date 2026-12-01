@@ -61,7 +61,7 @@ class EditorialScoringTests(unittest.TestCase):
         self.assertGreaterEqual(components["score"], 0)
         self.assertLessEqual(components["score"], 100)
 
-    def test_fresher_article_wins_only_when_significance_is_equal(self):
+    def test_newer_article_wins_even_when_its_significance_score_is_lower(self):
         items = [
             {"title": "Older high relevance", "published": "2026-11-22T14:00:00+00:00", "priority_score": 80, "section": "bulgaria"},
             {"title": "Newer same relevance", "published": "2026-11-23T07:50:00+00:00", "priority_score": 80, "section": "bulgaria"},
@@ -70,7 +70,7 @@ class EditorialScoringTests(unittest.TestCase):
         result = update_news.select_news_items(items, limit=3)
         self.assertEqual(
             [item["title"] for item in result],
-            ["Newer same relevance", "Older high relevance", "Newest but less important"],
+            ["Newest but less important", "Newer same relevance", "Older high relevance"],
         )
 
     def test_fresh_lead_overtakes_stale_weekly_roundup_without_removing_it(self):
@@ -267,14 +267,14 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("var leadItem=items.length&&isFreshLeadNews(items[0],Date.now())?items[0]:null;", homepage)
         self.assertIn('article.className = leadItem && item===leadItem ? "news-item news-lead" : "news-item";', homepage)
 
-    def test_homepage_orders_by_significance_then_publication_time(self):
+    def test_homepage_orders_by_publication_time_then_significance(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("function sortNewsByEditorialPriority(items){", homepage)
         self.assertIn("items=sortNewsByEditorialPriority(items);", homepage)
         self.assertNotIn("sortNewsChronologically", homepage)
         self.assertIn("var pa=Number(a.priority_score);", homepage)
+        self.assertIn("if(hasA&&hasB&&tb!==ta)return tb-ta;", homepage)
         self.assertIn("if(pb!==pa)return pb-pa;", homepage)
-        self.assertIn("return tb-ta;", homepage)
 
     def test_homepage_enforces_publisher_diversity_in_visible_first_ten(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -307,6 +307,31 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("Още отразявания: ", homepage)
         self.assertIn("relatedLink.rel=\"noopener noreferrer\"", homepage)
 
+
+class AutomationRegressionTests(unittest.TestCase):
+    def test_news_workflow_uses_staggered_schedule_and_serialized_queue(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("7,22,37,52 * * * *", workflow)
+        self.assertIn("group: production-data-refresh", workflow)
+        self.assertIn("cancel-in-progress: false", workflow)
+        self.assertIn("queue: max", workflow)
+
+    def test_shared_production_workflows_keep_a_serialized_queue(self):
+        workflow_dir = ROOT / ".github/workflows"
+        shared = []
+        for path in workflow_dir.glob("*.yml"):
+            content = path.read_text(encoding="utf-8")
+            if "group: production-data-refresh" in content:
+                shared.append(content)
+        self.assertGreaterEqual(len(shared), 10)
+        for content in shared:
+            self.assertIn("cancel-in-progress: false", content)
+            self.assertIn("queue: max", content)
+
+    def test_news_pr_script_avoids_backtick_command_substitution(self):
+        script = (ROOT / "scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
+        self.assertNotIn(chr(96) + "news.json" + chr(96), script)
+        self.assertNotIn(chr(96) + "main" + chr(96), script)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

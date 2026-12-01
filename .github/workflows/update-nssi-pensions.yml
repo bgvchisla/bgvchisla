@@ -16,6 +16,7 @@ permissions:
 concurrency:
   group: production-data-refresh
   cancel-in-progress: false
+  queue: max
 jobs:
   update:
     runs-on: ubuntu-latest

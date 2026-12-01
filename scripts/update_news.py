@@ -893,6 +893,11 @@ def _rank_key(item):
     return score, publication_datetime(item), str(item.get("title") or "").casefold()
 
 
+def _chronological_key(item):
+    """Най-новата публикация е първа; оценката е вторичен критерий."""
+    return publication_datetime(item), _rank_key(item)[0], str(item.get("title") or "").casefold()
+
+
 def is_lead_eligible(item, now=None):
     """Връща True само за новина с надеждна дата в последните 18 часа."""
     now = now or datetime.now(timezone.utc)
@@ -904,7 +909,7 @@ def is_lead_eligible(item, now=None):
 
 
 def select_news_items(items, limit=70, top_window=10, max_per_publisher=2, now=None):
-    """Подрежда по значимост; водещата позиция се запазва за новина до 18 часа."""
+    """Подрежда хронологично; редакционната оценка е вторичен критерий."""
     if limit <= 0:
         return []
 
@@ -917,7 +922,7 @@ def select_news_items(items, limit=70, top_window=10, max_per_publisher=2, now=N
     remaining = []
     lead_by_section = {}
     for section, section_items in sections.items():
-        ranked = sorted(section_items, key=_rank_key, reverse=True)
+        ranked = sorted(section_items, key=_chronological_key, reverse=True)
         lead = next((item for item in ranked if is_lead_eligible(item, now)), None)
         if lead is not None:
             lead_by_section[section] = lead
@@ -936,12 +941,12 @@ def select_news_items(items, limit=70, top_window=10, max_per_publisher=2, now=N
         protected.extend(top)
         remaining.extend(deferred)
 
-    ordered = sorted(protected, key=_rank_key, reverse=True)
-    ordered.extend(sorted(remaining, key=_rank_key, reverse=True))
+    ordered = sorted(protected, key=_chronological_key, reverse=True)
+    ordered.extend(sorted(remaining, key=_chronological_key, reverse=True))
     selected = ordered[:limit]
 
-    # Подреждаме най-значимата публикация от последните 18 часа първа във
-    # всяка секция, без да променяме оценките и реда на останалите материали.
+    # Подреждаме най-новата допустима публикация от последните 18 часа първа
+    # във всяка секция, без да променяме редакционните оценки.
     for section, lead in lead_by_section.items():
         lead_index = next((i for i, item in enumerate(selected) if item is lead), None)
         if lead_index is None:
