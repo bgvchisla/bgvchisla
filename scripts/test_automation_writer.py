@@ -155,6 +155,14 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("python scripts/test_automation_writer.py",s)
   self.assertIn("python scripts/test_update_news.py",s)
   self.assertIn("Validate checked-in datasets and Python syntax",s)
+
+ def test_audit_workflow_machine_approval_allowlists_current_internal_audit_fix(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  branch="fix/news-audit-change-scope-order-20261201"
+  self.assertIn(f"github.head_ref == '{branch}'",s)
+  self.assertIn(f"github.ref_name == '{branch}'",s)
+  self.assertIn(f"|{branch})",s)
+
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)

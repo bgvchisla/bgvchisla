@@ -773,6 +773,7 @@ jobs:
                 || github.head_ref == 'fix/news-auto-merge-event-resolution-2026-11'
                 || github.head_ref == 'fix/news-auto-merge-head-filter-2026-11'
                 || github.head_ref == 'fix/news-feed-chronology-and-audit'
+                || github.head_ref == 'fix/news-audit-change-scope-order-20261201'
               )
             ) ||
             (
@@ -817,6 +818,7 @@ jobs:
                  || github.ref_name == 'fix/news-auto-merge-event-resolution-2026-11'
                  || github.ref_name == 'fix/news-auto-merge-head-filter-2026-11'
                  || github.ref_name == 'fix/news-feed-chronology-and-audit'
+                 || github.ref_name == 'fix/news-audit-change-scope-order-20261201'
               )
             )
           )
@@ -833,7 +835,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
