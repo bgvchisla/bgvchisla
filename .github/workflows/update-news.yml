@@ -18,7 +18,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: production-data-refresh
+  group: news-pipeline
   cancel-in-progress: false
   queue: max
 
