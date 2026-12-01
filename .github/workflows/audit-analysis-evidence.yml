@@ -179,10 +179,8 @@ jobs:
       - name: Run regression tests for strict editorial evidence selection
         run: python scripts/test_analysis_evidence.py
       - name: Audit Bulgarian analysis evidence without an API call
-        if: steps.change_scope.outputs.news_chronology_only != 'true'
         run: python scripts/analysis_evidence.py --lane bulgaria
       - name: Audit world analysis evidence without an API call
-        if: steps.change_scope.outputs.news_chronology_only != 'true'
         run: python scripts/analysis_evidence.py --lane world
       - name: Run independent fact-check integrity tests
         run: python scripts/test_independent_factcheck.py --static
