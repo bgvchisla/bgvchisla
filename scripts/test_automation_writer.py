@@ -144,6 +144,14 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('news_audit_scope_policy_only = (',s)
   self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only',s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
+ def test_news_only_push_skips_only_editorial_evidence_gate(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('news_push_scope_policy_only = (',s)
+  self.assertIn('and head_branch == "fix/news-push-evidence-scope-20261201"',s)
+  self.assertIn('or news_push_scope_policy_only',s)
+  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only',s)
+  self.assertIn("fix/news-push-evidence-scope-20261201",s)
+
  def test_change_scope_is_defined_before_editorial_evidence_steps(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   scope=s.index("id: change_scope")
