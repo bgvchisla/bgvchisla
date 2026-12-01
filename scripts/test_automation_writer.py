@@ -172,7 +172,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   branch="fix/news-audit-change-scope-order-20261201"
   self.assertIn(f"github.head_ref == '{branch}'",s)
   self.assertIn(f"github.ref_name == '{branch}'",s)
-  self.assertIn(f"|{branch})",s)
+  self.assertIn(f"|{branch}|",s)
 
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
