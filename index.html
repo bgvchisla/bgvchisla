@@ -1862,41 +1862,25 @@ function isFreshLeadNews(item,now){
   var ageHours=((now===undefined?Date.now():now)-published)/3600000;
   return ageHours>=-NEWS_LEAD_FUTURE_TOLERANCE_HOURS&&ageHours<=NEWS_LEAD_MAX_AGE_HOURS;
 }
-function sortNewsByEditorialPriority(items){
+function sortNewsChronologically(items){
   function compare(a,b){
-    var pa=Number(a.priority_score);
-    var pb=Number(b.priority_score);
-    if(!Number.isFinite(pa))pa=0;
-    if(!Number.isFinite(pb))pb=0;
-    var ta=a.published?Date.parse(a.published):NaN;
-    var tb=b.published?Date.parse(b.published):NaN;
-    var hasA=Number.isFinite(ta);
-    var hasB=Number.isFinite(tb);
-    if(!hasA&&hasB)return 1;
-    if(!hasB&&hasA)return -1;
-    if(hasA&&hasB&&tb!==ta)return tb-ta;
-    if(pb!==pa)return pb-pa;
-    return 0;
-  }
-  var ranked=items.slice().sort(compare);
-  var freshLead=ranked.find(function(item){return isFreshLeadNews(item,Date.now())});
-  if(freshLead)ranked=[freshLead].concat(ranked.filter(function(item){return item!==freshLead}));
-  var top=[],deferred=[],publisherCounts=Object.create(null);
-  ranked.forEach(function(item){
-    var publisher=String(item.publisher||item.source||"unknown").trim().toLowerCase();
-    if(top.length<10&&(publisherCounts[publisher]||0)<2){
-      top.push(item);
-      publisherCounts[publisher]=(publisherCounts[publisher]||0)+1;
-    }else{
-      deferred.push(item);
+    var ta=a&&a.published?Date.parse(a.published):NaN;
+    var tb=b&&b.published?Date.parse(b.published):NaN;
+    var hasA=Number.isFinite(ta),hasB=Number.isFinite(tb);
+    if(!hasA&&!hasB){
+      var pa=Number(a&&a.priority_score)||0,pb=Number(b&&b.priority_score)||0;
+      return pb-pa;
     }
-  });
-  var result=top.concat(deferred.sort(compare));
-  result.editorialTopCount=top.length;
-  return result;
+    if(!hasA)return 1;
+    if(!hasB)return -1;
+    if(tb!==ta)return tb-ta;
+    var pa=Number(a&&a.priority_score)||0,pb=Number(b&&b.priority_score)||0;
+    return pb-pa;
+  }
+  return items.slice().sort(compare);
 }
 function renderNews(target,items){
-  items=sortNewsByEditorialPriority(items);
+  items=sortNewsChronologically(items);
   var editorialTopCount=items.editorialTopCount;
   var root=$(target);if(!root)return;root.textContent="";
   if(!items.length){var empty=document.createElement("p");empty.className="news-empty";empty.textContent="Все още няма публикувани заглавия. Потокът се обновява автоматично.";root.appendChild(empty);return}
