@@ -61,6 +61,14 @@ class EditorialScoringTests(unittest.TestCase):
         self.assertGreaterEqual(components["score"], 0)
         self.assertLessEqual(components["score"], 100)
 
+    def test_items_without_valid_publication_dates_sort_after_dated_items(self):
+        items = [
+            {"title": "Undated", "priority_score": 100, "section": "bulgaria"},
+            {"title": "Dated", "published": "2026-11-23T09:00:00+00:00", "priority_score": 10, "section": "bulgaria"},
+        ]
+        result = update_news.select_news_items(items, limit=2)
+        self.assertEqual([item["title"] for item in result], ["Dated", "Undated"])
+
     def test_newer_article_wins_even_when_its_significance_score_is_lower(self):
         items = [
             {"title": "Older high relevance", "published": "2026-11-22T14:00:00+00:00", "priority_score": 80, "section": "bulgaria"},
@@ -101,17 +109,6 @@ class EditorialScoringTests(unittest.TestCase):
         )
         self.assertEqual(selected[0]["title"], fresh_business_story["title"])
         self.assertIn(stale_weekly_roundup, selected)
-
-    def test_oldest_available_story_is_not_marked_as_fresh_lead(self):
-        now = datetime(2026, 11, 23, 14, 15, tzinfo=timezone.utc)
-        stale = {
-            "section": "bulgaria",
-            "publisher": "Economic.bg",
-            "published": "2026-11-22T15:30:13+00:00",
-            "priority_score": 67,
-            "title": "Седмичен обзор",
-        }
-        self.assertFalse(update_news.is_lead_eligible(stale, now))
 
     def test_oldest_available_story_is_not_marked_as_fresh_lead(self):
         now = datetime(2026, 11, 23, 14, 15, tzinfo=timezone.utc)
