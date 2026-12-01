@@ -1877,7 +1877,9 @@ function sortNewsChronologically(items){
     var pa=Number(a&&a.priority_score)||0,pb=Number(b&&b.priority_score)||0;
     return pb-pa;
   }
-  return items.slice().sort(compare);
+  var sorted=items.slice().sort(compare);
+  sorted.editorialTopCount=Math.min(10,sorted.length);
+  return sorted;
 }
 function renderNews(target,items){
   items=sortNewsChronologically(items);
