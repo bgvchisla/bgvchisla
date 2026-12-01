@@ -243,9 +243,17 @@ class AutomationRegressionTests(unittest.TestCase):
     def test_news_workflow_uses_staggered_schedule_and_serialized_queue(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
         self.assertIn("7,22,37,52 * * * *", workflow)
-        self.assertIn("group: production-data-refresh", workflow)
+        self.assertIn("group: news-pipeline", workflow)
         self.assertIn("cancel-in-progress: false", workflow)
         self.assertIn("queue: max", workflow)
+
+    def test_news_collector_and_auto_merge_share_a_dedicated_queue(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        merger = (ROOT / ".github/workflows/auto-merge-news.yml").read_text(encoding="utf-8")
+        self.assertIn("group: news-pipeline", workflow)
+        self.assertIn("group: news-pipeline", merger)
+        self.assertIn("cancel-in-progress: false", merger)
+        self.assertIn("queue: max", merger)
 
     def test_shared_production_workflows_keep_a_serialized_queue(self):
         workflow_dir = ROOT / ".github/workflows"
@@ -254,7 +262,7 @@ class AutomationRegressionTests(unittest.TestCase):
             content = path.read_text(encoding="utf-8")
             if "group: production-data-refresh" in content:
                 shared.append(content)
-        self.assertGreaterEqual(len(shared), 10)
+        self.assertGreaterEqual(len(shared), 8)
         for content in shared:
             self.assertIn("cancel-in-progress: false", content)
             self.assertIn("queue: max", content)
