@@ -178,19 +178,6 @@ jobs:
         run: python scripts/test_analysis_publishing.py
       - name: Run regression tests for strict editorial evidence selection
         run: python scripts/test_analysis_evidence.py
-      - name: Audit Bulgarian analysis evidence without an API call
-        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
-        run: python scripts/analysis_evidence.py --lane bulgaria
-      - name: Audit world analysis evidence without an API call
-        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
-        run: python scripts/analysis_evidence.py --lane world
-      - name: Run independent fact-check integrity tests
-        run: python scripts/test_independent_factcheck.py --static
-      - name: Validate external fact-check report when present
-        run: |
-          if [ -f analysis/factcheck_report.json ]; then
-            python scripts/test_independent_factcheck.py --report analysis/factcheck_report.json
-          fi
       - name: Identify a ledger-only change set for budget preflight
         id: change_scope
         run: |
@@ -702,6 +689,20 @@ jobs:
           print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
           print(f"Пропускане на preflight: {skip_preflight}")
           PY
+
+      - name: Audit Bulgarian analysis evidence without an API call
+        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
+        run: python scripts/analysis_evidence.py --lane bulgaria
+      - name: Audit world analysis evidence without an API call
+        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
+        run: python scripts/analysis_evidence.py --lane world
+      - name: Run independent fact-check integrity tests
+        run: python scripts/test_independent_factcheck.py --static
+      - name: Validate external fact-check report when present
+        run: |
+          if [ -f analysis/factcheck_report.json ]; then
+            python scripts/test_independent_factcheck.py --report analysis/factcheck_report.json
+          fi
 
       - name: Run the actual Bulgarian free preflight
         if: github.event_name != 'push' && steps.change_scope.outputs.skip_preflight != 'true'
