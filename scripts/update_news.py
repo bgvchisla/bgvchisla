@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Collect, score, diversify and group RSS/Atom headlines for bgvchisla.com.
+"""Collect and group RSS/Atom headlines for bgvchisla.com.
 
 Only titles, short feed descriptions, source names, dates and canonical links are
-stored. Article bodies and images are never copied. Ranking is significance-first,
-with recency as the secondary sort key.
+stored. Article bodies and images are never copied. The published list is strictly
+chronological; editorial significance is only a tie-breaker for equal timestamps.
 """
 import html
 import json
@@ -959,9 +959,8 @@ def main():
     # Свързаните публикации се групират в една новина с допълнителни линкове.
     grouped = deduplicate_related_events(scored)
 
-    # Първите 10 във всяка новинарска секция: максимум 2 материала от един издател.
-    # След това останалите позиции се запълват по значимост и актуалност.
-    items = select_news_items(grouped, limit=70, top_window=10, max_per_publisher=2)
+    # Строга хронология за целия поток; разнообразието на издателите не измества по-нова публикация.
+    items = select_news_items(grouped, limit=70)
     result = {
         "schema_version": 2,
         "updated_at": datetime.now(timezone.utc).isoformat(),
