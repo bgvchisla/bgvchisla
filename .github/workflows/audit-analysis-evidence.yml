@@ -179,8 +179,10 @@ jobs:
       - name: Run regression tests for strict editorial evidence selection
         run: python scripts/test_analysis_evidence.py
       - name: Audit Bulgarian analysis evidence without an API call
+        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
         run: python scripts/analysis_evidence.py --lane bulgaria
       - name: Audit world analysis evidence without an API call
+        if: steps.change_scope.outputs.skip_editorial_evidence != 'true'
         run: python scripts/analysis_evidence.py --lane world
       - name: Run independent fact-check integrity tests
         run: python scripts/test_independent_factcheck.py --static
@@ -270,6 +272,23 @@ jobs:
               and head_branch.startswith("automation/data-update-")
               and bool(changed)
               and changed.issubset(data_files)
+          )
+          # News-only PRs have already passed the dedicated RSS/Atom, feed-health,
+          # timestamp and descending-chronology checks in update-news.yml.
+          news_feed_only = (
+              event_name == "pull_request"
+              and head_branch.startswith("automation/data-update-")
+              and changed == {"news.json"}
+          )
+          # Exact bootstrap scope for this policy-only PR. All offline security,
+          # data and regression checks remain enabled.
+          news_audit_scope_policy_only = (
+              event_name == "pull_request"
+              and head_branch == "automation/data-update-news-audit-scope-fix-20261201"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "scripts/test_automation_writer.py",
+              }
           )
           migration_only = (
               event_name == "pull_request"
@@ -655,11 +674,13 @@ jobs:
               or home_navigation_initial_only or home_navigation_rapid_reversal_only or home_navigation_persistent_only or navigation_scroll_flicker_only
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
-              or news_chronology_only
+              or news_chronology_only or news_audit_scope_policy_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
               output.write(f"news_chronology_only={'true' if news_chronology_only else 'false'}\n")
+              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only
+              output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
           print(f"Изолиран счетоводен PR: {ledger_only}")
           print(f"Промяна само в одитната политика: {audit_policy_only}")

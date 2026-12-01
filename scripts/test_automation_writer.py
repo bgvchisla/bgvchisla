@@ -127,11 +127,24 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("or news_chronology_only",s)
   self.assertNotIn("if: steps.change_scope.outputs.news_chronology_only",s)
   self.assertIn("Run regression tests for strict editorial evidence selection",s)
+  self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
   self.assertIn("fix/news-feed-chronology-and-audit)",s)
   self.assertIn('output.write(f"news_chronology_only=',s)
 
+
+ def test_news_feed_only_pr_skips_only_analysis_evidence_gate(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('news_feed_only = (',s)
+  self.assertIn('and changed == {"news.json"}',s)
+  self.assertIn('news_audit_scope_policy_only = (',s)
+  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only',s)
+  self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
+  # Security, feed and dataset checks remain unconditional.
+  self.assertIn("python scripts/test_automation_writer.py",s)
+  self.assertIn("python scripts/test_update_news.py",s)
+  self.assertIn("Validate checked-in datasets and Python syntax",s)
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)
