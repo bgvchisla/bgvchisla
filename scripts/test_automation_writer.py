@@ -130,7 +130,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
-  self.assertIn("fix/news-feed-chronology-and-audit)",s)
+  self.assertRegex(s,r"fix/news-feed-chronology-and-audit(?:\\||\\))")
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
