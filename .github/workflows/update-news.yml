@@ -53,6 +53,7 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          from datetime import datetime
           from pathlib import Path
 
           data = json.loads(Path("news.json").read_text(encoding="utf-8"))
@@ -63,6 +64,23 @@ jobs:
           if total < 1 or ok < max(8, (total + 1) // 2):
               raise SystemExit(f"Too many failed news sources: {ok}/{total} succeeded.")
           print(f"News feed health: {ok}/{total} sources succeeded; {len(data['items'])} items.")
+          if not data.get("updated_at") or not data.get("last_checked_at"):
+              raise SystemExit("Missing news update/check timestamps.")
+          published = []
+          for item in data["items"]:
+              value = item.get("published")
+              if not value:
+                  raise SystemExit(f"News item has no publication timestamp: {item.get('title', '')}")
+              try:
+                  stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+              except (TypeError, ValueError):
+                  raise SystemExit(f"Invalid publication timestamp: {value}")
+              if stamp.tzinfo is None:
+                  raise SystemExit(f"Publication timestamp has no timezone: {value}")
+              published.append(stamp)
+          if any(later > earlier for earlier, later in zip(published, published[1:])):
+              raise SystemExit("News chronology is not descending.")
+          print("News chronology: newest to oldest; all publication timestamps are timezone-aware.")
           PY
 
       - name: Create a pull request for validated data
