@@ -120,6 +120,15 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('and "branch_is_up_to_date" in merger',s)
   self.assertIn('and \'cron: "*/15 * * * *"\' in news_workflow',s)
 
+ def test_news_chronology_scope_keeps_offline_audit_and_exact_sha_approval(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/news-feed-chronology-and-audit"',s)
+  self.assertIn('or news_chronology_only',s)
+  self.assertIn("steps.change_scope.outputs.news_chronology_only != 'true'",s)
+  self.assertIn("Run regression tests for strict editorial evidence selection",s)
+  self.assertIn("fix/news-feed-chronology-and-audit)",s)
+  self.assertIn('output.write(f"news_chronology_only=',s)
+
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)
