@@ -308,5 +308,30 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("relatedLink.rel=\"noopener noreferrer\"", homepage)
 
 
+class AutomationRegressionTests(unittest.TestCase):
+    def test_news_workflow_uses_staggered_schedule_and_serialized_queue(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("7,22,37,52 * * * *", workflow)
+        self.assertIn("group: production-data-refresh", workflow)
+        self.assertIn("cancel-in-progress: false", workflow)
+        self.assertIn("queue: max", workflow)
+
+    def test_shared_production_workflows_keep_a_serialized_queue(self):
+        workflow_dir = ROOT / ".github/workflows"
+        shared = []
+        for path in workflow_dir.glob("*.yml"):
+            content = path.read_text(encoding="utf-8")
+            if "group: production-data-refresh" in content:
+                shared.append(content)
+        self.assertGreaterEqual(len(shared), 10)
+        for content in shared:
+            self.assertIn("cancel-in-progress: false", content)
+            self.assertIn("queue: max", content)
+
+    def test_news_pr_script_avoids_backtick_command_substitution(self):
+        script = (ROOT / "scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
+        self.assertNotIn(chr(96) + "news.json" + chr(96), script)
+        self.assertNotIn(chr(96) + "main" + chr(96), script)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
