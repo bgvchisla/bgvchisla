@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T05:35:21.082652+00:00",
-  "last_checked_at": "2026-12-01T05:35:21.082660+00:00",
+  "updated_at": "2026-12-01T07:51:10.541234+00:00",
+  "last_checked_at": "2026-12-01T07:51:10.541248+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -63,19 +63,19 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Latest news bulletin | November 30th, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-evening",
-      "published": "2026-11-30T17:00:26+00:00",
+      "title": "Latest news bulletin | December 1st, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 1st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-morning",
+      "published": "2026-12-01T06:00:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 38,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 82,
+        "timeliness": 100,
         "source_reliability": 91
       }
     },
@@ -118,41 +118,41 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Промени в Закона за отбраната и въоръжените сили на Република България ще обсъди на първо четене парламентът на извънредно заседание",
-      "summary": "Промени в Закона за отбраната и въоръжените сили на Република България ще обсъди на първо четене парламентът на извънредно заседание, предвижда програмата, публикувана на интернет страницата на законодателния орган. Законопроектът, внесен от Министерския съвет",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1257925-promeni-v-zakona-za-otbranata-i-vaorazhenite-sili-na-republika-balgariya-shte-ob",
-      "published": "2026-12-01T05:00:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 87,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Euronews",
-      "title": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
-      "summary": "Heavy snowfall disrupts road, rail and air transport across Bulgaria, leaving hundreds of communities without electricity and forcing flight cancellations.",
-      "url": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria",
-      "published": "2026-11-30T14:31:49+00:00",
+      "title": "Latest news bulletin | November 30th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-evening",
+      "published": "2026-11-30T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 38,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 48,
         "national_impact": 34,
-        "household_business_impact": 25,
+        "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Националният археологически музей организира занимание за деца, посветено на игрите и играчките в древността",
+      "summary": "Националният археологически институт с музей при Българската академия на науките (НАИМ-БАН) организира на 5 декември лекция презентация на тема „Игрите и играчките в древността“ за деца на възраст между 7 и 11 години, съобщават от музея. По време на заниманиет",
+      "url": "https://www.bta.bg/bg/news/lik/1258065-natsionalniyat-arheologicheski-muzey-organizira-zanimanie-za-detsa-posveteno-na",
+      "published": "2026-12-01T07:29:55+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
       }
     },
     {
@@ -175,6 +175,44 @@
       }
     },
     {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Canada: AI-linked cyberattacks target government networks",
+      "summary": "Ottawa confirmed \"unauthorized activity\" in government networks linked to \"cyber threat actors using AI-enabled tools,\" forcing a temporary shutdown of an export permit platform.",
+      "url": "https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-01T07:34:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+      "summary": "The trip underscores the importance of the Beijing-Pyongyang relationship, with Kim set to hold talks with Xi Jinping on ‘issues of common concern’ North Korean leader Kim Jong-un arrived in Beijing on Tuesday in a surprise trip that reflects his deepening rel",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "published": "2026-12-01T06:46:14+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
       "section": "bulgaria",
       "source": "Народно събрание",
       "title": "Заместник-председателят на Народното събрание Иван Ангелов: България и Грузия ще си взаимодействат в приоритетни области като транспортната свързаност, енергетиката, развитието на IT сектора и дигитализацията",
@@ -191,25 +229,6 @@
         "strategic_significance": 0,
         "timeliness": 68,
         "source_reliability": 98
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "How East Germany boosted Vietnam's coffee industry",
-      "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
-      "url": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-29T05:16:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 50,
-        "source_reliability": 95
       }
     },
     {
@@ -252,6 +271,44 @@
     },
     {
       "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Петролът поскъпва на фона на нови атаки в Близкия изток*",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440301-petrolat-poskapva-na-fona-na-novi-ataki-v-blizkiya-iztok",
+      "published": "2026-12-01T06:29:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:04:39+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Европейска комисия",
       "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
       "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
@@ -289,31 +346,12 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Германската инфлация се забавя, но остава значително над целта на ЕЦБ",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440271-germanskata-inflatsiya-se-zabavya-no-ostava-znachitelno-nad-tselta-na-etsb",
-      "published": "2026-11-30T13:48:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Започва 40-ото издание на Новогодишния музикален фестивал на НДК",
-      "summary": "Новогодишният музикален фестивал (НМФ) на Националния дворец на културата започва днес и ще продължи до 1 януари 2027 г., съобщават домакините. Четиридесетото издание на фестивала предвижда и три изложби. Тази вечер в зала 9 ще се състои концертът „Фолклорни в",
-      "url": "https://www.bta.bg/bg/news/lik/1257935-zapochva-40-oto-izdanie-na-novogodishniya-muzikalen-festival-na-ndk",
-      "published": "2026-12-01T04:15:00+00:00",
+      "title": "В читалнята на Народното събрание ще бъде изложена книгата „Български народни обичаи и вярвания“ на Рачо Славейков",
+      "summary": "През декември Библиотеката на Народното събрание представя „Български народни обичаи и вярвания“ на Рачо Славейков. Книгата е първо издание от 1924 г. и представлява библиографска ценност. Това съобщиха от пресцентъра на парламента. Сборникът разкрива магията",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258067-v-chitalnyata-na-narodnoto-sabranie-shte-bade-izlozhena-knigata-balgarski-narod",
+      "published": "2026-12-01T07:42:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 32,
@@ -327,59 +365,21 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
-      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Spain's seventh and final payment request for €25.9 billion, under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622",
-      "published": "2026-11-30T09:43:07+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
+      "section": "bulgaria",
+      "source": "Народно събрание",
+      "title": "През декември Библиотеката на Народното събрание представя „Български народни обичаи и вярвания“ на Рачо Славейков",
+      "summary": "",
+      "url": "https://www.parliament.bg/bg/news/6693",
+      "published": "2026-12-01T00:00:00+00:00",
+      "feed_id": "parliament-news",
+      "publisher": "Народно събрание",
       "priority_score": 32,
       "priority_breakdown": {
         "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
-      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-      "published": "2026-11-30T04:11:36+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Народно събрание",
-      "title": "Михаела Доцова: Убедена съм, че между 52-рото Народно събрание и президентството ще се осъществява конструктивен диалог в защита на държавността и на интересите на България",
-      "summary": "",
-      "url": "https://www.parliament.bg/bg/news/6684",
-      "published": "2026-11-24T00:00:00+00:00",
-      "feed_id": "parliament-news",
-      "publisher": "Народно събрание",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
+        "national_impact": 74,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 10,
+        "timeliness": 92,
         "source_reliability": 98
       }
     },
@@ -423,6 +423,25 @@
     },
     {
       "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Ниска безработица, но труден старт: Парадоксът на българския трудов пазар",
+      "summary": "България е сред европейските страни с относително ниска младежка безработица. Сравнението между поколенията обаче разкрива по-сериозен дисбаланс от средния за ЕС",
+      "url": "https://www.economic.bg/bg/a/view/niska-bezrabotica-no-truden-start-paradoksyt-na-bylgarskija-trudov-pazar",
+      "published": "2026-12-01T07:44:44+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
       "title": "\"Топлофикация София“ ще компенсира потребителите без парно и топла вода заради авариите",
       "summary": "",
@@ -438,6 +457,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
+      "summary": "Heavy snowfall disrupts road, rail and air transport across Bulgaria, leaving hundreds of communities without electricity and forcing flight cancellations.",
+      "url": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria",
+      "published": "2026-11-30T14:31:49+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 91
       }
     },
     {
@@ -498,25 +536,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 30th, 2026 – Morning",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
-      "published": "2026-11-30T06:00:32+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Нов проект дава думата на българските граждани за бъдещето на европейските пари",
@@ -533,6 +552,25 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | November 30th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
+      "published": "2026-11-30T06:00:32+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 37,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 68,
+        "source_reliability": 91
       }
     },
     {
@@ -574,22 +612,22 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | November 29th, 2026 – Morning",
-      "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-morning",
-      "published": "2026-11-29T06:00:32+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 37,
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Бюджет 2027 върви към второ четене с оскъдни предложения за промени",
+      "summary": "Ден преди крайният срок за предложения за промени проектобюджетът на 2027 г. не получава особено внимание. Справка на Economic.bg в сайта на Народното събрание (НС) сочи, че внесените от парламентарни групи към 1 декември сутринта предложения за промени са едв",
+      "url": "https://www.economic.bg/bg/a/view/budjet-2027-vyrvi-kym-vtoro-chetene-s-oskydni-predlojenija-za-promeni",
+      "published": "2026-12-01T07:01:56+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 36,
       "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
+        "economic_significance": 28,
+        "national_impact": 61,
         "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 68,
-        "source_reliability": 91
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
       }
     },
     {
@@ -613,21 +651,21 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
-      "summary": "Ahead of Huang's grilling, Nvidia on Monday announced an overhaul of its export control policy, including a requirement that some overseas cloud customers track the location of its powerful AI chips.",
-      "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
-      "published": "2026-12-01T04:44:09+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
+      "source": "Deutsche Welle",
+      "title": "How East Germany boosted Vietnam's coffee industry",
+      "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
+      "url": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T05:16:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 35,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
-        "household_business_impact": 0,
+        "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 91
+        "timeliness": 50,
+        "source_reliability": 95
       }
     },
     {
@@ -666,6 +704,25 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
+      "summary": "Ahead of Huang's grilling, Nvidia on Monday announced an overhaul of its export control policy, including a requirement that some overseas cloud customers track the location of its powerful AI chips.",
+      "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+      "published": "2026-12-01T04:44:09+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -709,25 +766,6 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-      "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
-      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-27T14:20:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 50,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
       "title": "Baby boomers flood into retirement – How to save Germany's pension system",
       "summary": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
       "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
@@ -761,6 +799,44 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Каритас Русе започва коледна кампания „Щедрата кошница“ за хора в нужда",
+      "summary": "Каритас Русе започва второто издание на коледната си дарителска кампания „Щедрата кошница“, която цели да осигури хранителни продукти за възрастни хора, хора със заболявания и специални нужди, бездомни и семейства в затруднено положение. Това съобщи Кремена Ца",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258052-karitas-ruse-zapochva-koledna-kampaniya-shtedrata-koshnitsa-za-hora-v-nuzhda",
+      "published": "2026-12-01T07:29:04+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 22,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
+      "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Spain's seventh and final payment request for €25.9 billion, under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622",
+      "published": "2026-11-30T09:43:07+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 99
       }
     },
     {
@@ -799,6 +875,25 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "published": "2026-11-30T04:11:36+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 68,
+        "source_reliability": 94
       }
     },
     {
@@ -860,25 +955,6 @@
     },
     {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Poland would declare war on Russia if it attacks the Baltics, say officials",
-      "summary": "Poland could send troops even without waiting for NATO to trigger its common defense clause, two senior officials told Poland's Onet news portal.",
-      "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-11-30T18:33:15+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
       "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
@@ -913,25 +989,6 @@
         "strategic_significance": 54,
         "timeliness": 10,
         "source_reliability": 98
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Anthropic's models uncover potential cybersecurity weakness",
-      "summary": "The discovery made by the AI company Anthropic could have implications for future cybersecurity, but experts say it poses no immediate threat to existing systems.",
-      "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-01T04:15:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -1032,10 +1089,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Общо 58 пожара са потушени през изминалото денонощие, един човек е пострадал",
-      "summary": "Общо 58 пожара са потушени в страната през изминалото денонощие. Един човек е пострадал, съобщиха от Главна дирекция „Пожарна безопасност и защита на населението“ – МВР, на сайта си. Пожарните екипи са реагирали на 376 сигнала за произшествия. С преки материал",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1258015-obshto-58-pozhara-sa-potusheni-prez-izminaloto-denonoshtie-edin-chovek-e-postra",
-      "published": "2026-12-01T05:34:52+00:00",
+      "title": "Читалището в търтовищкото село Лиляк организира национален онлайн конкурс за детска и младежка рисунка „Весела Коледа“",
+      "summary": "Народно читалище „Михаил Донев-1903“ в село Лиляк, община Търговище, организира петото издание на Националния онлайн конкурс за рисунка „Весела Коледа“, съобщиха от културната институция. Инициативата има за цел да насърчи творческите способности и въображение",
+      "url": "https://www.bta.bg/bg/news/lik/1258062-chitalishteto-v-tartovishtkoto-selo-lilyak-organizira-natsionalen-onlayn-konkurs",
+      "published": "2026-12-01T07:33:27+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1051,10 +1108,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "21-вото издание на „Дни на предизвикателствата“ започва днес",
-      "summary": "Представители на алпинизма, екстремните ски и приключенското кино, български спортисти и еко експерти, както и селекция от международни филми са част от 21-вото издание на „Дни на предизвикателствата“. От днес до 3 декември в „Дом на киното“, София, ще бъдат п",
-      "url": "https://www.bta.bg/bg/news/lik/1257966-21-voto-izdanie-na-dni-na-predizvikatelstvata-zapochva-na-1-dekemvri",
-      "published": "2026-12-01T05:21:00+00:00",
+      "title": "В планините да се ходи с подходяща зимна екипировка, съветват от Планинската спасителна служба на БЧК",
+      "summary": "Условията в планините са подходящи за туризъм, ако хората имат подходяща зимна екипировка. Това съобщиха за БТА от Планинската спасителна служба (ПСС) на Българския Червен кръст. Въпреки че времето е ясно, условията са зимни, предупредиха от ПСС. На места има",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258047-v-planinite-da-se-hodi-s-podhodyashta-zimna-ekipirovka-savetvat-ot-planinskata-",
+      "published": "2026-12-01T07:11:43+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1070,10 +1127,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Книгата „КОЛЕДА™: историите, кампаниите и комуникацията на празника“ на проф. Десислава Бошнакова ще бъде представена в НБУ",
-      "summary": "Книгата „КОЛЕДА™: историите, кампаниите и комуникацията на празника“ с автор проф. Десислава Бошнакова ще бъде представена днес от 17:00 часа в книжарницата на Нов български университет (НБУ), съобщават организаторите от Център за книгата и департамент „Медии",
-      "url": "https://www.bta.bg/bg/news/lik/1257984-knigata-koleda-istoriite-kampaniite-i-komunikatsiyata-na-praznika-na-prof-",
-      "published": "2026-12-01T05:07:00+00:00",
+      "title": "„Игрите на глада: Изгревът в Деня на жътвата\" продължава да е най-гледаният филм в киносалоните в България",
+      "summary": "Втора седмица „Игрите на глада: Изгревът в Деня на жътвата\" продължава да оглавява зрителския интерес у нас, сочат обобщените данни от киносалоните. За десет дни историята на Сюзън Колинс е гледана от 60 963 зрители и има 477 094 евро приходи, като в световен",
+      "url": "https://www.bta.bg/bg/news/lik/1257986--igrite-na-glada-izgrevat-v-denya-na-zhatvata-prodalzhava-da-e-nay-gledaniyat-",
+      "published": "2026-12-01T06:45:36+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1089,10 +1146,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Даниел Мирчев-Дъна представя скулптури от велпапе в изложбата „Колони и фризове“",
-      "summary": "Изложбата „Колони и фризове“ на Даниел Мирчев-Дъна ще бъде открита днес в зала 1C на ул. „Шипка“ 6 в София. Куратор на проекта е Христина Бобокова, а експозицията ще продължи до 5 януари 2027 г., съобщават от Съюза на българските художници (СБХ). В новия си пр",
-      "url": "https://www.bta.bg/bg/news/lik/1257951-daniel-mirchev-dana-predstavya-skulpturi-ot-velpape-v-izlozhbata-koloni-i-frizo",
-      "published": "2026-12-01T04:50:00+00:00",
+      "title": "В „Пирогов“ са потърсили помощ 200 души, пострадали при падане на лед",
+      "summary": "През последното денонощие през Спешния травматологичен кабинет на Университетската многопрофилна болница за активно лечение и спешна медицина „Н. И. Пирогов“ са преминали 200 пациенти, пострадали при падания върху лед. Това съобщиха от пресцентъра на лечебното",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258033-v-pirogov-sa-potarsili-pomosht-200-dushi-postradali-pri-padane-na-led",
+      "published": "2026-12-01T06:38:09+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1108,10 +1165,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Проф. Аркадиуш Марчиняк ще изнесе лекция за развитието и упадъка на неолитното селище Чаталхьоюк",
-      "summary": "Публична лекция за развитието, упадъка и преосмислянето на историята на неолитното селище Чаталхьоюк в Централна Анатолия ще изнесе проф. Аркадиуш Марчиняк от Университета „Адам Мицкевич“ в Познан, Полша. Събитието ще се състои днес от 17:30 ч. в Националния а",
-      "url": "https://www.bta.bg/bg/news/lik/1257950-prof-arkadiush-marchinyak-shte-iznese-lektsiya-za-razvitieto-i-upadaka-na-neoli",
-      "published": "2026-12-01T04:45:00+00:00",
+      "title": "Премиерът Румен Радев ще обсъди с кмета на София Васил Терзиев кризата с „Топлофикация“",
+      "summary": "Премиерът Румен Радев ще проведе днес в 16:30 часа в Министерския съвет (МС) среща с кмета на София Васил Терзиев във връзка с кризата с „Топлофикация София“. Това съобщиха от правителствената пресслужба. Началото на срещата ще бъде открита за медиите. Преди д",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258030-premierat-rumen-radev-shte-obsadi-s-kmeta-na-sofiya-vasil-terziev-krizata-s-top",
+      "published": "2026-12-01T06:30:25+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1127,10 +1184,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Книгата на Георги Прохаски „Отворено общество в България“ ще бъде представена днес",
-      "summary": "Книгата „Отворено общество в България“ от Георги Прохаски ще бъде представена тази вечер в столичния хотел „София Балкан палас“, съобщиха издателите от „Книгомания“. Участие ще вземат авторът, историците Мартин Иванов, Антонина Желязкова, Димитър Луджев, онлай",
-      "url": "https://www.bta.bg/bg/news/lik/1257941-knigata-na-georgi-prohaski-otvoreno-obshtestvo-v-balgariya-razkazva-ot-parvo-l",
-      "published": "2026-12-01T04:35:00+00:00",
+      "title": "Премиерът Румен Радев ще се срещне с организации на и за хората с увреждания",
+      "summary": "Премиерът Румен Радев ще се срещне днес с организации на и за хората с увреждания, съобщиха от правителствената пресслужба. Разговорите са насрочени от 11:00 ч. в Министерския съвет. Предвижда се началото на срещата да е открита за медиите. Преди седмица в Мин",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1258028-premierat-rumen-radev-shte-se-sreshtne-s-organizatsii-na-i-za-horata-s-uvrezhdan",
+      "published": "2026-12-01T06:22:02+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1146,10 +1203,10 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Заключителна конференция „Отворената наука в България – напредък и перспективи“ ще се проведе днес в ИМИ–БАН",
-      "summary": "Заключителната конференция „Отворената наука в България – напредък и перспективи“ ще се проведе днес, 1 декември, в Института по математика и информатика при Българската академия на науките (ИМИ–БАН) в София, съобщиха организаторите. На нея ще бъдат представен",
-      "url": "https://www.bta.bg/bg/news/lik/1257695-zaklyuchitelna-konferentsiya-za-otvorenata-nauka-shte-se-provede-v-imi-ban",
-      "published": "2026-12-01T04:30:00+00:00",
+      "title": "Пловдив е домакин на тридневен музикален фестивал „Звук и време“ на съставите на БНР",
+      "summary": "От днес до 3 декември Пловдив е домакин на фестивала „Звук и време“ – проект на Българското национално радио (БНР), който за първи път събира на една сцена всички шест музикални състава на обществената медия. Идеята на събитието е да преплете музикалното и дух",
+      "url": "https://www.bta.bg/bg/news/lik/1257498-plovdiv-e-domakin-na-tridneven-muzikalen-festival-zvuk-i-vreme-na-sastavite-na",
+      "published": "2026-12-01T06:15:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 29,
@@ -1163,22 +1220,22 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Петото издание на Биеналето на илюстрацията ще бъде открито днес в зала „Триъгълна кула на Сердика“",
-      "summary": "Петото издание на Биеналето на илюстрацията ще бъде открито днес от 18:00 ч. в зала „Триъгълна кула на Сердика“ на Регионалния исторически музей – София (РИМ-София). В юбилейния форум ще бъдат представени 152 български автори от страната и чужбина с общо 426 п",
-      "url": "https://www.bta.bg/bg/news/lik/1257939-petoto-izdanie-na-bienaleto-na-ilyustratsiyata-shte-bade-otkrito-na-1-dekemvri-v",
-      "published": "2026-12-01T04:25:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Anthropic's models uncover potential cybersecurity weakness",
+      "summary": "The discovery made by the AI company Anthropic could have implications for future cybersecurity, but experts say it poses no immediate threat to existing systems.",
+      "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-01T04:15:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 29,
       "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
+        "economic_significance": 28,
+        "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -1240,30 +1297,11 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Европа готви постепенна електрификация на своите пристанища",
-      "summary": "",
-      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/440241-evropa-gotvi-postepenna-elektrifikatsiya-na-svoite-pristanishta",
-      "published": "2026-12-01T05:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Greens become official opposition in Australian state for first time",
-      "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T05:03:43+00:00",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T07:27:36+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 28,
@@ -1278,59 +1316,21 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power",
-      "summary": "Party’s record in regional government offers clues as to what it will demand in a national coalition, say observers A stone’s throw from the party resort of Magaluf, the far-right Vox candidate Jorge Buxadé laid out his plans to “save Spain”. Speaking to suppo",
-      "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
-      "published": "2026-12-01T05:00:15+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "source": "Deutsche Welle",
+      "title": "India news: Bill to redraw electoral map goes to vote",
+      "summary": "With Parliament set to debate the delimitation bill, Opposition leader Rahul Gandhi has urged lawmakers to show political courage. DW has more.",
+      "url": "https://www.dw.com/en/india-news-bill-to-redraw-electoral-map-goes-to-vote/live-80103006?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-01T06:52:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
-      "summary": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "published": "2026-12-01T04:02:49+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Media advisory - Foreign Affairs Council (Development) 1 December 2026",
-      "summary": "Main agenda items, approximate timing, public sessions and press opportunities.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/",
-      "published": "2026-11-30T17:50:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
+        "source_reliability": 95
       }
     }
   ],
