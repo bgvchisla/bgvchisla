@@ -130,7 +130,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
-  self.assertIn("fix/news-feed-chronology-and-audit)",s)
+  self.assertIn("fix/news-feed-chronology-and-audit|",s)
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
@@ -141,10 +141,28 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('news_audit_scope_policy_only = (',s)
   self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only',s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
+ def test_change_scope_is_defined_before_editorial_evidence_steps(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  scope=s.index("id: change_scope")
+  bulgaria=s.index("name: Audit Bulgarian analysis evidence without an API call")
+  world=s.index("name: Audit world analysis evidence without an API call")
+  self.assertLess(scope,bulgaria)
+  self.assertLess(scope,world)
+  self.assertEqual(s.count("id: change_scope"),1)
+  self.assertIn("steps.change_scope.outputs.skip_editorial_evidence",s)
+
   # Security, feed and dataset checks remain unconditional.
   self.assertIn("python scripts/test_automation_writer.py",s)
   self.assertIn("python scripts/test_update_news.py",s)
   self.assertIn("Validate checked-in datasets and Python syntax",s)
+
+ def test_audit_workflow_machine_approval_allowlists_current_internal_audit_fix(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  branch="fix/news-audit-change-scope-order-20261201"
+  self.assertIn(f"github.head_ref == '{branch}'",s)
+  self.assertIn(f"github.ref_name == '{branch}'",s)
+  self.assertIn(f"|{branch})",s)
+
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
   self.assertIn("branches: [main]",s)
