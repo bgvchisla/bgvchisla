@@ -126,6 +126,8 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('or news_chronology_only',s)
   self.assertIn("steps.change_scope.outputs.news_chronology_only != 'true'",s)
   self.assertIn("Run regression tests for strict editorial evidence selection",s)
+  self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
+  self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
   self.assertIn("fix/news-feed-chronology-and-audit)",s)
   self.assertIn('output.write(f"news_chronology_only=',s)
 
