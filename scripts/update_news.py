@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Collect, score, diversify and group RSS/Atom headlines for bgvchisla.com.
+"""Collect and group RSS/Atom headlines for bgvchisla.com.
 
 Only titles, short feed descriptions, source names, dates and canonical links are
-stored. Article bodies and images are never copied. Ranking is significance-first,
-with recency as the secondary sort key.
+stored. Article bodies and images are never copied. The published list is strictly
+chronological; editorial significance is only a tie-breaker for equal timestamps.
 """
 import html
 import json
@@ -809,8 +809,8 @@ def _same_event(left, right, hours=48):
 def deduplicate_related_events(items):
     """Групира свързани отразявания на едно събитие, без да губи източниците."""
     ranked = sorted(items, key=lambda item: (
-        float(item.get("priority_score", 0) or 0),
         publication_datetime(item),
+        float(item.get("priority_score", 0) or 0),
     ), reverse=True)
     clusters = []
     for item in ranked:
@@ -909,58 +909,10 @@ def is_lead_eligible(item, now=None):
 
 
 def select_news_items(items, limit=70, top_window=10, max_per_publisher=2, now=None):
-    """Подрежда хронологично; редакционната оценка е вторичен критерий."""
+    """Връща строго хронологичен поток; издателят и значимостта не пренареждат датите."""
     if limit <= 0:
         return []
-
-    now = now or datetime.now(timezone.utc)
-    sections = {}
-    for item in items:
-        sections.setdefault(item.get("section") or "other", []).append(item)
-
-    protected = []
-    remaining = []
-    lead_by_section = {}
-    for section, section_items in sections.items():
-        ranked = sorted(section_items, key=_chronological_key, reverse=True)
-        lead = next((item for item in ranked if is_lead_eligible(item, now)), None)
-        if lead is not None:
-            lead_by_section[section] = lead
-            ranked = [lead] + [item for item in ranked if item is not lead]
-
-        top = []
-        deferred = []
-        publisher_counts = {}
-        for item in ranked:
-            publisher = item.get("publisher") or publisher_key(item)
-            if len(top) < top_window and publisher_counts.get(publisher, 0) < max_per_publisher:
-                top.append(item)
-                publisher_counts[publisher] = publisher_counts.get(publisher, 0) + 1
-            else:
-                deferred.append(item)
-        protected.extend(top)
-        remaining.extend(deferred)
-
-    ordered = sorted(protected, key=_chronological_key, reverse=True)
-    ordered.extend(sorted(remaining, key=_chronological_key, reverse=True))
-    selected = ordered[:limit]
-
-    # Подреждаме най-новата допустима публикация от последните 18 часа първа
-    # във всяка секция, без да променяме редакционните оценки.
-    for section, lead in lead_by_section.items():
-        lead_index = next((i for i, item in enumerate(selected) if item is lead), None)
-        if lead_index is None:
-            continue
-        first_section_index = next(
-            (i for i, item in enumerate(selected) if (item.get("section") or "other") == section),
-            None,
-        )
-        if first_section_index is not None and lead_index != first_section_index:
-            selected.pop(lead_index)
-            selected.insert(first_section_index, lead)
-
-    return selected
-
+    return sorted(items, key=_chronological_key, reverse=True)[:limit]
 
 def main():
     previous = {}
@@ -1007,9 +959,8 @@ def main():
     # Свързаните публикации се групират в една новина с допълнителни линкове.
     grouped = deduplicate_related_events(scored)
 
-    # Първите 10 във всяка новинарска секция: максимум 2 материала от един издател.
-    # След това останалите позиции се запълват по значимост и актуалност.
-    items = select_news_items(grouped, limit=70, top_window=10, max_per_publisher=2)
+    # Строга хронология за целия поток; разнообразието на издателите не измества по-нова публикация.
+    items = select_news_items(grouped, limit=70)
     result = {
         "schema_version": 2,
         "updated_at": datetime.now(timezone.utc).isoformat(),

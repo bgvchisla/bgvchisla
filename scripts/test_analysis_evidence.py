@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
@@ -81,31 +82,46 @@ class PermanentDeadLinkTests(unittest.TestCase):
 class BulgarianEvidenceSelectionTests(unittest.TestCase):
     def test_confirmed_404_is_skipped_without_weakening_editorial_minimums(self):
         analysis_evidence._URL_STATUS_CACHE.clear()
-
-        def is_dead(url):
-            return url == DEAD_URL
-
-        with patch.object(analysis_evidence, "_is_permanently_unavailable", side_effect=is_dead):
+        now = datetime.now(timezone.utc)
+        def item(section, source, title, url, hours_ago):
+            return {
+                "section": section, "source": source, "title": title, "url": url,
+                "published": (now - timedelta(hours=hours_ago)).isoformat(), "summary": "",
+            }
+        news_fixture = {
+            "feed_status": {"ok": 21, "total": 21},
+            "items": [
+                item("bulgaria", "Economic.bg", "България: бюджетът и икономиката се променят", DEAD_URL, 1),
+                item("bulgaria", "БТА", "България отчита промяна в инфлацията", "https://example.com/bta-inflation", 2),
+                item("bulgaria", "Investor.bg", "БНБ обсъжда лихвените проценти и кредита", "https://example.com/investor-rates", 3),
+                item("europe", "Economic.bg", "КЕВР одобри ново поскъпване на газа", "https://example.com/kevr-gas", 4),
+                item("europe", "Investor.bg", "Недофинансирането на БДЖ може да засегне инфраструктурата", "https://example.com/bdz-infrastructure", 5),
+                item("europe", "POLITICO", "France threatens to block 'Made in Europe' if Korea and Japan are included", "https://example.com/made-in-europe", 6),
+            ],
+        }
+        original_read_json = analysis_evidence.read_json
+        def read_fixture(key):
+            return news_fixture if key == "news" else original_read_json(key)
+        with patch.object(analysis_evidence, "read_json", side_effect=read_fixture), patch.object(
+            analysis_evidence, "_is_permanently_unavailable", side_effect=lambda url: url == DEAD_URL
+        ):
             pack = analysis_evidence.get_evidence("bulgaria")
-
-        news_sources = [
-            source for source in pack["sources"]
-            if str(source.get("source_id", "")).startswith("N")
-        ]
+        news_sources = [source for source in pack["sources"]
+                        if str(source.get("source_id", "")).startswith("N")]
         self.assertNotIn(DEAD_URL, {source["url"] for source in news_sources})
         self.assertGreaterEqual(len(news_sources), 4)
-
-        domestic = [
-            source for source in news_sources
-            if source.get("editorial_role") == "Български икономически материал"
-        ]
-        context = [
-            source for source in news_sources
-            if str(source.get("editorial_role", "")).startswith("Международен контекст за България:")
-        ]
+        domestic = [source for source in news_sources
+                    if source.get("editorial_role") == "Български икономически материал"]
+        context = [source for source in news_sources
+                   if str(source.get("editorial_role", "")).startswith("Международен контекст за България:")]
         publishers = {source["publisher"] for source in news_sources}
         self.assertGreaterEqual(len(domestic), 2)
-        self.assertGreaterEqual(len(context), 1)
+        self.assertTrue(
+            {"https://example.com/kevr-gas", "https://example.com/bdz-infrastructure"}
+            & {source["url"] for source in domestic},
+            "Bulgarian institutional stories must be recovered from a mislabelled Europe feed",
+        )
+        self.assertEqual(context[0]["url"], "https://example.com/made-in-europe")
         self.assertGreaterEqual(len(publishers), 2)
         self.assertGreaterEqual(len(pack["sources"]), 9)
 

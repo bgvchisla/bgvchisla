@@ -95,8 +95,12 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
 
  def test_news_feed_uses_one_stable_branch_and_safe_lease_updates(self):
   workflow=(ROOT/".github/workflows/update-news.yml").read_text(encoding="utf-8")
+  merger=(ROOT/".github/workflows/auto-merge-news.yml").read_text(encoding="utf-8")
   helper=(ROOT/"scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
-  self.assertIn('group: production-data-refresh',workflow)
+  self.assertIn('group: news-pipeline',workflow)
+  self.assertIn('group: news-pipeline',merger)
+  self.assertIn('cancel-in-progress: false',merger)
+  self.assertIn('queue: max',merger)
   self.assertIn('scripts/create_or_update_news_pr.sh news.json',workflow)
   for required in (
    'BRANCH="automation/data-update-news-feed"',
@@ -115,6 +119,18 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('or seo_h1_only or news_auto_merge_only',s)
   self.assertIn('and "branch_is_up_to_date" in merger',s)
   self.assertIn('and \'cron: "*/15 * * * *"\' in news_workflow',s)
+
+ def test_news_chronology_scope_keeps_offline_audit_and_exact_sha_approval(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/news-feed-chronology-and-audit"',s)
+  self.assertIn('or news_chronology_only',s)
+  self.assertIn("or news_chronology_only",s)
+  self.assertNotIn("if: steps.change_scope.outputs.news_chronology_only",s)
+  self.assertIn("Run regression tests for strict editorial evidence selection",s)
+  self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
+  self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
+  self.assertIn("fix/news-feed-chronology-and-audit)",s)
+  self.assertIn('output.write(f"news_chronology_only=',s)
 
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
