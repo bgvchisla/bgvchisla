@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for significance-first editorial news selection."""
+"""Regression tests for chronological news selection and editorial ranking."""
 import sys
 import unittest
 from datetime import datetime, timezone
@@ -61,7 +61,7 @@ class EditorialScoringTests(unittest.TestCase):
         self.assertGreaterEqual(components["score"], 0)
         self.assertLessEqual(components["score"], 100)
 
-    def test_fresher_article_wins_only_when_significance_is_equal(self):
+    def test_newer_article_wins_even_when_its_significance_score_is_lower(self):
         items = [
             {"title": "Older high relevance", "published": "2026-11-22T14:00:00+00:00", "priority_score": 80, "section": "bulgaria"},
             {"title": "Newer same relevance", "published": "2026-11-23T07:50:00+00:00", "priority_score": 80, "section": "bulgaria"},
@@ -70,7 +70,7 @@ class EditorialScoringTests(unittest.TestCase):
         result = update_news.select_news_items(items, limit=3)
         self.assertEqual(
             [item["title"] for item in result],
-            ["Newer same relevance", "Older high relevance", "Newest but less important"],
+            ["Newest but less important", "Newer same relevance", "Older high relevance"],
         )
 
     def test_fresh_lead_overtakes_stale_weekly_roundup_without_removing_it(self):
@@ -267,14 +267,14 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("var leadItem=items.length&&isFreshLeadNews(items[0],Date.now())?items[0]:null;", homepage)
         self.assertIn('article.className = leadItem && item===leadItem ? "news-item news-lead" : "news-item";', homepage)
 
-    def test_homepage_orders_by_significance_then_publication_time(self):
+    def test_homepage_orders_by_publication_time_then_significance(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("function sortNewsByEditorialPriority(items){", homepage)
         self.assertIn("items=sortNewsByEditorialPriority(items);", homepage)
         self.assertNotIn("sortNewsChronologically", homepage)
         self.assertIn("var pa=Number(a.priority_score);", homepage)
+        self.assertIn("if(hasA&&hasB&&tb!==ta)return tb-ta;", homepage)
         self.assertIn("if(pb!==pa)return pb-pa;", homepage)
-        self.assertIn("return tb-ta;", homepage)
 
     def test_homepage_enforces_publisher_diversity_in_visible_first_ten(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
