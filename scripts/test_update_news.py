@@ -308,5 +308,32 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("relatedLink.rel=\"noopener noreferrer\"", homepage)
 
 
+
+class AutomationRegressionTests(unittest.TestCase):
+    def test_news_workflow_uses_staggered_quarter_hour_schedule_and_queued_lock(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn('cron: "7,22,37,52 * * * *"', workflow)
+        self.assertIn("group: production-data-refresh", workflow)
+        self.assertIn("cancel-in-progress: false", workflow)
+        self.assertIn("queue: max", workflow)
+
+    def test_all_shared_production_workflows_keep_a_serialized_queue(self):
+        workflow_dir = ROOT / ".github/workflows"
+        shared = []
+        for path in workflow_dir.glob("*.yml"):
+            content = path.read_text(encoding="utf-8")
+            if "group: production-data-refresh" in content:
+                shared.append(content)
+        self.assertGreaterEqual(len(shared), 10)
+        for content in shared:
+            self.assertIn("cancel-in-progress: false", content)
+            self.assertIn("queue: max", content)
+
+    def test_news_pr_script_escapes_literal_backticks(self):
+        script = (ROOT / "scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
+        self.assertNotIn("`news.json`", script)
+        self.assertNotIn("`main`", script)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
