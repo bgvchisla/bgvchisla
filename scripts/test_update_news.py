@@ -231,6 +231,7 @@ class HomepageOrderingTests(unittest.TestCase):
         )[0]
         self.assertNotIn("publisherCounts", sorter)
         self.assertNotIn("deferred", sorter)
+        self.assertIn("sorted.editorialTopCount=Math.min(10,sorted.length);", sorter)
 
     def test_homepage_renders_related_coverage_links(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
