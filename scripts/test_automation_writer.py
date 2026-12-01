@@ -95,8 +95,12 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
 
  def test_news_feed_uses_one_stable_branch_and_safe_lease_updates(self):
   workflow=(ROOT/".github/workflows/update-news.yml").read_text(encoding="utf-8")
+  merger=(ROOT/".github/workflows/auto-merge-news.yml").read_text(encoding="utf-8")
   helper=(ROOT/"scripts/create_or_update_news_pr.sh").read_text(encoding="utf-8")
-  self.assertIn('group: production-data-refresh',workflow)
+  self.assertIn('group: news-pipeline',workflow)
+  self.assertIn('group: news-pipeline',merger)
+  self.assertIn('cancel-in-progress: false',merger)
+  self.assertIn('queue: max',merger)
   self.assertIn('scripts/create_or_update_news_pr.sh news.json',workflow)
   for required in (
    'BRANCH="automation/data-update-news-feed"',
