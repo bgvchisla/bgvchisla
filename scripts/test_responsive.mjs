@@ -88,7 +88,7 @@ try {
         debtMetricsFontSize: Number.parseFloat(style(".hero .r")?.fontSize ?? "0"),
         newsLeadStats: ["news-left-list", "news-right-list"].map(id => {
           const root = get("#" + id);
-          if (!root) return { id, dividerPresent:false, leadCount:0, publisherCounts:{}, leadAgeHours:null, freshCandidateCount:0 };
+          if (!root) return { id, dividerPresent:false, leadCount:0, publicationTimes:[], leadAgeHours:null, freshCandidateCount:0 };
           const articles = Array.from(root.querySelectorAll("article.news-item"));
           const lead = root.querySelector("article.news-lead");
           const now = Date.now();
@@ -103,16 +103,14 @@ try {
           const dividerIndex = children.findIndex(element => element.classList.contains("news-more-divider"));
           const leadChildren = children.slice(0, dividerIndex >= 0 ? dividerIndex : children.length)
             .filter(element => element.matches("article.news-item"));
-          const publisherCounts = {};
-          leadChildren.forEach(element => {
-            const publisher = element.dataset.publisher || "unknown";
-            publisherCounts[publisher] = (publisherCounts[publisher] || 0) + 1;
-          });
+          const publicationTimes = leadChildren.map(element =>
+            Date.parse(element.dataset.published || "")
+          );
           return {
             id,
             dividerPresent: dividerIndex >= 0,
             leadCount: leadChildren.length,
-            publisherCounts,
+            publicationTimes,
             leadAgeHours,
             freshCandidateCount: freshCandidates.length,
             freshnessNotePresent: !!root.querySelector(".news-stale-note"),
@@ -155,8 +153,8 @@ try {
     assert.ok(metrics.debtMetricsFontSize >= 14,
       viewport.name + ": debt supporting metrics are too small (" + metrics.debtMetricsFontSize + "px)");
     // News feeds are asynchronous and may legitimately be empty or temporarily
-    // unavailable. Their editorial freshness and publisher rules are covered by
-    // dedicated news regression tests; they must not block viewport/navigation QA.
+    // unavailable. When populated, their visible lead window must remain strictly
+    // chronological; the dedicated news regression tests cover selection and freshness.
     for (const section of metrics.newsLeadStats) {
       if (section.leadCount === 0) continue;
       if (section.freshCandidateCount > 0) {
@@ -174,9 +172,11 @@ try {
         viewport.name + ": " + section.id + " must visibly separate additional headlines");
       assert.ok(section.leadCount <= 10,
         viewport.name + ": " + section.id + " has an invalid lead-headline count");
-      for (const [publisher, count] of Object.entries(section.publisherCounts)) {
-        assert.ok(count <= 2,
-          viewport.name + ": " + section.id + " has more than two lead headlines from " + publisher);
+      assert.ok(section.publicationTimes.every(Number.isFinite),
+        viewport.name + ": " + section.id + " has a lead headline without a valid publication date");
+      for (let index = 1; index < section.publicationTimes.length; index++) {
+        assert.ok(section.publicationTimes[index] <= section.publicationTimes[index - 1],
+          viewport.name + ": " + section.id + " lead headlines are not newest-to-oldest");
       }
     }
 
