@@ -13,7 +13,7 @@ permissions:
 # Serialize with the 15-minute news collector. This prevents it from rewriting
 # the stable news branch while the protected merge is being evaluated.
 concurrency:
-  group: production-data-refresh
+  group: news-pipeline
   cancel-in-progress: false
   queue: max
 
