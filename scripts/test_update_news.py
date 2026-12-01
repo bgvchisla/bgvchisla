@@ -256,6 +256,13 @@ class AutomationRegressionTests(unittest.TestCase):
         self.assertIn("cancel-in-progress: false", merger)
         self.assertIn("queue: max", merger)
 
+    def test_news_workflow_rejects_missing_dates_and_chronology_inversions(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("Missing news update/check timestamps.", workflow)
+        self.assertIn("News chronology is not descending.", workflow)
+        self.assertIn("datetime.fromisoformat", workflow)
+        self.assertIn("Publication timestamp has no timezone:", workflow)
+
     def test_shared_production_workflows_keep_a_serialized_queue(self):
         workflow_dir = ROOT / ".github/workflows"
         shared = []
