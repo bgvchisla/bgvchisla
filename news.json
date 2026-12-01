@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T01:03:57.323645+00:00",
-  "last_checked_at": "2026-12-01T01:03:57.323655+00:00",
+  "updated_at": "2026-12-01T03:16:54.326600+00:00",
+  "last_checked_at": "2026-12-01T03:16:54.326613+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -145,33 +145,14 @@
       "published": "2026-11-30T14:31:49+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
-      "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free Get our daily political email , free app or daily news podcast The Greens will help the Albanese government secure its $10bn-a-year free trade deal with the European Union next y",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
-      "published": "2026-11-30T20:54:51+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -270,25 +251,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
-      "summary": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds Get our breaking news email , free app or daily news podcast Millions of kilograms of a carcinogenic air pollutant have been released",
-      "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
-      "published": "2026-11-30T22:00:05+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "БТА",
       "title": "Столичната община предприема мерки за осигуряване на нормални условия за обучение в училищата, засегнати от проблеми с топлоподаването",
@@ -309,25 +271,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Германската инфлация се забавя, но остава значително над целта на ЕЦБ",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440271-germanskata-inflatsiya-se-zabavya-no-ostava-znachitelno-nad-tselta-na-etsb",
-      "published": "2026-11-30T13:48:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Европейска комисия",
       "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
       "summary": "European Commission Statement Brussels, 30 Nov 2026 Good morning, We are here for the handover of the blueprint for Industrial AI. Artificial intelligence is more and more becoming part of our daily life. It is n...",
@@ -343,6 +286,63 @@
         "strategic_significance": 76,
         "timeliness": 82,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+      "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
+      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+      "published": "2026-11-26T00:39:10+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 30,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Германската инфлация се забавя, но остава значително над целта на ЕЦБ",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440271-germanskata-inflatsiya-se-zabavya-no-ostava-znachitelno-nad-tselta-na-etsb",
+      "published": "2026-11-30T13:48:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "published": "2026-11-30T04:11:36+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 94
       }
     },
     {
@@ -449,13 +449,13 @@
       "published": "2026-11-30T14:19:03+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -631,25 +631,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Несигурността се превърна в новото нормално за българския бизнес (Графика)",
-      "summary": "Бизнес климатът в България продължава да е близо до точката на замръзване. Ниските нива през есента отразяват негативните оценки и очаквания на различните икономически сектори, показват публикуваните в понеделник данни на Националния статистически институт (НС",
-      "url": "https://www.economic.bg/bg/a/view/nesigurnostta-se-prevyrna-v-novoto-normalno-za-bylgarskija-biznes-grafika",
-      "published": "2026-11-30T13:37:53+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
       "section": "europe",
       "source": "Euronews",
       "title": "Latest news bulletin | November 28th, 2026 – Evening",
@@ -707,41 +688,22 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Baby boomers flood into retirement – How to save Germany's pension system",
-      "summary": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
-      "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-30T14:40:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ЯЦБ предупреди, че месечната базисна инфлация може да надхвърли 3% през 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440255-yatsb-predupredi-che-mesechnata-bazisna-inflatsiya-mozhe-da-nadhvarli-3-prez-2027-g",
-      "published": "2026-11-30T13:13:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
+      "source": "Economic.bg",
+      "title": "Несигурността се превърна в новото нормално за българския бизнес (Графика)",
+      "summary": "Бизнес климатът в България продължава да е близо до точката на замръзване. Ниските нива през есента отразяват негативните оценки и очаквания на различните икономически сектори, показват публикуваните в понеделник данни на Националния статистически институт (НС",
+      "url": "https://www.economic.bg/bg/a/view/nesigurnostta-se-prevyrna-v-novoto-normalno-za-bylgarskija-biznes-grafika",
+      "published": "2026-11-30T13:37:53+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
       "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
+        "national_impact": 61,
+        "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
+        "timeliness": 82,
+        "source_reliability": 85
       }
     },
     {
@@ -765,32 +727,13 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-      "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
-      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-      "published": "2026-11-26T00:39:10+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 30,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T11:35:34+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
+      "source": "Deutsche Welle",
+      "title": "Baby boomers flood into retirement – How to save Germany's pension system",
+      "summary": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
+      "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T14:40:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
@@ -799,6 +742,25 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "ЯЦБ предупреди, че месечната базисна инфлация може да надхвърли 3% през 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440255-yatsb-predupredi-che-mesechnata-bazisna-inflatsiya-mozhe-da-nadhvarli-3-prez-2027-g",
+      "published": "2026-11-30T13:13:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 87
       }
     },
     {
@@ -818,25 +780,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehic",
-      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-      "published": "2026-11-30T04:11:36+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     },
     {
@@ -1296,25 +1239,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
-      "summary": "European Commission Speech Brussels, 30 Nov 2026 Distinguished representatives of Europe's space industry, Ladies and gentlemen, Welcome, and thank you for being here in Brussels for this second Implementati...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632",
-      "published": "2026-11-30T14:08:21+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Екостандартът Евро 7 вече действа за спирачките, гумите и батериите",
@@ -1331,6 +1255,82 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:17:10+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Yettel с Master Business Award за дигитална и AI трансформация",
+      "summary": "Yettel е носителят на ноемврийското отличие Master Business Awards на Economic.bg в категорията „Дигитална и AI трансформация“. Компанията получава наградата за цялостната дигитализация на клиентските си процеси и последователното внедряване на изкуствен интел",
+      "url": "https://www.economic.bg/bg/a/view/yettel-s-master-business-award-za-digitalna-i-ai-transformacija",
+      "published": "2026-11-30T07:45:31+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T22:03:24+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Електрозахранването в населените места в област Враца е възстановено",
+      "summary": "Няма населени места без ток в област Враца, този следобед е отстранена аварията и в с. Стояновци, съобщи за БТА областният управител Росен Михайлов. Във Враца, където валя най-много сняг, работата по снегопочистването и обработката на уличната мрежа продължава",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1257750-elektrozahranvaneto-v-naselenite-mesta-v-oblast-vratsa-e-vazstanoveno",
+      "published": "2026-11-30T18:42:56+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 90
       }
     }
   ],
