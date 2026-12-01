@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T23:49:00.963992+00:00",
-  "last_checked_at": "2026-11-30T23:49:00.964004+00:00",
+  "updated_at": "2026-12-01T01:03:57.323645+00:00",
+  "last_checked_at": "2026-12-01T01:03:57.323655+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -170,7 +170,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -194,25 +194,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Народно събрание",
-      "title": "Заместник-председателят на Народното събрание Иван Ангелов: България и Грузия ще си взаимодействат в приоритетни области като транспортната свързаност, енергетиката, развитието на IT сектора и дигитализацията",
-      "summary": "",
-      "url": "https://www.parliament.bg/bg/news/6692",
-      "published": "2026-11-30T00:00:00+00:00",
-      "feed_id": "parliament-news",
-      "publisher": "Народно събрание",
-      "priority_score": 36,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 98
-      }
-    },
-    {
       "section": "europe",
       "source": "Съвет на Европейския съюз",
       "title": "Media advisory - Transport, Telecommunications and Energy Council (Transport and Telecommunications) of 30 November and 1 December 2026",
@@ -232,22 +213,22 @@
       }
     },
     {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
-      "summary": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds Get our breaking news email , free app or daily news podcast Millions of kilograms of a carcinogenic air pollutant have been released",
-      "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
-      "published": "2026-11-30T22:00:05+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "section": "bulgaria",
+      "source": "Народно събрание",
+      "title": "Заместник-председателят на Народното събрание Иван Ангелов: България и Грузия ще си взаимодействат в приоритетни области като транспортната свързаност, енергетиката, развитието на IT сектора и дигитализацията",
+      "summary": "",
+      "url": "https://www.parliament.bg/bg/news/6692",
+      "published": "2026-11-30T00:00:00+00:00",
+      "feed_id": "parliament-news",
+      "publisher": "Народно събрание",
       "priority_score": 35,
       "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
+        "economic_significance": 0,
+        "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
+        "timeliness": 68,
+        "source_reliability": 98
       }
     },
     {
@@ -286,6 +267,25 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
+      "summary": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds Get our breaking news email , free app or daily news podcast Millions of kilograms of a carcinogenic air pollutant have been released",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
+      "published": "2026-11-30T22:00:05+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
       }
     },
     {
@@ -347,25 +347,6 @@
     },
     {
       "section": "bulgaria",
-      "source": "Народно събрание",
-      "title": "Михаела Доцова: Убедена съм, че между 52-рото Народно събрание и президентството ще се осъществява конструктивен диалог в защита на държавността и на интересите на България",
-      "summary": "",
-      "url": "https://www.parliament.bg/bg/news/6684",
-      "published": "2026-11-24T00:00:00+00:00",
-      "feed_id": "parliament-news",
-      "publisher": "Народно събрание",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 30,
-        "source_reliability": 98
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "БТА",
       "title": "До края на зимния семестър неприсъствието на студенти на лекции в ТУ-София няма да се санкционира заради нарушеното топлоподаване в общежитията",
       "summary": "На основание на Закона за висшето образование (ЗВО) във връзка с нарушеното топлоподаване в част от студентските общежития на Техническия университет (ТУ) в София и след обсъждане на ректорски съвет, ректорът проф. д-р Георги Венков със заповед информира, че д",
@@ -381,6 +362,25 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Народно събрание",
+      "title": "Михаела Доцова: Убедена съм, че между 52-рото Народно събрание и президентството ще се осъществява конструктивен диалог в защита на държавността и на интересите на България",
+      "summary": "",
+      "url": "https://www.parliament.bg/bg/news/6684",
+      "published": "2026-11-24T00:00:00+00:00",
+      "feed_id": "parliament-news",
+      "publisher": "Народно събрание",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 10,
+        "source_reliability": 98
       }
     },
     {
@@ -411,13 +411,13 @@
       "published": "2026-11-30T11:53:57+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 43,
+      "priority_score": 42,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -519,25 +519,6 @@
     {
       "section": "bulgaria",
       "source": "Economic.bg",
-      "title": "Подкрепяният от семейство Тръмп криптофонд е напълно изпразнен",
-      "summary": "Токенът WLFI на подкрепяната от Тръмп криптокомпания World Liberty Financial загуби над 50% от стойността си през уикенда. До неделя в кредитния пул на Dolomite за USD1, в който имаше депозити за около 105 млн. долара, бяха налични за теглене по-малко от 10 до",
-      "url": "https://www.economic.bg/bg/a/view/podkrepjanijat-ot-semejstvo-trymp-kriptofond-e-napylno-izpraznen",
-      "published": "2026-11-30T12:17:12+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 37,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
       "title": "Нов проект дава думата на българските граждани за бъдещето на европейските пари",
       "summary": "Как инвестициите по кохезионната политика на Европейския съюз променят България и как гражданите могат да участват в определянето на бъдещите им приоритети? „Бранд Медия България“ стартира проекта „Citizens to Brussels. Cohesion to Bulgaria“ (C2B), съфинансира",
       "url": "https://www.economic.bg/bg/a/view/nov-proekt-dava-dumata-na-bylgarskite-grajdani-za-bydeshteto-na-evropejskite-pari",
@@ -609,6 +590,25 @@
         "strategic_significance": 32,
         "timeliness": 68,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Подкрепяният от семейство Тръмп криптофонд е напълно изпразнен",
+      "summary": "Токенът WLFI на подкрепяната от Тръмп криптокомпания World Liberty Financial загуби над 50% от стойността си през уикенда. До неделя в кредитния пул на Dolomite за USD1, в който имаше депозити за около 105 млн. долара, бяха налични за теглене по-малко от 10 до",
+      "url": "https://www.economic.bg/bg/a/view/podkrepjanijat-ot-semejstvo-trymp-kriptofond-e-napylno-izpraznen",
+      "published": "2026-11-30T12:17:12+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 85
       }
     },
     {
@@ -841,44 +841,6 @@
     },
     {
       "section": "europe",
-      "source": "BIS Research",
-      "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
-      "summary": "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a sign-restricted Bayesian SVAR that distinguishes domestic Chinese disturbances from global shocks, and t",
-      "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
-      "published": "2026-11-30T00:00:00+00:00",
-      "feed_id": "bis-research",
-      "publisher": "BIS",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
-      "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
-      "url": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-11-30T12:35:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Европейска комисия",
       "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
       "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Spain's seventh and final payment request for €25.9 billion, under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
@@ -936,6 +898,25 @@
     },
     {
       "section": "europe",
+      "source": "BIS Research",
+      "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
+      "summary": "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a sign-restricted Bayesian SVAR that distinguishes domestic Chinese disturbances from global shocks, and t",
+      "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
+      "published": "2026-11-30T00:00:00+00:00",
+      "feed_id": "bis-research",
+      "publisher": "BIS",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 68,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Why Spain's election is so important",
       "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
@@ -970,25 +951,6 @@
         "strategic_significance": 54,
         "timeliness": 30,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
-      "summary": "Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship.",
-      "url": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
-      "published": "2026-11-30T22:01:03+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 91
       }
     },
     {
@@ -1031,6 +993,25 @@
     },
     {
       "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+      "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
+      "url": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T12:35:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "World Trade Organization (WTO)",
       "title": "EU launches safeguard investigation into certain composite input materials",
       "summary": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials.",
@@ -1050,21 +1031,21 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deterior",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-      "published": "2026-11-30T21:23:57+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "source": "Euronews",
+      "title": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
+      "summary": "Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship.",
+      "url": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
+      "published": "2026-11-30T22:01:03+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
       "priority_score": 30,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 0,
+        "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -1126,6 +1107,25 @@
     },
     {
       "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deterior",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "published": "2026-11-30T21:23:57+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
       "source": "POLITICO Europe",
       "title": "There’s never a good time to leave, Lagarde tells MEPs",
       "summary": "Christine Lagarde's successor will inherit the European Central Bank at a time of economic uncertainty in Europe.",
@@ -1182,25 +1182,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Екостандартът Евро 7 вече действа за спирачките, гумите и батериите",
-      "summary": "От неделя, 29 ноември, новите леки и лекотоварни автомобили вече попадат под европейската регулация по отношение на фините частици, отделяни при износването на гумите и спирачките, предаде Euronews. Стандартът Евро 7 все още не действа по отношение на въглерод",
-      "url": "https://www.economic.bg/bg/a/view/ekostandartyt-evro-7-veche-dejstva-za-spirachkite-gumite-i-bateriite",
-      "published": "2026-11-30T12:54:53+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
       "section": "europe",
       "source": "BIS Research",
       "title": "Inflation expectations in the context of climate change and the green transition",
@@ -1217,25 +1198,6 @@
         "strategic_significance": 0,
         "timeliness": 30,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T22:03:24+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -1331,6 +1293,44 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
+      "summary": "European Commission Speech Brussels, 30 Nov 2026 Distinguished representatives of Europe's space industry, Ladies and gentlemen, Welcome, and thank you for being here in Brussels for this second Implementati...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632",
+      "published": "2026-11-30T14:08:21+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Екостандартът Евро 7 вече действа за спирачките, гумите и батериите",
+      "summary": "От неделя, 29 ноември, новите леки и лекотоварни автомобили вече попадат под европейската регулация по отношение на фините частици, отделяни при износването на гумите и спирачките, предаде Euronews. Стандартът Евро 7 все още не действа по отношение на въглерод",
+      "url": "https://www.economic.bg/bg/a/view/ekostandartyt-evro-7-veche-dejstva-za-spirachkite-gumite-i-bateriite",
+      "published": "2026-11-30T12:54:53+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 85
       }
     }
   ],
