@@ -94,9 +94,9 @@ class BulgarianEvidenceSelectionTests(unittest.TestCase):
                 item("bulgaria", "Economic.bg", "България: бюджетът и икономиката се променят", DEAD_URL, 1),
                 item("bulgaria", "БТА", "България отчита промяна в инфлацията", "https://example.com/bta-inflation", 2),
                 item("bulgaria", "Investor.bg", "БНБ обсъжда лихвените проценти и кредита", "https://example.com/investor-rates", 3),
-                item("bulgaria", "Economic.bg", "Българският бизнес увеличава инвестициите", "https://example.com/economic-investment", 4),
-                item("europe", "BBC", "European Union budget sets long-term priorities", "https://example.com/eu-budget", 5),
-                item("europe", "Deutsche Welle", "European energy market faces new challenges", "https://example.com/eu-energy", 6),
+                item("europe", "Economic.bg", "КЕВР одобри ново поскъпване на газа", "https://example.com/kevr-gas", 4),
+                item("europe", "Investor.bg", "Недофинансирането на БДЖ може да засегне инфраструктурата", "https://example.com/bdz-infrastructure", 5),
+                item("europe", "POLITICO", "France threatens to block 'Made in Europe' if Korea and Japan are included", "https://example.com/made-in-europe", 6),
             ],
         }
         original_read_json = analysis_evidence.read_json
@@ -116,7 +116,12 @@ class BulgarianEvidenceSelectionTests(unittest.TestCase):
                    if str(source.get("editorial_role", "")).startswith("Международен контекст за България:")]
         publishers = {source["publisher"] for source in news_sources}
         self.assertGreaterEqual(len(domestic), 2)
-        self.assertGreaterEqual(len(context), 1)
+        self.assertTrue(
+            {"https://example.com/kevr-gas", "https://example.com/bdz-infrastructure"}
+            & {source["url"] for source in domestic},
+            "Bulgarian institutional stories must be recovered from a mislabelled Europe feed",
+        )
+        self.assertEqual(context[0]["url"], "https://example.com/made-in-europe")
         self.assertGreaterEqual(len(publishers), 2)
         self.assertGreaterEqual(len(pack["sources"]), 9)
 
