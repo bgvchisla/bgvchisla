@@ -32,7 +32,8 @@ BG_CORE_TERMS = (
     "компан", "фирм", "промишлен", "строителств", "земедел", "пву",
     "възстановяване", "еврофонд", "субсид", "държавна помощ", "акциз",
     "ддс", "митниц", "валут", "резерв", "капитал", "облигац",
-    "покупател", "потребител", "пазар на труда",
+    "покупател", "потребител", "пазар на труда", "кевр", "бдж",
+    "инфраструктур", "поскъпв",
 )
 
 WORLD_TERMS = (
@@ -60,6 +61,7 @@ DOMESTIC_MARKERS = (
     "българ", "у нас", "в страната", "за българ", "на българ", "бнб",
     "нси", "нои", "министерство на финансите", "софия",
     "българския бизнес", "българските фирми", "българските домакинства",
+    "кевр", "бдж",
 )
 
 # Допускаме ограничен международен контекст само когато има ясен канал
@@ -216,6 +218,11 @@ def _context_category(title, summary):
         return "Инфлация в еврозоната", 29
     if term_match(body, "инфлац") and term_match(body, "еврозон"):
         return "Инфлация в еврозоната", 29
+
+    # Единният пазар и политиката „Made in Europe“ са пряко релевантни
+    # за българските производители и вериги за доставки в ЕС.
+    if europe_scope and term_match(body, "made in europe"):
+        return "Индустриална политика на ЕС", 31
 
     return None
 
@@ -403,25 +410,30 @@ def get_evidence(lane):
             world_rank.append((score, published, item, publisher, title, summary))
             continue
 
-        if section == "bulgaria":
+        if section in {"bulgaria", "europe"}:
             title_hits = [term for term in BG_CORE_TERMS if term_match(title_l, term)]
-            if not title_hits:
-                continue
             collector_coin = (
                 "монет" in body
                 and any(term in body for term in ("колекционер", "емисия", "продавани на каса"))
             )
-            if collector_coin:
-                continue
-            foreign_focus = any(term_match(title_l, term) for term in FOREIGN_FOCUS_TERMS)
             domestic_focus = any(term_match(body, term) for term in DOMESTIC_MARKERS)
-            if foreign_focus and not domestic_focus:
+            foreign_focus = any(term_match(title_l, term) for term in FOREIGN_FOCUS_TERMS)
+
+            # Някои български икономически материали пристигат в международни
+            # RSS категории. Разпознаваме ги по местни институции и теми, без
+            # да приемаме всяка чуждестранна публикация за вътрешна.
+            is_domestic = bool(title_hits) and not collector_coin and (
+                section == "bulgaria" and not (foreign_focus and not domestic_focus)
+                or section == "europe" and domestic_focus
+            )
+            if is_domestic:
+                score = sum(6 if term_match(title_l, term) else 1 for term in BG_CORE_TERMS if term_match(body, term))
+                if domestic_focus:
+                    score += 5
+                domestic_rank.append((score, published, item, publisher, title, summary))
                 continue
-            score = sum(6 if term_match(title_l, term) else 1 for term in BG_CORE_TERMS if term_match(body, term))
-            if domestic_focus:
-                score += 5
-            domestic_rank.append((score, published, item, publisher, title, summary))
-        elif section == "europe":
+
+        if section == "europe":
             context = _context_category(title, summary)
             if context:
                 label, score = context
