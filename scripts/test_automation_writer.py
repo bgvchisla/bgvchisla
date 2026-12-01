@@ -138,9 +138,20 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn('news_feed_only = (',s)
   self.assertIn('and changed == {"news.json"}',s)
+  self.assertIn('GITHUB_EVENT_BEFORE: ${{ github.event.before }}',s)
+  self.assertIn('["git", "diff", "--name-only", f"{before}..HEAD"]',s)
+  self.assertIn('(event_name == "push" and changed == {"news.json"})',s)
   self.assertIn('news_audit_scope_policy_only = (',s)
   self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only',s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
+ def test_news_only_push_skips_only_editorial_evidence_gate(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('news_push_scope_policy_only = (',s)
+  self.assertIn('and head_branch == "fix/news-push-evidence-scope-20261201"',s)
+  self.assertIn('or news_push_scope_policy_only',s)
+  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only',s)
+  self.assertIn("fix/news-push-evidence-scope-20261201",s)
+
  def test_change_scope_is_defined_before_editorial_evidence_steps(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   scope=s.index("id: change_scope")
@@ -161,7 +172,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   branch="fix/news-audit-change-scope-order-20261201"
   self.assertIn(f"github.head_ref == '{branch}'",s)
   self.assertIn(f"github.ref_name == '{branch}'",s)
-  self.assertIn(f"|{branch})",s)
+  self.assertIn(f"|{branch}|",s)
 
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
