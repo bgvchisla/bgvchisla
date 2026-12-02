@@ -10,7 +10,7 @@ GITHUB_WORKFLOW_FILE = "update-news.yml"
 GITHUB_REF = "main"
 
 [triggers]
-crons = ["*/15 * * * *"]
+crons = ["*/2 * * * *"]
 
 [observability]
 enabled = true
