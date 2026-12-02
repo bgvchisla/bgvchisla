@@ -1,0 +1,62 @@
+# Външен график за автоматично обновяване на новините
+
+Този Cloudflare Worker е независимият часовник за новинарския pipeline на
+[bgvchisla.com](https://bgvchisla.com). Cloudflare Cron го стартира на всеки
+15 минути (UTC), а Worker извиква GitHub Actions чрез съществуващото
+събитие `workflow_dispatch` за `.github/workflows/update-news.yml`.
+
+## Защити
+
+- Преди dispatch Worker проверява последните изпълнения на workflow за branch
+  `main`. Ако има run със статус `queued`, `in_progress`, `waiting`,
+  `requested` или `pending`, пропуска новото стартиране.
+- GitHub Actions запазва собствената си `news-pipeline` concurrency група.
+- GET заявката към GitHub има ограничени повторни опити при временни грешки.
+- POST dispatch заявката умишлено не се повтаря автоматично: при изгубен HTTP
+  отговор резултатът може да е неопределен и повторението може да създаде
+  дублирано изпълнение. Следващият Cron цикъл проверява активните изпълнения.
+- Токенът се съхранява като Cloudflare Worker secret и никога не се записва в
+  кода или логовете.
+
+## Необходими GitHub права
+
+Създай fine-grained Personal Access Token само за repository
+`bgvchisla/bgvchisla` със следните repository permissions:
+
+- **Actions: Read and write**
+
+Не са необходими Contents, Administration или други права за този Worker.
+Не поставяй токена в GitHub, commit, issue или чат.
+
+## Активиране в Cloudflare
+
+След merge на PR:
+
+1. Влез в Cloudflare и отвори **Workers & Pages**.
+2. Отвори терминал в `workers/news-scheduler` и изпълни `npx wrangler login`.
+3. Деплойни Worker-а с `npx wrangler deploy`.
+4. Веднага добави GitHub токена като secret:
+   `npx wrangler secret put GITHUB_TOKEN`.
+   Постави токена само в интерактивния prompt на Wrangler.
+5. В Cloudflare Dashboard отвори Worker-а и провери **Settings → Triggers**.
+   Трябва да има Cron Trigger `*/15 * * * *`.
+6. В **Logs / Observability** провери първите изпълнения. Успешното стартиране
+   записва `action: "dispatched"`; ако вече има активен run, записва
+   `action: "skipped"`.
+
+Конфигурацията в `wrangler.toml` е източникът на истината за Cron Trigger.
+Не добавяй паралелен график ръчно в Dashboard.
+
+## Проверка и приемане
+
+След активиране провери поне 4 последователни цикъла:
+
+- Worker Cron се изпълнява през 15 минути.
+- GitHub Actions получава по едно стартиране, когато няма активен run.
+- Новинарският workflow завършва успешно.
+- `https://bgvchisla.com/news.json` се обновява и показва очакваните
+  `updated_at`, `last_checked_at`, `feed_status` и хронологичен ред.
+
+Самото създаване или merge-ване на PR не активира Worker-а. Реалното
+обновяване през външния график започва едва след Cloudflare deployment и
+добавяне на `GITHUB_TOKEN`.
