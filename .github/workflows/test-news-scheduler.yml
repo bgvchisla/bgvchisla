@@ -8,6 +8,7 @@ on:
       - "scripts/test_news_refresh_due.py"
       - ".github/workflows/update-news.yml"
       - ".github/workflows/test-news-scheduler.yml"
+      - ".github/workflows/deploy-news-scheduler.yml"
   push:
     branches: [main]
     paths:
