@@ -1,20 +1,24 @@
 name: Update institutional news feeds
 
 on:
-  # The production cadence is owned by Cloudflare Workers Cron.
-  # Keep workflow_dispatch for the external scheduler and manual recovery.
+  # GitHub's schedule remains as a backup. Cloudflare Cron is the independent
+  # primary trigger; the shared cadence gate prevents duplicate fetches.
+  schedule:
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
+      - "scripts/check_news_refresh_due.py"
+      - "scripts/test_news_refresh_due.py"
       - "scripts/create_or_update_news_pr.sh"
       - ".github/workflows/update-news.yml"
 
 permissions:
   contents: write
-  actions: read
+  actions: write
   pull-requests: write
 
 concurrency:
@@ -45,11 +49,24 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Enforce shared 15-minute refresh cadence
+        id: cadence
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python scripts/check_news_refresh_due.py
       - name: Test significance ranking, publisher diversity and event grouping
-        run: python scripts/test_update_news.py
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
+        run: |
+          python scripts/test_update_news.py
+          python scripts/test_news_refresh_due.py
       - name: Fetch and validate RSS/Atom headlines
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         run: python scripts/update_news.py
       - name: Validate feed health
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         run: |
           python - <<'PY'
           import json
@@ -84,6 +101,7 @@ jobs:
           PY
 
       - name: Create a pull request for validated data
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         id: save
         env:
           GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}
