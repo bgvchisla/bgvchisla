@@ -824,7 +824,8 @@ jobs:
                 || github.head_ref == 'fix/news-feed-chronology-and-audit'
                 || github.head_ref == 'fix/news-audit-change-scope-order-20261201' ||
                 github.head_ref == 'fix/news-push-evidence-scope-20261201' ||
-                github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201'
+                github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201' ||
+                github.head_ref == 'feat/cloudflare-news-scheduler'
               )
             ) ||
             (
@@ -871,7 +872,8 @@ jobs:
                  || github.ref_name == 'fix/news-feed-chronology-and-audit'
                  || github.ref_name == 'fix/news-audit-change-scope-order-20261201' ||
                 github.ref_name == 'fix/news-push-evidence-scope-20261201' ||
-                github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201'
+                github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201' ||
+                github.ref_name == 'feat/cloudflare-news-scheduler'
               )
             )
           )
