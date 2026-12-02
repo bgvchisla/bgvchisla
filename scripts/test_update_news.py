@@ -227,7 +227,7 @@ class HomepageOrderingTests(unittest.TestCase):
     def test_homepage_features_highest_scored_fresh_story_without_reordering(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("function selectEditorialLead(items,now){", homepage)
-        self.assertIn("var leadItem=selectEditorialLead(items,Date.now());", homepage)
+        self.assertIn("var leadItem=selectEditorialLead(items.slice(0,editorialTopCount),Date.now());", homepage)
         self.assertIn("score>bestScore", homepage)
         self.assertIn("if(tb!==ta)return tb-ta;", homepage)
         self.assertIn("items=sortNewsChronologically(items);", homepage)
