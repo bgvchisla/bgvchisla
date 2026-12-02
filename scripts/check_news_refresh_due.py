@@ -68,7 +68,7 @@ def main() -> int:
 
     if output_path:
         with open(output_path, "a", encoding="utf-8") as output:
-            output.write(f"run={'true' if should_run else 'false'}\\n")
+            output.write(f"run={'true' if should_run else 'false'}\n")
     else:
         print("GITHUB_OUTPUT is unavailable; refresh decision is fail-open.", file=sys.stderr)
     print(f"News refresh gate: {'RUN' if should_run else 'SKIP'} — {reason}")
