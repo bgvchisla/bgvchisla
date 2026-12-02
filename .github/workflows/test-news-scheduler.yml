@@ -3,6 +3,9 @@ name: News scheduler tests
 on:
   pull_request:
     paths:
+      - "index.html"
+      - "scripts/update_news.py"
+      - "scripts/test_update_news.py"
       - "workers/news-scheduler/**"
       - "scripts/check_news_refresh_due.py"
       - "scripts/test_news_refresh_due.py"
@@ -17,6 +20,7 @@ on:
       - "scripts/test_news_refresh_due.py"
       - ".github/workflows/update-news.yml"
       - ".github/workflows/test-news-scheduler.yml"
+      - ".github/workflows/deploy-news-scheduler.yml"
   workflow_dispatch:
 
 permissions:
@@ -35,5 +39,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test news selection and editorial ranking
+        run: python scripts/test_update_news.py
       - name: Test GitHub workflow cadence guard
         run: python scripts/test_news_refresh_due.py
