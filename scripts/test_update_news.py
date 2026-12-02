@@ -224,6 +224,19 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertNotIn("sortNewsByEditorialPriority", homepage)
         self.assertIn("if(tb!==ta)return tb-ta;", homepage)
 
+    def test_homepage_features_highest_scored_fresh_story_without_reordering(self):
+        homepage = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("function selectEditorialLead(items,now){", homepage)
+        self.assertIn("var leadItem=selectEditorialLead(items,Date.now());", homepage)
+        self.assertIn("score>bestScore", homepage)
+        self.assertIn("if(tb!==ta)return tb-ta;", homepage)
+        self.assertIn("items=sortNewsChronologically(items);", homepage)
+
+    def test_news_workflow_requires_at_least_80_percent_healthy_feeds(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("required_ok = max(8, (total * 4 + 4) // 5)", workflow)
+        self.assertIn("Feed health below the 80% publication threshold", workflow)
+
     def test_homepage_does_not_defer_newer_stories_for_publisher_diversity(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
         sorter = homepage.split("function sortNewsChronologically(items){", 1)[1].split(
