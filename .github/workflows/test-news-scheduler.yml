@@ -1,4 +1,4 @@
-name: News scheduler tests
+name: News scheduler and editorial selection tests
 
 on:
   pull_request:
@@ -6,18 +6,21 @@ on:
       - "index.html"
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
-      - "workers/news-scheduler/**"
       - "scripts/check_news_refresh_due.py"
       - "scripts/test_news_refresh_due.py"
+      - "workers/news-scheduler/**"
       - ".github/workflows/update-news.yml"
       - ".github/workflows/test-news-scheduler.yml"
       - ".github/workflows/deploy-news-scheduler.yml"
   push:
     branches: [main]
     paths:
-      - "workers/news-scheduler/**"
+      - "index.html"
+      - "scripts/update_news.py"
+      - "scripts/test_update_news.py"
       - "scripts/check_news_refresh_due.py"
       - "scripts/test_news_refresh_due.py"
+      - "workers/news-scheduler/**"
       - ".github/workflows/update-news.yml"
       - ".github/workflows/test-news-scheduler.yml"
       - ".github/workflows/deploy-news-scheduler.yml"
@@ -41,5 +44,5 @@ jobs:
           python-version: "3.12"
       - name: Test news selection and editorial ranking
         run: python scripts/test_update_news.py
-      - name: Test GitHub workflow cadence guard
+      - name: Test GitHub workflow cadence guard and deployment configuration
         run: python scripts/test_news_refresh_due.py
