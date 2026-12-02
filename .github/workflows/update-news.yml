@@ -78,8 +78,12 @@ jobs:
           ok, total = status.get("ok", 0), status.get("total", 0)
           if not data.get("items"):
               raise SystemExit("No news items available; refusing to publish an empty feed.")
-          if total < 1 or ok < max(8, (total + 1) // 2):
-              raise SystemExit(f"Too many failed news sources: {ok}/{total} succeeded.")
+          required_ok = max(8, (total * 4 + 4) // 5)
+          if total < 1 or ok < required_ok:
+              raise SystemExit(
+                  f"Feed health below the 80% publication threshold: "
+                  f"{ok}/{total} succeeded; need at least {required_ok}."
+              )
           print(f"News feed health: {ok}/{total} sources succeeded; {len(data['items'])} items.")
           if not data.get("updated_at") or not data.get("last_checked_at"):
               raise SystemExit("Missing news update/check timestamps.")
