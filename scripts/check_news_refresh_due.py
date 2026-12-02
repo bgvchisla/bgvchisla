@@ -54,6 +54,7 @@ def main() -> int:
             "gh", "run", "list",
             "--repo", repository,
             "--workflow", "update-news.yml",
+            "--branch", "main",
             "--limit", "20",
             "--json", "databaseId,createdAt,updatedAt,conclusion,status,event",
         ]
