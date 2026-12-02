@@ -1,5 +1,7 @@
 const API_ROOT = "https://api.github.com";
 const MIN_REFRESH_AGE_MS = 14 * 60 * 1000;
+const MAX_PRODUCTION_AGE_MS = 14 * 60 * 1000;
+const MIN_FEED_HEALTH_RATIO = 0.8;
 
 const ACTIVE_RUN_STATUSES = new Set([
   "queued",
@@ -22,6 +24,54 @@ function headers(token) {
     "X-GitHub-Api-Version": "2022-11-28",
     "User-Agent": "bgvchisla-news-scheduler",
   };
+}
+
+async function inspectProductionNews(fetchImpl, now = Date.now()) {
+  try {
+    const response = await fetchImpl("https://bgvchisla.com/news.json", {
+      method: "GET",
+      headers: {
+        Accept: "application/json",
+        "Cache-Control": "no-cache",
+      },
+      cf: { cacheTtl: 0 },
+    });
+    if (!response.ok) {
+      return { status: "unavailable", reason: `production_json_http_${response.status}` };
+    }
+
+    const data = await response.json();
+    const items = Array.isArray(data.items) ? data.items : [];
+    const checkedAt = Date.parse(data.last_checked_at || data.updated_at || "");
+    const ageMs = now - checkedAt;
+    const feedStatus = data.feed_status || {};
+    const ok = Number(feedStatus.ok);
+    const total = Number(feedStatus.total);
+    const requiredOk = Math.max(8, Math.ceil(total * MIN_FEED_HEALTH_RATIO));
+    const feedHealthy = Number.isFinite(ok) && Number.isFinite(total)
+      && total > 0 && ok >= requiredOk;
+    const timestamps = items.map((item) => Date.parse(item?.published || ""));
+    const chronologyHealthy = timestamps.length > 0
+      && timestamps.every(Number.isFinite)
+      && timestamps.every((stamp, index) => index === 0 || stamp <= timestamps[index - 1]);
+    const fresh = Number.isFinite(checkedAt) && ageMs >= 0 && ageMs < MAX_PRODUCTION_AGE_MS;
+    const healthy = fresh && feedHealthy && items.length > 0 && chronologyHealthy;
+
+    return {
+      status: healthy ? "healthy" : "stale",
+      age_seconds: Number.isFinite(ageMs) ? Math.floor(ageMs / 1000) : null,
+      feeds_ok: Number.isFinite(ok) ? ok : null,
+      feeds_total: Number.isFinite(total) ? total : null,
+      required_feeds_ok: Number.isFinite(requiredOk) ? requiredOk : null,
+      item_count: items.length,
+      chronology_ok: chronologyHealthy,
+    };
+  } catch (error) {
+    return {
+      status: "unavailable",
+      reason: String(error?.message || error).slice(0, 200),
+    };
+  }
 }
 
 async function getWithRetry(url, token, fetchImpl) {
@@ -70,6 +120,10 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.no
   const repo = required(env.GITHUB_REPO, "GITHUB_REPO");
   const workflow = required(env.GITHUB_WORKFLOW_FILE, "GITHUB_WORKFLOW_FILE");
   const ref = required(env.GITHUB_REF || "main", "GITHUB_REF");
+  const production = await inspectProductionNews(fetchImpl, now);
+  if (production.status === "healthy") {
+    return { action: "skipped", reason: "production_feed_fresh", production };
+  }
 
   const workflowPath = `${API_ROOT}/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/actions/workflows/${encodeURIComponent(workflow)}`;
   const runsUrl = `${workflowPath}/runs?branch=${encodeURIComponent(ref)}&per_page=20`;
@@ -88,6 +142,7 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.no
       action: "skipped",
       reason: "workflow_already_active",
       active_run_ids: activeRuns.map((run) => run.id),
+      production,
     };
   }
 
@@ -104,6 +159,7 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.no
         reason: "recent_success_within_cooldown",
         last_success_run_id: latestCompleted.id,
         age_seconds: Math.floor(age / 1000),
+        production,
       };
     }
   }
@@ -127,7 +183,7 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.no
     );
   }
 
-  return { action: "dispatched", ref, workflow };
+  return { action: "dispatched", ref, workflow, production };
 }
 
 export default {
