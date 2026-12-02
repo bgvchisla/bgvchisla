@@ -29,6 +29,14 @@ class NewsRefreshCadenceTests(unittest.TestCase):
         should_run, _ = check_news_refresh_due.should_refresh(runs, "21", self.now)
         self.assertTrue(should_run)
 
+    def test_skips_when_an_earlier_run_is_still_active(self):
+        runs = [
+            {"databaseId": 20, "status": "in_progress", "conclusion": None},
+        ]
+        should_run, reason = check_news_refresh_due.should_refresh(runs, "21", self.now)
+        self.assertFalse(should_run)
+        self.assertIn("avoiding duplicate", reason)
+
     def test_retries_after_a_failed_run_even_if_it_is_recent(self):
         runs = [
             {"databaseId": 20, "updatedAt": "2026-12-02T11:59:00Z", "conclusion": "failure", "event": "workflow_dispatch"},
