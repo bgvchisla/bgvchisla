@@ -53,6 +53,14 @@ class NewsRefreshCadenceTests(unittest.TestCase):
         should_run, _ = check_news_refresh_due.should_refresh([], "21", self.now)
         self.assertTrue(should_run)
 
+    def test_worker_deploy_workflow_uses_scoped_credentials(self):
+        workflow = (ROOT / ".github/workflows/deploy-news-scheduler.yml").read_text(encoding="utf-8")
+        self.assertIn("cloudflare/wrangler-action@v4", workflow)
+        self.assertIn("CLOUDFLARE_WORKERS_API_TOKEN", workflow)
+        self.assertIn("NEWS_SCHEDULER_GITHUB_TOKEN", workflow)
+        self.assertIn("GITHUB_TOKEN", workflow)
+        self.assertIn("branches: [main]", workflow)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
