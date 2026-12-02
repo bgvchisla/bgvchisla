@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T00:12:45.447036+00:00",
-  "last_checked_at": "2026-12-02T00:12:45.447052+00:00",
+  "updated_at": "2026-12-02T02:42:37.567943+00:00",
+  "last_checked_at": "2026-12-02T02:42:37.567957+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Economic growth slows as Australians tighten their belts amid higher interest rates and oil prices",
+      "summary": "Real GDP grew by 0.3% in the September quarter – weaker than economists had been expecting Get our daily political email , free app or daily news podcast Economic growth slowed through the three months to September, as Australians tightened their belts and the",
+      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+      "published": "2026-12-02T01:18:23+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 48,
+      "priority_breakdown": {
+        "economic_significance": 68,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
+      "summary": "POLITICO a traduit l'interview d'Emmanuel Macron par Alex Burns, directeur de la rédaction, à l'occasion du sommet DECODED organisé à San Francisco ce 1er décembre. Le chef de l'Etat y parle IA, souveraineté européenne mais aussi politique.",
+      "url": "https://www.politico.eu/article/document-transcription-integrale-de-linterview-demmanuel-macron-a-politico/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-02T00:28:22+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "summary": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
+      "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-02T00:26:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Съвет на Европейския съюз",
+      "title": "Grids package: EU set to future-proof its energy infrastructure",
+      "summary": "The Council and the European Parliament reached a provisional agreement on revised rules to make cross-border grids fit for the future, ensuring energy security and achieving climate neutrality.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+      "published": "2026-12-02T00:20:00+00:00",
+      "feed_id": "council-press",
+      "publisher": "Съвет на ЕС",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -31,13 +107,13 @@
       "published": "2026-12-01T23:42:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -50,13 +126,13 @@
       "published": "2026-12-01T23:40:32+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -69,13 +145,13 @@
       "published": "2026-12-01T23:01:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -88,13 +164,13 @@
       "published": "2026-12-01T22:32:29+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -113,7 +189,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -126,13 +202,13 @@
       "published": "2026-12-01T21:30:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -145,13 +221,13 @@
       "published": "2026-12-01T21:30:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -164,13 +240,13 @@
       "published": "2026-12-01T21:30:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -1255,82 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
-      "summary": "Prosecutors say the suspects spied on a businessman on behalf of Russian intelligence.",
-      "url": "https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-01T16:07:24+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Инфлацията в еврозоната се забавя – България остава начело",
-      "summary": "Инфлацията в еврозоната се забави до 3.7% през ноември спрямо 4% през октомври, но ценовият натиск остава неравномерен в отделните страни. България оглавява класацията с годишна инфлация от 6% – значително над средната за валутния съюз, показват предварителнит",
-      "url": "https://www.economic.bg/bg/a/view/inflacijata-v-evrozonata-se-zabavja-bylgarija-ostava-nachelo",
-      "published": "2026-12-01T16:04:18+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 45,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building",
-      "summary": "European Commission Speech Brussels, 01 Dec 2026 Ladies and gentlemen, As you know we are putting the finishing touches on the new Circular Economy Act. To me this building perfectly captures what we are tryin...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656",
-      "published": "2026-12-01T16:04:06+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Remarks by Executive Vice-President Fitto on the 10th Cohesion Report",
-      "summary": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, First, let me apologise for the delay in presenting this important Report to the press. Unfortunately, I could not be in Strasbourg last week. T...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655",
-      "published": "2026-12-01T15:59:39+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
       }
     }
   ],
