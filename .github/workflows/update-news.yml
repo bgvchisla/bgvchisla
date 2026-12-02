@@ -2,13 +2,14 @@ name: Update institutional news feeds
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "2-59/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
+      - "scripts/check_news_refresh_due.py"
       - "scripts/create_or_update_news_pr.sh"
       - ".github/workflows/update-news.yml"
 
@@ -45,11 +46,22 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Enforce minimum news refresh interval
+        id: cadence
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python scripts/check_news_refresh_due.py
       - name: Test significance ranking, publisher diversity and event grouping
+        if: steps.cadence.outputs.run == 'true' || github.event_name != 'schedule'
         run: python scripts/test_update_news.py
       - name: Fetch and validate RSS/Atom headlines
+        if: steps.cadence.outputs.run == 'true' || github.event_name != 'schedule'
         run: python scripts/update_news.py
       - name: Validate feed health
+        if: steps.cadence.outputs.run == 'true' || github.event_name != 'schedule'
         run: |
           python - <<'PY'
           import json
@@ -84,6 +96,7 @@ jobs:
           PY
 
       - name: Create a pull request for validated data
+        if: steps.cadence.outputs.run == 'true' || github.event_name != 'schedule'
         id: save
         env:
           GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}
