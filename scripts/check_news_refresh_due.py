@@ -25,6 +25,8 @@ def should_refresh(
     )
     if previous is None:
         return True, "No earlier news workflow run was found."
+    if previous.get("status") in {"queued", "in_progress", "waiting", "requested", "pending"}:
+        return False, f"Previous news workflow run {previous.get('status')}; avoiding duplicate queued work."
     if previous.get("conclusion") != "success":
         return True, f"Previous news workflow run concluded {previous.get('conclusion')!r}; retrying."
 
