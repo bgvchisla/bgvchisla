@@ -2,7 +2,7 @@
 
 Този Cloudflare Worker е независим допълнителен часовник за новинарския
 pipeline на [bgvchisla.com](https://bgvchisla.com). Cloudflare Cron го стартира
-на всеки 15 минути (UTC), а Worker извиква GitHub Actions чрез съществуващото
+на всеки 2 минути (UTC). Общият 14-минутен cooldown ограничава реалните извличания до приблизително 14–16 минути, а Worker извиква GitHub Actions чрез съществуващото
 събитие `workflow_dispatch` за `.github/workflows/update-news.yml`.
 
 GitHub schedule остава включен като резервен trigger. Двата механизма използват
@@ -47,7 +47,7 @@ workflow пропуска ненужно извличане, ако предиш
    `npx wrangler secret put GITHUB_TOKEN`.
    Постави токена само в интерактивния prompt на Wrangler.
 5. В Cloudflare Dashboard отвори Worker-а и провери **Settings → Triggers**.
-   Трябва да има Cron Trigger `*/15 * * * *`.
+   Трябва да има Cron Trigger `*/2 * * * *`.
 6. В **Logs / Observability** провери първите изпълнения. Успешното стартиране
    записва `action: "dispatched"`; ако вече има активен run или скорошен успех,
    записва `action: "skipped"`.
@@ -59,7 +59,7 @@ workflow пропуска ненужно извличане, ако предиш
 
 След активиране провери поне 4 последователни цикъла:
 
-- Worker Cron се изпълнява през 15 минути.
+- Worker Cron се изпълнява през 2 минути; общият cooldown допуска реално извличане приблизително през 14–16 минути.
 - GitHub Actions получава по едно стартиране, когато няма активен run и
   последният успешен run е по-стар от 14 минути.
 - Новинарският workflow завършва успешно.
