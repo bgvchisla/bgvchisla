@@ -1,0 +1,38 @@
+name: News scheduler tests
+
+on:
+  pull_request:
+    paths:
+      - "workers/news-scheduler/**"
+      - "scripts/check_news_refresh_due.py"
+      - "scripts/test_news_refresh_due.py"
+      - ".github/workflows/update-news.yml"
+      - ".github/workflows/test-news-scheduler.yml"
+  push:
+    branches: [main]
+    paths:
+      - "workers/news-scheduler/**"
+      - "scripts/check_news_refresh_due.py"
+      - "scripts/test_news_refresh_due.py"
+      - ".github/workflows/update-news.yml"
+      - ".github/workflows/test-news-scheduler.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test Cloudflare Worker scheduler
+        run: node --test workers/news-scheduler/test/scheduler.test.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test GitHub workflow cadence guard
+        run: python scripts/test_news_refresh_due.py
