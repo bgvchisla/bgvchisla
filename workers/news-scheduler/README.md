@@ -26,34 +26,41 @@ workflow пропуска ненужно извличане, ако предиш
 - Токенът се съхранява като Cloudflare Worker secret и никога не се записва в
   кода или логовете.
 
-## Необходими GitHub права
+## Необходими GitHub и Cloudflare права
 
-Създай fine-grained Personal Access Token само за repository
-`bgvchisla/bgvchisla` със следните repository permissions:
+Добави следните GitHub repository secrets в
+**Settings → Secrets and variables → Actions**:
 
-- **Actions: Read and write**
+- `CLOUDFLARE_WORKERS_API_TOKEN` — отделен Cloudflare Account API token с
+  **Workers Scripts:Edit**. Не разширявай Pages токена, ако той има по-тесен
+  обхват.
+- `CLOUDFLARE_ACCOUNT_ID` — Cloudflare Account ID (вече се използва от
+  production Pages deployment).
+- `NEWS_SCHEDULER_GITHUB_TOKEN` — fine-grained Personal Access Token,
+  ограничен само до `bgvchisla/bgvchisla`, с **Actions: Read and write**.
 
-Не са необходими Contents, Administration или други права за този Worker.
-Не поставяй токена в GitHub, commit, issue или чат.
+Не поставяй токени в чат, код, commit или логове. Тези права са минималните
+необходими за Worker deployment и GitHub workflow dispatch.
 
-## Активиране в Cloudflare
+## Автоматично активиране
 
-След merge на PR:
+Workflowът
+`.github/workflows/deploy-news-scheduler.yml` деплойва Worker-а след merge
+на промени в `workers/news-scheduler/**` към `main`, както и при ръчно
+стартиране от GitHub Actions.
 
-1. Влез в Cloudflare и отвори **Workers & Pages**.
-2. Отвори терминал в `workers/news-scheduler` и изпълни `npx wrangler login`.
-3. Деплойни Worker-а с `npx wrangler deploy`.
-4. Веднага добави GitHub токена като secret:
-   `npx wrangler secret put GITHUB_TOKEN`.
-   Постави токена само в интерактивния prompt на Wrangler.
-5. В Cloudflare Dashboard отвори Worker-а и провери **Settings → Triggers**.
-   Трябва да има Cron Trigger `*/2 * * * *`.
-6. В **Logs / Observability** провери първите изпълнения. Успешното стартиране
-   записва `action: "dispatched"`; ако вече има активен run или скорошен успех,
-   записва `action: "skipped"`.
+Workflowът:
+1. Проверява дали трите необходими GitHub secrets са налични.
+2. Деплойва Worker-а с Wrangler.
+3. Зарежда `NEWS_SCHEDULER_GITHUB_TOKEN` в Cloudflare Worker като secret
+   `GITHUB_TOKEN`, без да записва стойността в логовете.
 
-Конфигурацията в `wrangler.toml` е източникът на истината за Cron Trigger.
-Не добавяй паралелен график ръчно в Dashboard.
+Cron Trigger `*/2 * * * *` се задава от `wrangler.toml`. Не добавяй втори
+график ръчно в Cloudflare Dashboard.
+
+Ако deploymentът спре на credential validation, добави липсващия secret.
+Ако Cloudflare откаже токена, провери дали има **Workers Scripts:Edit**.
+Това е отделен workflow и не блокира production Pages deployment-а.
 
 ## Проверка и приемане
 
