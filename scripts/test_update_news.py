@@ -195,6 +195,28 @@ class RelatedCoverageTests(unittest.TestCase):
         self.assertEqual(grouped[0]["related_count"], 1)
         self.assertEqual(grouped[0]["related_items"][0]["url"], ruse["url"])
 
+    def test_nationwide_rzok_salary_protests_are_grouped_across_regions(self):
+        haskovo = {
+            "title": "Служители на РЗОК в Хасково се присъединиха към националния протест с искане за по-високи заплати",
+            "summary": "Работещите в районната здравноосигурителна каса настояват за увеличение на възнагражденията.",
+            "url": "https://example.com/news/rzok-haskovo",
+            "published": "2026-12-02T09:44:39+00:00",
+            "priority_score": 53,
+            "source": "БТА",
+        }
+        gabrovo = {
+            "title": "Служители на РЗОК – Габрово настояват за 350 евро допълнително към заплатите",
+            "summary": "Работещите в районната здравноосигурителна каса се включиха в националния протест.",
+            "url": "https://example.com/news/rzok-gabrovo",
+            "published": "2026-12-02T09:44:56+00:00",
+            "priority_score": 49,
+            "source": "БТА",
+        }
+        grouped = update_news.deduplicate_related_events([haskovo, gabrovo])
+        self.assertEqual(len(grouped), 1)
+        self.assertEqual(grouped[0]["related_count"], 1)
+        self.assertEqual(grouped[0]["related_items"][0]["url"], haskovo["url"])
+
     def test_unrelated_local_protests_are_not_automatically_grouped(self):
         water_protest = {
             "title": "Жители на квартал в Пловдив протестираха заради прекъснато водоснабдяване",
