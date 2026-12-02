@@ -20,21 +20,15 @@ def should_refresh(
     """Skip only after a recent successful run; retry after failures."""
     now = now or datetime.now(timezone.utc)
     previous = next(
-        (
-            run for run in runs
-            if str(run.get("databaseId", run.get("id", ""))) != str(current_run_id)
-        ),
+        (run for run in runs if str(run.get("databaseId", run.get("id", ""))) != str(current_run_id)),
         None,
     )
     if previous is None:
         return True, "No earlier news workflow run was found."
-
     if previous.get("conclusion") != "success":
         return True, f"Previous news workflow run concluded {previous.get('conclusion')!r}; retrying."
 
-    completed_at = previous.get("updatedAt") or previous.get("updated_at")
-    if not completed_at:
-        completed_at = previous.get("createdAt") or previous.get("created_at")
+    completed_at = previous.get("updatedAt") or previous.get("updated_at") or previous.get("createdAt") or previous.get("created_at")
     try:
         previous_time = datetime.fromisoformat(str(completed_at).replace("Z", "+00:00"))
         if previous_time.tzinfo is None:
@@ -71,8 +65,11 @@ def main() -> int:
             print(f"Cadence lookup failed ({exc}); failing open to avoid stale news.", file=sys.stderr)
             should_run, reason = True, "Cadence lookup unavailable; refresh allowed."
 
-    with open(output_path, "a", encoding="utf-8") as output:
-        output.write(f"run={'true' if should_run else 'false'}\n")
+    if output_path:
+        with open(output_path, "a", encoding="utf-8") as output:
+            output.write(f"run={'true' if should_run else 'false'}\\n")
+    else:
+        print("GITHUB_OUTPUT is unavailable; refresh decision is fail-open.", file=sys.stderr)
     print(f"News refresh gate: {'RUN' if should_run else 'SKIP'} — {reason}")
     return 0
 
