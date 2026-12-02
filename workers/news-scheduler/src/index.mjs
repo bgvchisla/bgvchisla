@@ -132,12 +132,21 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.no
 
 export default {
   async scheduled(controller, env) {
-    const result = await dispatchNewsWorkflow(env);
-    console.log(JSON.stringify({
+    const context = {
       event: "news_workflow_scheduler",
       cron: controller.cron,
       scheduled_time: new Date(controller.scheduledTime).toISOString(),
-      ...result,
-    }));
+    };
+    try {
+      const result = await dispatchNewsWorkflow(env);
+      console.log(JSON.stringify({ ...context, ...result }));
+    } catch (error) {
+      console.error(JSON.stringify({
+        ...context,
+        action: "error",
+        error: String(error?.message || error).slice(0, 500),
+      }));
+      throw error;
+    }
   },
 };
