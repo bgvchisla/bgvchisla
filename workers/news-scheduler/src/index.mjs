@@ -1,4 +1,5 @@
 const API_ROOT = "https://api.github.com";
+const MIN_REFRESH_AGE_MS = 14 * 60 * 1000;
 
 const ACTIVE_RUN_STATUSES = new Set([
   "queued",
@@ -59,11 +60,11 @@ function required(value, name) {
 }
 
 /**
- * Dispatch the existing news workflow only when no run of that workflow
- * is queued or running on main. The POST is deliberately not retried:
- * a lost response could otherwise create duplicate workflow runs.
+ * Dispatch only when the workflow is idle and the latest completed run was
+ * not a recent success. GitHub schedule remains as a backup trigger; this
+ * shared cooldown prevents the two clocks from causing duplicate fetches.
  */
-export async function dispatchNewsWorkflow(env, fetchImpl = fetch) {
+export async function dispatchNewsWorkflow(env, fetchImpl = fetch, now = Date.now()) {
   const token = required(env.GITHUB_TOKEN, "GITHUB_TOKEN");
   const owner = required(env.GITHUB_OWNER, "GITHUB_OWNER");
   const repo = required(env.GITHUB_REPO, "GITHUB_REPO");
@@ -79,9 +80,8 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch) {
   }
 
   const payload = await runsResponse.json();
-  const activeRuns = (payload.workflow_runs || []).filter((run) =>
-    ACTIVE_RUN_STATUSES.has(run.status)
-  );
+  const runs = Array.isArray(payload.workflow_runs) ? payload.workflow_runs : [];
+  const activeRuns = runs.filter((run) => ACTIVE_RUN_STATUSES.has(run.status));
 
   if (activeRuns.length > 0) {
     return {
@@ -91,7 +91,26 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch) {
     };
   }
 
+  const latestCompleted = runs
+    .filter((run) => run.status === "completed")
+    .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0];
+
+  if (latestCompleted?.conclusion === "success") {
+    const completedAt = Date.parse(latestCompleted.updated_at || latestCompleted.created_at);
+    const age = now - completedAt;
+    if (Number.isFinite(completedAt) && age >= 0 && age < MIN_REFRESH_AGE_MS) {
+      return {
+        action: "skipped",
+        reason: "recent_success_within_cooldown",
+        last_success_run_id: latestCompleted.id,
+        age_seconds: Math.floor(age / 1000),
+      };
+    }
+  }
+
   const dispatchUrl = `${workflowPath}/dispatches`;
+  // Do not retry this POST: if the response is lost, the dispatch may still
+  // have been accepted. The next Cron cycle will inspect run history again.
   const dispatchResponse = await fetchImpl(dispatchUrl, {
     method: "POST",
     headers: {
@@ -112,8 +131,8 @@ export async function dispatchNewsWorkflow(env, fetchImpl = fetch) {
 }
 
 export default {
-  async scheduled(controller) {
-    const result = await dispatchNewsWorkflow(controller.env);
+  async scheduled(controller, env) {
+    const result = await dispatchNewsWorkflow(env);
     console.log(JSON.stringify({
       event: "news_workflow_scheduler",
       cron: controller.cron,
