@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import update_news
+import check_news_refresh_due
 
 
 NOW = datetime(2026, 11, 23, 12, 0, tzinfo=timezone.utc)
@@ -241,12 +242,37 @@ class HomepageOrderingTests(unittest.TestCase):
 
 
 class AutomationRegressionTests(unittest.TestCase):
-    def test_news_workflow_uses_staggered_schedule_and_serialized_queue(self):
+    def test_news_workflow_uses_recovery_schedule_and_serialized_queue(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
-        self.assertIn("7,22,37,52 * * * *", workflow)
+        self.assertIn("2-59/5 * * * *", workflow)
+        self.assertIn("name: Enforce minimum news refresh interval", workflow)
+        self.assertIn("python scripts/check_news_refresh_due.py", workflow)
+        self.assertIn("steps.cadence.outputs.run == 'true' || github.event_name != 'schedule'", workflow)
         self.assertIn("group: news-pipeline", workflow)
         self.assertIn("cancel-in-progress: false", workflow)
         self.assertIn("queue: max", workflow)
+
+    def test_refresh_gate_skips_a_recent_successful_scheduled_run(self):
+        now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
+        runs = [
+            {"databaseId": 20, "createdAt": "2026-12-02T12:00:00Z", "conclusion": None},
+            {"databaseId": 19, "createdAt": "2026-12-02T11:50:00Z", "conclusion": "success"},
+        ]
+        should_run, _ = check_news_refresh_due.should_refresh(runs, "20", now)
+        self.assertFalse(should_run)
+
+    def test_refresh_gate_runs_after_cooldown_or_previous_failure(self):
+        now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
+        old_success = [
+            {"databaseId": 20, "createdAt": "2026-12-02T12:00:00Z", "conclusion": None},
+            {"databaseId": 19, "createdAt": "2026-12-02T11:40:00Z", "conclusion": "success"},
+        ]
+        recent_failure = [
+            {"databaseId": 20, "createdAt": "2026-12-02T12:00:00Z", "conclusion": None},
+            {"databaseId": 19, "createdAt": "2026-12-02T11:59:00Z", "conclusion": "failure"},
+        ]
+        self.assertTrue(check_news_refresh_due.should_refresh(old_success, "20", now)[0])
+        self.assertTrue(check_news_refresh_due.should_refresh(recent_failure, "20", now)[0])
 
     def test_news_collector_and_auto_merge_share_a_dedicated_queue(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
