@@ -1,8 +1,8 @@
 name: Update institutional news feeds
 
 on:
-  schedule:
-    - cron: "7,22,37,52 * * * *"
+  # The production cadence is owned by Cloudflare Workers Cron.
+  # Keep workflow_dispatch for the external scheduler and manual recovery.
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ on:
 
 permissions:
   contents: write
-  actions: write
+  actions: read
   pull-requests: write
 
 concurrency:
