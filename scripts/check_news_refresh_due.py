@@ -78,7 +78,7 @@ def main() -> int:
 
     if output_path:
         with open(output_path, "a", encoding="utf-8") as output:
-            output.write(f"run={'true' if should_run else 'false'}\\n")
+            output.write(f"run={'true' if should_run else 'false'}\n")
     print(f"News refresh gate: {'RUN' if should_run else 'SKIP'} — {reason}")
     return 0
 
