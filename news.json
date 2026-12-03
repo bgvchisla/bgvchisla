@@ -1,8 +1,350 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T19:31:04.007795+00:00",
-  "last_checked_at": "2026-12-03T19:31:04.007810+00:00",
+  "updated_at": "2026-12-03T21:32:08.716290+00:00",
+  "last_checked_at": "2026-12-03T21:32:08.716310+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
+      "summary": "Archaeologists have found the remains of more than a hundred people showing evidence of decapitation, defleshing and cremation, as well as jewellery and funerary offerings over 1,500 years old.",
+      "url": "https://www.euronews.com/2026/12/03/archaeologists-in-guatemala-uncover-two-royal-maya-tombs-and-pit-with-over-100-human-remai",
+      "published": "2026-12-03T21:24:48+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Dow Jones прекъсна 7-дневната си възходяща серия",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440483-dow-jones-prekasna-7-dnevnata-si-vazhodyashta-seriya",
+      "published": "2026-12-03T21:16:39+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T21:15:15+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
+      "summary": "Several top Russian officials have amplified a transcript that Paris and London have said is made up.",
+      "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-03T21:07:23+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Заведено е дело за възстановяване на 31 млрд. долара заради мита на Тръмп",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440477-zavedeno-e-delo-za-vazstanovyavane-na-31-mlrd-dolara-zaradi-mita-na-tramp",
+      "published": "2026-12-03T21:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
+      "summary": "More than 3,000 billionaires have been recorded for the first time ever, a report found. They hold nearly $20 trillion in wealth, and global financial inequality is growing.",
+      "url": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-03T20:28:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "С тържествена програма на площад „Бдинци“ във Видин бяха включени светлините на коледната елха",
+      "summary": "С тържествена програма на площад „Бдинци“ във Видин бяха включени светлините на деветметровата коледна елха. На събитието присъстваха жители на града, сред които деца и родители. В проявите участваха Градският духов оркестър с диригент Диляна Цанкова, деца от",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1260605-s-tarzhestvena-programa-na-ploshtad-bdintsi-vav-vidin-byaha-vklyucheni-svetlin",
+      "published": "2026-12-03T20:24:36+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Образованието и здравеопазването в Сингапур са на много високо ниво, каза проф. Даниел Вълчев при представянето на книга от Калина Накова",
+      "summary": "Образованието в Сингапур е на много високо ниво и Сингапурският национален университет е на едно от първите места по преподаване, включително по природни науки. Здравеопазването, социалната политика и транспортът в тази държава също са на много високо ниво, ка",
+      "url": "https://www.bta.bg/bg/news/lik/1260621-obrazovanieto-i-zdraveopazvaneto-v-singapur-sa-na-mnogo-visoko-nivo-kaza-prof-",
+      "published": "2026-12-03T20:20:32+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 37,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
+      "summary": "DHS says agents arrested Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One, in Virginia The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it said",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+      "published": "2026-12-03T20:12:48+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T20:08:37+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinia",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "published": "2026-12-03T20:07:38+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague",
+      "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+      "published": "2026-12-03T20:06:58+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "МВнР предупреди за планирани общонационални стачни действия в Италия утре, железопътният транспорт ще бъде засегнат от тази вечер",
+      "summary": "В Италия на 4 декември 2026 г. са обявени общонационални стачни действия, които се очаква да засегнат множество услуги в публичния и частния сектор, съобщиха от българското Министерство на външните работи (МВнР) на сайта си. Стачните действия ще предизвикат за",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1260617-mvnr-predupredi-za-planirani-obshtonatsionalni-stachni-deystviya-v-italiya-utre-",
+      "published": "2026-12-03T20:06:15+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 42,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
+      "summary": "The Kremlin’s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+      "published": "2026-12-03T20:00:46+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Watchdog will pass judgment on UK grid in January after energy boss quits",
+      "summary": "Regulator says a report early next year will determine \"whether the rules were followed\" at the energy system operator and other bodies.",
+      "url": "https://www.politico.eu/article/watchdog-will-pass-judgment-on-uk-grid-in-january-after-energy-boss-quits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-03T19:56:19+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Изложбата „Заедно III / Архитектура на образа” с творци от България и Северна Македония беше открита в Българския културно-информационен център в Скопие",
+      "summary": "Осем автори от България и Република Северна Македония, използващи различни художествени практики, изследващи границите между образ и пространство, материал и идея, произведение и архитектурна среда са включени в изложбата „Заедно III / Архитектура на образа”,",
+      "url": "https://www.bta.bg/bg/news/balkans/1260603-izlozhbata-zaedno-iii-arhitektura-na-obraza-s-tvortsi-ot-balgariya-i-severna",
+      "published": "2026-12-03T19:55:31+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+      "summary": "European Commission Speech Montevideo, 03 Dec 2026 Thank you, Minister Lubetkin – dear Mario – for your hospitality. Two years ago in Montevideo, we concluded the EU-Mercosur Partnership Agreement. It was the fi...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+      "published": "2026-12-03T19:49:39+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+      "summary": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+      "published": "2026-12-03T19:43:16+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -44,9 +386,9 @@
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "АИКБ допринася за утвърждаването на разбирането, че силната икономика се основава на предприемаческата инициатива, човешкия ресурс и предвидимата среда, отбелязва Румен Радев в поздравителен адрес",
+      "title": "АИКБ допринася за разбирането, че силната икономика се основава на предприемаческата инициатива, човешкия ресурс и предвидимата среда, отбеляза премиерът Радев в поздравителен адрес",
       "summary": "Асоциацията на индустриалния капитал в България (АИКБ) има принос за утвърждаването на разбирането, че силната икономика се гради върху предприемаческата инициатива, човешкия ресурс и предвидимата среда. Това е посочено в поздравителен адрес на премиера Румен",
-      "url": "https://www.bta.bg/bg/news/economy/1260604-aikb-doprinasya-za-utvarzhdavaneto-na-razbiraneto-che-silnata-ikonomika-se-osno",
+      "url": "https://www.bta.bg/bg/news/economy/1260604-aikb-doprinasya-za-razbiraneto-che-silnata-ikonomika-se-osnovava-na-predpriemac",
       "published": "2026-12-03T19:24:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
@@ -77,6 +419,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+      "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldier",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "published": "2026-12-03T19:22:03+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -253,6 +614,25 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T18:50:25+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
       "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
       "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
@@ -322,7 +702,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -335,13 +715,13 @@
       "published": "2026-12-03T18:26:41+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -354,13 +734,13 @@
       "published": "2026-12-03T18:20:11+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -373,13 +753,13 @@
       "published": "2026-12-03T18:07:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -392,13 +772,13 @@
       "published": "2026-12-03T18:05:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -411,13 +791,13 @@
       "published": "2026-12-03T18:02:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -436,7 +816,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -455,7 +835,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -468,13 +848,13 @@
       "published": "2026-12-03T17:46:52+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -487,13 +867,13 @@
       "published": "2026-12-03T17:39:19+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -506,13 +886,13 @@
       "published": "2026-12-03T17:38:17+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -525,13 +905,13 @@
       "published": "2026-12-03T17:36:24+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -544,13 +924,13 @@
       "published": "2026-12-03T17:34:33+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -563,13 +943,13 @@
       "published": "2026-12-03T17:29:25+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -582,13 +962,13 @@
       "published": "2026-12-03T17:27:47+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -601,51 +981,32 @@
       "published": "2026-12-03T17:18:12+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Община Бургас отличи 560 ученици с високи постижения в образованието, науката, изкуствата и спорта",
-      "summary": "Общо 560 ученици от Бургас с високи постижения в областта на образованието, науката, изкуствата и спорта бяха отличени на тържествена церемония в атриума на Бургаския свободен университет. Събитието се проведе в навечерието на празника на града – Никулден, и с",
-      "url": "https://www.bta.bg/bg/news/lik/1260517-obshtina-burgas-otlichi-560-uchenitsi-s-visoki-postizheniya-v-obrazovanieto-nau",
-      "published": "2026-12-03T17:17:40+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 25,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T17:17:29+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 32,
+      "priority_score": 34,
       "priority_breakdown": {
-        "economic_significance": 0,
+        "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 100,
+        "strategic_significance": 32,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -658,13 +1019,13 @@
       "published": "2026-12-03T17:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -683,46 +1044,8 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Търси се решение за осигуряване на допълнителните средства за физкултурния салон на Италианския лицей в Горна баня, каза Евтим Милошев",
-      "summary": "Народният представител от „Продължаваме промяната“ Иво Михайлов представи на днешното заседание на парламентарната комисия по културата и медиите пред министъра Евтим Милошев казус, свързан с необходимостта от допълнително финансиране за изграждането на физкул",
-      "url": "https://www.bta.bg/bg/news/lik/1260546-tarsi-se-reshenie-za-osiguryavane-na-dopalnitelnite-sredstva-za-fizkulturniya-sa",
-      "published": "2026-12-03T17:13:29+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 44,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 74,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Само един кандидат е допуснат до конкурса за изпълнителен директор на Националния фонд „Култура“, каза министърът на културата Евтим Милошев",
-      "summary": "Само един от петимата кандидати за длъжността изпълнителен директор на Националния фонд „Култура“ (НФК) е допуснат до следващия етап на конкурса. Това бе оповестено от министъра на културата Евтим Милошев по време на днешното заседание на парламентарната комис",
-      "url": "https://www.bta.bg/bg/news/lik/1260535-samo-edin-kandidat-e-dopusnat-do-konkursa-za-izpalnitelen-direktor-na-natsionaln",
-      "published": "2026-12-03T17:09:22+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -734,13 +1057,13 @@
       "published": "2026-12-03T17:06:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -753,33 +1076,14 @@
       "published": "2026-12-03T17:05:00+00:00",
       "feed_id": "council-press",
       "publisher": "Съвет на ЕС",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Предизвикателствата пред хората с увреждания обсъдиха експерти на кръгла маса, организирана от Съюза на инвалидите в България",
-      "summary": "Предизвикателствата пред хората с увреждания обсъдиха експерти на кръгла маса „За достоен живот и достъпна България“, организирана от Съюза на инвалидите в България (СИБ). Събитието е по повод Международния ден на хората с увреждания. Основният фокус на дискус",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1260528-predizvikatelstvata-pred-horata-s-uvrezhdaniya-obsadiha-eksperti-na-kragla-masa-",
-      "published": "2026-12-03T17:04:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -791,13 +1095,13 @@
       "published": "2026-12-03T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -816,7 +1120,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -829,33 +1133,14 @@
       "published": "2026-12-03T16:57:33+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T16:49:43+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -867,13 +1152,13 @@
       "published": "2026-12-03T16:46:35+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -886,13 +1171,13 @@
       "published": "2026-12-03T16:43:02+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 58,
+      "priority_score": 57,
       "priority_breakdown": {
         "economic_significance": 68,
         "national_impact": 61,
         "household_business_impact": 59,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -905,13 +1190,13 @@
       "published": "2026-12-03T16:41:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 25,
+      "priority_score": 24,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1012,25 +1297,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
-      "summary": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than d",
-      "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
-      "published": "2026-12-03T16:00:19+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Румъния иска да използва опита на Гърция, за да намали бюджетния дефицит",
       "summary": "",
@@ -1065,272 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-      "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its site",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-      "published": "2026-12-03T15:39:28+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines,",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "published": "2026-12-03T15:37:09+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "IT секторът в България затяга наемането, но запазва заплатите",
-      "summary": "Все по-малко обяви, все повече кандидатури, но все така високи заплати. Българският IT сектор става по-селективен в наемането, а търсенето на кадри се измества към изкуствения интелект, данните и дигиталната инфраструктура",
-      "url": "https://www.economic.bg/bg/a/view/it-sektoryt-v-bylgarija-zatjaga-naemaneto-no-zapazva-zaplatite",
-      "published": "2026-12-03T15:35:23+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 45,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "What is behind Iran chemical weapons warning?",
-      "summary": "As Netanyahu ally Israel Katz warns of a new chemical weapons threat from Iran, experts tell DW the allegations deserve scrutiny but do not yet prove an imminent danger.",
-      "url": "https://www.dw.com/en/what-is-behind-iran-chemical-weapons-warning/a-80130691?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-03T15:26:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T15:17:53+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Présidentielle : comment les autorités se préparent face à la désinformation et aux cyberattaques",
-      "summary": "Experts et responsables politiques mettent en garde contre le risque d'ingérences pendant la campagne.",
-      "url": "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-03T15:13:40+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Nvidia оглавява спадовете на Wall Street преди изслушването на Хуанг пред Сената*",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/440465-nvidia-oglavyava-spadovete-na-wall-street-predi-izslushvaneto-na-huang-pred-senata",
-      "published": "2026-12-03T15:09:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
-      "summary": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
-      "url": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall",
-      "published": "2026-12-03T15:03:50+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Новият режим на ЕС за внос на стомана поражда сериозни опасения за изпълнението на инфраструктурни проекти в Европа",
-      "summary": "Новият режим на Европейския съюз за внос на стомана поражда сериозни опасения за изпълнението на стратегически проекти в Европа. Намаляването на тарифните квоти и въвеждането на 50% мито за вноса над тях създават предпоставки за повишаване на цените на строите",
-      "url": "https://www.economic.bg/bg/a/view/novijat-rejim-na-es-za-vnos-na-stomana-porajda-seriozni-opasenija-za-izpylnenieto-na-infrastrukturni-proekti-v-evropa",
-      "published": "2026-12-03T15:02:15+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 42,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
-      "summary": "The current El Niño is the strongest since modern measurements began in 1950 and is expected to peak around December or January, the World Meteorological Organization says. The UN agency warns its impacts will continue well into 2027.",
-      "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
-      "published": "2026-12-03T15:01:44+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Технологичните акции падат заради опасения за сигурността на криптирането",
-      "summary": "Акциите на Уолстрийт поевтиняха в четвъртък водени от спада при Nvidia и под натиска на опасенията, че изкуственият интелект може да застраши съществуващата инфраструктура за киберсигурност. Индексът S&P 500 се понижи с 0.7%, а Nasdaq Composite загуби 0.5%. Do",
-      "url": "https://www.economic.bg/bg/a/view/tehnologichnite-akcii-padat-zaradi-opasenija-za-sigurnostta-na-kriptiraneto",
-      "published": "2026-12-03T14:58:40+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "British police fly to Grenada to investigate suspicious death of UK national",
-      "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an alm",
-      "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-      "published": "2026-12-03T14:57:17+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-      "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
-      "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-03T14:57:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T14:55:41+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
