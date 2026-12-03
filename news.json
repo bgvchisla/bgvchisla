@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T22:31:12.920409+00:00",
-  "last_checked_at": "2026-12-02T22:31:12.920426+00:00",
+  "updated_at": "2026-12-03T00:32:27.224651+00:00",
+  "last_checked_at": "2026-12-03T00:32:27.224668+00:00",
   "items": [
     {
       "section": "europe",
@@ -9,7 +9,7 @@
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:23:32+00:00",
+      "published": "2026-12-03T00:15:42+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -24,11 +24,106 @@
     },
     {
       "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+      "summary": "Naftali Bennett has rejected a minority government that would rely on an Arab-led bloc for support. The move narrows former military chief Gadi Eisenkot's path to replacing incumbent Benjamin Netanyahu.",
+      "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-03T00:11:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row i",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+      "published": "2026-12-03T00:01:35+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+      "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again cal",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "published": "2026-12-02T23:48:51+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
       "source": "BBC News – Свят",
-      "title": "US Supreme Court weighs state bans on assault-style rifles",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:41:16+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
+      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military h",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "published": "2026-12-02T23:30:57+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
       "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
       "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:20:42+00:00",
+      "published": "2026-12-02T23:01:50+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -39,6 +134,82 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Syrian ex-general accused over chemical weapons use held in France",
+      "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebano",
+      "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+      "published": "2026-12-02T22:56:58+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Socialists cornered as EU conservatives refuse to shun the far right",
+      "summary": "Despite deadlock the Socialists and Democrats will continue negotiations even though the group \"is considering a scenario of no deal,\" an official said.",
+      "url": "https://www.politico.eu/article/eu-socialists-cornered-deadlock-far-right-manfred-weber-iratxe-garcia-valerie-hayer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-02T22:53:38+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Съвет на Европейския съюз",
+      "title": "Roadworthiness package: Council and Parliament agree on updated EU rules on inspections of vehicles and their registration",
+      "summary": "Council and Parliament reach a provisional agreement on the roadworthiness package, updating rules on inspections of vehicles and their registration.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+      "published": "2026-12-02T22:50:00+00:00",
+      "feed_id": "council-press",
+      "publisher": "Съвет на ЕС",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "NATO’s fear of escalation divides allies on responding to Russia",
+      "summary": "Alliance foreign ministers failed to agree on any measures to deter Russia during their meeting on Wednesday.",
+      "url": "https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-02T22:33:35+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
       }
     },
     {
@@ -88,13 +259,13 @@
       "published": "2026-12-02T21:24:29+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -113,7 +284,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -126,13 +297,13 @@
       "published": "2026-12-02T21:02:57+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -145,13 +316,13 @@
       "published": "2026-12-02T21:00:38+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -164,13 +335,13 @@
       "published": "2026-12-02T20:42:41+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -189,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -202,13 +373,13 @@
       "published": "2026-12-02T20:23:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -221,13 +392,13 @@
       "published": "2026-12-02T20:17:45+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -240,13 +411,13 @@
       "published": "2026-12-02T20:10:50+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -265,7 +436,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -278,13 +449,13 @@
       "published": "2026-12-02T20:00:04+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -297,13 +468,13 @@
       "published": "2026-12-02T20:00:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -316,13 +487,13 @@
       "published": "2026-12-02T19:58:35+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -335,13 +506,13 @@
       "published": "2026-12-02T19:44:09+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -354,13 +525,13 @@
       "published": "2026-12-02T19:43:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -493,25 +664,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
-      "summary": "Main business association chief says immigration is good and ‘orderly regularisation’ vital to ease labour shortages Spain’s far-right Vox party is facing growing pushback over its plans for mass deportations as the head of the country’s business lobby defende",
-      "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
-      "published": "2026-12-02T19:01:20+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 94
       }
@@ -784,25 +936,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:43:20+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Данните за по-бавната инфлация в еврозоната окрилиха европейските борсови индекси",
       "summary": "",
@@ -938,7 +1071,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thou",
+      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on ‘special’, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer th",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
       "published": "2026-12-02T17:24:44+00:00",
       "feed_id": "guardian-world",
@@ -1008,25 +1141,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
-      "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats",
-      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-      "published": "2026-12-02T17:12:21+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -1217,120 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "SOFIX се повиши с над 2% до 2226 пункта, акциите на \"Еврохолд\" поскъпнаха с 6,6%",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/440409-sofix-se-povishi-s-nad-2-do-2226-punkta-aktsiite-na-evrohold-poskapnaha-s-66",
-      "published": "2026-12-02T16:52:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Вечерни новини: Рокади в БДЖ; Държавата влиза в надзора на INSAIT; Платени магистрали",
-      "summary": "Кадрови рокади в железниците, нови правила за надзора на INSAIT и планове за платени магистрали. Междувременно студът тласка потреблението на ток към рекорд. Най-важното от деня – във вечерния обзор на Economic.bg",
-      "url": "https://www.economic.bg/bg/a/view/vecherni-novini-rokadi-v-bdj-dyrjavata-vliza-v-nadzora-na-insait-plateni-magistrali",
-      "published": "2026-12-02T16:50:05+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Media advisory - Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026",
-      "summary": "Main agenda items, approximate timing, public sessions and press opportunities.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/media-advisory-competitiveness-council-internal-market-and-industry-research-and-space-of-3-and-4-december-2026/",
-      "published": "2026-12-02T16:50:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
-      "summary": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within.",
-      "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-02T16:49:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "ЕИБ отпуска 183.5 млн. евро на София за транспорт и инфраструктура",
-      "summary": "Столична община вече има подписан договор с Европейската инвестиционна банка (ЕИБ) за заем в размер на 183.5 млн. евро, предназначен за обновяване на градския транспорт и транспортната инфраструктура в София. Средствата представляват половината от рекордния дъ",
-      "url": "https://www.economic.bg/bg/a/view/eib-otpuska-183-5-mln-evro-na-sofija-za-transport-i-infrastruktura",
-      "published": "2026-12-02T16:38:16+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 36,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Коледни оферти от Vivacom за EON TV и бърз оптичен интернет",
-      "summary": "Vivacom допълва коледните предложения с комбинирани пакети EON телевизия и високоскоростен оптичен интернет на цени от 16,90 евро на месец и с включен спортен пакет DiemaXtra за 6 или 24 месеца в зависимост от избрания пакет. До 7 януари 2027 г. клиентите на т",
-      "url": "https://www.economic.bg/bg/a/view/koledni-oferti-ot-vivacom-za-eon-tv-i-byrz-optichen-internet",
-      "published": "2026-12-02T16:29:48+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
       }
     }
   ],
