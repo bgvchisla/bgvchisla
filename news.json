@@ -1,8 +1,578 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T17:33:45.215508+00:00",
-  "last_checked_at": "2026-12-04T17:33:45.215526+00:00",
+  "updated_at": "2026-12-04T18:32:24.093544+00:00",
+  "last_checked_at": "2026-12-04T18:32:24.093557+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:24:10+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:19:52+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+      "summary": "Authorities said the incident took place at a non-nuclear production site within the atomic research center.",
+      "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-04T18:13:57+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Girl dies after incident on small boat trying to cross Channel",
+      "summary": "Police say investigation has begun into death of the child, who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical tre",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "published": "2026-12-04T18:08:58+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "ECB’s Lagarde is heading to Davos",
+      "summary": "Christine Lagarde said on the ECB’s intranet that she intends to accept the job of WEF Chair.",
+      "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-04T18:07:52+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Светлините на коледната елха грейнаха тази вечер в Ловеч",
+      "summary": "Светлините на коледната елха грейнаха тази вечер в Ловеч пред погледа на малки и големи. Естественото дърво пред сградата на Общината заблестя празнично и даде начало на разнообразните инициативи, които очакват ловчалии през декември, посветени на коледните и",
+      "url": "https://www.bta.bg/bg/news/lik/1261467-svetlinite-na-kolednata-elha-greynaha-tazi-vecher-v-lovech",
+      "published": "2026-12-04T18:06:17+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Георги Рангелов получи Академичната награда на Великотърновския университет на тържество за студентския празник",
+      "summary": "С тържествено събрание във Великотърновския университет „Св. св. Кирил и Методий“ беше отбелязан предстоящият студентски празник – 8 декември. В Аулата на висшето училище бяха връчени отличия на изявени студенти, а по традиция един от тях зае ректорския пост з",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261461-georgi-rangelov-poluchi-akademichnata-nagrada-na-velikotarnovskiya-universitet-n",
+      "published": "2026-12-04T18:04:48+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Коледната елха в Гоце Делчев бе тържествено осветена, ученик от НПГ „Димитър Талев“ запали светлините",
+      "summary": "Коледната елха в центъра на Гоце Делчев бе тържествено осветена тази вечер с празнична програма, в която участваха деца от детски градини и танцови школи в града. Светлините на елхата бяха запалени от осмокласника Димитър Христов от Неврокопската професионална",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261457-kolednata-elha-v-gotse-delchev-be-tarzhestveno-osvetena-uchenik-ot-npg-dimitar",
+      "published": "2026-12-04T18:03:22+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Началниците на отбраната на България, Турция и Румъния обсъдиха сигурността в Черно море на среща в Анкара",
+      "summary": "Началниците на отбраната на България, Турция и Румъния се срещнаха днес в Анкара, за да обсъдят сигурността и стабилността в Черно море и възможностите за регионално военно сътрудничество, съобщи ТРТ Хабер. Домакин на срещата беше началникът на турския Генерал",
+      "url": "https://www.bta.bg/bg/news/balkans/1261468-nachalnitsite-na-otbranata-na-balgariya-turtsiya-i-rumaniya-obsadiha-sigurnostt",
+      "published": "2026-12-04T18:02:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
+      "summary": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\" DW has more.",
+      "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-04T18:02:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Шофьор на автомобил пострада при катастрофа край шуменското село Ивански, движението по път II-73 при разклона за селото е затруднено",
+      "summary": "Движението по път II-73 при разклона за с. Ивански е затруднено заради пътнотранспортно произшествие, при което пострада шофьор на автомобил, съобщи говорителят на Областната дирекция (ОД) на МВР в Шумен Ася Аспарухова. По първоначална информация водач на авто",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261453-shofyor-na-avtomobil-postrada-pri-katastrofa-kray-shumenskoto-selo-ivanski-dviz",
+      "published": "2026-12-04T18:01:42+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 25,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Коледната елха в Петрич грейна в градския парк с празнична програма",
+      "summary": "Светлините на 12-метровата коледна елха в Петрич бяха запалени тази вечер в градския парк с празнична програма, песни и танци. Събитието постави началото на коледните тържества в общината, а кметът Димитър Бръчков отправи пожелание за здраве, семейна топлина и",
+      "url": "https://www.bta.bg/bg/news/lik/1261463-kolednata-elha-v-petrich-greyna-v-gradskiya-park-s-praznichna-programa",
+      "published": "2026-12-04T18:00:18+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Министърът на правосъдието Николай Найденов обсъди с еврокомисар Майкъл Макграт напредъка на съдебната реформа в България",
+      "summary": "Министърът на правосъдието Николай Найденов обсъди с европейския комисар за демокрацията, правосъдието, върховенството на закона и защитата на потребителите Майкъл Макграт напредъка на съдебната реформа в България, съобщиха от пресцентъра на Министерството на",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261443-ministarat-na-pravosadieto-nikolay-naydenov-obsadi-s-evrokomisar-maykal-makgrat-",
+      "published": "2026-12-04T17:56:53+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "С празнична програма кърджалийци отпразнуваха включването на светлините на коледната елха",
+      "summary": "Празнична програма предшестваше тържественото включване на светлините на градската коледна елха в центъра на Кърджали. Част от празника бяха деца от града, които представиха свои изпълнения в празничен концерт пред жители и гости на Кърджали. Нека запазим добр",
+      "url": "https://www.bta.bg/bg/news/lik/1261460-s-praznichna-programa-kardzhaliytsi-otpraznuvaha-vklyuchvaneto-na-svetlinite-na-",
+      "published": "2026-12-04T17:54:11+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "„Дядо Коледа и приятели“ е най-сърдечната и истинска изложба в Пловдив, каза пред БТА художникът и график Моника Роменска",
+      "summary": "Традиционната колективна изложба „Дядо Коледа и приятели“ беше открита в сутеренната зала на Постоянна експозиция „Мексиканско изкуство“ в Стария град в Пловдив. По покана на куратора Моника Роменска в нея всяка година взимат участие живописци, графици, скулпт",
+      "url": "https://www.bta.bg/bg/news/lik/1261464--dyado-koleda-i-priyateli-e-nay-sardechnata-i-istinska-izlozhba-v-plovdiv-kaza",
+      "published": "2026-12-04T17:53:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Кметът на Варна е внесъл в Общинския съвет предложение за изменение на устройствения план на квартал „Чайка“",
+      "summary": "Кметът на Варна Благомир Коцев внесе в Общинския съвет предложение за изработване на проект за частично изменение на подробния устройствен план (ПУП) за регулация и застрояване на жилищния комплекс „Чайка“, съобщиха от Общината. Предложението включва и одобряв",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261440-kmetat-na-varna-e-vnesal-v-obshtinskiya-savet-predlozhenie-za-izmenenie-na-ustro",
+      "published": "2026-12-04T17:50:19+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Каменна композиция в Ловеч отбелязва 55 години партньорство с германския град Ерфурт",
+      "summary": "По повод 55-годишнината от подписването на споразумението за партньорство между побратимените градове Ловеч и Ерфурт, Германия, бе открита каменна композиция с гербовете на двата града и „Градина на побратимените градове“. Присъстваха ръководството на Община Л",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261433-kamenna-kompozitsiya-v-lovech-otbelyazva-55-godini-partnyorstvo-s-germanskiya-gr",
+      "published": "2026-12-04T17:49:20+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+      "summary": "The bloc wants to restrict exports of valuable waste materials under its Circular Economy Act to shore up supplies for European industry.",
+      "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-04T17:48:07+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "България подкрепя по-ефективни европейски партньорства в науката и иновациите, каза в Брюксел заместник-министърът на образованието Николай Витанов",
+      "summary": "Европейските партньорства в областта на научните изследвания и иновациите трябва да бъдат отворени за участие на всички държави членки, да отчитат националните приоритети и да създават условия за привличане на повече публични и частни инвестиции. Това каза зам",
+      "url": "https://www.bta.bg/bg/news/lik/1261459-balgariya-podkrepya-po-efektivni-evropeyski-partnyorstva-v-naukata-i-inovatsiite",
+      "published": "2026-12-04T17:47:58+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Картините на Румяна Иванова продължават да разкриват скрити светове, каза съпругът на художничката при откриването на изложба в нейна памет",
+      "summary": "Картините на Румяна Иванова продължават да разкриват скрити светове, каза съпругът й Иван Радушев при откриването на изложба в нейна памет в Художествената галерия „Проф. Илия Петров“ в Разград. Експозицията „Този… божествен дар – светлината“ представя творби",
+      "url": "https://www.bta.bg/bg/news/lik/1261458-kartinite-na-rumyana-ivanova-prodalzhavat-da-razkrivat-skriti-svetove-kaza-sapr",
+      "published": "2026-12-04T17:45:25+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Светлините на коледната елха грейнаха в центъра на Троян",
+      "summary": "Граждани и гости на Троян се събраха на площад „Възраждане“ за тържественото запалване на светлините на коледната елха, разположена пред сградата на Общината. Празничната програма започна с изпълнения на Представителния общински духов оркестър с мажоретки. И т",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261430-svetlinite-na-kolednata-elha-greynaha-v-tsentara-na-troyan",
+      "published": "2026-12-04T17:43:37+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Община Казанлък обявява конкурс за избор на нов директор на Общинската библиотека „Искра“",
+      "summary": "Община Казанлък обявява конкурс за избор на нов директор на Общинската библиотека (ОБ) „Искра“, съобщиха от местната администрация. Спечелилият ще наследи настоящия ръководител Теодора Георгиева, чиито мандат изтича. Желаещите да управляват и развиват институц",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261426-obshtina-kazanlak-obyavyava-konkurs-za-izbor-na-nov-direktor-na-obshtinskata-bib",
+      "published": "2026-12-04T17:42:56+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Руското правителство е платило на рафинериите компенсации за 41 млрд. долара",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/440541-ruskoto-pravitelstvo-e-platilo-na-rafineriite-kompensatsii-za-41-mlrd-dolara",
+      "published": "2026-12-04T17:42:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Първата и единствена в България десетметрова плетена коледна елха грейна във Велико Търново",
+      "summary": "Първата и единствена в България десетметрова плетена коледна елха беше официално открита на Централния пазар във Велико Търново. Наречена „Дървото на доброто“, тя е резултат от инициативата „Доброто плетем заедно“, в която се включиха 345 участници от различни",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1261382-parvata-i-edinstvena-v-balgariya-desetmetrova-pletena-koledna-elha-greyna-vav-ve",
+      "published": "2026-12-04T17:41:14+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "SOFIX отчете над 4% ръст за седмицата до малко под 2290 пункта",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440542-sofix-otchete-nad-4-rast-za-sedmitsata-do-malko-pod-2290-punkta",
+      "published": "2026-12-04T17:41:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Cuba: Plane drops 'independence' leaflets over Havana",
+      "summary": "The pamphlets, entitled \"The Declaration of Independence of the Cuban People,\" called for freedom of expression, religious freedom and a free press. Shortly after, a military jet flew over Havana.",
+      "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-04T17:38:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
+      "summary": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands' tech giant ASML.",
+      "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-04T17:36:03+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 47,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 76,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Четиринадесетото издание на форума „Малки графични форми“ бе открито в галерия „Графикарт“ в София",
+      "summary": "Четиринадесетото издание на форума „Малки графични форми“ бе открито в галерия „Графикарт“ в София. Изложбата представя селекция от графики в малък формат на млади и утвърдени графици. В експозицията участват творби на художници от секция „Графика и илюстрация",
+      "url": "https://www.bta.bg/bg/news/lik/1261448-chetirinadesetoto-izdanie-na-foruma-malki-grafichni-formi-be-otkrito-v-galeriy",
+      "published": "2026-12-04T17:34:01+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained ove",
+      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+      "published": "2026-12-04T17:33:32+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T17:30:48+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -101,8 +671,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Disclaimer about Gaza film at Hayward Gallery ‘outrageous and unnecessary’, says artist",
-      "summary": "Nan Goldin ‘upset’ at Southbank Centre’s statement saying work does not represent its views and opinions Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Ga",
+      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+      "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as",
       "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
       "published": "2026-12-04T17:11:00+00:00",
       "feed_id": "guardian-world",
@@ -115,44 +685,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "В Разград бе открита изложбата „На дарителя – с благодарност“",
-      "summary": "Изложба в Разград отдава признание на дарителите и техния принос за съхраняването на историята. Експозицията „На дарителя – с благодарност“, подредена в Етнографския музей, включва дарения, постъпили във фондовете на Регионалния исторически музей през последни",
-      "url": "https://www.bta.bg/bg/news/lik/1261431-v-razgrad-be-otkrita-izlozhbata-na-daritelya-s-blagodarnost-",
-      "published": "2026-12-04T17:10:36+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Грейна коледната елха в Габрово",
-      "summary": "Грейна коледната елха в Габрово. За настроението на събралите се деца и родители на площад \"Възраждане\" в центъра на града допринесоха празнични песни, изпълнени от оркестър „Габрово“, а актьори от Държавен куклен театър – Габрово представиха коледен спектакъл",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261405-greyna-kolednata-elha-v-gabrovo",
-      "published": "2026-12-04T17:05:19+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -175,22 +707,22 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "В Художествената галерия „Николай Павлович“ в Свищов откриха изложба с творчеството на Пламен Кирчев",
-      "summary": "В Художествената галерия „Николай Павлович“ в Свищов официално откриха изложба, която показва произведения на свищовлията Пламен Кирчев. За първи път пред публика се представят картини на твореца и многостранното му творчество. За живота на художника и неговот",
-      "url": "https://www.bta.bg/bg/news/lik/1261416-v-hudozhestvenata-galeriya-nikolay-pavlovich-v-svishtov-otkriha-izlozhba-s-tvo",
-      "published": "2026-12-04T17:03:26+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T17:01:21+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 0,
+        "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 90
+        "source_reliability": 95
       }
     },
     {
@@ -214,29 +746,10 @@
     },
     {
       "section": "bulgaria",
-      "source": "БТА",
-      "title": "Работата по обработване на улиците срещу заледяване в София ще продължи и през нощта",
-      "summary": "Работата по обработката на улиците срещу заледяване продължава и през нощта, предвид очакваните ниски температури, с разпръскване на смеси против заледяване и допълнителни обработки при необходимост, особено на опасни и стръмни участъци, съобщиха от пресцентър",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261404-rabotata-po-obrabotvane-na-ulitsite-sreshtu-zaledyavane-v-sofiya-shte-prodalzhi-",
-      "published": "2026-12-04T16:58:11+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Как домакинствата свиват основните си разходите заради по-скъпата енергия в ЕС?",
+      "title": "Как домакинствата свиват основните си разходи заради по-скъпата енергия в ЕС?",
       "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/440499-kak-domakinstvata-svivat-osnovnite-si-razhodite-zaradi-po-skapata-energiya-v-es",
+      "url": "https://www.investor.bg/a/518-energetika/440499-kak-domakinstvata-svivat-osnovnite-si-razhodi-zaradi-po-skapata-energiya-v-es",
       "published": "2026-12-04T16:53:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
@@ -270,25 +783,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "В Трън грейнаха светлините на най-високата жива коледна елха в област Перник",
-      "summary": "Светлините на най-високата жива коледна елха в област Перник грейнаха тази вечер в Трън. Кметът на общината Цветислава Цветкова заедно с присъстващите на тържеството отброи от десет до едно, след което празничното осветление бе включено. Дървото, което се нами",
-      "url": "https://www.bta.bg/bg/news/lik/1261413-v-tran-greynaha-svetlinite-na-nay-visokata-zhiva-koledna-elha-v-oblast-pernik",
-      "published": "2026-12-04T16:52:27+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Euronews",
       "title": "Eisenkot promises new Israel government next week without Netanyahu",
@@ -308,22 +802,22 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Премиерът Румен Радев връчи годишната държавна награда „Св. Паисий Хилендарски“ за 2026 г., присъдена на скулптора Вежди Рашидов",
-      "summary": "Министър-председателят Румен Радев връчи днес годишната държавна награда „Св. Паисий Хилендарски“ за 2026 г., присъдена на скулптора Вежди Рашидов. Отличието прие съпругата му д-р Снежана Бахарова-Рашидова. Церемонията се състоя в Националната галерия „Квадрат",
-      "url": "https://www.bta.bg/bg/news/lik/1261376-premierat-rumen-radev-vrachi-godishnata-darzhavna-nagrada-sv-paisiy-hilendarsk",
-      "published": "2026-12-04T16:47:14+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
+      "summary": "“Keep the insults coming,” one venture capitalist quipped in response to statements that France is ”irrelevant” on tech.",
+      "url": "https://www.politico.eu/article/ridiculous-france-tech-titans-lash-out-at-us-silicon-valley-founder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-04T16:46:30+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
       "priority_breakdown": {
         "economic_significance": 0,
-        "national_impact": 61,
+        "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 90
+        "source_reliability": 92
       }
     },
     {
@@ -347,82 +841,6 @@
     },
     {
       "section": "bulgaria",
-      "source": "БТА",
-      "title": "Нерегистриран склад с над 20 тона подправки и нерегламентирано производство на храни са установени в Сливен, обяви БАБХ",
-      "summary": "Българската агенция по безопасност на храните (БАБХ) съвместно със служители на сектор „Противодействие на икономическата престъпност“ към ОДМВР – Сливен установи нерегламентирани дейности по производство, обработка и съхранение на храни. По случая е образуван",
-      "url": "https://www.bta.bg/bg/news/economy/1261408-neregistriran-sklad-s-nad-20-tona-podpravki-i-nereglamentirano-proizvodstvo-na-h",
-      "published": "2026-12-04T16:39:17+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Областният управител на Ловеч обсъди с медици проблемите в интензивното отделение на болницата",
-      "summary": "Областният управител на Ловеч Пламен Христов посети Многопрофилната болница за активно лечение „Проф. д-р Параскев Стоянов“ в града заради сигнал за проблеми в работата на отделението по анестезиология и интензивно лечение, съобщи Севдалина Величкова, експерт",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261397-oblastniyat-upravitel-na-lovech-obsadi-s-meditsi-problemite-v-intenzivnoto-otdel",
-      "published": "2026-12-04T16:37:27+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Доброволчеството, дарителството и донорството и законодателството в тези области обсъдиха депутати, експерти и граждани",
-      "summary": "Доброволчеството, дарителството и донорството и законодателството в тези области обсъдиха народни представители, експерти и граждани на публична дискусия, организирана в Народното събрание от парламентарната комисия за прякото участие на гражданите и взаимодей",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261365-dobrovolchestvoto-daritelstvoto-i-donorstvoto-i-zakonodatelstvoto-v-tezi-oblast",
-      "published": "2026-12-04T16:36:21+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Министър Шишков ще посети областите Ловеч и Габрово в рамките на инициативата на МРРБ „Регионите говорят“",
-      "summary": "Министърът на регионалното развитие и благоустройството арх. Иван Шишков ще посети в понеделник, 7 декември, областите Ловеч и Габрово, където ще проведе срещи в рамките на инициативата на МРРБ „Регионите говорят“, съобщиха от Министерството. Преди срещите, от",
-      "url": "https://www.bta.bg/bg/news/economy/1261396-ministar-shishkov-shte-poseti-oblastite-lovech-i-gabrovo-v-ramkite-na-initsiativ",
-      "published": "2026-12-04T16:20:13+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "Economic.bg",
       "title": "По-слаб растеж и упорита инфлация: Прогнозата на ОИСР за България",
       "summary": "ОИСР прогнозира икономически растеж от 2.3% за България през 2027 г., висока инфлация и продължаващо нарастване на държавния дълг",
@@ -438,120 +856,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Нищо не може да се предприеме за добива на газ в Добруджа без съгласието на местните хора, каза Бойко Борисов в Добрич",
-      "summary": "Нищо не може да се предприеме във връзка с проучванията и евентуалния добив на шистов газ в Добруджа, ако местните хора не го искат и не са убедени в безопасността на проекта. Това заяви лидерът на ГЕРБ Бойко Борисов на брифинг в Добрич. Според него е необходи",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261378-nishto-ne-mozhe-da-se-predprieme-za-dobiva-na-gaz-v-dobrudzha-bez-saglasieto-na-",
-      "published": "2026-12-04T16:15:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 25,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Над 100 водачи са санкционирани за неправилно паркиране в Неделино, кметът настоява за индивидуална преценка при налагането на глоби",
-      "summary": "Над 100 водачи са санкционирани за неправилно спиране и паркиране при полицейска акция в Неделино на 3 декември, съобщи за БТА кметът на общината Боян Кехайов. Проверките са предприети след публикации в социалните мрежи и подаден сигнал до Областната дирекция",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261384-nad-100-vodachi-sa-sanktsionirani-za-nepravilno-parkirane-v-nedelino-kmetat-nas",
-      "published": "2026-12-04T16:11:39+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:09:39+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Над 110 състезатели от 14 клуба участват в Държавен турнир по спортна стрелба в Търговище",
-      "summary": "Над 110 състезатели от 14 клуба от страната участват в Държавен турнир по спортна стрелба с пневматична пушка и пистолет в Търговище. Надпреварата, която е за всички възрастови групи, започна днес и ще продължи до неделя, съобщиха от Спортен клуб по спортна ст",
-      "url": "https://www.bta.bg/bg/news/sport/1261383-nad-110-sastezateli-ot-14-kluba-uchastvat-v-darzhaven-turnir-po-sportna-strelba-",
-      "published": "2026-12-04T16:09:07+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Комисията за държавната награда „Св. Паисий Хилендарски“ е предложила Вежди Рашидов за отличието за 2026 г. преди кончината му",
-      "summary": "Вежди Рашидов е удостоен с годишната държавна награда „Св. Паисий Хилендарски“ за 2026 г. по предложение на комисия, назначена от министъра на културата преди кончината му. Това бе обявено по време на церемонията по връчването на отличието днес в Националната",
-      "url": "https://www.bta.bg/bg/news/lik/1261367-komisiyata-za-darzhavnata-nagrada-sv-paisiy-hilendarski-e-predlozhila-vezhdi-",
-      "published": "2026-12-04T16:09:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Две катастрофи станаха на едно и също място през 15 минути между село Соколовци и прохода Рожен",
-      "summary": "Две катастрофи станаха на едно и също място през 15 минути в участъка между смолянското село Соколовци и прохода Рожен, видя репортер на БТА. Очевидци разказаха пред БТА, че първоначално са се сблъскали два насрещно движещи се автомобила, а около 15 минути по-",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1261371-dve-katastrofi-stanaha-na-edno-i-sashto-myasto-prez-15-minuti-mezhdu-selo-sokolo",
-      "published": "2026-12-04T16:07:45+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -609,44 +913,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Вежди Рашидов беше ярък творец, който винаги оставяше диря след себе си, каза министър Евтим Милошев",
-      "summary": "Националната галерия „Квадрат 500“ е най-подходящото място за връчването на държавната награда „Св. Паисий Хилендарски“ на скулптора Вежди Рашидов. Това каза министърът на културата Евтим Милошев на церемонията по връчването на отличието, което прие съпругата",
-      "url": "https://www.bta.bg/bg/news/lik/1261339-vezhdi-rashidov-beshe-yarak-tvorets-koyto-vinagi-ostavyashe-dirya-sled-sebe-si-",
-      "published": "2026-12-04T15:56:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Млади художници от Силистра представиха изложба, посветена на Никулден",
-      "summary": "Традиционната благотворителна изложба за Никулден с творби на изобразителното и приложното изкуство представиха възпитаниците на Центъра за подкрепа на личностното развитие – Обединен детски комплекс в Силистра. Изложбата се провежда за 19-и път. Тя бе подреде",
-      "url": "https://www.bta.bg/bg/news/lik/1261350-mladi-hudozhnitsi-ot-silistra-predstaviha-izlozhba-posvetena-na-nikulden",
-      "published": "2026-12-04T15:55:34+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -747,25 +1013,6 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "French police arrest climate academic Andreas Malm",
-      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been detained by French authorities in Paris, loca",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "published": "2026-12-04T15:49:29+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
       "title": "Hungary’s prime minister says spying on critics was rife during Orbán’s tenure",
       "summary": "Péter Magyar says intelligence agency must be rebuilt after review finds it illegally gathered information on public figures Hungary’s prime minister, Péter Magyar, has said the country’s intelligence agency will need to be rebuilt after an internal review fou",
       "url": "https://www.theguardian.com/world/2026/dec/04/peter-magyar-viktor-orban-hungary-intelligence-agency",
@@ -803,25 +1050,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T15:41:38+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "„JPMorgan на Европа“ предизвиква най-голямата американска банка на нейна територия",
       "summary": "",
@@ -835,7 +1063,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -854,7 +1082,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -867,13 +1095,13 @@
       "published": "2026-12-04T15:09:08+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -892,7 +1120,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -905,13 +1133,13 @@
       "published": "2026-12-04T15:04:53+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -924,13 +1152,13 @@
       "published": "2026-12-04T15:00:00+00:00",
       "feed_id": "council-press",
       "publisher": "Съвет на ЕС",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -943,13 +1171,13 @@
       "published": "2026-12-04T14:59:42+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -962,13 +1190,13 @@
       "published": "2026-12-04T14:55:25+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -981,13 +1209,13 @@
       "published": "2026-12-04T14:52:51+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1000,13 +1228,13 @@
       "published": "2026-12-04T14:52:25+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1019,13 +1247,13 @@
       "published": "2026-12-04T14:46:45+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1038,13 +1266,13 @@
       "published": "2026-12-04T14:43:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1063,7 +1291,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1101,234 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South A",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "published": "2026-12-04T14:14:50+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Физик: Няма заплаха за България от пожара в руски ядрен обект",
-      "summary": "",
-      "url": "https://www.investor.bg/a/461-bloomberg-tv/440521-fizik-nyama-zaplaha-za-balgariya-ot-pozhara-v-ruski-yadren-obekt",
-      "published": "2026-12-04T14:13:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Дългоочакваният ремонт на Аспаруховия мост влиза в графика за 2027 г.",
-      "summary": "Дългоочакваният основен ремонт на Аспаруховия мост във Варна е заложен в плановете на Агенция „Пътна инфраструктура“ (АПИ) за 2027 г. Планът е обществената поръчка за ремонтните дейности на прогнозна стойност 16.4 млн. евро без ДДС да бъде обявена през април.",
-      "url": "https://www.economic.bg/bg/a/view/dylgoochakvanijat-remont-na-asparuhovija-most-vliza-v-grafika-za-2027-g",
-      "published": "2026-12-04T14:09:53+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 24,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-      "summary": "The discussions follow an agreement among EU leaders on a new format for the bloc’s participation in the talks.",
-      "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-04T14:09:10+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Footage shows man pulling unconscious biker off tracks seconds before train",
-      "summary": "CCTV footage shows a 59-year-old man pulling an unconscious motorcyclist off railway tracks moments before a passenger train speeds past in Da Nang, Vietnam.",
-      "url": "https://www.euronews.com/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train",
-      "published": "2026-12-04T14:03:09+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the",
-      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "published": "2026-12-04T14:00:55+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ОИСР очаква забавяне на икономическия растеж в България до 2,3% през 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440516-oisr-ochakva-zabavyane-na-ikonomicheskiya-rastezh-v-balgariya-do-23-prez-2027-g",
-      "published": "2026-12-04T14:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move t",
-      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-      "published": "2026-12-04T13:55:17+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Space: Council agrees to strengthen the EU’s space programme agency",
-      "summary": "Council adopts its negotiating position on the proposed regulation on the European Union Space Services Agency (EUSPA).",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency/",
-      "published": "2026-12-04T13:53:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Производителността на труда у нас ускорява ръст и през лятото",
-      "summary": "",
-      "url": "https://www.investor.bg/a/517-pazar-na-truda/440509-proizvoditelnostta-na-truda-u-nas-uskoryava-rast-i-prez-lyatoto",
-      "published": "2026-12-04T13:49:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Effie Awards България отличи най-ефективните маркетингови кампании за 2026 г.",
-      "summary": "Общо 17 награди – две златни, седем сребърни и осем бронзови – бяха присъдени в деветнадесетото издание на Effie Awards България. На церемония на 3 декември бяха отличени кампаниите, постигнали най-висока ефективност в маркетинговите комуникации през 2026 г. З",
-      "url": "https://www.economic.bg/bg/a/view/effie-awards-bylgarija-otlichi-naj-efektivnite-marketingovi-kampanii-za-2026-g",
-      "published": "2026-12-04T13:37:34+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T13:37:02+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
       }
