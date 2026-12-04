@@ -195,6 +195,28 @@ class RelatedCoverageTests(unittest.TestCase):
         self.assertEqual(grouped[0]["related_count"], 1)
         self.assertEqual(grouped[0]["related_items"][0]["url"], ruse["url"])
 
+    def test_nationwide_rzok_salary_protests_are_grouped_across_regions(self):
+        haskovo = {
+            "title": "Служители на РЗОК в Хасково се присъединиха към националния протест с искане за по-високи заплати",
+            "summary": "Работещите в районната здравноосигурителна каса настояват за увеличение на възнагражденията.",
+            "url": "https://example.com/news/rzok-haskovo",
+            "published": "2026-12-02T09:44:39+00:00",
+            "priority_score": 53,
+            "source": "БТА",
+        }
+        gabrovo = {
+            "title": "Служители на РЗОК – Габрово настояват за 350 евро допълнително към заплатите",
+            "summary": "Работещите в районната здравноосигурителна каса се включиха в националния протест.",
+            "url": "https://example.com/news/rzok-gabrovo",
+            "published": "2026-12-02T09:44:56+00:00",
+            "priority_score": 49,
+            "source": "БТА",
+        }
+        grouped = update_news.deduplicate_related_events([haskovo, gabrovo])
+        self.assertEqual(len(grouped), 1)
+        self.assertEqual(grouped[0]["related_count"], 1)
+        self.assertEqual(grouped[0]["related_items"][0]["url"], haskovo["url"])
+
     def test_unrelated_local_protests_are_not_automatically_grouped(self):
         water_protest = {
             "title": "Жители на квартал в Пловдив протестираха заради прекъснато водоснабдяване",
@@ -223,6 +245,19 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn("items=sortNewsChronologically(items);", homepage)
         self.assertNotIn("sortNewsByEditorialPriority", homepage)
         self.assertIn("if(tb!==ta)return tb-ta;", homepage)
+
+    def test_homepage_features_highest_scored_fresh_story_without_reordering(self):
+        homepage = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("function selectEditorialLead(items,now){", homepage)
+        self.assertIn("var leadItem=selectEditorialLead(items.slice(0,editorialTopCount),Date.now());", homepage)
+        self.assertIn("score>bestScore", homepage)
+        self.assertIn("if(tb!==ta)return tb-ta;", homepage)
+        self.assertIn("items=sortNewsChronologically(items);", homepage)
+
+    def test_news_workflow_requires_at_least_80_percent_healthy_feeds(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("required_ok = max(8, (total * 4 + 4) // 5)", workflow)
+        self.assertIn("Feed health below the 80% publication threshold", workflow)
 
     def test_homepage_does_not_defer_newer_stories_for_publisher_diversity(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")

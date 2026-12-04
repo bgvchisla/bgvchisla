@@ -134,6 +134,20 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
+ def test_news_scheduler_pr_skips_only_unrelated_analysis_preflight(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "feat/cloudflare-news-scheduler"',s)
+  self.assertIn('news_scheduler_only = (',s)
+  self.assertIn('".github/workflows/deploy-news-scheduler.yml"',s)
+  self.assertIn('"workers/news-scheduler/src/index.mjs"',s)
+  self.assertIn('"workers/news-scheduler/test/scheduler.test.mjs"',s)
+  self.assertIn('or news_scheduler_only',s)
+  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only or news_scheduler_only',s)
+  self.assertIn("github.head_ref == 'feat/cloudflare-news-scheduler'",s)
+  self.assertIn("feat/cloudflare-news-scheduler) ;;",s)
+  self.assertIn("python scripts/test_update_news.py",s)
+  self.assertIn("Test checked-out commit at exact CSS viewport sizes",s)
+
  def test_news_feed_only_pr_skips_only_analysis_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn('news_feed_only = (',s)

@@ -1862,6 +1862,23 @@ function isFreshLeadNews(item,now){
   var ageHours=((now===undefined?Date.now():now)-published)/3600000;
   return ageHours>=-NEWS_LEAD_FUTURE_TOLERANCE_HOURS&&ageHours<=NEWS_LEAD_MAX_AGE_HOURS;
 }
+function selectEditorialLead(items,now){
+  var best=null,bestScore=-Infinity,bestPublished=-Infinity;
+  var roundup=/^(?:latest news bulletin|daily news|news bulletin|daily roundup|новинарски бюлетин|дневен новинарски обзор)/i;
+  items.forEach(function(item){
+    if(!isFreshLeadNews(item,now))return;
+    var title=String(item&&item.title||"").trim();
+    if(roundup.test(title))return;
+    var score=Number(item&&item.priority_score);
+    if(!Number.isFinite(score))score=0;
+    var published=Date.parse(item.published);
+    if(!Number.isFinite(published))return;
+    if(!best||score>bestScore||(score===bestScore&&published>bestPublished)){
+      best=item;bestScore=score;bestPublished=published;
+    }
+  });
+  return best;
+}
 function sortNewsChronologically(items){
   function compare(a,b){
     var ta=a&&a.published?Date.parse(a.published):NaN;
@@ -1886,11 +1903,11 @@ function renderNews(target,items){
   var editorialTopCount=items.editorialTopCount;
   var root=$(target);if(!root)return;root.textContent="";
   if(!items.length){var empty=document.createElement("p");empty.className="news-empty";empty.textContent="Все още няма публикувани заглавия. Потокът се обновява автоматично.";root.appendChild(empty);return}
-  var leadItem=items.length&&isFreshLeadNews(items[0],Date.now())?items[0]:null;
+  var leadItem=selectEditorialLead(items.slice(0,editorialTopCount),Date.now());
   if(!leadItem){
     var freshnessNote=document.createElement("p");
     freshnessNote.className="news-stale-note";
-    freshnessNote.textContent="Няма публикация за водеща новина през последните 18 часа. Показваме последните проверени материали по значимост.";
+    freshnessNote.textContent="Няма достатъчно актуална и тематично релевантна водеща публикация през последните 18 часа. Показваме последните проверени материали в хронологичен ред.";
     root.appendChild(freshnessNote);
   }
   items.forEach(function(item,index){

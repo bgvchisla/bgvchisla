@@ -1,6 +1,8 @@
 name: Update institutional news feeds
 
 on:
+  # GitHub's schedule remains as a backup. Cloudflare Cron is the independent
+  # primary trigger; the shared cadence gate prevents duplicate fetches.
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
@@ -9,6 +11,8 @@ on:
     paths:
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
+      - "scripts/check_news_refresh_due.py"
+      - "scripts/test_news_refresh_due.py"
       - "scripts/create_or_update_news_pr.sh"
       - ".github/workflows/update-news.yml"
 
@@ -45,11 +49,24 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Enforce shared 15-minute refresh cadence
+        id: cadence
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python scripts/check_news_refresh_due.py
       - name: Test significance ranking, publisher diversity and event grouping
-        run: python scripts/test_update_news.py
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
+        run: |
+          python scripts/test_update_news.py
+          python scripts/test_news_refresh_due.py
       - name: Fetch and validate RSS/Atom headlines
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         run: python scripts/update_news.py
       - name: Validate feed health
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         run: |
           python - <<'PY'
           import json
@@ -61,8 +78,12 @@ jobs:
           ok, total = status.get("ok", 0), status.get("total", 0)
           if not data.get("items"):
               raise SystemExit("No news items available; refusing to publish an empty feed.")
-          if total < 1 or ok < max(8, (total + 1) // 2):
-              raise SystemExit(f"Too many failed news sources: {ok}/{total} succeeded.")
+          required_ok = max(8, (total * 4 + 4) // 5)
+          if total < 1 or ok < required_ok:
+              raise SystemExit(
+                  f"Feed health below the 80% publication threshold: "
+                  f"{ok}/{total} succeeded; need at least {required_ok}."
+              )
           print(f"News feed health: {ok}/{total} sources succeeded; {len(data['items'])} items.")
           if not data.get("updated_at") or not data.get("last_checked_at"):
               raise SystemExit("Missing news update/check timestamps.")
@@ -84,6 +105,7 @@ jobs:
           PY
 
       - name: Create a pull request for validated data
+        if: steps.cadence.outputs.run == 'true' || github.event_name == 'push'
         id: save
         env:
           GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}

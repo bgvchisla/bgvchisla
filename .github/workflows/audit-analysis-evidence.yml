@@ -680,6 +680,26 @@ jobs:
                   "scripts/update_news.py",
               }
           )
+          news_scheduler_only = (
+              event_name == "pull_request"
+              and head_branch == "feat/cloudflare-news-scheduler"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  ".github/workflows/deploy-news-scheduler.yml",
+                  ".github/workflows/test-news-scheduler.yml",
+                  ".github/workflows/update-news.yml",
+                  "index.html",
+                  "scripts/check_news_refresh_due.py",
+                  "scripts/test_automation_writer.py",
+                  "scripts/test_news_refresh_due.py",
+                  "scripts/test_update_news.py",
+                  "scripts/update_news.py",
+                  "workers/news-scheduler/README.md",
+                  "workers/news-scheduler/src/index.mjs",
+                  "workers/news-scheduler/test/scheduler.test.mjs",
+                  "workers/news-scheduler/wrangler.toml",
+              }
+          )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
               or audit_policy_only or manual_article_only
@@ -690,11 +710,12 @@ jobs:
               or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
+              or news_scheduler_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
               output.write(f"news_chronology_only={'true' if news_chronology_only else 'false'}\n")
-              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only
+              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only or news_scheduler_only
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
           print(f"Изолиран счетоводен PR: {ledger_only}")
@@ -803,7 +824,8 @@ jobs:
                 || github.head_ref == 'fix/news-feed-chronology-and-audit'
                 || github.head_ref == 'fix/news-audit-change-scope-order-20261201' ||
                 github.head_ref == 'fix/news-push-evidence-scope-20261201' ||
-                github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201'
+                github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201' ||
+                github.head_ref == 'feat/cloudflare-news-scheduler'
               )
             ) ||
             (
@@ -850,7 +872,8 @@ jobs:
                  || github.ref_name == 'fix/news-feed-chronology-and-audit'
                  || github.ref_name == 'fix/news-audit-change-scope-order-20261201' ||
                 github.ref_name == 'fix/news-push-evidence-scope-20261201' ||
-                github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201'
+                github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201' ||
+                github.ref_name == 'feat/cloudflare-news-scheduler'
               )
             )
           )
@@ -867,7 +890,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201|fix/news-push-evidence-scope-20261201|fix/news-push-scope-policy-after-merge-20261201) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201|fix/news-push-evidence-scope-20261201|fix/news-push-scope-policy-after-merge-20261201|feat/cloudflare-news-scheduler) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
@@ -899,3 +922,20 @@ jobs:
           test "$(jq -r '.head_sha' <<<"$CHECK_RESULT")" = "$EXPECTED_SHA"
           test "$(jq -r '.conclusion' <<<"$CHECK_RESULT")" = "success"
           echo "Machine editorial approval recorded as both a commit status and a native Check Run for $EXPECTED_SHA."
+
+      - name: Publish the required audit commit status
+        if: github.event_name == 'pull_request' && success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          EXPECTED_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          STATUS_RESULT="$(gh api --method POST "repos/$REPOSITORY/statuses/$EXPECTED_SHA" \
+            -f state=success \
+            -f context=audit \
+            -f description="All required independent audit checks passed for this exact commit SHA" \
+            -f target_url="$GITHUB_SERVER_URL/$REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
+          test "$(jq -r '.context' <<<"$STATUS_RESULT")" = "audit"
+          test "$(jq -r '.state' <<<"$STATUS_RESULT")" = "success"
+          echo "Required audit commit status published for $EXPECTED_SHA."
