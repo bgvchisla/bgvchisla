@@ -97,6 +97,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test editorial audit scope classification
+        run: python scripts/test_audit_scope.py
       - name: Verify automated data writer security controls
         run: python scripts/test_automation_writer.py
       - name: Test guarded automatic news publication
@@ -317,7 +319,10 @@ jobs:
           # All offline security, data, regression, and viewport checks still run.
           audit_workflow_only = (
               event_name == "pull_request"
-              and changed == {".github/workflows/audit-analysis-evidence.yml"}
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "scripts/test_audit_scope.py",
+              }
           )
           # The mobile navigation visibility fix is a tightly scoped frontend change.
           # Keep all offline security, regression, and exact-viewport tests, but do not
@@ -694,7 +699,16 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
               output.write(f"news_chronology_only={'true' if news_chronology_only else 'false'}\n")
-              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only
+              # Isolated frontend CSS fixes and the workflow policy regression test
+              # do not change editorial evidence. Keep both evidence lanes guarded
+              # for all other PRs; all offline and viewport checks still run.
+              skip_editorial_evidence = (
+                  news_feed_only
+                  or news_audit_scope_policy_only
+                  or news_push_scope_policy_only
+                  or accessibility_contrast_only
+                  or audit_workflow_only
+              )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
           print(f"Изолиран счетоводен PR: {ledger_only}")
