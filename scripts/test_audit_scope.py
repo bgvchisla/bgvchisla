@@ -25,6 +25,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIsNotNone(assignment)
         self.assertIn("accessibility_contrast_only", assignment.group(1))
         self.assertIn("audit_workflow_only", assignment.group(1))
+        self.assertIn("github.head_ref == 'fix/masthead-note-ci-scope-20261206'", self.workflow)
+        self.assertIn("github.head_ref == 'fix/masthead-note-contrast-current-main-20261206'", self.workflow)
         self.assertIn("github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
         self.assertIn("github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
         self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204) ;;", self.workflow)
