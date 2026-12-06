@@ -29,7 +29,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("github.head_ref == 'fix/masthead-note-contrast-current-main-20261206'", self.workflow)
         self.assertIn("github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
         self.assertIn("github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204) ;;", self.workflow)
+        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204|fix/masthead-note-ci-scope-20261206|fix/masthead-note-contrast-current-main-20261206) ;;", self.workflow)
         self.assertIn("github.head_ref == 'fix/ad-tagline-contrast-20261204'", self.workflow)
         self.assertIn("github.ref_name == 'fix/ad-tagline-contrast-20261204'", self.workflow)
 
