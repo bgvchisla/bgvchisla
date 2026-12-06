@@ -27,7 +27,9 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("audit_workflow_only", assignment.group(1))
         self.assertIn("github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
         self.assertIn("github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206) ;;", self.workflow)
+        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204) ;;", self.workflow)
+        self.assertIn("github.head_ref == 'fix/ad-tagline-contrast-20261204'", self.workflow)
+        self.assertIn("github.ref_name == 'fix/ad-tagline-contrast-20261204'", self.workflow)
 
     def test_both_evidence_lanes_use_the_same_gate(self):
         self.assertEqual(
