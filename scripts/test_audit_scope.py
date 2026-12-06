@@ -31,6 +31,12 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("github.head_ref == 'fix/ad-tagline-contrast-20261204'", self.workflow)
         self.assertIn("github.ref_name == 'fix/ad-tagline-contrast-20261204'", self.workflow)
 
+    def test_masthead_note_selector_removal_is_classified_as_accessibility_css_only(self):
+        self.assertIn('masthead_note_contrast_only = False', self.workflow)
+        self.assertIn('change_lines == ["-.masthead-note,"]', self.workflow)
+        self.assertIn('or masthead_note_contrast_only', self.workflow)
+        self.assertIn('accessibility_contrast_only or masthead_note_contrast_only or audit_workflow_only', self.workflow)
+
     def test_both_evidence_lanes_use_the_same_gate(self):
         self.assertEqual(
             self.workflow.count(
