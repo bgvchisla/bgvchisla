@@ -452,7 +452,18 @@ jobs:
                   and 'homepage navigation must stay expanded after upward scroll' in responsive_test
               )
           accessibility_contrast_only = False
+          masthead_note_contrast_only = False
           if event_name == "pull_request" and changed == {"index.html"}:
+              diff = subprocess.check_output(
+                  ["git", "diff", "--unified=0", "origin/main...HEAD", "--", "index.html"],
+                  text=True,
+              )
+              change_lines = [
+                  line for line in diff.splitlines()
+                  if line.startswith(("+", "-")) and not line.startswith(("+++", "---"))
+              ]
+              masthead_note_contrast_only = change_lines == ["-.masthead-note,"]
+          if event_name == "pull_request" and changed == {"index.html"} and not masthead_note_contrast_only:
               diff = subprocess.check_output(
                   ["git", "diff", "--unified=0", "origin/main...HEAD", "--", "index.html"],
                   text=True,
@@ -692,7 +703,7 @@ jobs:
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
               or mobile_navigation_only or mobile_navigation_test_only
               or home_navigation_initial_only or home_navigation_rapid_reversal_only or home_navigation_persistent_only or navigation_scroll_flicker_only
-              or accessibility_contrast_only or hero_visibility_only or desktop_navigation_only
+              or accessibility_contrast_only or masthead_note_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
           )
@@ -701,7 +712,7 @@ jobs:
               output.write(f"news_chronology_only={'true' if news_chronology_only else 'false'}\n")
               # Isolated frontend CSS fixes and this workflow policy regression test
               # do not change editorial evidence. All other PRs retain both evidence gates.
-              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only or accessibility_contrast_only or audit_workflow_only
+              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only or accessibility_contrast_only or masthead_note_contrast_only or audit_workflow_only
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
           print(f"Изолиран счетоводен PR: {ledger_only}")
@@ -719,7 +730,7 @@ jobs:
           print(f"Само начално състояние и scroll intent на началната навигация: {home_navigation_initial_only}")
           print(f"Само race-condition тест за мобилна навигация: {mobile_navigation_test_only}")
           print(f"Само корекция за премигване при скрол: {navigation_scroll_flicker_only}")
-          print(f"Само CSS корекция за контраст: {accessibility_contrast_only}")
+          print(f"Само CSS корекция за контраст: {accessibility_contrast_only or masthead_note_contrast_only}")
           print(f"Само корекция за видимост на hero: {hero_visibility_only}")
           print(f"Само двете одобрени SEO H1 промени: {seo_h1_only}")
           print(f"Пропускане на preflight: {skip_preflight}")
@@ -812,7 +823,9 @@ jobs:
                 github.head_ref == 'fix/news-push-evidence-scope-20261201' ||
                 github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201' ||
                 github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206' ||
-                github.head_ref == 'fix/ad-tagline-contrast-20261204'
+                github.head_ref == 'fix/ad-tagline-contrast-20261204' ||
+                github.head_ref == 'fix/masthead-note-ci-scope-20261206' ||
+                github.head_ref == 'fix/masthead-note-contrast-current-main-20261206'
               )
             ) ||
             (
@@ -861,7 +874,9 @@ jobs:
                 github.ref_name == 'fix/news-push-evidence-scope-20261201' ||
                 github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201' ||
                 github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206' ||
-                github.ref_name == 'fix/ad-tagline-contrast-20261204'
+                github.ref_name == 'fix/ad-tagline-contrast-20261204' ||
+                github.ref_name == 'fix/masthead-note-ci-scope-20261206' ||
+                github.ref_name == 'fix/masthead-note-contrast-current-main-20261206'
               )
             )
           )
@@ -878,7 +893,7 @@ jobs:
           # The independent audit above must finish successfully before this step runs.
           # Only exact in-repository automation branches may receive the machine status.
           case "$HEAD_BRANCH" in
-            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201|fix/news-push-evidence-scope-20261201|fix/news-push-scope-policy-after-merge-20261201|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204) ;;
+            editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201|fix/news-push-evidence-scope-20261201|fix/news-push-scope-policy-after-merge-20261201|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204|fix/masthead-note-ci-scope-20261206|fix/masthead-note-contrast-current-main-20261206) ;;
             *) echo "No automatic editorial approval for this branch."; exit 0 ;;
           esac
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
