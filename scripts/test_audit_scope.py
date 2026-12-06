@@ -18,12 +18,13 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("accessibility_contrast_only = False", self.workflow)
         self.assertIn("or accessibility_contrast_only", self.workflow)
         assignment = re.search(
-            r"skip_editorial_evidence\s*=\s*\((.*?)\n\s*\)",
+            r"^\s*skip_editorial_evidence\s*=\s*(.+)$",
             self.workflow,
-            re.DOTALL,
+            re.MULTILINE,
         )
         self.assertIsNotNone(assignment)
         self.assertIn("accessibility_contrast_only", assignment.group(1))
+        self.assertIn("audit_workflow_only", assignment.group(1))
 
     def test_both_evidence_lanes_use_the_same_gate(self):
         self.assertEqual(
