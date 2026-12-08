@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T20:57:29.769111+00:00",
-  "last_checked_at": "2026-12-08T20:57:29.769129+00:00",
+  "updated_at": "2026-12-08T21:58:42.941414+00:00",
+  "last_checked_at": "2026-12-08T21:58:42.941432+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T21:42:10+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Парламентът окончателно ограничи рекламата на хазарт",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/440696-parlamentat-okonchatelno-ogranichi-reklamata-na-hazart",
+      "published": "2026-12-08T21:37:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Denmark: Architect Kengo Kuma brings Japanese bathing culture to Copenhagen",
+      "summary": "A new swimming and wellness complex designed by renowned Japanese architect Kengo Kuma has opened on Copenhagen's waterfront, attracting considerable public interest. All 600 opening-day tickets sold out in less than a minute.",
+      "url": "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
+      "published": "2026-12-08T21:29:06+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
+      "summary": "While some Syrians believe the fall of the regime opened the door to a new era, others feel that political change has yet to be reflected in their daily lives.",
+      "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+      "published": "2026-12-08T21:08:18+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -208,7 +284,7 @@
         "national_impact": 34,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -221,13 +297,13 @@
       "published": "2026-12-08T18:48:02+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -240,13 +316,13 @@
       "published": "2026-12-08T18:42:07+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -265,7 +341,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -278,13 +354,13 @@
       "published": "2026-12-08T18:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -297,13 +373,13 @@
       "published": "2026-12-08T18:07:17+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -1255,82 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Council backs simpler EU rules for medical devices while safeguarding patient safety",
-      "summary": "The Council has agreed its position on the proposed revision of the regulations on medical devices and in vitro diagnostic devices, which aims to streamline the current regulatory framework to foster availability of devices, competitiveness of EU manufacturers",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/",
-      "published": "2026-12-08T13:55:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel",
-      "summary": "European Commission Statement Brussels, 08 Dec 2026 In today's challenging and unpredictable world, Europe needs to sharpen its competitive edge. That is the only way to build our resilience and secure our prospe...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
-      "published": "2026-12-08T13:49:18+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Чиповете на Nvidia вече се продават приоритетно на центрове за данни в САЩ",
-      "summary": "Някои доставчици на чипове за изкуствен интелект на Nvidia дават приоритет на поръчките за центрове за данни в САЩ, тъй като затягането на експортния контрол може да наложи допълнителни регулаторни изисквания при доставки извън страната, съобщават източници на",
-      "url": "https://www.economic.bg/bg/a/view/chipovete-na-nvidia-veche-se-prodavat-prioritetno-na-centrove-za-danni-v-sa-sht",
-      "published": "2026-12-08T13:23:17+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Moment AfD's Siegmund is elected and sworn in as German state premier",
-      "summary": "The far-right Alternative for Germany (AfD) has secured the premiership of Saxony-Anhalt, making it the first far-right party to lead a German state government since the end of World War II.",
-      "url": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
-      "published": "2026-12-08T13:15:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
