@@ -1,8 +1,141 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T20:39:13.324619+00:00",
-  "last_checked_at": "2026-12-09T20:39:13.324638+00:00",
+  "updated_at": "2026-12-09T21:51:49.511870+00:00",
+  "last_checked_at": "2026-12-09T21:51:49.511886+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:41:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Eurobank е придобила 6,61% от правата на глас в капитала на ПИБ",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/440759-eurobank-e-pridobila-661-ot-pravata-na-glas-v-kapitala-na-pib",
+      "published": "2026-12-09T21:39:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
+      "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Get our breaking news email , free app or daily news podcast Tony Burke says Australia is in a new era of “const",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "published": "2026-12-09T21:27:24+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Кевин Уорш: Федералният резерв провежда независима парична политика",
+      "summary": "",
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/440760-kevin-uorsh-federalniyat-rezerv-provezhda-nezavisima-parichna-politika",
+      "published": "2026-12-09T21:09:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
+      "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday Get our breaking news email , free app or daily news podcast An Australian man on trial for murder in Thailand says a teenager died as he tried to fight her off before he r",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "published": "2026-12-09T21:04:15+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:02:37+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "САЩ бавят присъединяването на България, Хърватия и Румъния към ОИСР",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/440758-sasht-bavyat-prisaedinyavaneto-na-balgariya-harvatiya-i-rumaniya-kam-oisr",
+      "published": "2026-12-09T20:56:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "POLITICO Europe",
@@ -271,25 +404,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T18:53:01+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
       "summary": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.",
@@ -297,13 +411,13 @@
       "published": "2026-12-09T18:50:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -322,7 +436,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -341,7 +455,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -354,13 +468,13 @@
       "published": "2026-12-09T18:31:33+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -370,16 +484,16 @@
       "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
       "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945 , has appointed an all-male, eight-member cabi",
       "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-      "published": "2026-12-09T18:14:41+00:00",
+      "published": "2026-12-09T18:14:40+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -392,13 +506,13 @@
       "published": "2026-12-09T18:12:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -411,13 +525,13 @@
       "published": "2026-12-09T18:07:39+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -436,7 +550,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -449,13 +563,13 @@
       "published": "2026-12-09T18:00:05+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -468,13 +582,13 @@
       "published": "2026-12-09T18:00:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1217,120 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Bayern Munich reeling as problems pile up",
-      "summary": "Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.",
-      "url": "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-09T14:34:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Violent storm kills at least 11 as winds wreak havoc across Paraguay",
-      "summary": "A powerful overnight storm has battered the Paraguayan capital, Asunción, and surrounding regions, claiming at least 11 lives, tearing roofs off buildings and leaving vast swathes of the country without electricity.",
-      "url": "https://www.euronews.com/2026/12/09/violent-storm-kills-at-least-11-as-winds-wreak-havoc-across-paraguay",
-      "published": "2026-12-09T14:33:22+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-      "summary": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.",
-      "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-09T14:31:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
-      "summary": "Restricted fertiliser shipments could drive 45 million people into hunger if the crisis continues — yet a UN mechanism for five vessels a day could be running within 10 days of Iran and the US agreeing to it, UNOPS chief Jorge Moreira da Silva told Euronews in",
-      "url": "https://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews",
-      "published": "2026-12-09T14:29:25+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "„Справедливи решения“: Парламентът одобри окончателно парите за пенсии и майчинство за 2027 г.",
-      "summary": "Народното събрание прие окончателно бюджета на държавното обществено осигуряване (ДОО) за 2027 г. Последната точка на финансовия план бе подкрепена от 122 депутати, 6 бяха „против“, а 58 гласуваха „въздържал се“. Дебатите в зала до голяма степен повториха тези",
-      "url": "https://www.economic.bg/bg/a/view/parlamentyt-odobri-okonchatelno-parite-za-pensii-i-majchinstvo-za-2027-g",
-      "published": "2026-12-09T14:27:22+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 57,
-      "priority_breakdown": {
-        "economic_significance": 68,
-        "national_impact": 74,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "NATO downplays Kushner’s Ukraine security guarantee talks",
-      "summary": "Officials insist NATO-level talks taking place in Brussels this week are part of regular technical discussions.",
-      "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-09T14:25:16+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 92
       }
     }
   ],
