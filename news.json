@@ -1,8 +1,179 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T19:08:45.032777+00:00",
-  "last_checked_at": "2026-12-09T19:08:45.032795+00:00",
+  "updated_at": "2026-12-09T20:39:13.324619+00:00",
+  "last_checked_at": "2026-12-09T20:39:13.324638+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Marine Le Pen has ‘given up’ on speaking English",
+      "summary": "“J’ai abandonné à l’idée de parler anglais,” a-t-elle déclaré.",
+      "url": "https://www.politico.eu/article/marine-le-pen-has-given-up-on-speaking-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-09T20:24:25+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "ЕС настоява за преосмисляне на финансирането на социалното подпомагане заради AI",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/440725-es-nastoyava-za-preosmislyane-na-finansiraneto-na-sotsialnoto-podpomagane-zaradi-ai",
+      "published": "2026-12-09T20:19:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Бюджетът на НЗОК за 2027 г. е приет, но спорът за заплатите на медиците остана",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/440757-byudzhetat-na-nzok-za-2027-g-e-priet-no-sporat-za-zaplatite-na-meditsite-ostana",
+      "published": "2026-12-09T20:13:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+      "summary": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.",
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-09T19:54:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+      "summary": "British prosecutors have brought four additional charges against controversial social media influencer Andrew Tate over alleged sexual offences involving a 15-year-old girl, the Crown Prosecution Service (CPS) announced on Wednesday.",
+      "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+      "published": "2026-12-09T19:52:59+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:29:10+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+      "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+      "published": "2026-12-09T19:26:48+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:25:51+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+      "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, wh",
+      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "published": "2026-12-09T19:04:07+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Финанси",
@@ -20,6 +191,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were inju",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published": "2026-12-09T19:00:14+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -77,25 +267,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-      "summary": "Thirteen people were injured in the attack, which is the second strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "published": "2026-12-09T18:53:57+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -233,25 +404,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T18:09:28+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "The Guardian – World",
       "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
       "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting",
@@ -292,7 +444,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-      "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact detai",
+      "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds Get our breaking news email , free app or daily news podcast In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses near",
       "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
       "published": "2026-12-09T18:00:05+00:00",
       "feed_id": "guardian-world",
@@ -335,13 +487,13 @@
       "published": "2026-12-09T17:38:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -354,13 +506,13 @@
       "published": "2026-12-09T17:28:04+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -373,13 +525,13 @@
       "published": "2026-12-09T17:10:54+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -392,13 +544,13 @@
       "published": "2026-12-09T17:07:20+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -411,13 +563,13 @@
       "published": "2026-12-09T17:03:51+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
-      "priority_score": 32,
+      "priority_score": 31,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -430,13 +582,13 @@
       "published": "2026-12-09T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -449,13 +601,13 @@
       "published": "2026-12-09T16:55:04+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -474,7 +626,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -487,13 +639,13 @@
       "published": "2026-12-09T16:54:04+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -506,13 +658,13 @@
       "published": "2026-12-09T16:49:44+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -525,13 +677,13 @@
       "published": "2026-12-09T16:47:28+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -544,13 +696,13 @@
       "published": "2026-12-09T16:47:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -569,7 +721,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -582,13 +734,13 @@
       "published": "2026-12-09T16:42:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -601,13 +753,13 @@
       "published": "2026-12-09T16:40:00+00:00",
       "feed_id": "council-press",
       "publisher": "Съвет на ЕС",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -626,7 +778,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -639,13 +791,13 @@
       "published": "2026-12-09T16:30:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -658,13 +810,13 @@
       "published": "2026-12-09T16:17:34+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 32,
+      "priority_score": 31,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 74,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -677,13 +829,13 @@
       "published": "2026-12-09T16:15:16+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -702,7 +854,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -1179,158 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Putin lets little-known Moscow firm buy ING's Russian subsidiary",
-      "summary": "The decree allows Global Development JSC, registered in 2024 with minimal capital, to buy ING Bank (Eurasia) without the usual regulatory approvals. ING cancelled an earlier agreement with the same buyer in April, saying it failed to obtain permissions, and ha",
-      "url": "https://www.euronews.com/2026/12/09/putin-lets-little-known-moscow-firm-buy-ings-russian-subsidiary",
-      "published": "2026-12-09T14:19:17+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Human Rights Day: Statement by the High Representative on behalf of the EU",
-      "summary": "Statement by the High Representative on behalf of the European Union on the Human Rights Day.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/human-rights-day-statement-by-the-high-representative-on-behalf-of-the-eu-10-december-2026/",
-      "published": "2026-12-09T14:15:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T14:14:29+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "НКЖИ планира търгове за обновяване на 20 гари и жп спирки",
-      "summary": "Реконструкция на пътническата гара в Перник, ремонт на покрива на Централната жп гара в София, подготовка за обновяването на седем жп гари, ремонти на перони и подобрения в обслужването на пътниците. Това са част от дейностите, които Национална компания „Желез",
-      "url": "https://www.economic.bg/bg/a/view/nkji-planira-tyrgove-za-obnovjavane-na-20-gari-i-jp-spirki",
-      "published": "2026-12-09T14:04:16+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-      "published": "2026-12-09T14:01:40+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Budapest’s iconic City Park Ice Rink celebrates a century on ice",
-      "summary": "Over the years, the sprawling rink expanded from 5,600 to 9,000 square metres, hosting world figure skating and ice hockey championships during the interwar period. Today, against a backdrop of magnificent 19th-century architecture, some 300,000 skaters take t",
-      "url": "https://www.euronews.com/2026/12/09/budapests-iconic-city-park-ice-rink-celebrates-a-century-on-ice",
-      "published": "2026-12-09T13:58:42+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "EU moves to loosen China’s grip on its supply chains",
-      "summary": "Brussels wants to reduce Europe’s reliance on single suppliers and make it easier to retaliate against hostile trade actions.",
-      "url": "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-09T13:49:45+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T13:41:24+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
