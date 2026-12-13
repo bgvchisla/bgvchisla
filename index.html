@@ -1316,6 +1316,25 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <style id="accessibility-contrast-fix">
 .ad-motion .ad-sub{font-size:.86rem;font-weight:650;line-height:1.5;color:#fff;opacity:1;text-shadow:0 1px 2px rgba(0,0,0,.28)}
 </style>
+<style id="mobile-polish-20261213">
+html,body{overflow-x:clip}
+img,svg,video{max-width:100%}
+.masthead{flex-wrap:wrap}
+.masthead-brand{min-width:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+@media(max-width:680px){
+.masthead{gap:10px}
+.masthead-brand{gap:9px}
+nav button{min-height:44px}
+.tw{box-shadow:inset -16px 0 14px -12px rgba(36,56,79,.5)}
+.tw table{min-width:560px}
+.tw th,.tw td{white-space:normal;overflow-wrap:break-word;padding:9px 10px}
+.tw th:first-child,.tw td:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:130px;box-shadow:6px 0 8px -6px rgba(36,56,79,.35)}
+.privacy-notice{left:10px;right:10px;bottom:10px;width:auto;max-width:none;max-height:45vh;overflow-y:auto}
+.privacy-actions button{min-height:44px;padding:9px 12px;font-size:.72rem}
+.site-social a,.site-footer a,#privacy-settings{min-height:44px;display:inline-flex;align-items:center}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Към основното съдържание</a>
@@ -1331,7 +1350,7 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
     <span class="masthead-wordmark"><strong>БЪЛГАРИЯ В ЧИСЛА</strong><small>ФАКТИТЕ. БЕЗ ШУМ.</small></span>
   </a>
   <div class="masthead-note">Икономика · Финанси · Общество</div>
-  <nav aria-label="Език / Language" style="display:flex;border:1px solid #5b7189;border-radius:999px;overflow:hidden;font-size:.78rem;font-weight:800;flex:none"><span aria-current="true" lang="bg" style="padding:7px 13px;background:#fff;color:#24384f;min-height:36px;display:inline-flex;align-items:center">BG</span><a href="/en/" hreflang="en" lang="en" style="padding:7px 13px;color:#d5dfeb;text-decoration:none;min-height:36px;display:inline-flex;align-items:center">EN</a></nav>
+  <nav aria-label="Език / Language" style="display:flex;border:1px solid #5b7189;border-radius:999px;overflow:hidden;font-size:.78rem;font-weight:800;flex:none"><span aria-current="true" lang="bg" style="padding:7px 14px;background:#fff;color:#24384f;min-height:44px;display:inline-flex;align-items:center">BG</span><a href="/en/" hreflang="en" lang="en" style="padding:7px 14px;background:#315f91;color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">EN</a></nav>
 </header>
 <aside class="news-panel news-side" aria-label="Новини от България"><h2 class="news-heading"><span>България</span><span class="flag-icon" title="България"><svg viewBox="0 0 30 20" role="img" aria-label="България"><rect width="30" height="20" rx="1.5" fill="#fff"/><path d="M0 6.67h30v6.66H0z" fill="#00966e"/><path d="M0 13.33h30V20H0z" fill="#d62612"/></svg></span></h2><p class="news-intro">Актуални заглавия от различни източници</p><div class="news-list" id="news-left-list"></div><p class="news-updated" id="news-status-desktop" aria-live="polite">Проверка на новинарските източници…</p></aside>
 <div id="site-content">
