@@ -149,6 +149,12 @@ body{background:#f4f6f8;color:var(--tx);font-family:Inter,ui-sans-serif,system-u
 .masthead-brand strong{display:block;font-size:.94rem;letter-spacing:.14em}
 .masthead-brand small{display:block;color:#718096;font-size:.62rem;letter-spacing:.17em;margin-top:3px}
 .masthead-note{font-size:.68rem;letter-spacing:.18em;color:#718096;font-weight:700}
+.lang-switch{display:flex;align-items:center;flex:none;font-size:.78rem;font-weight:800;letter-spacing:.14em}
+.lang-switch a,.lang-switch span{padding:7px 9px;text-decoration:none;color:#a9bccd;background:transparent;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+.lang-switch>*+*{border-left:1px solid rgba(169,188,205,.35)}
+.lang-switch [aria-current="true"]{color:#e8c37a;border-bottom-color:#c9973f}
+.lang-switch a:hover{color:#fff}
+.lang-switch a:focus-visible{outline:2px solid #c9973f;outline-offset:2px}
 #site-content main{max-width:1120px;padding:0 4px 54px}
 #mk-tape{border-radius:4px;border-color:#d7dee8;box-shadow:0 1px 2px #1522380a}
 #mk-note{letter-spacing:.02em}
@@ -1350,7 +1356,7 @@ nav button{min-height:44px}
     <span class="masthead-wordmark"><strong>БЪЛГАРИЯ В ЧИСЛА</strong><small>ФАКТИТЕ. БЕЗ ШУМ.</small></span>
   </a>
   <div class="masthead-note">Икономика · Финанси · Общество</div>
-  <nav aria-label="Език / Language" style="display:flex;border:1px solid #5b7189;border-radius:999px;overflow:hidden;font-size:.78rem;font-weight:800;flex:none"><span aria-current="true" lang="bg" style="padding:7px 14px;background:#fff;color:#24384f;min-height:44px;display:inline-flex;align-items:center">BG</span><a href="/en/" hreflang="en" lang="en" style="padding:7px 14px;background:#315f91;color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">EN</a></nav>
+  <nav class="lang-switch" aria-label="Език / Language"><span aria-current="true" lang="bg">BG</span><a href="/en/" hreflang="en" lang="en">EN</a></nav>
 </header>
 <aside class="news-panel news-side" aria-label="Новини от България"><h2 class="news-heading"><span>България</span><span class="flag-icon" title="България"><svg viewBox="0 0 30 20" role="img" aria-label="България"><rect width="30" height="20" rx="1.5" fill="#fff"/><path d="M0 6.67h30v6.66H0z" fill="#00966e"/><path d="M0 13.33h30V20H0z" fill="#d62612"/></svg></span></h2><p class="news-intro">Актуални заглавия от различни източници</p><div class="news-list" id="news-left-list"></div><p class="news-updated" id="news-status-desktop" aria-live="polite">Проверка на новинарските източници…</p></aside>
 <div id="site-content">
