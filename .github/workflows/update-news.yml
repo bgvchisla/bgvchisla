@@ -10,6 +10,7 @@ on:
       - "scripts/update_news.py"
       - "scripts/test_update_news.py"
       - "scripts/create_or_update_news_pr.sh"
+      - "scripts/generate_rss.py"
       - ".github/workflows/update-news.yml"
 
 permissions:
@@ -49,6 +50,10 @@ jobs:
         run: python scripts/test_update_news.py
       - name: Fetch and validate RSS/Atom headlines
         run: python scripts/update_news.py
+      - name: Generate RSS from the exact collected news snapshot
+        run: |
+          python scripts/generate_rss.py
+          python scripts/generate_rss.py --check
       - name: Validate feed health
         run: |
           python - <<'PY'
@@ -83,7 +88,7 @@ jobs:
           print("News chronology: newest to oldest; all publication timestamps are timezone-aware.")
           PY
 
-      - name: Create a pull request for validated data
+      - name: Create a pull request for validated news and RSS
         id: save
         env:
           GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}

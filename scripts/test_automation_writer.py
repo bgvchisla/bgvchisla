@@ -68,7 +68,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   ):
    self.assertIn(required,workflow)
   for required in (
-   'sorted(filenames) == ["news.json"]', '"audit", "editorial-approval"',
+   'sorted(filenames) == ["feed.xml", "news.json"]', '"audit", "editorial-approval"',
    'compare/main...{expected_sha}', 'branch_is_up_to_date(comparison, main_sha)',
    'expected_head_sha=', '"--squash"', '"--delete-branch"',
    'pr.get("merged") is not True', 'NEWS_BRANCH_PREFIX',
@@ -110,7 +110,9 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
    'gh pr list', 'gh pr create', 'news.json',
   ):
    self.assertIn(required,helper)
-  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" ]]',helper)
+  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" || ! -s "feed.xml" ]]',helper)
+  self.assertIn('git add -- news.json feed.xml',helper)
+  self.assertIn('git diff --cached --quiet -- news.json feed.xml',helper)
 
  def test_news_auto_merge_preflight_skip_is_exact_and_offline(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
@@ -138,6 +140,17 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
+ def test_p0_atomic_news_rss_exception_is_exact_and_preserves_full_audit(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/p0-atomic-news-rss"',s)
+  self.assertIn('p0_atomic_news_rss_only = (',s)
+  self.assertIn('"scripts/create_or_update_news_pr.sh",',s)
+  self.assertIn('"scripts/news_auto_merge.py",',s)
+  self.assertIn('"scripts/test_news_auto_merge.py",',s)
+  self.assertIn('or p0_atomic_news_rss_only',s)
+  self.assertIn('event_name == "schedule"',s)
+  self.assertIn('Audit Bulgarian analysis evidence without an API call',s)
+  self.assertIn('Audit world analysis evidence without an API call',s)
  def test_news_feed_only_pr_skips_only_analysis_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn('news_feed_only = (',s)
@@ -148,7 +161,9 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('news_audit_scope_policy_only = (',s)
   self.assertIn('skip_editorial_evidence = (',s)
   self.assertIn('news_feed_only or news_audit_scope_policy_only',s)
-  self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
+  self.assertIn('or news_push_scope_policy_only',s)
+  self.assertIn('or p0_atomic_news_rss_only',s)
+  self.assertIn('or accessibility_contrast_only',s)
   self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"',s)
   self.assertIn("post_merge_push or news_feed_only",s)
   self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change",s)
@@ -160,7 +175,9 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('event_name == "push"',s)
   self.assertIn('or news_push_scope_policy_only',s)
   self.assertIn('skip_editorial_evidence = (',s)
-  self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
+  self.assertIn('or news_push_scope_policy_only',s)
+  self.assertIn('or p0_atomic_news_rss_only',s)
+  self.assertIn('or accessibility_contrast_only',s)
   self.assertIn("post_merge_push or news_feed_only",s)
   self.assertIn("fix/news-push-evidence-scope-20261201",s)
 
