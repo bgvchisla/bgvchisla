@@ -114,7 +114,8 @@ def main() -> int:
     latest: dict[str, dict[str, Any]] = {}
     for check in payload.get("check_runs") or []:
         name = check.get("name")
-        if name not in REQUIRED_CHECKS or check.get("head_sha") != expected_sha:
+        app = check.get("app") or {}
+        if name not in REQUIRED_CHECKS or check.get("head_sha") != expected_sha or app.get("slug") != "github-actions":
             continue
         stamp = check.get("completed_at") or check.get("started_at") or ""
         if name not in latest or stamp >= (latest[name].get("completed_at") or latest[name].get("started_at") or ""):
