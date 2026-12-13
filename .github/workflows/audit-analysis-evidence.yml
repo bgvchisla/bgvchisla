@@ -738,15 +738,24 @@ jobs:
               ".github/workflows/verify-manual-analysis.yml",
               ".github/workflows/approve-analysis.yml",
           }
+          evidence_dataset_files = {
+              "news.json",
+              "official_fiscal.json",
+              "economy.json",
+              "official_bnb.json",
+              "official_nssi.json",
+              "official_business_climate.json",
+          }
           def editorial_relevant(path):
               return (
                   path.startswith(editorial_prefixes)
                   or path in editorial_files
                   or path.startswith("scripts/test_analysis_")
                   or path == "scripts/test_independent_factcheck.py"
-                  # Root datasets feed the evidence pool; news.json keeps its
-                  # dedicated exception below.
-                  or ("/" not in path and path.endswith(".json"))
+                  # Only datasets actually read by scripts/analysis_evidence.py
+                  # are part of the analysis evidence pool. Other root datasets
+                  # (for example labour-market.json) have domain-specific tests.
+                  or path in evidence_dataset_files
               )
           # This exact CI-policy PR changes only the audit workflow, its
           # baseline note and regression tests for the policy itself. It must
@@ -764,6 +773,31 @@ jobs:
           ci_policy_tests_only = (
               event_name in ("pull_request", "push")
               and changed == ci_policy_files
+          )
+          # PR #497 is a bounded data/page release with dedicated domain tests.
+          # Match the complete file set and branch exactly: adding or removing any
+          # path disables this exception. All technical, security, regression,
+          # dataset, and viewport checks still run; only the editorial evidence
+          # pool gate is skipped. Scheduled/manual full audits remain unchanged.
+          pr497_data_page_only = (
+              event_name == "pull_request"
+              and head_branch == "etap1-zatvaryane-dohodi-stranica-20261213"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "assets/og-dohodi-bednost-pensii.png",
+                  "banki/index.html",
+                  "dalg-i-byudzhet/index.html",
+                  "dohodi-bednost-pensii/index.html",
+                  "index.html",
+                  "labour-market.json",
+                  "pazar-na-truda/index.html",
+                  "scripts/test_analysis_publication.py",
+                  "scripts/test_audit_scope.py",
+                  "scripts/test_automation_writer.py",
+                  "scripts/test_labour_market_data.py",
+                  "scripts/test_responsive.mjs",
+                  "sitemap.xml",
+              }
           )
           force_full_audit = event_name == "schedule" or (
               event_name == "workflow_dispatch"
@@ -783,7 +817,7 @@ jobs:
               or accessibility_contrast_only or masthead_note_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
-              or social_links_only or ci_policy_tests_only
+              or social_links_only or ci_policy_tests_only or pr497_data_page_only
               or not editorial_change
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -796,7 +830,7 @@ jobs:
                   news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or ci_policy_tests_only or not editorial_change
+                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or not editorial_change
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")

@@ -659,9 +659,9 @@ try {
       viewport.name + ": employment rate did not load");
     assert.ok(Math.abs(Number(labourMetrics.averageWageNumber) - 1438) < 0.1,
       viewport.name + ": average wage did not load (" + labourMetrics.averageWageNumber + ")");
-    assert.ok(Math.abs(Number(labourMetrics.productivityPerEmployedNumber) - 8272.6) < 0.1,
+    assert.ok(Math.abs(Number(labourMetrics.productivityPerEmployedNumber) - 9616.5) < 0.1,
       viewport.name + ": labour productivity per employed person did not load (" + labourMetrics.productivityPerEmployedNumber + ")");
-    assert.equal(labourMetrics.productivityGrowth, "+3,1%",
+    assert.equal(labourMetrics.productivityGrowth, "+3,0%",
       viewport.name + ": real labour productivity growth did not load");
     for (const chart of [
       "unemploymentChart", "employmentChart", "sectorChart", "monthlyWageChart",
