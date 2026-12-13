@@ -30,7 +30,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('pr.get("merge_commit_sha") == commit_sha', self.workflow)
         self.assertIn('{"audit", "editorial-approval"}.issubset(successful)', self.workflow)
         self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"', self.workflow)
-        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn('- cron: "17 5 * * 1"', self.workflow)
         self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'", self.workflow)
@@ -38,6 +38,15 @@ class EditorialAuditScopeTests(unittest.TestCase):
         # validation steps remain unconditional in the workflow.
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
+    def test_data_only_automation_skips_live_editorial_evidence_but_keeps_full_audit(self):
+        self.assertIn('and head_branch.startswith("automation/data-update-")', self.workflow)
+        self.assertIn("data_update_only = (", self.workflow)
+        self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
+        self.assertIn("python scripts/test_debt_budget_data.py", self.workflow)
+        self.assertIn("python scripts/test_update_business_climate.py", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
 
     def test_machine_approval_covers_internal_prs_after_audit(self):
         self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
@@ -89,7 +98,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         ):
             self.assertIn(required, self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
-        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
     def test_pr510_production_hotfix_exception_matches_the_complete_file_set_only(self):
@@ -121,7 +130,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             self.assertIn(required, self.workflow)
         self.assertIn('event_name in ("pull_request", "push")', self.workflow)
         self.assertIn("changed == ci_policy_files", self.workflow)
-        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
         self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
