@@ -70,6 +70,13 @@ def main() -> int:
 
     number = matches[0]["number"]
     pr = gh_json(f"repos/{repository}/pulls/{number}")
+    # GitHub may temporarily return mergeable=null while calculating the merge.
+    import time
+    for _ in range(6):
+        pr = gh_json(f"repos/{repository}/pulls/{number}")
+        if pr.get("mergeable") is not None:
+            break
+        time.sleep(5)
     files = gh_json(f"repos/{repository}/pulls/{number}/files?per_page=100")
     filenames = sorted(item.get("filename", "") for item in files if isinstance(item, dict))
     head = pr.get("head") or {}
