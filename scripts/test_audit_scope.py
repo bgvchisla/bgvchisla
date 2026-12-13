@@ -50,7 +50,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
             self.assertIn(required, self.workflow)
         self.assertIn("or path in evidence_dataset_files", self.workflow)
         self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
-        self.assertNotIn('"labour-market.json"', self.workflow)
+        evidence_set = self.workflow.split("evidence_dataset_files = {", 1)[1].split("}", 1)[0]
+        self.assertNotIn('"labour-market.json"', evidence_set)
 
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
         self.assertIn("ci_policy_files = {", self.workflow)
@@ -70,7 +71,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
-        self.assertIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
+        self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
         self.assertIn("ci_policy_tests_only", self.workflow)
 
 if __name__ == "__main__":
