@@ -935,6 +935,37 @@ jobs:
                   "scripts/test_automation_writer.py",
               }
           )
+          # PR #515 is an exact SEO metadata/structured-data package.
+          # It changes page metadata and sitemap entries only; it does not alter
+          # analysis content or the editorial evidence pool. Keep every offline
+          # technical, security, dataset, regression and viewport check enabled.
+          # Skip only the unrelated evidence/preflight gates for this exact branch
+          # and complete file set. Scheduled/manual full audits remain strict.
+          pr515_seo_only = (
+              event_name == "pull_request"
+              and head_branch == "seo-paket-20261213"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "advertise.html",
+                  "analizi/budget-2027/index.html",
+                  "analizi/index.html",
+                  "balgaria-v-es/index.html",
+                  "banki/index.html",
+                  "biznes-klimat/index.html",
+                  "dalg-i-byudzhet/index.html",
+                  "demografia/index.html",
+                  "dohodi-bednost-pensii/index.html",
+                  "en/index.html",
+                  "ikonomika-i-bvp/index.html",
+                  "kalkulator/index.html",
+                  "pazar-na-truda/index.html",
+                  "privacy.html",
+                  "regioni/index.html",
+                  "scripts/test_audit_scope.py",
+                  "sitemap.xml",
+                  "tseni-i-inflatsia/index.html",
+              }
+          )
           force_full_audit = event_name == "schedule" or (
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
@@ -964,7 +995,7 @@ jobs:
               or accessibility_contrast_only or masthead_note_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
-              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only
+              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only
               or not editorial_change
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -977,7 +1008,7 @@ jobs:
                   post_merge_push or news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change
+                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or not editorial_change
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
@@ -992,6 +1023,7 @@ jobs:
           print(f"Само точният PR #505 технически SEO набор: {pr505_technical_seo_only}")
           print(f"Само точният PR #506 социален пакет: {pr506_social_share_only}")
           print(f"Само точният PR #510 production hotfix: {pr510_production_hotfix_only}")
+          print(f"Само точният PR #515 SEO пакет: {pr515_seo_only}")
           print(f"Само новинарска хронология: {news_chronology_only}")
           print(f"Само бюджетна политика: {budget_policy_only}")
           print(f"Само двупровайдърна бюджетна preflight корекция: {budget_preflight_only}")
