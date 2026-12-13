@@ -37,6 +37,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate RSS workflow helpers
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/generate_rss.py scripts/rss_auto_merge.py
+          bash -n scripts/create_or_update_rss_pr.sh
+
       - name: Generate and validate RSS 2.0
         run: |
           set -euo pipefail
