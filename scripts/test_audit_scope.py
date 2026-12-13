@@ -39,6 +39,15 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
+    def test_data_only_automation_skips_live_editorial_evidence_but_keeps_full_audit(self):
+        self.assertIn('and head_branch.startswith("automation/data-update-")', self.workflow)
+        self.assertIn("data_update_only = (", self.workflow)
+        self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
+        self.assertIn("python scripts/test_debt_budget_data.py", self.workflow)
+        self.assertIn("python scripts/test_update_business_climate.py", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
+
     def test_machine_approval_covers_internal_prs_after_audit(self):
         self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
         self.assertIn("context=editorial-approval", self.workflow)
