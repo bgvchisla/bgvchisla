@@ -12,10 +12,10 @@ import sys
 from urllib.parse import quote
 from typing import Any
 
-AUDIT_WORKFLOW_NAME = "Audit editorial evidence for analyses"
+AUDIT_WORKFLOW_NAMES = {"Audit editorial evidence for analyses", "Refresh RSS feed"}
 RSS_BRANCH = "automation/rss-feed"
 RSS_PR_TITLE = "Refresh RSS feed"
-REQUIRED_CHECKS = ("audit", "editorial-approval")
+REQUIRED_CHECKS = ("audit", "editorial-approval", "validate-rss-pr")
 
 
 def gh_json(*args: str) -> Any:
@@ -33,7 +33,7 @@ def main() -> int:
         event = json.load(file)
     run = event.get("workflow_run") or {}
     if (
-        run.get("name") != AUDIT_WORKFLOW_NAME
+        run.get("name") not in AUDIT_WORKFLOW_NAMES
         or run.get("event") != "pull_request"
         or run.get("conclusion") != "success"
         or run.get("head_branch") != RSS_BRANCH
