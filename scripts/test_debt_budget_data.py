@@ -104,7 +104,11 @@ class DebtBudgetResourceTests(unittest.TestCase):
             "social_security_funds_expenditure",
         }
         self.assertTrue(expected.issubset(ids))
-        self.assertEqual(self.fiscal["latest_period"], "2026-09")
+        latest_period = self.fiscal["latest_period"]
+        self.assertRegex(latest_period, r"^\\d{4}-(0[1-9]|1[0-2])$")
+        required_series = [row for row in self.fiscal["series"] if row["id"] in expected]
+        self.assertEqual({row["id"] for row in required_series}, expected)
+        self.assertTrue(all(row["points"] and row["points"][-1]["period"] == latest_period for row in required_series))
         self.assertIn("без натрупване", self.fiscal["methodology"])
 
     def test_sources_are_primary_https_urls(self):
