@@ -236,7 +236,7 @@ jobs:
                   print(f"Verified merged PR #{pr['number']} with successful exact-head audit checks.")
                   break
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write(f"verified={'true' if verified else 'false'}\\n")
+              output.write(f"verified={'true' if verified else 'false'}\n")
           print(f"Verified merged-PR push: {verified}")
           PY
 
