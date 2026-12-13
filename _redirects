@@ -1,3 +1,25 @@
 # Legacy English URLs: preserve the real privacy policy; return Gone for retired pages.
 /en/privacy-policy /privacy 301
 /en/privacy-policy/ /privacy 301
+
+# Canonical URL policy: directory pages end with /, file pages (/advertise, /privacy) do not.
+# Each legacy variant redirects in a single hop directly to the canonical URL.
+/index.html / 301
+/advertise.html /advertise 301
+/advertise/ /advertise 301
+/privacy.html /privacy 301
+/privacy/ /privacy 301
+/analizi /analizi/ 301
+/analizi/budget-2027 /analizi/budget-2027/ 301
+/tseni-i-inflatsia /tseni-i-inflatsia/ 301
+/dalg-i-byudzhet /dalg-i-byudzhet/ 301
+/pazar-na-truda /pazar-na-truda/ 301
+/banki /banki/ 301
+/dohodi-bednost-pensii /dohodi-bednost-pensii/ 301
+/ikonomika-i-bvp /ikonomika-i-bvp/ 301
+/balgaria-v-es /balgaria-v-es/ 301
+/demografia /demografia/ 301
+/regioni /regioni/ 301
+/biznes-klimat /biznes-klimat/ 301
+/kalkulator /kalkulator/ 301
+/en /en/ 301

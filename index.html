@@ -7,6 +7,10 @@
 <meta name="description" content="България през погледа на данните. Икономика, финанси и общество — официални данни, тенденции и контекст.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://bgvchisla.com/">
+<link rel="alternate" hreflang="bg" href="https://bgvchisla.com/">
+<link rel="alternate" hreflang="en" href="https://bgvchisla.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://bgvchisla.com/">
+<link rel="alternate" type="application/rss+xml" title="България в числа — анализи и новини" href="https://bgvchisla.com/feed.xml">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <meta name="theme-color" content="#24384f">
 <meta property="og:type" content="website">
@@ -14,8 +18,9 @@
 <meta property="og:site_name" content="България в числа">
 <meta property="og:title" content="България през погледа на данните">
 <meta property="og:description" content="Икономика · Финанси · Общество">
+<meta property="og:image" content="https://bgvchisla.com/assets/og-home.png">
 <meta property="og:url" content="https://bgvchisla.com/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -143,7 +148,13 @@ body{background:#f4f6f8;color:var(--tx);font-family:Inter,ui-sans-serif,system-u
 .brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #c5d0dc;border-radius:8px;color:#31465e;font-family:Georgia,serif;font-size:1.8rem;font-weight:700}
 .masthead-brand strong{display:block;font-size:.94rem;letter-spacing:.14em}
 .masthead-brand small{display:block;color:#718096;font-size:.62rem;letter-spacing:.17em;margin-top:3px}
-.masthead-note{font-size:.68rem;letter-spacing:.18em;color:#718096;font-weight:700}
+.masthead-note{font-size:.68rem;letter-spacing:.18em;color:#718096;font-weight:700;margin-left:auto;text-align:right}
+.lang-switch{display:flex;align-items:center;flex:none;font-size:.78rem;font-weight:800;letter-spacing:.14em;background:transparent;padding:0;border:0;position:static;overflow:visible;align-self:center}
+.lang-switch a,.lang-switch span{padding:7px 9px;text-decoration:none;color:#c4d0de;background:transparent;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+.lang-switch>*+*{border-left:1px solid rgba(196,208,222,.35)}
+.lang-switch [aria-current="true"]{color:#e8c37a;border-bottom-color:#c9973f}
+.lang-switch a:hover{color:#fff}
+.lang-switch a:focus-visible{outline:2px solid #c9973f;outline-offset:2px}
 #site-content main{max-width:1120px;padding:0 4px 54px}
 #mk-tape{border-radius:4px;border-color:#d7dee8;box-shadow:0 1px 2px #1522380a}
 #mk-note{letter-spacing:.02em}
@@ -1137,7 +1148,7 @@ label.sw{
 #s5 .eco-index-track{height:13px;border-radius:20px;background:#e9edf2;overflow:hidden}
 #s5 .eco-index-track i{display:block;height:100%;border-radius:20px}
 #s5 .eco-gdp-index{width:68.1%;background:#58779e}
-#s5 .eco-aic-index{width:72.3%;background:#24765f}
+#s5 .eco-aic-index{width:77%;background:#24765f}
 #s5 .eco-index-row>b{font-size:.95rem;text-align:right;font-variant-numeric:tabular-nums}
 #s5 .eco-gap{font-size:.78rem;font-weight:750;color:var(--gr);padding-top:13px}
 #s5 .eco-index-note{font-size:.73rem;line-height:1.6;color:var(--mu);margin:10px 0}
@@ -1311,6 +1322,41 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <style id="accessibility-contrast-fix">
 .ad-motion .ad-sub{font-size:.86rem;font-weight:650;line-height:1.5;color:#fff;opacity:1;text-shadow:0 1px 2px rgba(0,0,0,.28)}
 </style>
+<style id="mobile-polish-20261213">
+html,body{overflow-x:clip}
+img,svg,video{max-width:100%}
+.masthead{flex-wrap:wrap}
+.masthead-brand{min-width:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+@media(max-width:680px){
+.masthead{gap:10px}
+.masthead-brand{gap:9px}
+nav button{min-height:44px}
+.tw{box-shadow:inset -16px 0 14px -12px rgba(36,56,79,.5)}
+.tw table{min-width:560px}
+.tw th,.tw td{white-space:normal;overflow-wrap:break-word;padding:9px 10px}
+.tw th:first-child,.tw td:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:130px;box-shadow:6px 0 8px -6px rgba(36,56,79,.35)}
+.privacy-notice{left:10px;right:10px;bottom:10px;width:auto;max-width:none;max-height:45vh;overflow-y:auto}
+.privacy-actions button{min-height:44px;padding:9px 12px;font-size:.72rem}
+.site-social a,.site-footer a,#privacy-settings{min-height:44px;display:inline-flex;align-items:center}
+}
+</style>
+<style id="debt-methodology-disclosure">
+/* Дискретна методология под брояча: обяснението и отметката за емисията
+   се отварят по желание и не доминират началната страница. */
+#site-content .hero>details.debt-method{grid-column:1;margin:12px 0 0;padding:0;border:0;border-top:1px solid #cbd7e4;border-radius:0;background:transparent}
+#site-content .hero>details.debt-method>summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:2px 0;color:#365a7e;font-size:.78rem;font-weight:700;letter-spacing:.01em;cursor:pointer;list-style:none}
+#site-content .hero>details.debt-method>summary::-webkit-details-marker{display:none}
+#site-content .hero>details.debt-method>summary:before{content:"i";display:grid;place-items:center;width:18px;height:18px;flex:none;border:1px solid #9db4c9;border-radius:50%;color:#426f9b;font-family:Georgia,serif;font-size:.68rem;font-style:italic;font-weight:700}
+#site-content .hero>details.debt-method>summary:after{content:"⌄";margin-left:auto;color:#426f9b;font-size:1rem;line-height:1;transition:transform .16s ease}
+#site-content .hero>details.debt-method[open]>summary:after{content:"⌄";transform:rotate(180deg)}
+#site-content .hero>details.debt-method>summary:hover{color:#24384f}
+#site-content .hero>details.debt-method>label.sw{display:flex;align-items:flex-start;gap:8px;margin:2px 0 0 26px;cursor:pointer}
+#site-content .hero>details.debt-method>label.sw input{margin-top:3px;flex:none}
+#site-content .hero>details.debt-method>p{margin:10px 0 4px;padding-left:26px;max-width:62ch;font-size:.8rem;line-height:1.55;color:#526276}
+@media(max-width:760px){#site-content .hero>details.debt-method{grid-column:1;grid-row:auto}}
+@media(prefers-reduced-motion:reduce){#site-content .hero>details.debt-method>summary:after{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Към основното съдържание</a>
@@ -1326,6 +1372,7 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
     <span class="masthead-wordmark"><strong>БЪЛГАРИЯ В ЧИСЛА</strong><small>ФАКТИТЕ. БЕЗ ШУМ.</small></span>
   </a>
   <div class="masthead-note">Икономика · Финанси · Общество</div>
+  <nav class="lang-switch" aria-label="Език / Language"><span aria-current="true" lang="bg">BG</span><a href="/en/" hreflang="en" lang="en">EN</a></nav>
 </header>
 <aside class="news-panel news-side" aria-label="Новини от България"><h2 class="news-heading"><span>България</span><span class="flag-icon" title="България"><svg viewBox="0 0 30 20" role="img" aria-label="България"><rect width="30" height="20" rx="1.5" fill="#fff"/><path d="M0 6.67h30v6.66H0z" fill="#00966e"/><path d="M0 13.33h30V20H0z" fill="#d62612"/></svg></span></h2><p class="news-intro">Актуални заглавия от различни източници</p><div class="news-list" id="news-left-list"></div><p class="news-updated" id="news-status-desktop" aria-live="polite">Проверка на новинарските източници…</p></aside>
 <div id="site-content">
@@ -1343,11 +1390,15 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 </div>
 <div id="mk"><div id="mk-tape"></div><div id="mk-note">Пазарни цени: TradingView · може да са със закъснение · не са инвестиционен съвет</div></div>
 <div class="hero">
-<small>🇧🇬 Държавен дълг на България (централно управление), оценка в реално време</small>
+<small>🇧🇬 Държавен дълг на България (централно управление) — моделна оценка, не официална моментна стойност</small>
 
-<div class="n" id="debt">—</div>
-<div class="r"><span>На жител: <b id="pc">—</b></span><span>Дял от БВП: <b id="gdp">—</b></span><span>Тренд: <b id="ps">—</b>/сек.</span></div>
-<label class="sw"><input type="checkbox" id="pend" checked><span>Включи заема от 2,25 млрд. € (29.09.2026), още неотразен в официалните данни</span></label>
+<div class="n" id="debt">€ 39 666 000 000</div>
+<div class="r"><span>На жител: <b id="pc">6 175 €</b></span><span>Дял от БВП: <b id="gdp">30,4%</b></span><span>Тренд: <b id="ps">65,2 €</b>/сек.</span></div>
+<details class="debt-method">
+  <summary>Методология и източници</summary>
+  <label class="sw"><input type="checkbox" id="pend" checked><span>Включи емисията от 2,25 млрд. € (пласирана 29.09.2026, сетълмент 02.10.2026), неотразена в базата към 30.09.2026</span></label>
+  <p>Моделна оценка, не официална моментна стойност. База: 37,416 млрд. € към 30.09.2026 г.; емисията от 2,25 млрд. € е пласирана на 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, бюлетин септември 2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор; следващото нарастване е по моделния тренд. Стойностите на жител, като дял от БВП и за секунда също са моделни.</p>
+</details>
 <div class="fiscal-compass" aria-label="Сравнение на дълга с референтната стойност от Маастрихт">
   <div class="fc-head"><span class="fc-kicker">ФИСКАЛЕН КОМПАС</span><span class="fc-status">МААСТРИХТ · 60%</span></div>
   <div class="fc-main"><div class="fc-gauge" id="fc-gauge"><div class="fc-gauge-inner"><strong id="fc-percent">28,7%</strong><small>от БВП</small></div></div>
@@ -1357,7 +1408,7 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 </div>
 </div>
 <nav id="nav"></nav>
-<div class="ad" id="ad-top"><div class="ad-motion"><span class="ad-orbit" aria-hidden="true"></span><span class="ad-sweep" aria-hidden="true"></span><div class="ad-motion-copy"><span class="ad-kicker">РЕКЛАМНО ПАРТНЬОРСТВО</span><strong>Вашият бранд. В контекста на важните теми.</strong><span class="ad-sub">Икономика <i>·</i> Финанси <i>·</i> Общество</span></div><a class="ad-motion-cta" href="advertise.html">Представете своя бранд <b aria-hidden="true">↗</b></a><span class="ad-motion-tag">БЪЛГАРИЯ В ЧИСЛА</span></div></div>
+<div class="ad" id="ad-top"><div class="ad-motion"><span class="ad-orbit" aria-hidden="true"></span><span class="ad-sweep" aria-hidden="true"></span><div class="ad-motion-copy"><span class="ad-kicker">РЕКЛАМНО ПАРТНЬОРСТВО</span><strong>Вашият бранд. В контекста на важните теми.</strong><span class="ad-sub">Икономика <i>·</i> Финанси <i>·</i> Общество</span></div><a class="ad-motion-cta" href="/advertise">Представете своя бранд <b aria-hidden="true">↗</b></a><span class="ad-motion-tag">БЪЛГАРИЯ В ЧИСЛА</span></div></div>
 <section id="s0" class="on">
 <h2>Накратко</h2><p class="h">Най-важното за страната – последни налични данни.</p>
 <div class="g" id="k0"></div>
@@ -1399,20 +1450,22 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <section id="s5" class="economy-section">
 <h2>Икономика</h2>
 <p class="h">Реалният растеж, неговите двигатели и БВП на човек — с ясно разграничение между обем, текущи цени и производителност.</p>
-<div class="eco-flash-head"><span>ПОСЛЕДНА ОЦЕНКА · III ТРИМЕСЕЧИЕ 2026</span><span>НСИ · 13.11.2026 · ЕКСПРЕСНИ ДАННИ</span></div>
+<div class="eco-flash-head"><span>ПОСЛЕДНА ОЦЕНКА · III ТРИМЕСЕЧИЕ 2026</span><span>НСИ · 04.12.2026 · ПРЕДВАРИТЕЛНИ ДАННИ</span></div>
 <div class="g eco-flash-kpis">
 <div class="c bl"><div class="n">+2,5%</div><div class="l">Реален БВП</div><div class="s">На годишна база · сезонно изгладени данни</div></div>
 <div class="c bl"><div class="n">+0,6%</div><div class="l">Реален БВП</div><div class="s">Спрямо предходното тримесечие</div></div>
-<div class="c"><div class="n">35,51 млрд. €</div><div class="l">БВП по текущи цени</div><div class="s">Номинална стойност · Q3 2026</div></div>
+<div class="c"><div class="n">35,56 млрд. €</div><div class="l">БВП по текущи цени</div><div class="s">35 560,9 млн. € · 5 552,6 € на човек · Q3 2026</div></div>
 </div>
 <div class="box wide eco-drivers">
 <h3>Какво движи растежа?</h3>
 <p class="eco-sub">Изменение спрямо III тримесечие на 2025 г. · сезонно изгладени данни</p>
-<div class="eco-driver"><span>Крайно потребление</span><b class="eco-positive">+6,3%</b></div>
-<div class="eco-driver"><span>Бруто образуване на основен капитал</span><b class="eco-negative">−0,5%</b></div>
-<div class="eco-driver"><span>Износ на стоки и услуги</span><b class="eco-negative">−5,5%</b></div>
-<div class="eco-driver"><span>Внос на стоки и услуги</span><b>−1,0%</b></div>
-<div class="eco-driver-note">Растежът е подкрепен от потреблението, докато износът и инвестициите в основен капитал са под нивата от година по-рано.</div>
+<div class="eco-driver"><span>Крайно потребление (76,5% от БВП)</span><b class="eco-positive">+5,9%</b></div>
+<div class="eco-driver"><span>Бруто образуване на основен капитал</span><b class="eco-positive">+0,2%</b></div>
+<div class="eco-driver"><span>Бруто капиталообразуване (общо)</span><b class="eco-positive">+7,9%</b></div>
+<div class="eco-driver"><span>Износ на стоки и услуги</span><b class="eco-negative">−6,9%</b></div>
+<div class="eco-driver"><span>Внос на стоки и услуги</span><b>−0,4%</b></div>
+<div class="eco-driver-note">Растежът е подкрепен от крайното потребление (+5,9%; 76,5% от БВП) и бруто капиталообразуването (+7,9%), докато износът (−6,9%) е под нивото от година по-рано.</div>
+<p class="src">Източник: <a href="https://www.nsi.bg/press-release/bruten-vatreshen-produkt-bvp-nacionalno-nivo-9245" target="_blank" rel="noopener">НСИ — БВП, III тримесечие 2026 г., предварителни данни (04.12.2026)</a>. Реален БВП +2,5% на годишна база и +0,6% спрямо предходното тримесечие, сезонно изгладени данни.</p>
 </div>
 <div class="g" id="eco-kpis"></div>
 <div class="box wide"><h3>Реален БВП — годишна динамика</h3><div id="eco-gdp-chart"></div><p class="src">Източник: Евростат · национални сметки. Реални обеми, верижно свързани цени.</p></div>
@@ -1426,20 +1479,20 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 </div>
 <div class="eco-index-row">
 <div class="eco-index-copy"><strong>Фактическо индивидуално потребление (AIC)</strong><span>По-близък показател за материалното потребление на домакинствата</span></div>
-<div class="eco-index-track"><i class="eco-aic-index"></i></div><b>72,3</b>
+<div class="eco-index-track"><i class="eco-aic-index"></i></div><b>77</b>
 </div>
-<div class="eco-gap">AIC е с 4,2 индексни пункта над БВП на човек.</div>
+<div class="eco-gap">AIC е с 8,9 индексни пункта над БВП на човек.</div>
 <p class="eco-index-note">ЕС = 100. И двата показателя са индекси, а не проценти от заплата или доход. AIC включва стоки и услуги, използвани от домакинствата, независимо дали са платени пряко от тях, от държавата или от организации с нестопанска цел.</p>
 <div class="eco-insight">
 <div class="eco-insight-kicker">Какво ни казва сравнението</div>
 <h4>Материалното потребление е по-близо до средното за ЕС, отколкото произведеният доход.</h4>
-<p>През 2025 г. БВП на човек в България е около 68,1 пункта при ЕС = 100. Фактическото индивидуално потребление (AIC) е 72,3 пункта. Разликата е 4,2 индексни пункта.</p>
+<p>През 2025 г. БВП на човек в България е около 68,1 пункта при ЕС = 100. Фактическото индивидуално потребление (AIC) е 77 пункта. Разликата е 8,9 индексни пункта.</p>
 <p>Това не означава, че домакинствата получават допълнителен доход. AIC отчита стоките и услугите, които хората реално потребяват, включително услуги, финансирани от държавата и нестопанския сектор.</p>
 <p class="eco-insight-conclusion"><strong>Извод:</strong> България остава под средното за ЕС и по двата показателя. AIC дава по-пълна картина на материалното потребление, но не замества данните за заплати, разполагаем доход и неравенство.</p>
 </div>
 <p class="src">Източник: Евростат/НСИ, набор prc_ppp_ind_1; НСИ, „Actual individual consumption per capita in the EU – 2025“ и Евростат, предварителна оценка за БВП на човек в PPS. Данните за 2025 г. са предварителни и подлежат на ревизия.</p>
 </div>
-<div class="tip eco-method"><strong>Как да четем данните:</strong> реалният темп измерва промяната в обема на произведеното след отчитане на ценовите промени; БВП по текущи цени е номинална парична стойност; БВП на човек е средна стойност за икономиката, а не доход или заплата на отделния гражданин. Експресната оценка за Q3 2026 е предварителна и подлежи на ревизия. Годишната серия от Евростат по-долу е отделна и завършва с последната налична годишна стойност.</div>
+<div class="tip eco-method"><strong>Как да четем данните:</strong> реалният темп измерва промяната в обема на произведеното след отчитане на ценовите промени; БВП по текущи цени е номинална парична стойност; БВП на човек е средна стойност за икономиката, а не доход или заплата на отделния гражданин. Предварителните данни за Q3 2026 (НСИ, 04.12.2026) подлежат на ревизия и заменят експресната оценка от 13.11.2026. Годишната серия от Евростат по-долу е отделна и завършва с последната налична годишна стойност.</div>
 </section>
 <section id="s6" class="labour-section">
 <h2>Пазар на труда</h2>
@@ -1527,17 +1580,17 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <h2>Бизнес климат</h2>
 <p class="h">Оценки и очаквания на ръководителите на предприятия в четири основни сектора. Последни налични месечни данни от НСИ.</p>
 <div class="g" id="business-kpis">
-<div class="c ac"><div class="n">13,2%</div><div class="l">Общ бизнес климат</div><div class="s">−2,1 пр. п. спрямо предходния месец</div></div>
-<div class="c ac"><div class="n">14,1%</div><div class="l">Промишленост</div><div class="s">−2,8 пр. п. спрямо предходния месец</div></div>
-<div class="c gr"><div class="n">9,7%</div><div class="l">Строителство</div><div class="s">+0,4 пр. п. спрямо предходния месец</div></div>
-<div class="c gr"><div class="n">26,5%</div><div class="l">Търговия на дребно</div><div class="s">+1,2 пр. п. спрямо предходния месец</div></div>
-<div class="c ac"><div class="n">1,5%</div><div class="l">Услуги</div><div class="s">−6,9 пр. п. спрямо предходния месец</div></div>
+<div class="c ac"><div class="n">12,9%</div><div class="l">Общ бизнес климат</div><div class="s">−0,3 пр. п. спрямо предходния месец</div></div>
+<div class="c ac"><div class="n">12,7%</div><div class="l">Промишленост</div><div class="s">−1,4 пр. п. спрямо предходния месец</div></div>
+<div class="c gr"><div class="n">10,0%</div><div class="l">Строителство</div><div class="s">+0,3 пр. п. спрямо предходния месец</div></div>
+<div class="c gr"><div class="n">22,6%</div><div class="l">Търговия на дребно</div><div class="s">−3,9 пр. п. спрямо предходния месец</div></div>
+<div class="c ac"><div class="n">6,6%</div><div class="l">Услуги (без търговия)</div><div class="s">+5,1 пр. п. спрямо предходния месец</div></div>
 </div>
 <div class="box wide"><h3>Бизнес климат по сектори</h3><div id="business-bars">
-<div class="hb"><span class="l">Промишленост</span><div class="t"><i style="width:53.2%;background:var(--bl)"></i></div><b>14,1%</b></div>
-<div class="hb"><span class="l">Строителство</span><div class="t"><i style="width:36.6%;background:var(--bl)"></i></div><b>9,7%</b></div>
-<div class="hb"><span class="l">Търговия на дребно</span><div class="t"><i style="width:100%;background:var(--bl)"></i></div><b>26,5%</b></div>
-<div class="hb"><span class="l">Услуги</span><div class="t"><i style="width:5.7%;background:var(--bl)"></i></div><b>1,5%</b></div>
+<div class="hb"><span class="l">Промишленост</span><div class="t"><i style="width:56.2%;background:var(--bl)"></i></div><b>12,7%</b></div>
+<div class="hb"><span class="l">Строителство</span><div class="t"><i style="width:44.2%;background:var(--bl)"></i></div><b>10,0%</b></div>
+<div class="hb"><span class="l">Търговия на дребно</span><div class="t"><i style="width:100%;background:var(--bl)"></i></div><b>22,6%</b></div>
+<div class="hb"><span class="l">Услуги (без търговия)</span><div class="t"><i style="width:29.2%;background:var(--bl)"></i></div><b>6,6%</b></div>
 </div></div>
 <div class="box wide"><h3>Как да тълкуваме показателя</h3>
 <p class="src">Бизнес климатът е анкетен показател, който обобщава оценките за настоящото и очакваното бизнес състояние на предприятията. Той не е темп на икономически растеж, индекс на производство или дял на печелившите фирми. Общият показател е претеглена средна на четирите отраслови показателя.</p>
@@ -1546,16 +1599,61 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <div class="src">Източник: <a id="business-source" href="https://www.nsi.bg/statistical-data/410" target="_blank" rel="noopener">НСИ — Наблюдение на бизнес тенденциите</a>. <span id="business-updated">Данните се обновяват автоматично.</span></div>
 </section>
 <section id="s15"><h2>Новини</h2><p class="h">Актуални заглавия от различни източници.</p><div id="news-mobile" class="news-panel"><h2 class="news-heading"><span>България</span><span class="flag-icon" title="България"><svg viewBox="0 0 30 20" role="img" aria-label="България"><rect width="30" height="20" fill="#fff"/><path d="M0 6.67h30v6.66H0z" fill="#00966e"/><path d="M0 13.33h30V20H0z" fill="#d62612"/></svg></span></h2><div class="news-list" id="news-mobile-bg"></div><h2 class="news-heading news-heading-mobile"><span>Европа и свят</span><span class="flag-group" aria-label="Европейски съюз, Великобритания, САЩ, Китай, Норвегия, Япония, Канада, Бразилия, Австралия и Индия"><span class="flag-icon" title="Европейски съюз"><svg viewBox="0 0 30 20" role="img" aria-label="Европейски съюз"><rect width="30" height="20" rx="1.5" fill="#003399"/><g fill="#ffdf00"><circle cx="15" cy="4" r="1"/><circle cx="19.5" cy="5.5" r="1"/><circle cx="21" cy="10" r="1"/><circle cx="19.5" cy="14.5" r="1"/><circle cx="15" cy="16" r="1"/><circle cx="10.5" cy="14.5" r="1"/><circle cx="9" cy="10" r="1"/><circle cx="10.5" cy="5.5" r="1"/></g></svg></span><span class="flag-icon" title="Великобритания"><svg viewBox="0 0 30 20" role="img" aria-label="Великобритания"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3"/></svg></span><span class="flag-icon" title="САЩ"><svg viewBox="0 0 30 20" role="img" aria-label="САЩ"><rect width="30" height="20" fill="#fff"/><path d="M0 0h30v1.54H0zM0 3.08h30v1.54H0zM0 6.15h30v1.54H0zM0 9.23h30v1.54H0zM0 12.31h30v1.54H0zM0 15.38h30v1.54H0zM0 18.46h30V20H0z" fill="#b22234"/><rect width="12.5" height="10.77" fill="#3c3b6e"/><g fill="#fff"><circle cx="1.4" cy="1.1" r=".38"/><circle cx="3.3" cy="1.1" r=".38"/><circle cx="5.2" cy="1.1" r=".38"/><circle cx="7.1" cy="1.1" r=".38"/><circle cx="9" cy="1.1" r=".38"/><circle cx="10.9" cy="1.1" r=".38"/><circle cx="2.35" cy="2.3" r=".38"/><circle cx="4.25" cy="2.3" r=".38"/><circle cx="6.15" cy="2.3" r=".38"/><circle cx="8.05" cy="2.3" r=".38"/><circle cx="9.95" cy="2.3" r=".38"/><circle cx="1.4" cy="3.5" r=".38"/><circle cx="3.3" cy="3.5" r=".38"/><circle cx="5.2" cy="3.5" r=".38"/><circle cx="7.1" cy="3.5" r=".38"/><circle cx="9" cy="3.5" r=".38"/><circle cx="10.9" cy="3.5" r=".38"/><circle cx="2.35" cy="4.7" r=".38"/><circle cx="4.25" cy="4.7" r=".38"/><circle cx="6.15" cy="4.7" r=".38"/><circle cx="8.05" cy="4.7" r=".38"/><circle cx="9.95" cy="4.7" r=".38"/><circle cx="1.4" cy="5.9" r=".38"/><circle cx="3.3" cy="5.9" r=".38"/><circle cx="5.2" cy="5.9" r=".38"/><circle cx="7.1" cy="5.9" r=".38"/><circle cx="9" cy="5.9" r=".38"/><circle cx="10.9" cy="5.9" r=".38"/><circle cx="2.35" cy="7.1" r=".38"/><circle cx="4.25" cy="7.1" r=".38"/><circle cx="6.15" cy="7.1" r=".38"/><circle cx="8.05" cy="7.1" r=".38"/><circle cx="9.95" cy="7.1" r=".38"/><circle cx="1.4" cy="8.3" r=".38"/><circle cx="3.3" cy="8.3" r=".38"/><circle cx="5.2" cy="8.3" r=".38"/><circle cx="7.1" cy="8.3" r=".38"/><circle cx="9" cy="8.3" r=".38"/><circle cx="10.9" cy="8.3" r=".38"/></g></svg></span><span class="flag-icon" title="Китай"><svg viewBox="0 0 30 20" role="img" aria-label="Китай"><rect width="30" height="20" fill="#de2910"/><path d="M6 3l.8 2.2 2.3.1-1.8 1.4.6 2.2L6 7.6l-1.9 1.3.6-2.2-1.8-1.4 2.3-.1z" fill="#ffde00"/><g fill="#ffde00"><circle cx="12" cy="3" r="1"/><circle cx="14" cy="6" r="1"/><circle cx="14" cy="10" r="1"/><circle cx="12" cy="13" r="1"/></g></svg></span><span class="flag-icon" title="Япония"><svg viewBox="0 0 30 20" role="img" aria-label="Япония"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5.3" fill="#bc002d"/></svg></span><span class="flag-icon" title="Канада"><svg viewBox="0 0 30 20" role="img" aria-label="Канада"><rect width="30" height="20" fill="#fff"/><path d="M0 0h7v20H0zm23 0h7v20h-7z" fill="#d80621"/><path d="M15 3l1.2 3 2-.8-1 2.2 2.2 1.1-2.4 1 .8 2.5-2.8-1.4-2.8 1.4.8-2.5-2.4-1 2.2-1.1-1-2.2 2 .8z" fill="#d80621"/></svg></span><span class="flag-icon" title="Бразилия"><svg viewBox="0 0 30 20" role="img" aria-label="Бразилия"><rect width="30" height="20" rx="1.5" fill="#009b3a"/><path d="M15 2L27 10 15 18 3 10z" fill="#ffdf00"/><circle cx="15" cy="10" r="4.2" fill="#002776"/></svg></span><span class="flag-icon" title="Австралия"><svg viewBox="0 0 30 20" role="img" aria-label="Австралия"><rect width="30" height="20" fill="#00008b"/><rect width="13" height="9" fill="#012169"/><path d="M0 0l13 9M13 0L0 9" stroke="#fff" stroke-width="2"/><path d="M0 0l13 9M13 0L0 9" stroke="#c8102e" stroke-width=".7"/><path d="M6.5 0v9M0 4.5h13" stroke="#fff" stroke-width="2.8"/><path d="M6.5 0v9M0 4.5h13" stroke="#c8102e" stroke-width="1.2"/><g fill="#fff"><circle cx="21" cy="5" r="1"/><circle cx="25" cy="12" r=".9"/><circle cx="18" cy="15" r=".8"/><circle cx="15" cy="11" r=".7"/></g></svg></span><span class="flag-icon" title="Норвегия"><svg viewBox="0 0 30 20" role="img" aria-label="Норвегия"><rect width="30" height="20" fill="#ba0c2f"/><path d="M0 7h30v6H0zM8 0h6v20H8z" fill="#fff"/><path d="M0 8.5h30v3H0zM9.5 0h3v20h-3z" fill="#00205b"/></svg></span><span class="flag-icon" title="Индия"><svg viewBox="0 0 30 20" role="img" aria-label="Индия"><rect width="30" height="6.67" fill="#ff9933"/><rect y="6.67" width="30" height="6.66" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.15" fill="none" stroke="#000080" stroke-width=".75"/><circle cx="15" cy="10" r=".55" fill="#000080"/><g stroke="#000080" stroke-width=".35"><path d="M15 7.85v4.3M12.85 10h4.3M13.48 8.48l3.04 3.04M16.52 8.48l-3.04 3.04"/></g></svg></span></span></h2><div class="news-list" id="news-mobile-eu"></div><p class="news-updated" id="news-status-mobile" aria-live="polite">Проверка на новинарските източници…</p></div></section>
-<div class="ad" id="ad-bot"><div class="ad-motion ad-motion-alt"><span class="ad-orbit" aria-hidden="true"></span><span class="ad-sweep" aria-hidden="true"></span><div class="ad-motion-copy"><span class="ad-kicker">ДОСТИГНЕТЕ ДО НОВА АУДИТОРИЯ</span><strong>Свържете бизнеса си с данните, които имат значение.</strong><span class="ad-sub">Покажете какво предлагате. Бъдете там, където се търси контекст.</span></div><a class="ad-motion-cta" href="advertise.html">Възможности за реклама <b aria-hidden="true">↗</b></a><span class="ad-motion-tag">ПАРТНЬОРСТВО</span></div></div>
+<div class="ad" id="ad-bot"><div class="ad-motion ad-motion-alt"><span class="ad-orbit" aria-hidden="true"></span><span class="ad-sweep" aria-hidden="true"></span><div class="ad-motion-copy"><span class="ad-kicker">ДОСТИГНЕТЕ ДО НОВА АУДИТОРИЯ</span><strong>Свържете бизнеса си с данните, които имат значение.</strong><span class="ad-sub">Покажете какво предлагате. Бъдете там, където се търси контекст.</span></div><a class="ad-motion-cta" href="/advertise">Възможности за реклама <b aria-hidden="true">↗</b></a><span class="ad-motion-tag">ПАРТНЬОРСТВО</span></div></div>
 <ul class="src">
-<li>Източници: НСИ, Министерство на финансите, БНБ, НОИ, Fitch, S&amp;P – чрез БТА, БНР, News.bg и др. Данни към 15.11.2026 г. Пазарни цени: TradingView.</li>
+<li>Източници: НСИ, Министерство на финансите, БНБ, НОИ, Fitch, S&amp;P – чрез БТА, БНР, News.bg и др. Последна актуализация на страницата: 13.12.2026 г. Пазарни цени: TradingView.</li>
 <li>Броячът започва от 37,416 млрд. € към 30.09.2026 (МФ), плюс по избор 2,25 млрд. € нов външен дълг и тренд ≈ 65 €/сек. Това е модел, не официална цифра.</li>
 <li>Не е инвестиционен или финансов съвет. За точни стойности виж nsi.bg, minfin.bg, bnb.bg, nssi.bg.</li>
 <li id="adli"></li>
 </ul>
 
+<!-- etap3-themes -->
+<section aria-label="Тематични страници" style="margin:28px auto;max-width:1100px;padding:20px;border:1px solid #d2dae4;border-radius:12px;background:#f8fafc">
+ <h2 style="margin:0 0 6px;color:#24384f;font-size:1.25rem">Теми</h2>
+ <p style="margin:0 0 14px;color:#52657a">Всяка тема е отделна страница с официални данни, периоди, методология и първични източници.</p>
+ <nav aria-label="Всички тематични страници" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+  <a href="/tseni-i-inflatsia/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Цени и инфлация</strong><br><span style="color:#52657a;font-size:.92rem">ИПЦ, ХИПЦ и натрупана инфлация</span></a>
+  <a href="/dalg-i-byudzhet/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Дълг и бюджет</strong><br><span style="color:#52657a;font-size:.92rem">Дефицит, приходи и държавен дълг</span></a>
+  <a href="/pazar-na-truda/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Пазар на труда</strong><br><span style="color:#52657a;font-size:.92rem">Заетост, заплати и безработица</span></a>
+  <a href="/banki/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Банки</strong><br><span style="color:#52657a;font-size:.92rem">Кредити, депозити и лихви</span></a>
+  <a href="/dohodi-bednost-pensii/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Доходи, бедност и пенсии</strong><br><span style="color:#52657a;font-size:.92rem">Линия на бедност и пенсии</span></a>
+  <a href="/ikonomika-i-bvp/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Икономика и БВП</strong><br><span style="color:#52657a;font-size:.92rem">Растеж, потребление и износ</span></a>
+  <a href="/balgaria-v-es/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>България в ЕС</strong><br><span style="color:#52657a;font-size:.92rem">Доходи и цени спрямо Европа</span></a>
+  <a href="/demografia/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Демография</strong><br><span style="color:#52657a;font-size:.92rem">Население, възраст и миграция</span></a>
+  <a href="/regioni/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Региони</strong><br><span style="color:#52657a;font-size:.92rem">Териториални различия в страната</span></a>
+  <a href="/biznes-klimat/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Бизнес климат</strong><br><span style="color:#52657a;font-size:.92rem">Анкетни оценки на предприятията</span></a>
+  <a href="/kalkulator/" style="display:block;padding:16px;border:1px solid #d2dae4;border-radius:12px;background:#fff;color:#24384f;text-decoration:none"><strong>Калкулатор</strong><br><span style="color:#52657a;font-size:.92rem">Парите отпреди 5 години в днешни цени</span></a>
+ </nav>
+ <p style="margin:14px 0 0"><a href="/analizi/">Към анализите</a> · <a href="/feed.xml">RSS фийд</a></p>
+</section>
+<section aria-label="Последни анализи" style="margin:28px auto;max-width:1100px;padding:20px;border:1px solid #d2dae4;border-left:5px solid #b64b45;border-radius:12px;background:#fff">
+ <h2 style="margin:0 0 6px;color:#24384f;font-size:1.25rem">Последни анализи</h2>
+ <p style="margin:0 0 14px;color:#52657a">Редакционни анализи по официални данни, с периоди, методология и първични източници.</p>
+ <article>
+  <p style="margin:0 0 6px;color:#9b7445;font-size:.72rem;font-weight:800;letter-spacing:.08em">БЪЛГАРИЯ · ЦЕНИ И ИНФЛАЦИЯ · 15.12.2026</p>
+  <h3 style="margin:0 0 8px;color:#24384f"><a href="/analizi/inflatsia-41-5-za-pet-godini/">Натрупаната инфлация по ИПЦ достига 41,5% за пет години</a></h3>
+  <p style="margin:0 0 12px;color:#52657a">Годишната инфлация е 6,0% по ИПЦ и 5,9% по ХИПЦ при 4,0% за ЕС (EU27). Данни на НСИ и Евростат, без смесване на двата индекса.</p>
+  <p style="margin:0"><a href="/analizi/inflatsia-41-5-za-pet-godini/">Към анализа</a> · <a href="/analizi/">Всички анализи</a></p>
+ </article>
+ <article style="margin-top:18px">
+  <p style="margin:0 0 6px;color:#9b7445;font-size:.72rem;font-weight:800;letter-spacing:.08em">БЪЛГАРИЯ · ПУБЛИЧНИ ФИНАНСИ · 22.11.2026</p>
+  <h3 style="margin:0 0 8px;color:#24384f"><a href="/analizi/budget-2027/">Бюджет 2027: дефицитът се свива в плана, но устойчив ли е пътят?</a></h3>
+  <p style="margin:0 0 12px;color:#52657a">Съпоставка на проекта на правителството, прогнозата на Европейската комисия и оценката на Фискалния съвет. Данни за дефицита, еднократните приходи, нетните разходи и държавния дълг.</p>
+  <p style="margin:0"><a href="/analizi/budget-2027/">Към анализа</a> · <a href="/analizi/">Всички анализи</a></p>
+ </article>
+</section>
+<section class="follow-us" aria-label="Последвайте България в числа в социалните мрежи" style="margin:28px auto;max-width:1100px;padding:20px;border:1px solid #d2dae4;border-radius:12px;background:#f8fafc;text-align:center">
+ <h2 style="margin:0 0 8px;color:#24384f;font-size:1.25rem">Последвайте ни</h2>
+ <p style="margin:0 0 14px;color:#52657a">Нови числа всеки ден — факти, без шум.</p>
+ <nav style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+  <a href="https://www.facebook.com/bgvchisla" target="_blank" rel="noopener noreferrer">Facebook · @bgvchisla</a>
+  <a href="https://www.instagram.com/bgvchisla/" target="_blank" rel="noopener noreferrer">Instagram · @bgvchisla</a>
+  <a href="https://www.threads.net/@bgvchisla" target="_blank" rel="noopener noreferrer">Threads · @bgvchisla</a>
+  <a href="https://www.tiktok.com/@bgvchisla" target="_blank" rel="noopener noreferrer">TikTok · @bgvchisla</a>
+ </nav>
+</section>
 <footer class="site-footer">
- <div><a href="advertise.html">Рекламирайте при нас</a><span class="footer-sep"> · </span><a href="privacy.html">Политика за поверителност</a><span class="footer-sep"> · </span><button type="button" id="privacy-settings">Настройки за поверителност</button></div>
+ <div><a href="/advertise">Рекламирайте при нас</a><span class="footer-sep"> · </span><a href="/privacy">Политика за поверителност</a><span class="footer-sep"> · </span><button type="button" id="privacy-settings">Настройки за поверителност</button></div>
  <nav class="site-social" aria-label="Официални профили на България в числа">
   <a href="https://www.facebook.com/bgvchisla" target="_blank" rel="noopener noreferrer" aria-label="България в числа във Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/></svg>Facebook</a>
   <a href="https://www.instagram.com/bgvchisla/" target="_blank" rel="noopener noreferrer" aria-label="България в числа в Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2m0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6"/></svg>Instagram</a>
@@ -1567,7 +1665,7 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 <div id="privacy-notice" class="privacy-notice" role="dialog" aria-modal="false" aria-labelledby="privacy-title" aria-describedby="privacy-description" hidden>
  <div class="privacy-copy">
   <strong id="privacy-title">Вашата поверителност</strong>
-  <p id="privacy-description">Използваме необходимите технологии. Съгласни ли сте да използваме и аналитика и външно съдържание? <a href="privacy.html">Подробности в политиката за поверителност</a>.</p>
+  <p id="privacy-description">Използваме необходимите технологии. Съгласни ли сте да използваме и аналитика и външно съдържание? <a href="/privacy">Подробности в политиката за поверителност</a>.</p>
  </div>
  <div id="privacy-preferences" class="privacy-preferences" hidden>
   <label><input type="checkbox" id="consent-analytics"> Аналитика (Google Analytics 4) — помага ни да разбираме посещенията и използването на страниците.</label>
@@ -1592,6 +1690,7 @@ function card(n,l,s,c){return '<div class="c '+(c||"")+'"><div class="n">'+n+'</
 function fill(id,a){$(id).innerHTML=a.map(function(x){return card.apply(null,x)}).join("")}
 function hb(id,rows,fmt,max){var m=max||Math.max.apply(null,rows.map(function(r){return r[1]}));$(id).innerHTML=rows.map(function(r){return '<div class="hb"><span>'+r[0]+'</span><span class="t"><i style="width:'+(r[1]/m*100)+'%;background:var(--'+(r[2]||"bl")+')"></i></span><b>'+fmt(r[1])+'</b></div>'}).join("")}
 /* тикер */
+/* BASE: дълг на подсектор „Централно управление“ 37 416,3 млн. € към 30.09.2026 г. PEND: емисия 2,25 млрд. €, пласирана 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, месечен бюлетин септември 2026, публикуван 02.11.2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор. */
 var BASE=37416e6,PEND=2.25e9,DR=169e6/(30*86400),T0=new Date(2026,9,1).getTime(),POP=6423207,GDP=37416e6/0.287;
 function tick(){var d=BASE+($("pend").checked?PEND:0)+DR*Math.max((Date.now()-T0)/1000,0),ratio=d/GDP*100,used=ratio/60*100,gap=60-ratio;$("debt").textContent="€ "+F.format(d);$("pc").textContent=F.format(d/POP)+" €";$("gdp").textContent=F1.format(ratio)+"%";$("ps").textContent=F1.format(DR)+" €";$("fc-percent").textContent=F1.format(ratio)+"%";$("fc-used").textContent=F1.format(used)+"%";$("fc-gap").textContent=F1.format(gap)+" пр.п. до 60%";$("fc-gauge").style.setProperty("--gauge",Math.max(0,Math.min(100,used))+"%");$("fc-fill").style.width=Math.max(0,Math.min(100,used))+"%"}
 $("pend").onchange=tick;tick();setInterval(tick,100);

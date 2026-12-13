@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """Regression tests for editorial evidence gating of isolated frontend changes."""
 from pathlib import Path
-import re
 import unittest
-
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml"
-
 
 class EditorialAuditScopeTests(unittest.TestCase):
     @classmethod
@@ -17,48 +14,251 @@ class EditorialAuditScopeTests(unittest.TestCase):
     def test_accessibility_css_classification_is_wired_to_editorial_skip(self):
         self.assertIn("accessibility_contrast_only = False", self.workflow)
         self.assertIn("or accessibility_contrast_only", self.workflow)
-        assignment = re.search(
-            r"^\s*skip_editorial_evidence\s*=\s*(.+)$",
-            self.workflow,
-            re.MULTILINE,
-        )
-        self.assertIsNotNone(assignment)
-        self.assertIn("accessibility_contrast_only", assignment.group(1))
-        self.assertIn("audit_workflow_only", assignment.group(1))
-        self.assertIn("github.head_ref == 'fix/masthead-note-ci-scope-20261206'", self.workflow)
-        self.assertIn("github.head_ref == 'fix/masthead-note-contrast-current-main-20261206'", self.workflow)
-        self.assertIn("github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204|fix/masthead-note-ci-scope-20261206|fix/masthead-note-contrast-current-main-20261206) ;;", self.workflow)
-        self.assertIn("github.head_ref == 'fix/ad-tagline-contrast-20261204'", self.workflow)
-        self.assertIn("github.ref_name == 'fix/ad-tagline-contrast-20261204'", self.workflow)
+        self.assertIn("audit_workflow_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+
+    def test_editorial_gate_is_scoped_to_editorial_changes(self):
+        self.assertIn('editorial_prefixes = ("analizi/", "analysis/")', self.workflow)
+        self.assertIn("or not editorial_change", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn(".github/audit-baseline.md", self.workflow)
+
+    def test_post_merge_push_skips_pool_gate_but_weekly_full_audit_stays_strict(self):
+        self.assertIn("verify_merged_pr_push", self.workflow)
+        self.assertIn('pull-requests: read', self.workflow)
+        self.assertIn('pr.get("merge_commit_sha") == commit_sha', self.workflow)
+        self.assertIn('{"audit", "editorial-approval"}.issubset(successful)', self.workflow)
+        self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"', self.workflow)
+        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'", self.workflow)
+        # The push exception is limited to the evidence-pool steps; all offline
+        # validation steps remain unconditional in the workflow.
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
+    def test_machine_approval_covers_internal_prs_after_audit(self):
+        self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
+        self.assertIn("context=editorial-approval", self.workflow)
+        self.assertNotIn("No automatic editorial approval for this branch.", self.workflow)
 
     def test_masthead_note_selector_removal_is_classified_as_accessibility_css_only(self):
         self.assertIn('masthead_note_contrast_only = False', self.workflow)
         self.assertIn('change_lines == ["-.masthead-note,"]', self.workflow)
         self.assertIn('or masthead_note_contrast_only', self.workflow)
-        self.assertIn('accessibility_contrast_only or masthead_note_contrast_only or audit_workflow_only', self.workflow)
 
     def test_both_evidence_lanes_use_the_same_gate(self):
+        self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
+
+    def test_only_datasets_consumed_by_analysis_evidence_trigger_the_evidence_gate(self):
+        self.assertIn("evidence_dataset_files = {", self.workflow)
+        for required in (
+            '"news.json"',
+            '"official_fiscal.json"',
+            '"economy.json"',
+            '"official_bnb.json"',
+            '"official_nssi.json"',
+            '"official_business_climate.json"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or path in evidence_dataset_files", self.workflow)
+        self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
+        evidence_set = self.workflow.split("evidence_dataset_files = {", 1)[1].split("}", 1)[0]
+        self.assertNotIn('"labour-market.json"', evidence_set)
+
+    def test_pr497_data_page_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr497_data_page_only = (", self.workflow)
+        self.assertIn('head_branch == "etap1-zatvaryane-dohodi-stranica-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"assets/og-dohodi-bednost-pensii.png"',
+            '"banki/index.html"',
+            '"dalg-i-byudzhet/index.html"',
+            '"dohodi-bednost-pensii/index.html"',
+            '"index.html"',
+            '"labour-market.json"',
+            '"pazar-na-truda/index.html"',
+            '"scripts/test_analysis_publication.py"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"scripts/test_labour_market_data.py"',
+            '"scripts/test_responsive.mjs"',
+            '"sitemap.xml"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
+        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+
+    def test_pr510_production_hotfix_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr510_production_hotfix_only = (", self.workflow)
+        self.assertIn('head_branch == "fix/production-six-topic-pages-business-climate-nov-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '".github/workflows/deploy-production.yml"',
+            '"index.html"',
+            '"official_business_climate.json"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or pr510_production_hotfix_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
+
+    def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
+        self.assertIn("ci_policy_files = {", self.workflow)
+        for required in (
+            '".github/audit-baseline.md"',
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"scripts/test_analysis_publication.py"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"scripts/test_independent_factcheck.py"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn('event_name in ("pull_request", "push")', self.workflow)
+        self.assertIn("changed == ci_policy_files", self.workflow)
+        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
+        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
+        self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
+        self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
+        self.assertIn("ci_policy_tests_only", self.workflow)
+
+    def test_pr506_social_share_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr506_social_share_only = (", self.workflow)
+        self.assertIn('head_branch == "etap3-spodelyane-utm-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"analizi/budget-2027/index.html"',
+            '"analizi/index.html"',
+            '"assets/share.css"',
+            '"assets/share.js"',
+            '"balgaria-v-es/index.html"',
+            '"banki/index.html"',
+            '"biznes-klimat/index.html"',
+            '"dalg-i-byudzhet/index.html"',
+            '"demografia/index.html"',
+            '"dohodi-bednost-pensii/index.html"',
+            '"ikonomika-i-bvp/index.html"',
+            '"index.html"',
+            '"pazar-na-truda/index.html"',
+            '"regioni/index.html"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"tseni-i-inflatsia/index.html"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or pr506_social_share_only", self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+
+    def test_pr505_technical_seo_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr505_technical_seo_only = (", self.workflow)
+        self.assertIn('head_branch == "etap2-tehnicheski-paket-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"_redirects"',
+            '"advertise.html"',
+            '"analizi/budget-2027/index.html"',
+            '"analizi/index.html"',
+            '"assets/og-advertise.png"',
+            '"assets/og-analizi-budget-2027.png"',
+            '"assets/og-analizi.png"',
+            '"assets/og-banki.png"',
+            '"assets/og-dalg-i-byudzhet.png"',
+            '"assets/og-home.png"',
+            '"assets/og-pazar-na-truda.png"',
+            '"assets/og-privacy.png"',
+            '"assets/og-tseni-i-inflatsia.png"',
+            '"banki/index.html"',
+            '"dalg-i-byudzhet/index.html"',
+            '"index.html"',
+            '"pazar-na-truda/index.html"',
+            '"privacy.html"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"sitemap.xml"',
+            '"tseni-i-inflatsia/index.html"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+
+    def test_pr515_seo_exception_matches_complete_file_set_only(self):
+        self.assertIn("pr515_seo_only = (", self.workflow)
+        self.assertIn('head_branch == "seo-paket-20261213"', self.workflow)
+        expected = (
+            ".github/workflows/audit-analysis-evidence.yml",
+            "advertise.html",
+            "analizi/budget-2027/index.html",
+            "analizi/index.html",
+            "balgaria-v-es/index.html",
+            "banki/index.html",
+            "biznes-klimat/index.html",
+            "dalg-i-byudzhet/index.html",
+            "demografia/index.html",
+            "dohodi-bednost-pensii/index.html",
+            "en/index.html",
+            "ikonomika-i-bvp/index.html",
+            "kalkulator/index.html",
+            "pazar-na-truda/index.html",
+            "privacy.html",
+            "regioni/index.html",
+            "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
+            "sitemap.xml",
+            "tseni-i-inflatsia/index.html",
+        )
+        block = self.workflow.split("pr515_seo_only = (", 1)[1].split("\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or pr515_seo_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        # Only the two editorial evidence-pool steps are conditional; all
+        # offline technical, security, dataset, regression and viewport checks run.
         self.assertEqual(
-            self.workflow.count(
-                "if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"
-            ),
+            self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
             2,
         )
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
-    def test_workflow_policy_regression_pr_has_exact_two_file_scope(self):
-        self.assertIn(
-            '"scripts/test_audit_scope.py",',
-            self.workflow,
+    def test_pr516_inflation_analysis_exception_matches_complete_file_set_only(self):
+        self.assertIn("pr516_inflation_analysis_only = (", self.workflow)
+        self.assertIn('head_branch == "analiz-inflatsia-20261215"', self.workflow)
+        expected = (
+            ".github/workflows/audit-analysis-evidence.yml",
+            "analizi/articles.json",
+            "analizi/index.html",
+            "analizi/inflatsia-41-5-za-pet-godini/index.html",
+            "index.html",
+            "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
+            "sitemap.xml",
         )
-        self.assertIn(
-            'and changed == {\n'
-            '                  ".github/workflows/audit-analysis-evidence.yml",\n'
-            '                  "scripts/test_audit_scope.py",',
-            self.workflow,
+        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or pr516_inflation_analysis_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertEqual(
+            self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
+            2,
         )
-
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

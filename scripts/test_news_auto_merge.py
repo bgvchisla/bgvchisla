@@ -166,23 +166,25 @@ class CandidatePRResolutionTests(unittest.TestCase):
 
 
 class PRScopeTests(unittest.TestCase):
-    def test_accepts_only_the_single_news_json_change(self):
+    def test_accepts_exact_atomic_news_and_rss_changes(self):
         candidate = candidate_from_event(audit_event(), REPOSITORY)
         self.assertTrue(
-            is_eligible_news_pr(eligible_pr(), ["news.json"], REPOSITORY, candidate)
+            is_eligible_news_pr(eligible_pr(), ["news.json", "feed.xml"], REPOSITORY, candidate)
         )
 
     def test_rejects_any_other_changed_file_or_wrong_pr_state(self):
         candidate = candidate_from_event(audit_event(), REPOSITORY)
         cases = [
-            (eligible_pr(), ["news.json", "index.html"]),
+            (eligible_pr(), ["news.json"]),
+            (eligible_pr(), ["feed.xml"]),
+            (eligible_pr(), ["news.json", "feed.xml", "index.html"]),
             (eligible_pr(), ["official_fiscal.json"]),
-            (eligible_pr(state="closed"), ["news.json"]),
-            (eligible_pr(draft=True), ["news.json"]),
-            (eligible_pr(title="Fix unrelated issue"), ["news.json"]),
-            (eligible_pr(head={"ref": BRANCH, "sha": "c" * 40, "repo": {"full_name": REPOSITORY}}), ["news.json"]),
-            (eligible_pr(head={"ref": BRANCH, "sha": SHA, "repo": {"full_name": "someone/fork"}}), ["news.json"]),
-            (eligible_pr(base={"ref": "develop", "sha": "b" * 40}), ["news.json"]),
+            (eligible_pr(state="closed"), ["news.json", "feed.xml"]),
+            (eligible_pr(draft=True), ["news.json", "feed.xml"]),
+            (eligible_pr(title="Fix unrelated issue"), ["news.json", "feed.xml"]),
+            (eligible_pr(head={"ref": BRANCH, "sha": "c" * 40, "repo": {"full_name": REPOSITORY}}), ["news.json", "feed.xml"]),
+            (eligible_pr(head={"ref": BRANCH, "sha": SHA, "repo": {"full_name": "someone/fork"}}), ["news.json", "feed.xml"]),
+            (eligible_pr(base={"ref": "develop", "sha": "b" * 40}), ["news.json", "feed.xml"]),
         ]
         for pr, filenames in cases:
             with self.subTest(pr=pr, filenames=filenames):

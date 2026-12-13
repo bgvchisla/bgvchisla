@@ -18,7 +18,7 @@
  function el(tag,attrs,txt){const e=document.createElementNS(svg.namespaceURI,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(txt!==undefined)e.textContent=txt;svg.appendChild(e);return e;}
  for(let i=0;i<=4;i++){const v=min+(max-min)*i/4;el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"#dce4ec"});el("text",{x:L-8,y:y(v)+4,"text-anchor":"end"},nf.format(v));}
  const d=points.map((p,i)=>(i?"L":"M")+x(i)+" "+y(p.value)).join(" ");el("path",{d,fill:"none",stroke:color||palette.blue,"stroke-width":3,"stroke-linecap":"round","stroke-linejoin":"round"});
- const step=Math.max(1,Math.ceil(points.length/8));points.forEach((p,i)=>{const c=el("circle",{cx:x(i),cy:y(p.value),r:3.5,fill:color||palette.blue});const title=document.createElementNS(svg.namespaceURI,"title");title.textContent=p.year+": "+nf.format(p.value)+(unit||"");c.appendChild(title);if(i%step===0||i===points.length-1)el("text",{x:x(i),y:H-12,"text-anchor":"middle"},String(p.year));});
+ const step=Math.max(1,Math.ceil(points.length/8));points.forEach((p,i)=>{const c=el("circle",{cx:x(i),cy:y(p.value),r:3.5,fill:color||palette.blue});const title=document.createElementNS(svg.namespaceURI,"title");title.textContent=p.year+": "+nf.format(p.value)+(unit||"");c.appendChild(title);if(i===points.length-1||(i%step===0&&points.length-1-i>=Math.ceil(step/2)))el("text",{x:x(i),y:H-12,"text-anchor":i===0?"start":i===points.length-1?"end":"middle"},String(p.year));});
  const details=node("details",undefined,host);node("summary","Таблица с точните годишни стойности",details);const wrap=node("div",undefined,details,"tw"),table=node("table",undefined,wrap),thead=node("thead",undefined,table),tr=node("tr",undefined,thead);["Година","Стойност","Бележка"].forEach(t=>node("th",t,tr));const tb=node("tbody",undefined,table);points.forEach(p=>{const r=node("tr",undefined,tb);node("td",String(p.year),r);node("td",nf.format(p.value)+(unit||""),r);node("td",p.flag||"—",r);});
  }
  try{
@@ -66,7 +66,7 @@
    function line(tag,attrs,txt){const e=document.createElementNS(svg.namespaceURI,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(txt!==undefined)e.textContent=txt;svg.appendChild(e);}
    for(let k=0;k<=4;k++){const v=min+(max-min)*k/4;line("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"#dce4ec"});line("text",{x:L-8,y:y(v)+4,"text-anchor":"end"},nf.format(v));}
    [[p=>p.value,palette.blue],[p=>bm.get(p.year),palette.red]].forEach(([get,color])=>{const d=rows.map((p,i)=>(i?"L":"M")+x(i)+" "+y(get(p))).join(" ");line("path",{d,fill:"none",stroke:color,"stroke-width":3,"stroke-linecap":"round","stroke-linejoin":"round"});});
-   const step=Math.max(1,Math.ceil(rows.length/8));rows.forEach((p,i)=>{if(i%step===0||i===rows.length-1)line("text",{x:x(i),y:H-12,"text-anchor":"middle"},String(p.year));});
+   const step=Math.max(1,Math.ceil(rows.length/8));rows.forEach((p,i)=>{if(i===rows.length-1||(i%step===0&&rows.length-1-i>=Math.ceil(step/2)))line("text",{x:x(i),y:H-12,"text-anchor":i===0?"start":i===rows.length-1?"end":"middle"},String(p.year));});
    line("text",{x:L,y:13,fill:palette.blue},"● Износ");line("text",{x:L+95,y:13,fill:palette.red},"● Внос");
    const last=rows[rows.length-1],bal=last.value-bm.get(last.year);node("p","Търговско салдо през "+last.year+": "+nf.format(bal)+" млн. евро.",host);
   }
@@ -86,9 +86,9 @@
  kpi("eu-kpis",series(data,"gdp_pps_index"),"","БВП на човек, ЕС = 100");
  const euHost=$("eu-kpis");
  const addEuCard=(value,label,note,cls)=>{const box=node("div",undefined,euHost,"c "+(cls||"bl"));node("div",value,box,"n");node("div",label,box,"l");node("div",note,box,"s");};
- addEuCard("72,3","Фактическо индивидуално потребление на човек","2025 · ЕС = 100 · Евростат","gr");
+ addEuCard("77","Фактическо индивидуално потребление на човек","2025 · ЕС = 100 · Евростат","gr");
  addEuCard("63%","Ценово равнище на потреблението на домакинствата","2025 · ЕС = 100 · Евростат","am");
- addEuCard("+4,2 пр.п.","Потребление спрямо БВП на човек","72,3 − 68,1 · 2025 · процентни пункта","bl");
+ addEuCard("+8,9 пункта","Потребление спрямо БВП на човек","77 − 68,1 · 2025 · индексни пункта","bl");
  kpi("demo-kpis",series(data,"population_total"),"","Население към 1 януари");
  kpi("trade-kpis",series(data,"exports_goods_mio_eur")," млн. €","Износ на стоки");
  kpi("trade-kpis",series(data,"imports_goods_mio_eur")," млн. €","Внос на стоки");
