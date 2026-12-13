@@ -130,7 +130,11 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane bulgaria",s)
   self.assertIn("run: python scripts/analysis_evidence.py --lane world",s)
-  self.assertIn("fix/news-feed-chronology-and-audit|",s)
+  # Classification may remain branch-specific, but machine approval is no longer
+  # restricted to a branch allowlist. It requires successful checks and exact-SHA validation.
+  self.assertIn("github.event.pull_request.head.repo.full_name == github.repository",s)
+  self.assertIn('test "$(jq -r '.head.sha' <<<"$PR_JSON")" = "$EXPECTED_SHA"',s)
+  self.assertNotIn("No automatic editorial approval for this branch.",s)
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
@@ -142,7 +146,10 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('["git", "diff", "--name-only", f"{before}..HEAD"]',s)
   self.assertIn('(event_name == "push" and changed == {"news.json"})',s)
   self.assertIn('news_audit_scope_policy_only = (',s)
-  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only',s)
+  self.assertIn('skip_editorial_evidence = (',s)
+  self.assertIn('news_feed_only or news_audit_scope_policy_only',s)
+  self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
+  self.assertIn('or social_links_only or not editorial_change',s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
  def test_news_only_push_skips_only_editorial_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
@@ -150,7 +157,9 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('fix/news-push-evidence-scope-20261201',s)
   self.assertIn('event_name == "push"',s)
   self.assertIn('or news_push_scope_policy_only',s)
-  self.assertIn('skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only',s)
+  self.assertIn('skip_editorial_evidence = (',s)
+  self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
+  self.assertIn('or social_links_only or not editorial_change',s)
   self.assertIn("fix/news-push-evidence-scope-20261201",s)
 
  def test_change_scope_is_defined_before_editorial_evidence_steps(self):
@@ -168,12 +177,15 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn("python scripts/test_update_news.py",s)
   self.assertIn("Validate checked-in datasets and Python syntax",s)
 
- def test_audit_workflow_machine_approval_allowlists_current_internal_audit_fix(self):
+ def test_audit_workflow_machine_approval_is_not_branch_allowlisted(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
-  branch="fix/news-audit-change-scope-order-20261201"
-  self.assertIn(f"github.head_ref == '{branch}'",s)
-  self.assertIn(f"github.ref_name == '{branch}'",s)
-  self.assertIn(f"|{branch}|",s)
+  self.assertIn("github.event.pull_request.head.repo.full_name == github.repository",s)
+  self.assertIn('test "$HEAD_REPOSITORY" = "$REPOSITORY"',s)
+  self.assertIn('test "$(jq -r '.base.ref' <<<"$PR_JSON")" = "main"',s)
+  self.assertIn('test "$(jq -r '.head.sha' <<<"$PR_JSON")" = "$EXPECTED_SHA"',s)
+  self.assertIn('test "$(jq -r '.draft' <<<"$PR_JSON")" = "false"',s)
+  self.assertIn('test "$(jq -r '.mergeable' <<<"$PR_JSON")" = "true"',s)
+  self.assertNotIn("No automatic editorial approval for this branch.",s)
 
  def test_production_deploys_from_main_after_merge(self):
   s=(ROOT/".github/workflows/deploy-production.yml").read_text(encoding="utf-8")
