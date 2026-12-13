@@ -12,6 +12,8 @@ on:
       - "analizi/**"
       - "privacy.html"
       - "sitemap.xml"
+      - "feed.xml"
+      - "kalkulator/**"
       - "advertise.html"
       - "404.html"
       - "_redirects"
@@ -78,7 +80,7 @@ jobs:
               print(f"JSON OK: {name}")
           pages = [
               "index.html", "privacy.html", "assets/design-system.css",
-              "economy-charts.js", "tseni-i-inflatsia/index.html",
+              "economy-charts.js", "kalkulator/index.html", "tseni-i-inflatsia/index.html",
               "dalg-i-byudzhet/index.html", "banki/index.html",
               "pazar-na-truda/index.html", "analizi/index.html",
               "404.html", "_redirects", "_routes.json",
@@ -97,10 +99,11 @@ jobs:
       - name: Prepare complete production artifact
         run: |
           set -euo pipefail
-          mkdir -p public/assets public/analizi public/pazar-na-truda
+          mkdir -p public/assets public/analizi public/pazar-na-truda public/kalkulator
           mkdir -p public/tseni-i-inflatsia public/dalg-i-byudzhet public/banki
           cp -R assets/. public/assets/
-          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
+          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml feed.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
+          cp -R kalkulator/. public/kalkulator/
           cp -R analizi/. public/analizi/
           cp -R pazar-na-truda/. public/pazar-na-truda/
           cp -R tseni-i-inflatsia/. public/tseni-i-inflatsia/
@@ -148,6 +151,11 @@ jobs:
               source = p.read_text(encoding="utf-8")
               assert "status: 410" in source and "export function onRequest" in source, f"Invalid Gone handler: {name}"
           ET.parse(root / "sitemap.xml")
+          rss = ET.parse(root / "feed.xml").getroot()
+          assert rss.tag == "rss" and rss.get("version") == "2.0", "Invalid RSS 2.0 feed"
+          assert rss.find("channel") is not None and rss.find("channel").find("item") is not None, "RSS feed has no items"
+          calculator = root / "kalkulator" / "index.html"
+          assert calculator.is_file() and calculator.stat().st_size > 0, "Missing calculator page in production artifact"
           d = json.loads((root / "labour-market.json").read_text(encoding="utf-8"))
           assert d.get("schema_version") == 1
           assert d.get("active_vacancies", {}).get("as_of")
