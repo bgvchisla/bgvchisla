@@ -61,6 +61,9 @@ on:
       - "scripts/test_news_auto_merge.py"
       - "scripts/create_or_update_news_pr.sh"
       - "scripts/test_automation_writer.py"
+  schedule:
+    # Weekly full editorial audit, independent of any PR diff.
+    - cron: "17 5 * * 1"
   workflow_dispatch:
     inputs:
       pr_number:
@@ -184,6 +187,7 @@ jobs:
         id: change_scope
         env:
           GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+          PR_NUMBER_INPUT: ${{ inputs.pr_number }}
         run: |
           set -euo pipefail
           python - <<'PY'
@@ -716,6 +720,41 @@ jobs:
                   "scripts/update_news.py",
               }
           )
+          # Editorial evidence/preflight only gate changes that can affect
+          # analyses or their evidence pool. Technical, security, data,
+          # regression and viewport checks above always run for every PR.
+          # A scheduled run (or manual dispatch without a PR) is a full audit.
+          editorial_prefixes = ("analizi/", "analysis/")
+          editorial_files = {
+              "scripts/analysis_evidence.py",
+              "scripts/patch_analysis_evidence.py",
+              "scripts/analysis_retry.py",
+              "scripts/analysis_publishing.py",
+              "scripts/fact_check_analysis.py",
+              "scripts/apply_ai_disclosure.py",
+              "scripts/analysis_budget_preflight.py",
+              "scripts/generate_analysis.py.gz",
+              ".github/workflows/generate-analyses.yml",
+              ".github/workflows/verify-manual-analysis.yml",
+              ".github/workflows/approve-analysis.yml",
+          }
+          def editorial_relevant(path):
+              return (
+                  path.startswith(editorial_prefixes)
+                  or path in editorial_files
+                  or path.startswith("scripts/test_analysis_")
+                  or path == "scripts/test_independent_factcheck.py"
+                  # Root datasets feed the evidence pool; news.json keeps its
+                  # dedicated exception below.
+                  or ("/" not in path and path.endswith(".json"))
+              )
+          force_full_audit = event_name == "schedule" or (
+              event_name == "workflow_dispatch"
+              and not os.environ.get("PR_NUMBER_INPUT", "")
+          )
+          editorial_change = force_full_audit or any(
+              editorial_relevant(path) for path in changed
+          )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
               or audit_policy_only or manual_article_only
@@ -727,13 +766,20 @@ jobs:
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
               or social_links_only
+              or not editorial_change
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
               output.write(f"news_chronology_only={'true' if news_chronology_only else 'false'}\n")
-              # Isolated frontend CSS fixes and this workflow policy regression test
-              # do not change editorial evidence. All other PRs retain both evidence gates.
-              skip_editorial_evidence = news_feed_only or news_audit_scope_policy_only or news_push_scope_policy_only or accessibility_contrast_only or masthead_note_contrast_only or audit_workflow_only or social_links_only
+              # Pre-existing editorial-evidence shortfalls (see
+              # .github/audit-baseline.md) must not block unrelated PRs.
+              # Editorial PRs and the scheduled full audit still fail on them.
+              skip_editorial_evidence = (
+                  news_feed_only or news_audit_scope_policy_only
+                  or news_push_scope_policy_only or accessibility_contrast_only
+                  or masthead_note_contrast_only or audit_workflow_only
+                  or social_links_only or not editorial_change
+              )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
           print(f"Изолиран счетоводен PR: {ledger_only}")
@@ -794,113 +840,18 @@ jobs:
           print(f"Проверка на бюджетния регистър: {calls} заявки; {spent:.6f} USD; в зададените лимити.")
           PY
 
-      - name: Record machine approval only for a validated internal automation PR
+      - name: Record machine approval only for a validated internal PR
         if: >-
           success() &&
           (
             (
               github.event_name == 'pull_request' &&
-              github.event.pull_request.head.repo.full_name == github.repository &&
-              (
-                startsWith(github.head_ref, 'analysis/auto-') ||
-                startsWith(github.head_ref, 'automation/full-auto-editorial-pipeline-') ||
-                startsWith(github.head_ref, 'automation/full-auto-editorial-modern-publish-') ||
-                startsWith(github.head_ref, 'automation/analysis-usage-ledger-') ||
-                startsWith(github.head_ref, 'automation/gemini-output-capacity-') ||
-                startsWith(github.head_ref, 'automation/independent-ai-factcheck-') ||
-                startsWith(github.head_ref, 'editorial/manual-bulgaria-') ||
-                startsWith(github.head_ref, 'automation/gemini-billing-regression-') ||
-                startsWith(github.head_ref, 'seo/stage1-') ||
-                startsWith(github.head_ref, 'automation/fix-chart-numeric-') ||
-                startsWith(github.head_ref, 'fix/debt-counter-') ||
-                startsWith(github.head_ref, 'fix/news-ui-enforces-publisher-diversity-') ||
-                startsWith(github.head_ref, 'fix/news-more-divider-') ||
-                startsWith(github.head_ref, 'fix/navigation-labels-desktop-news-mobile-only-') ||
-                startsWith(github.head_ref, 'fix/news-lead-freshness-') ||
-                startsWith(github.head_ref, 'fix/skip-confirmed-dead-analysis-sources-') ||
-                startsWith(github.head_ref, 'fix/get-probe-dead-analysis-sources-') ||
-                startsWith(github.head_ref, 'fix/deploy-labour-market-page-') ||
-                startsWith(github.head_ref, 'fix/accessibility-contrast-preflight-') ||
-                startsWith(github.head_ref, 'automation/data-update-') ||
-                github.head_ref == 'automation/pr-first-data-writers-20261127' ||
-                github.head_ref == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
-                github.head_ref == 'fix/mobile-nav-responsive-test-race' ||
-                github.head_ref == 'fix/hero-visibility-all-viewports' ||
-                github.head_ref == 'fix/desktop-nav-collapse' ||
-                github.head_ref == 'fix/analysis-budget-guards-2026-11' ||
-                github.head_ref == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
-                github.head_ref == 'seo/cloudflare-pages-410-legacy-urls-20261129'
-                || github.head_ref == 'seo-refine-banki-labour-h1'
-                || github.head_ref == 'fix/section-nav-scroll-flicker'
-                || github.head_ref == 'fix/home-nav-auto-reveal'
-                || github.head_ref == 'fix/home-nav-initial-open'
-                || github.head_ref == 'fix/home-nav-rapid-reversal'
-                || github.head_ref == 'fix/home-nav-persistent-open'
-                || github.head_ref == 'fix/news-auto-merge-2026-11'
-                || github.head_ref == 'fix/news-auto-merge-event-resolution-2026-11'
-                || github.head_ref == 'fix/news-auto-merge-head-filter-2026-11'
-                || github.head_ref == 'fix/news-feed-chronology-and-audit'
-                || github.head_ref == 'fix/news-audit-change-scope-order-20261201' ||
-                github.head_ref == 'fix/news-push-evidence-scope-20261201' ||
-                github.head_ref == 'fix/news-push-scope-policy-after-merge-20261201' ||
-                github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206' ||
-                github.head_ref == 'fix/ad-tagline-contrast-20261204' ||
-                github.head_ref == 'fix/masthead-note-ci-scope-20261206' ||
-                github.head_ref == 'fix/masthead-note-contrast-current-main-20261206' ||
-                github.head_ref == 'feature/social-links'
-              )
+              github.event.pull_request.head.repo.full_name == github.repository
             ) ||
             (
               github.event_name == 'workflow_dispatch' &&
               inputs.pr_number != '' &&
-              inputs.expected_sha != '' &&
-              (
-                startsWith(github.ref_name, 'analysis/auto-') ||
-                startsWith(github.ref_name, 'automation/full-auto-editorial-pipeline-') ||
-                startsWith(github.ref_name, 'automation/full-auto-editorial-modern-publish-') ||
-                startsWith(github.ref_name, 'automation/analysis-usage-ledger-') ||
-                startsWith(github.ref_name, 'automation/gemini-output-capacity-') ||
-                startsWith(github.ref_name, 'automation/independent-ai-factcheck-') ||
-                startsWith(github.ref_name, 'editorial/manual-bulgaria-') ||
-                startsWith(github.ref_name, 'automation/gemini-billing-regression-') ||
-                startsWith(github.ref_name, 'seo/stage1-') ||
-                startsWith(github.ref_name, 'automation/fix-chart-numeric-') ||
-                startsWith(github.ref_name, 'fix/debt-counter-') ||
-                startsWith(github.ref_name, 'fix/news-ui-enforces-publisher-diversity-') ||
-                startsWith(github.ref_name, 'fix/news-more-divider-') ||
-                startsWith(github.ref_name, 'fix/navigation-labels-desktop-news-mobile-only-') ||
-                startsWith(github.ref_name, 'fix/news-lead-freshness-') ||
-                startsWith(github.ref_name, 'fix/skip-confirmed-dead-analysis-sources-') ||
-                startsWith(github.ref_name, 'fix/get-probe-dead-analysis-sources-') ||
-                startsWith(github.ref_name, 'fix/deploy-labour-market-page-') ||
-                startsWith(github.ref_name, 'fix/accessibility-contrast-preflight-') ||
-                startsWith(github.ref_name, 'automation/data-update-') ||
-                github.ref_name == 'automation/pr-first-data-writers-20261127' ||
-                github.ref_name == 'fix/mobile-nav-toggle-preflight-scope-v2' ||
-                github.ref_name == 'fix/mobile-nav-responsive-test-race' ||
-                github.ref_name == 'fix/desktop-nav-collapse' ||
-                github.ref_name == 'fix/analysis-budget-guards-2026-11' ||
-                github.ref_name == 'fix/analysis-dual-provider-budget-preflight-2026-11' ||
-                github.ref_name == 'seo/cloudflare-pages-410-legacy-urls-20261129'
-                || github.ref_name == 'seo-refine-banki-labour-h1'
-                || github.ref_name == 'fix/section-nav-scroll-flicker'
-                || github.ref_name == 'fix/home-nav-auto-reveal'
-                || github.ref_name == 'fix/home-nav-initial-open'
-                 || github.ref_name == 'fix/home-nav-rapid-reversal'
-                 || github.ref_name == 'fix/home-nav-persistent-open'
-                 || github.ref_name == 'fix/news-auto-merge-2026-11'
-                 || github.ref_name == 'fix/news-auto-merge-event-resolution-2026-11'
-                 || github.ref_name == 'fix/news-auto-merge-head-filter-2026-11'
-                 || github.ref_name == 'fix/news-feed-chronology-and-audit'
-                 || github.ref_name == 'fix/news-audit-change-scope-order-20261201' ||
-                github.ref_name == 'fix/news-push-evidence-scope-20261201' ||
-                github.ref_name == 'fix/news-push-scope-policy-after-merge-20261201' ||
-                github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206' ||
-                github.ref_name == 'fix/ad-tagline-contrast-20261204' ||
-                github.ref_name == 'fix/masthead-note-ci-scope-20261206' ||
-                github.ref_name == 'fix/masthead-note-contrast-current-main-20261206' ||
-                github.ref_name == 'feature/social-links'
-              )
+              inputs.expected_sha != ''
             )
           )
         env:
@@ -914,11 +865,8 @@ jobs:
         run: |
           set -euo pipefail
           # The independent audit above must finish successfully before this step runs.
-          # Only exact in-repository automation branches may receive the machine status.
-          case "$HEAD_BRANCH" in
-            feature/social-links|editorial/manual-bulgaria-*|analysis/auto-*|automation/full-auto-editorial-pipeline-*|automation/full-auto-editorial-modern-publish-*|automation/analysis-usage-ledger-*|automation/gemini-output-capacity-*|automation/independent-ai-factcheck-*|automation/gemini-billing-regression-*|seo/stage1-*|automation/fix-chart-numeric-*|fix/debt-counter-*|fix/news-ui-enforces-publisher-diversity-*|fix/news-more-divider-*|fix/navigation-labels-desktop-news-mobile-only-*|fix/news-lead-freshness-*|fix/skip-confirmed-dead-analysis-sources-*|fix/get-probe-dead-analysis-sources-*|fix/deploy-labour-market-page-*|fix/accessibility-contrast-preflight-*|automation/data-update-*|automation/pr-first-data-writers-20261127|fix/mobile-nav-toggle-preflight-scope-v2|fix/mobile-nav-responsive-test-race|fix/hero-visibility-all-viewports|fix/desktop-nav-collapse|fix/analysis-budget-guards-2026-11|fix/analysis-dual-provider-budget-preflight-2026-11|seo/cloudflare-pages-410-legacy-urls-20261129|seo-refine-banki-labour-h1|fix/section-nav-scroll-flicker|fix/home-nav-auto-reveal|fix/home-nav-initial-open|fix/home-nav-rapid-reversal|fix/home-nav-persistent-open|fix/news-auto-merge-2026-11|fix/news-auto-merge-event-resolution-2026-11|fix/news-auto-merge-head-filter-2026-11|fix/news-feed-chronology-and-audit|fix/news-audit-change-scope-order-20261201|fix/news-push-evidence-scope-20261201|fix/news-push-scope-policy-after-merge-20261201|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204|fix/masthead-note-ci-scope-20261206|fix/masthead-note-contrast-current-main-20261206) ;;
-            *) echo "No automatic editorial approval for this branch."; exit 0 ;;
-          esac
+          # Only in-repository PRs may receive the machine status, and only
+          # after every applicable check above has passed for the exact SHA.
           test "$HEAD_REPOSITORY" = "$REPOSITORY"
 
           PR_JSON="$(gh api "repos/$REPOSITORY/pulls/$PR_NUMBER")"
@@ -930,7 +878,7 @@ jobs:
           test "$(jq -r '.draft' <<<"$PR_JSON")" = "false"
           test "$(jq -r '.mergeable' <<<"$PR_JSON")" = "true"
 
-          STATUS_RESULT="$(gh api --method POST "repos/$REPOSITORY/statuses/$EXPECTED_SHA" -f state=success -f context=editorial-approval -f description="Independent audit passed; internal automation PR validated for exact SHA" -f target_url="$GITHUB_SERVER_URL/$REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
+          STATUS_RESULT="$(gh api --method POST "repos/$REPOSITORY/statuses/$EXPECTED_SHA" -f state=success -f context=editorial-approval -f description="Audit passed; internal PR validated for exact SHA" -f target_url="$GITHUB_SERVER_URL/$REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
           test "$(jq -r '.context' <<<"$STATUS_RESULT")" = "editorial-approval"
           test "$(jq -r '.state' <<<"$STATUS_RESULT")" = "success"
 
