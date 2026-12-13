@@ -74,7 +74,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         ):
             self.assertIn(required, self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
@@ -90,13 +90,41 @@ class EditorialAuditScopeTests(unittest.TestCase):
             self.assertIn(required, self.workflow)
         self.assertIn('event_name in ("pull_request", "push")', self.workflow)
         self.assertIn("changed == ci_policy_files", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or not editorial_change", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
         self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
         self.assertIn("ci_policy_tests_only", self.workflow)
+
+    def test_pr506_social_share_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr506_social_share_only = (", self.workflow)
+        self.assertIn('head_branch == "etap3-spodelyane-utm-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"analizi/budget-2027/index.html"',
+            '"analizi/index.html"',
+            '"assets/share.css"',
+            '"assets/share.js"',
+            '"balgaria-v-es/index.html"',
+            '"banki/index.html"',
+            '"biznes-klimat/index.html"',
+            '"dalg-i-byudzhet/index.html"',
+            '"demografia/index.html"',
+            '"dohodi-bednost-pensii/index.html"',
+            '"ikonomika-i-bvp/index.html"',
+            '"index.html"',
+            '"pazar-na-truda/index.html"',
+            '"regioni/index.html"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"tseni-i-inflatsia/index.html"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or pr506_social_share_only", self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
     def test_pr505_technical_seo_exception_matches_the_complete_file_set_only(self):
         self.assertIn("pr505_technical_seo_only = (", self.workflow)
