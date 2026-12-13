@@ -24,6 +24,17 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('- cron: "17 5 * * 1"', self.workflow)
         self.assertIn(".github/audit-baseline.md", self.workflow)
 
+    def test_post_merge_push_skips_pool_gate_but_weekly_full_audit_stays_strict(self):
+        self.assertIn('post_merge_push = event_name == "push" and not force_full_audit', self.workflow)
+        self.assertIn("post_merge_push or news_feed_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'", self.workflow)
+        # The push exception is limited to the evidence-pool steps; all offline
+        # validation steps remain unconditional in the workflow.
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
     def test_machine_approval_covers_internal_prs_after_audit(self):
         self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
         self.assertIn("context=editorial-approval", self.workflow)
