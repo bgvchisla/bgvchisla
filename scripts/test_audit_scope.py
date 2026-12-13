@@ -278,6 +278,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('"scripts/test_debt_budget_data.py"', block)
         self.assertIn("changed == {", block)
         self.assertIn("or not editorial_change or pr492_fiscal_test_update_only", self.workflow)
+        preflight = self.workflow.split("skip_preflight = (", 1)[1].split("          )", 1)[0]
+        self.assertIn("or not editorial_change or pr492_fiscal_test_update_only", preflight)
         self.assertIn("python scripts/test_debt_budget_data.py", self.workflow)
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
