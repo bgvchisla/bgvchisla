@@ -79,6 +79,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
   statuses: write
   checks: write
 
@@ -183,11 +184,68 @@ jobs:
         run: python scripts/test_analysis_publishing.py
       - name: Run regression tests for strict editorial evidence selection
         run: python scripts/test_analysis_evidence.py
+      - name: Verify push belongs to a merged PR with successful required audit checks
+        id: verify_merged_pr_push
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          repository = os.environ["REPOSITORY"]
+          commit_sha = os.environ["COMMIT_SHA"]
+
+          def gh_json(endpoint):
+              raw = subprocess.check_output(["gh", "api", endpoint], text=True)
+              return json.loads(raw)
+
+          verified = False
+          associated_prs = gh_json(
+              f"repos/{repository}/commits/{commit_sha}/pulls?per_page=100"
+          )
+          for pr in associated_prs:
+              head_repo = (pr.get("head") or {}).get("repo") or {}
+              if not (
+                  pr.get("merged_at")
+                  and pr.get("merge_commit_sha") == commit_sha
+                  and (pr.get("base") or {}).get("ref") == "main"
+                  and head_repo.get("full_name") == repository
+              ):
+                  continue
+              head_sha = (pr.get("head") or {}).get("sha")
+              if not head_sha:
+                  continue
+              checks = gh_json(
+                  f"repos/{repository}/commits/{head_sha}/check-runs?per_page=100"
+              ).get("check_runs", [])
+              successful = {
+                  check.get("name")
+                  for check in checks
+                  if check.get("status") == "completed"
+                  and check.get("conclusion") == "success"
+                  and (check.get("app") or {}).get("slug") == "github-actions"
+              }
+              if {"audit", "editorial-approval"}.issubset(successful):
+                  verified = True
+                  print(f"Verified merged PR #{pr['number']} with successful exact-head audit checks.")
+                  break
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"verified={'true' if verified else 'false'}\\n")
+          print(f"Verified merged-PR push: {verified}")
+          PY
+
       - name: Identify a ledger-only change set for budget preflight
         id: change_scope
         env:
           GITHUB_EVENT_BEFORE: ${{ github.event.before }}
           PR_NUMBER_INPUT: ${{ inputs.pr_number }}
+          VERIFIED_MERGED_PR_PUSH: ${{ steps.verify_merged_pr_push.outputs.verified || 'false' }}
         run: |
           set -euo pipefail
           python - <<'PY'
@@ -887,7 +945,11 @@ jobs:
           # Offline technical, security, dataset, regression and viewport checks
           # still run. The scheduled/manual full audit remains the strict source
           # of truth for the live evidence pool.
-          post_merge_push = event_name == "push" and not force_full_audit
+          post_merge_push = (
+              event_name == "push"
+              and not force_full_audit
+              and os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"
+          )
           editorial_change = force_full_audit or (
               not ci_policy_tests_only
               and any(editorial_relevant(path) for path in changed)
