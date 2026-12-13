@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "en/**"
       - "assets/**"
       - "analizi/**"
       - "privacy.html"
@@ -79,7 +80,7 @@ jobs:
                   json.load(f)
               print(f"JSON OK: {name}")
           pages = [
-              "index.html", "privacy.html", "assets/design-system.css",
+              "index.html", "en/index.html", "privacy.html", "assets/design-system.css",
               "economy-charts.js", "kalkulator/index.html", "tseni-i-inflatsia/index.html",
               "dalg-i-byudzhet/index.html", "banki/index.html",
               "pazar-na-truda/index.html", "analizi/index.html",
@@ -99,9 +100,10 @@ jobs:
       - name: Prepare complete production artifact
         run: |
           set -euo pipefail
-          mkdir -p public/assets public/analizi public/pazar-na-truda public/kalkulator
+          mkdir -p public/assets public/analizi public/pazar-na-truda public/kalkulator public/en
           mkdir -p public/tseni-i-inflatsia public/dalg-i-byudzhet public/banki
           cp -R assets/. public/assets/
+          cp -R en/. public/en/
           cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml feed.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
           cp -R kalkulator/. public/kalkulator/
           cp -R analizi/. public/analizi/
@@ -118,7 +120,7 @@ jobs:
           import xml.etree.ElementTree as ET
           from pathlib import Path
           root = Path("public")
-          pages = ["analizi", "pazar-na-truda", "tseni-i-inflatsia", "dalg-i-byudzhet", "banki"]
+          pages = ["en", "analizi", "pazar-na-truda", "tseni-i-inflatsia", "dalg-i-byudzhet", "banki"]
           for page in pages:
               p = root / page / "index.html"
               assert p.is_file() and p.stat().st_size > 0, f"Missing artifact: {p}"
