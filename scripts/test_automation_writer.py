@@ -133,7 +133,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   # Classification may remain branch-specific, but machine approval is no longer
   # restricted to a branch allowlist. It requires successful checks and exact-SHA validation.
   self.assertIn("github.event.pull_request.head.repo.full_name == github.repository",s)
-  self.assertIn('test "$(jq -r '.head.sha' <<<"$PR_JSON")" = "$EXPECTED_SHA"',s)
+  self.assertIn("test \"$(jq -r '.head.sha' <<<\"$PR_JSON\")\" = \"$EXPECTED_SHA\"",s)
   self.assertNotIn("No automatic editorial approval for this branch.",s)
   self.assertIn('output.write(f"news_chronology_only=',s)
 
@@ -181,10 +181,10 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn("github.event.pull_request.head.repo.full_name == github.repository",s)
   self.assertIn('test "$HEAD_REPOSITORY" = "$REPOSITORY"',s)
-  self.assertIn('test "$(jq -r '.base.ref' <<<"$PR_JSON")" = "main"',s)
-  self.assertIn('test "$(jq -r '.head.sha' <<<"$PR_JSON")" = "$EXPECTED_SHA"',s)
-  self.assertIn('test "$(jq -r '.draft' <<<"$PR_JSON")" = "false"',s)
-  self.assertIn('test "$(jq -r '.mergeable' <<<"$PR_JSON")" = "true"',s)
+  self.assertIn("test \"$(jq -r '.base.ref' <<<\"$PR_JSON\")\" = \"main\"",s)
+  self.assertIn("test \"$(jq -r '.head.sha' <<<\"$PR_JSON\")\" = \"$EXPECTED_SHA\"",s)
+  self.assertIn("test \"$(jq -r '.draft' <<<\"$PR_JSON\")\" = \"false\"",s)
+  self.assertIn("test \"$(jq -r '.mergeable' <<<\"$PR_JSON\")\" = \"true\"",s)
   self.assertNotIn("No automatic editorial approval for this branch.",s)
 
  def test_production_deploys_from_main_after_merge(self):
