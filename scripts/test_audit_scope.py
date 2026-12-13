@@ -211,6 +211,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "privacy.html",
             "regioni/index.html",
             "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
             "sitemap.xml",
             "tseni-i-inflatsia/index.html",
         )
