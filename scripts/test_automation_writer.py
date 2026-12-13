@@ -140,6 +140,17 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('output.write(f"news_chronology_only=',s)
 
 
+ def test_p0_atomic_news_rss_exception_is_exact_and_preserves_full_audit(self):
+  s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
+  self.assertIn('head_branch == "fix/p0-atomic-news-rss"',s)
+  self.assertIn('p0_atomic_news_rss_only = (',s)
+  self.assertIn('"scripts/create_or_update_news_pr.sh",',s)
+  self.assertIn('"scripts/news_auto_merge.py",',s)
+  self.assertIn('"scripts/test_news_auto_merge.py",',s)
+  self.assertIn('or p0_atomic_news_rss_only',s)
+  self.assertIn('event_name == "schedule"',s)
+  self.assertIn('Audit Bulgarian analysis evidence without an API call',s)
+  self.assertIn('Audit world analysis evidence without an API call',s)
  def test_news_feed_only_pr_skips_only_analysis_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn('news_feed_only = (',s)
