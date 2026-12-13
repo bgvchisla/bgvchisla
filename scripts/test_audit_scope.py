@@ -122,6 +122,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"pazar-na-truda/index.html"',
             '"privacy.html"',
             '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
             '"sitemap.xml"',
             '"tseni-i-inflatsia/index.html"',
         ):
