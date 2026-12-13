@@ -67,6 +67,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"pazar-na-truda/index.html"',
             '"scripts/test_analysis_publication.py"',
             '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
             '"scripts/test_labour_market_data.py"',
             '"scripts/test_responsive.mjs"',
             '"sitemap.xml"',
