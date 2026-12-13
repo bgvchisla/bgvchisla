@@ -20,6 +20,16 @@ python scripts/generate_rss.py --check
 git add -- feed.xml
 
 OPEN_PR="$(gh pr list --repo "$REPOSITORY" --head "$BRANCH" --state open --limit 1 --json number --jq '.[0].number // empty')"
+if [[ -n "$REMOTE_SHA" && -n "$OPEN_PR" ]]; then
+  REMOTE_FEED_SHA="$(git rev-parse "refs/remotes/origin/$BRANCH:feed.xml" 2>/dev/null || true)"
+  GENERATED_FEED_SHA="$(git hash-object feed.xml)"
+  MAIN_SHA="$(git rev-parse origin/main)"
+  REMOTE_BASE="$(git merge-base origin/main "refs/remotes/origin/$BRANCH")"
+  if [[ "$REMOTE_FEED_SHA" == "$GENERATED_FEED_SHA" && "$REMOTE_BASE" == "$MAIN_SHA" ]]; then
+    echo "The existing RSS PR already contains the current feed and is based on latest main."
+    exit 0
+  fi
+fi
 if git diff --cached --quiet -- feed.xml; then
   echo "The generated RSS feed already matches main."
   if [[ -n "$OPEN_PR" ]]; then
