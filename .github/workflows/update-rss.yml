@@ -12,10 +12,20 @@ on:
       - "analizi/**/index.html"
       - "scripts/generate_rss.py"
       - ".github/workflows/update-rss.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "feed.xml"
+      - "kalkulator/**"
+      - "scripts/generate_rss.py"
+      - "scripts/create_or_update_rss_pr.sh"
+      - "scripts/rss_auto_merge.py"
+      - ".github/workflows/update-rss.yml"
+      - ".github/workflows/auto-merge-rss.yml"
+      - ".github/workflows/deploy-production.yml"
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: rss-feed-refresh
@@ -23,7 +33,47 @@ concurrency:
   queue: max
 
 jobs:
+  validate-rss-pr:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the exact PR commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate RSS generator, automation guards and generated artifacts
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/generate_rss.py scripts/rss_auto_merge.py
+          bash -n scripts/create_or_update_rss_pr.sh
+          python scripts/generate_rss.py --check
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          feed = ET.parse("feed.xml").getroot()
+          assert feed.tag == "rss" and feed.get("version") == "2.0"
+          assert feed.find("channel") is not None
+          assert feed.find("channel").find("item") is not None
+          ET.parse("sitemap.xml")
+          assert Path("kalkulator/index.html").is_file()
+          print("RSS, sitemap and calculator artifacts validated.")
+          PY
+
   generate-and-propose:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
