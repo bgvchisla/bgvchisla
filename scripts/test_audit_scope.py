@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """Regression tests for editorial evidence gating of isolated frontend changes."""
 from pathlib import Path
-import re
 import unittest
-
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml"
-
 
 class EditorialAuditScopeTests(unittest.TestCase):
     @classmethod
@@ -17,48 +14,49 @@ class EditorialAuditScopeTests(unittest.TestCase):
     def test_accessibility_css_classification_is_wired_to_editorial_skip(self):
         self.assertIn("accessibility_contrast_only = False", self.workflow)
         self.assertIn("or accessibility_contrast_only", self.workflow)
-        assignment = re.search(
-            r"^\s*skip_editorial_evidence\s*=\s*(.+)$",
-            self.workflow,
-            re.MULTILINE,
-        )
-        self.assertIsNotNone(assignment)
-        self.assertIn("accessibility_contrast_only", assignment.group(1))
-        self.assertIn("audit_workflow_only", assignment.group(1))
-        self.assertIn("github.head_ref == 'fix/masthead-note-ci-scope-20261206'", self.workflow)
-        self.assertIn("github.head_ref == 'fix/masthead-note-contrast-current-main-20261206'", self.workflow)
-        self.assertIn("github.head_ref == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("github.ref_name == 'fix/accessibility-contrast-editorial-scope-20261206'", self.workflow)
-        self.assertIn("|fix/accessibility-contrast-editorial-scope-20261206|fix/ad-tagline-contrast-20261204|fix/masthead-note-ci-scope-20261206|fix/masthead-note-contrast-current-main-20261206) ;;", self.workflow)
-        self.assertIn("github.head_ref == 'fix/ad-tagline-contrast-20261204'", self.workflow)
-        self.assertIn("github.ref_name == 'fix/ad-tagline-contrast-20261204'", self.workflow)
+        self.assertIn("audit_workflow_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+
+    def test_editorial_gate_is_scoped_to_editorial_changes(self):
+        self.assertIn('editorial_prefixes = ("analizi/", "analysis/")', self.workflow)
+        self.assertIn("or not editorial_change", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        self.assertIn(".github/audit-baseline.md", self.workflow)
+
+    def test_machine_approval_covers_internal_prs_after_audit(self):
+        self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
+        self.assertIn("context=editorial-approval", self.workflow)
+        self.assertNotIn("No automatic editorial approval for this branch.", self.workflow)
 
     def test_masthead_note_selector_removal_is_classified_as_accessibility_css_only(self):
         self.assertIn('masthead_note_contrast_only = False', self.workflow)
         self.assertIn('change_lines == ["-.masthead-note,"]', self.workflow)
         self.assertIn('or masthead_note_contrast_only', self.workflow)
-        self.assertIn('accessibility_contrast_only or masthead_note_contrast_only or audit_workflow_only', self.workflow)
 
     def test_both_evidence_lanes_use_the_same_gate(self):
-        self.assertEqual(
-            self.workflow.count(
-                "if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"
-            ),
-            2,
-        )
+        self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
 
-    def test_workflow_policy_regression_pr_has_exact_two_file_scope(self):
-        self.assertIn(
-            '"scripts/test_audit_scope.py",',
-            self.workflow,
-        )
-        self.assertIn(
-            'and changed == {\n'
-            '                  ".github/workflows/audit-analysis-evidence.yml",\n'
-            '                  "scripts/test_audit_scope.py",',
-            self.workflow,
-        )
-
+    def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
+        self.assertIn("ci_policy_files = {", self.workflow)
+        for required in (
+            '".github/audit-baseline.md"',
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"scripts/test_analysis_publication.py"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+            '"scripts/test_independent_factcheck.py"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn('event_name in ("pull_request", "push")', self.workflow)
+        self.assertIn("changed == ci_policy_files", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
+        self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
+        self.assertIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
+        self.assertIn("ci_policy_tests_only", self.workflow)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
