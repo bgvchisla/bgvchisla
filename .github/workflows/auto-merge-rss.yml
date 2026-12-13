@@ -13,6 +13,7 @@ permissions:
 concurrency:
   group: rss-feed-refresh
   cancel-in-progress: false
+  queue: max
 
 jobs:
   merge-validated-rss:
