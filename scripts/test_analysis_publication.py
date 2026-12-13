@@ -354,8 +354,13 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn("failure()", source)
         self.assertIn("analysis/monthly_usage.json", source)
         self.assertIn("analysis/verification_usage.json", source)
-        self.assertIn("automation/analysis-usage-ledger-", AUDIT_WORKFLOW.read_text(encoding="utf-8"))
-        self.assertIn("automation/gemini-output-capacity-", AUDIT_WORKFLOW.read_text(encoding="utf-8"))
+        audit = AUDIT_WORKFLOW.read_text(encoding="utf-8")
+        self.assertIn("ledger_only = bool(changed.intersection(required)) and changed.issubset(allowed)", audit)
+        self.assertIn('verification_ledger_only = changed == {"analysis/verification_usage.json"}', audit)
+        self.assertIn('"analysis/monthly_usage.json"', audit)
+        self.assertIn('"analysis/verification_usage.json"', audit)
+        self.assertNotIn("automation/analysis-usage-ledger-", audit)
+        self.assertNotIn("automation/gemini-output-capacity-", audit)
 
     def test_manual_dispatch_defaults_to_preflight(self):
         source = GENERATOR_WORKFLOW.read_text(encoding="utf-8")
@@ -387,8 +392,13 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn("scripts/test_independent_factcheck.py --report analysis/factcheck_report.json", source)
         self.assertIn("pull_request:", source)
         self.assertIn("branches: [main]", source)
-        self.assertIn("seo/stage1-", source)
-        self.assertIn("seo/stage1-*", source)
+        self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", source)
+        self.assertIn("test \"$(jq -r '.base.ref' <<<\"$PR_JSON\")\" = \"main\"", source)
+        self.assertIn("test \"$(jq -r '.head.sha' <<<\"$PR_JSON\")\" = \"$EXPECTED_SHA\"", source)
+        self.assertIn("test \"$(jq -r '.draft' <<<\"$PR_JSON\")\" = \"false\"", source)
+        self.assertIn("test \"$(jq -r '.mergeable' <<<\"$PR_JSON\")\" = \"true\"", source)
+        self.assertNotIn("seo/stage1-", source)
+        self.assertNotIn("seo/stage1-*", source)
 
 
 if __name__ == "__main__":
