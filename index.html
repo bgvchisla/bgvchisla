@@ -1347,8 +1347,8 @@ body>a.skip-link:focus,body>a.skip-link:focus-visible{
 
 <div class="n" id="debt">€ 39 666 000 000</div>
 <div class="r"><span>На жител: <b id="pc">6 175 €</b></span><span>Дял от БВП: <b id="gdp">30,4%</b></span><span>Тренд: <b id="ps">65,2 €</b>/сек.</span></div>
-<label class="sw"><input type="checkbox" id="pend" checked><span>Включи заема от 2,25 млрд. € (29.09.2026), още неотразен в официалните данни</span></label>
-<p style="grid-column:1;margin:8px 0 0;font-size:.85rem;line-height:1.45;color:#5b6b7f">Моделна оценка, не официална моментна стойност. База: 37,416 млрд. € към 30.09.2026 г.; включването на 2,25 млрд. € е сценарий по избор; следващото нарастване е по моделния тренд. Стойностите на жител, като дял от БВП и за секунда също са моделни.</p>
+<label class="sw"><input type="checkbox" id="pend" checked><span>Включи емисията от 2,25 млрд. € (пласирана 29.09.2026, сетълмент 02.10.2026), неотразена в базата към 30.09.2026</span></label>
+<p style="grid-column:1;margin:8px 0 0;font-size:.85rem;line-height:1.45;color:#5b6b7f">Моделна оценка, не официална моментна стойност. База: 37,416 млрд. € към 30.09.2026 г.; емисията от 2,25 млрд. € е пласирана на 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, бюлетин септември 2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор; следващото нарастване е по моделния тренд. Стойностите на жител, като дял от БВП и за секунда също са моделни.</p>
 <div class="fiscal-compass" aria-label="Сравнение на дълга с референтната стойност от Маастрихт">
   <div class="fc-head"><span class="fc-kicker">ФИСКАЛЕН КОМПАС</span><span class="fc-status">МААСТРИХТ · 60%</span></div>
   <div class="fc-main"><div class="fc-gauge" id="fc-gauge"><div class="fc-gauge-inner"><strong id="fc-percent">28,7%</strong><small>от БВП</small></div></div>
@@ -1603,6 +1603,7 @@ function card(n,l,s,c){return '<div class="c '+(c||"")+'"><div class="n">'+n+'</
 function fill(id,a){$(id).innerHTML=a.map(function(x){return card.apply(null,x)}).join("")}
 function hb(id,rows,fmt,max){var m=max||Math.max.apply(null,rows.map(function(r){return r[1]}));$(id).innerHTML=rows.map(function(r){return '<div class="hb"><span>'+r[0]+'</span><span class="t"><i style="width:'+(r[1]/m*100)+'%;background:var(--'+(r[2]||"bl")+')"></i></span><b>'+fmt(r[1])+'</b></div>'}).join("")}
 /* тикер */
+/* BASE: дълг на подсектор „Централно управление“ 37 416,3 млн. € към 30.09.2026 г. PEND: емисия 2,25 млрд. €, пласирана 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, месечен бюлетин септември 2026, публикуван 02.11.2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор. */
 var BASE=37416e6,PEND=2.25e9,DR=169e6/(30*86400),T0=new Date(2026,9,1).getTime(),POP=6423207,GDP=37416e6/0.287;
 function tick(){var d=BASE+($("pend").checked?PEND:0)+DR*Math.max((Date.now()-T0)/1000,0),ratio=d/GDP*100,used=ratio/60*100,gap=60-ratio;$("debt").textContent="€ "+F.format(d);$("pc").textContent=F.format(d/POP)+" €";$("gdp").textContent=F1.format(ratio)+"%";$("ps").textContent=F1.format(DR)+" €";$("fc-percent").textContent=F1.format(ratio)+"%";$("fc-used").textContent=F1.format(used)+"%";$("fc-gap").textContent=F1.format(gap)+" пр.п. до 60%";$("fc-gauge").style.setProperty("--gauge",Math.max(0,Math.min(100,used))+"%");$("fc-fill").style.width=Math.max(0,Math.min(100,used))+"%"}
 $("pend").onchange=tick;tick();setInterval(tick,100);
