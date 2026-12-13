@@ -53,6 +53,28 @@ class EditorialAuditScopeTests(unittest.TestCase):
         evidence_set = self.workflow.split("evidence_dataset_files = {", 1)[1].split("}", 1)[0]
         self.assertNotIn('"labour-market.json"', evidence_set)
 
+    def test_pr497_data_page_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr497_data_page_only = (", self.workflow)
+        self.assertIn('head_branch == "etap1-zatvaryane-dohodi-stranica-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '"assets/og-dohodi-bednost-pensii.png"',
+            '"banki/index.html"',
+            '"dalg-i-byudzhet/index.html"',
+            '"dohodi-bednost-pensii/index.html"',
+            '"index.html"',
+            '"labour-market.json"',
+            '"pazar-na-truda/index.html"',
+            '"scripts/test_analysis_publication.py"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_labour_market_data.py"',
+            '"sitemap.xml"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or not editorial_change", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
         self.assertIn("ci_policy_files = {", self.workflow)
         for required in (
