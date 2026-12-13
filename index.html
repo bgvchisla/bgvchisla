@@ -1341,6 +1341,22 @@ nav button{min-height:44px}
 .site-social a,.site-footer a,#privacy-settings{min-height:44px;display:inline-flex;align-items:center}
 }
 </style>
+<style id="debt-methodology-disclosure">
+/* Дискретна методология под брояча: обяснението и отметката за емисията
+   се отварят по желание и не доминират началната страница. */
+#site-content .hero>details.debt-method{grid-column:1;margin:12px 0 0;padding:0;border:0;border-top:1px solid #cbd7e4;border-radius:0;background:transparent}
+#site-content .hero>details.debt-method>summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:2px 0;color:#365a7e;font-size:.78rem;font-weight:700;letter-spacing:.01em;cursor:pointer;list-style:none}
+#site-content .hero>details.debt-method>summary::-webkit-details-marker{display:none}
+#site-content .hero>details.debt-method>summary:before{content:"i";display:grid;place-items:center;width:18px;height:18px;flex:none;border:1px solid #9db4c9;border-radius:50%;color:#426f9b;font-family:Georgia,serif;font-size:.68rem;font-style:italic;font-weight:700}
+#site-content .hero>details.debt-method>summary:after{content:"⌄";margin-left:auto;color:#426f9b;font-size:1rem;line-height:1;transition:transform .16s ease}
+#site-content .hero>details.debt-method[open]>summary:after{content:"⌄";transform:rotate(180deg)}
+#site-content .hero>details.debt-method>summary:hover{color:#24384f}
+#site-content .hero>details.debt-method>label.sw{display:flex;align-items:flex-start;gap:8px;margin:2px 0 0 26px;cursor:pointer}
+#site-content .hero>details.debt-method>label.sw input{margin-top:3px;flex:none}
+#site-content .hero>details.debt-method>p{margin:10px 0 4px;padding-left:26px;max-width:62ch;font-size:.8rem;line-height:1.55;color:#526276}
+@media(max-width:760px){#site-content .hero>details.debt-method{grid-column:1;grid-row:auto}}
+@media(prefers-reduced-motion:reduce){#site-content .hero>details.debt-method>summary:after{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Към основното съдържание</a>
@@ -1378,8 +1394,11 @@ nav button{min-height:44px}
 
 <div class="n" id="debt">€ 39 666 000 000</div>
 <div class="r"><span>На жител: <b id="pc">6 175 €</b></span><span>Дял от БВП: <b id="gdp">30,4%</b></span><span>Тренд: <b id="ps">65,2 €</b>/сек.</span></div>
-<label class="sw"><input type="checkbox" id="pend" checked><span>Включи емисията от 2,25 млрд. € (пласирана 29.09.2026, сетълмент 02.10.2026), неотразена в базата към 30.09.2026</span></label>
-<p style="grid-column:1;margin:8px 0 0;font-size:.85rem;line-height:1.45;color:#5b6b7f">Моделна оценка, не официална моментна стойност. База: 37,416 млрд. € към 30.09.2026 г.; емисията от 2,25 млрд. € е пласирана на 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, бюлетин септември 2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор; следващото нарастване е по моделния тренд. Стойностите на жител, като дял от БВП и за секунда също са моделни.</p>
+<details class="debt-method">
+  <summary>Методология и източници</summary>
+  <label class="sw"><input type="checkbox" id="pend" checked><span>Включи емисията от 2,25 млрд. € (пласирана 29.09.2026, сетълмент 02.10.2026), неотразена в базата към 30.09.2026</span></label>
+  <p>Моделна оценка, не официална моментна стойност. База: 37,416 млрд. € към 30.09.2026 г.; емисията от 2,25 млрд. € е пласирана на 29.09.2026 г. със сетълмент 02.10.2026 г. (МФ, бюлетин септември 2026), затова не е включена в базата към 30.09.2026 г. и няма двойно отчитане; включването ѝ е сценарий по избор; следващото нарастване е по моделния тренд. Стойностите на жител, като дял от БВП и за секунда също са моделни.</p>
+</details>
 <div class="fiscal-compass" aria-label="Сравнение на дълга с референтната стойност от Маастрихт">
   <div class="fc-head"><span class="fc-kicker">ФИСКАЛЕН КОМПАС</span><span class="fc-status">МААСТРИХТ · 60%</span></div>
   <div class="fc-main"><div class="fc-gauge" id="fc-gauge"><div class="fc-gauge-inner"><strong id="fc-percent">28,7%</strong><small>от БВП</small></div></div>
