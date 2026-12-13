@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Региони на България – население, заплати и икономика | България в числа</title>
+<meta name="description" content="Териториалните различия в България в няколко пласта: население и демография по райони и области, заплати, заетост и безработица, регионален БВП и образование, с периоди, методология и първични източници на НСИ и Евростат.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://bgvchisla.com/regioni/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Региони на България – население, заплати и икономика">
+<meta property="og:description" content="31,5% от населението живее в Югозападния район; заплатата в София (столица) е 1 932 евро срещу 1 021 евро в Благоевград; БВП на човек в PPS е 107 в Югозападния район срещу 41,7 в Северозападния (ЕС = 100).">
+<meta property="og:url" content="https://bgvchisla.com/regioni/">
+<meta property="og:image" content="https://bgvchisla.com/assets/og-regioni.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Региони","url":"https://bgvchisla.com/regioni/","inLanguage":"bg"}</script>
+<style>
+:root{--navy:#24384f;--blue:#315f91;--green:#24765f;--red:#b64b45;--gold:#a8732e;--paper:#e8edf3;--ink:#263548;--muted:#607187;--line:#d7e0e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+.site-header{background:var(--navy);border-bottom:3px solid var(--green);padding:16px max(18px,calc((100% - 1120px)/2))}
+.site-header a{color:#fff;text-decoration:none;font-size:.78rem;font-weight:850;letter-spacing:.1em}
+.shell{max-width:1120px;margin:0 auto;padding:26px 18px 64px}
+.breadcrumb{font-size:.76rem;color:var(--muted);margin:0 0 18px}
+.breadcrumb a{color:var(--muted)}
+.hero{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:15px;padding:clamp(22px,4vw,38px);box-shadow:0 4px 18px rgba(36,56,79,.055)}
+.kicker{color:var(--green);font-size:.67rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:9px 0 12px;color:var(--navy);font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.045em}
+.hero-lead{max-width:900px;margin:0;color:#52677e;font-size:1.04rem;line-height:1.65}
+.meta-line{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:.73rem}
+.status{display:inline-flex;align-items:center;gap:7px;border:1px solid #c7d9d0;background:#f2f8f4;color:#26634f;padding:5px 9px;border-radius:99px;font-weight:750}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.status.warning{border-color:#e7d8b8;background:#faf6ed;color:#80551f}
+.status.warning:before{background:var(--gold)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:18px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 18px;min-width:0;box-shadow:0 2px 9px rgba(36,56,79,.04)}
+.kpi .value{display:block;color:var(--navy);font-size:clamp(1.5rem,3.2vw,2.25rem);font-weight:820;line-height:1.1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.kpi.red .value{color:var(--red)}.kpi.blue .value{color:var(--blue)}.kpi.green .value{color:var(--green)}.kpi.gold .value{color:var(--gold)}
+.kpi .label{display:block;color:#40556d;font-size:.82rem;font-weight:700;line-height:1.4;margin-top:9px}
+.kpi .note{display:block;color:var(--muted);font-size:.7rem;line-height:1.4;margin-top:5px}
+.section{margin-top:30px}
+.section-heading{margin:0 0 14px;color:var(--navy);font-size:1.35rem;letter-spacing:-.025em;line-height:1.25}
+.section-intro{max-width:900px;color:var(--muted);font-size:.89rem;margin:-5px 0 14px}
+.insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.insight{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 19px}
+.insight h3{font-size:.9rem;color:var(--navy);line-height:1.35;margin:0 0 8px}
+.insight p{font-size:.82rem;color:#53677d;margin:0;line-height:1.6}
+.chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;min-width:0;box-shadow:0 2px 9px rgba(36,56,79,.035)}
+.panel h3{font-size:.92rem;color:var(--navy);margin:0 0 4px}
+.panel .sub{font-size:.73rem;color:var(--muted);margin:0 0 13px}
+.chart{min-height:220px;width:100%;overflow:hidden}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:Inter,system-ui,sans-serif;fill:#65778b;font-size:11px}
+.chart .gridline{stroke:#e3e9ef;stroke-width:1}
+.chart .axisline{stroke:#aebdcb;stroke-width:1}
+.chart .navy-line{stroke:var(--navy);fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .blue-line{stroke:var(--blue);fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .green-line{stroke:var(--green);fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .red-line{stroke:var(--red);fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .gold-line{stroke:var(--gold);fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .navy-dot{fill:var(--navy)}.chart .blue-dot{fill:var(--blue)}.chart .green-dot{fill:var(--green)}.chart .red-dot{fill:var(--red)}.chart .gold-dot{fill:var(--gold)}
+.chart .navy-bar{fill:var(--navy)}.chart .blue-bar{fill:var(--blue)}.chart .red-bar{fill:var(--red)}.chart .green-bar{fill:var(--green)}.chart .gold-bar{fill:var(--gold)}
+.legend{display:flex;flex-wrap:wrap;gap:12px 15px;margin-top:4px;color:#53677d;font-size:.71rem}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:17px;height:3px;border-radius:3px}
+.legend .navy{background:var(--navy)}.legend .blue{background:var(--blue)}.legend .green{background:var(--green)}.legend .red{background:var(--red)}.legend .gold{background:var(--gold)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.79rem;min-width:620px}
+th,td{padding:11px 13px;border-bottom:1px solid #e8edf2;text-align:right;white-space:nowrap}
+th{background:#eff3f7;color:#40556c;font-size:.7rem;letter-spacing:.02em;font-weight:800}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+td{font-variant-numeric:tabular-nums;color:#394d63}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7f9fb}
+td.emph{font-weight:800;color:var(--navy)}
+.note{font-size:.72rem;color:var(--muted);line-height:1.6;margin:8px 1px 0}
+.callout{background:#f6f3ec;border:1px solid #e6ddca;border-left:4px solid var(--gold);border-radius:9px;padding:15px 17px;color:#5f5038;font-size:.8rem;line-height:1.6}
+.callout strong{color:#4d402d}
+.rates-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rate-card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px 16px}
+.rate-card h3{font-size:.82rem;color:var(--navy);margin:0 0 7px}
+.rate-card .rate{font-size:1.7rem;color:var(--blue);font-weight:820;line-height:1.15;font-variant-numeric:tabular-nums}
+.rate-card .apr{font-size:.72rem;color:var(--muted);margin-top:4px}
+.rate-card .detail{font-size:.72rem;color:#52677e;margin-top:8px}
+.definition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.definition{background:#fff;border:1px solid var(--line);border-radius:11px;padding:16px 17px}
+.definition h3{font-size:.86rem;color:var(--navy);margin:0 0 7px}
+.definition p{font-size:.77rem;color:#53677d;line-height:1.6;margin:0}
+.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 20px;padding:0;margin:0;list-style:none}
+.sources li{font-size:.78rem;line-height:1.5}
+.sources a{font-weight:650}
+.related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.related a{display:block;background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:16px 18px;color:var(--navy);text-decoration:none;font-weight:750}
+.related a small{display:block;color:var(--muted);font-weight:500;font-size:.72rem;margin-top:6px}
+.footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.7rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:900px){.kpi-grid,.rates-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.insight-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.shell{padding:18px 12px 42px}.chart-grid,.sources,.related,.definition-grid{grid-template-columns:1fr}.hero{padding:21px 18px}.kpi,.rate-card{padding:14px}.panel{padding:15px 13px}.section{margin-top:25px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a></header>
+<main class="shell">
+<nav class="breadcrumb" aria-label="Навигация"><a href="/">Начало</a> / Региони</nav>
+
+<section class="hero">
+ <div class="kicker">НАСЕЛЕНИЕ · ЗАПЛАТИ · ИКОНОМИКА · ОБРАЗОВАНИЕ</div>
+ <h1>Региони</h1>
+ <p class="hero-lead">България не е една икономика и една демография, а шест статистически района (NUTS2) и 28 области (NUTS3) с много различни профили. Тази страница ги съпоставя в няколко пласта — население и демографски промени, заплати и доходи, заетост и безработица, икономическа активност, образование и градско-селски профил. Показателите са за различни периоди, защото регионалните серии не излизат едновременно; всеки е с точен период, единица, статус и първоизточник, а където надеждни съпоставими данни липсват, това е казано изрично.</p>
+ <div class="meta-line">
+  <span class="status">Население: окончателни данни на НСИ за 2025 г.</span>
+  <span>Заплати и пазар на труда: <strong>III тримесечие на 2026 г.</strong></span>
+  <span>Регионален БВП: <strong>2024 г.</strong> (регионалните сметки закъсняват)</span>
+ </div>
+</section>
+
+<section class="kpi-grid" aria-label="Основни показатели">
+ <article class="kpi"><span class="value">31,5%</span><span class="label">от населението живее в Югозападния район</span><span class="note">2 026 014 от 6 423 207 души към 31.12.2025 г. · НСИ, окончателни данни</span></article>
+ <article class="kpi gold"><span class="value">1 932 € / 1 021 €</span><span class="label">Средна брутна заплата: София (столица) срещу Благоевград</span><span class="note">III тримесечие на 2026 г., наети лица · НСИ, предварителни данни</span></article>
+ <article class="kpi green"><span class="value">107 срещу 41,7</span><span class="label">БВП на човек в PPS: Югозападен срещу Северозападен район (ЕС = 100)</span><span class="note">2024 г. · Евростат, nama_10r_2gdp</span></article>
+ <article class="kpi red"><span class="value">7,2% срещу 1,6%</span><span class="label">Безработица: Северозападен срещу Югозападен район</span><span class="note">III тримесечие на 2026 г., 15 и повече години, НРС · НСИ, извадкови оценки</span></article>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Население по райони към 31 декември 2025 г.</h2>
+ <p class="section-intro">Югозападният и Южният централен район събират 51,9% от населението на страната. През 2025 г. расте само Югозападният район (+3 032 души, +0,15%), а най-силен е спадът в Северозападния (-8 157 души, -1,24%). Естественият прираст е отрицателен във всичките шест района и във всички 28 области; разликата идва от механичния прираст — нетното салдо от промените на настоящ адрес (вътрешни за страната и международни заедно).</p>
+ <div class="chart-grid">
+  <div class="panel"><h3>Население по райони</h3><p class="sub">Души към 31.12.2025 г. · НСИ, окончателни данни</p><div class="chart"><svg viewBox="0 0 640 218" role="img" aria-label="Население по статистически райони към 31.12.2025 г., души: Югозападен — 2 026 014; Южен централен — 1 306 012; Югоизточен — 951 060; Североизточен — 826 624; Северен централен — 666 224; Северозападен — 647 273"><text x="0" y="23">Югозападен</text><rect class="navy-bar" x="150" y="8" width="360" height="20" rx="3"/><text x="518" y="23">2 026 014</text><text x="0" y="57">Южен централен</text><rect class="navy-bar" x="150" y="42" width="232" height="20" rx="3"/><text x="390" y="57">1 306 012</text><text x="0" y="91">Югоизточен</text><rect class="navy-bar" x="150" y="76" width="168" height="20" rx="3"/><text x="326" y="91">951 060</text><text x="0" y="125">Североизточен</text><rect class="navy-bar" x="150" y="110" width="146" height="20" rx="3"/><text x="304" y="125">826 624</text><text x="0" y="159">Северен централен</text><rect class="navy-bar" x="150" y="144" width="118" height="20" rx="3"/><text x="276" y="159">666 224</text><text x="0" y="193">Северозападен</text><rect class="navy-bar" x="150" y="178" width="115" height="20" rx="3"/><text x="273" y="193">647 273</text></svg></div></div>
+  <div class="panel"><h3>Какво движи промяната през 2025 г.</h3><p class="sub">Естествен и механичен прираст, души · НСИ, окончателни данни</p>
+   <p style="font-size:.85rem;color:#53677d;margin:0">Северозападният район губи 8 283 души от естествен прираст (-12,7‰) и печели само 126 от механичен. Югозападният губи 9 659 от естествен прираст (-4,8‰), но печели 12 691 от механичен — затова единствен расте. За страната: естествен прираст -49 238 души, механичен +35 085, обща промяна -14 153 души (-0,22%).</p></div>
+ </div>
+ <div class="table-wrap" style="margin-top:14px">
+  <table>
+   <thead><tr><th>Статистически район (NUTS2)</th><th>Население, души</th><th>Дял</th><th>Промяна през 2025 г.</th><th>Градско / селско</th><th>Естествен прираст 2025 г.</th><th>Механичен прираст 2025 г.</th></tr></thead>
+   <tbody>
+    <tr><td>Северозападен</td><td>647 273</td><td>10,1%</td><td>-8 157 (-1,24%)</td><td>63,6% / 36,4%</td><td>-8 283 (-12,7‰)</td><td>+126</td></tr>
+    <tr><td>Северен централен</td><td>666 224</td><td>10,4%</td><td>-7 107 (-1,06%)</td><td>66,8% / 33,2%</td><td>-8 117 (-12,1‰)</td><td>+1 010</td></tr>
+    <tr><td>Североизточен</td><td>826 624</td><td>12,9%</td><td>-118 (-0,01%)</td><td>74,8% / 25,2%</td><td>-6 748 (-8,1‰)</td><td>+6 630</td></tr>
+    <tr><td>Югоизточен</td><td>951 060</td><td>14,8%</td><td>-1 323 (-0,14%)</td><td>72,4% / 27,6%</td><td>-6 332 (-6,7‰)</td><td>+5 009</td></tr>
+    <tr><td>Югозападен</td><td class="emph">2 026 014</td><td class="emph">31,5%</td><td>+3 032 (+0,15%)</td><td>84,2% / 15,8%</td><td>-9 659 (-4,8‰)</td><td>+12 691</td></tr>
+    <tr><td>Южен централен</td><td>1 306 012</td><td>20,3%</td><td>-480 (-0,04%)</td><td>67,1% / 32,9%</td><td>-10 099 (-7,7‰)</td><td>+9 619</td></tr>
+    <tr><td><strong>България</strong></td><td class="emph">6 423 207</td><td>100%</td><td>-14 153 (-0,22%)</td><td>73,9% / 26,1%</td><td>-49 238 (-7,7‰)</td><td>+35 085</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note">Население към 31.12.2025 г. по настоящ адрес, окончателни данни на НСИ. Коефициентите в ‰ са спрямо средногодишното население. Механичният прираст по райони е сума от областните стойности на НСИ; на районно и областно ниво той включва и вътрешната миграция, затова не е „нетна външна миграция“. Източници: <a href="https://www.nsi.bg/en/file/35195/population_and_demographic_processes%20EN.pdf">НСИ: Население и демографски процеси — 2025 г., окончателни данни</a>; <a href="https://www.nsi.bg/en/statistical-data/206/644">НСИ: естествен прираст по райони и области, 2025 г.</a>; <a href="https://www.nsi.bg/statistical-data/208/661">НСИ: механично движение по области, 2025 г.</a></p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Областите: крайностите през 2025 г.</h2>
+ <p class="section-intro">Растеж на населението през 2025 г. има само в пет области: Кърджали (+1,7%), Бургас и Варна (по +0,7%), София (столица) (+0,6%) и Пловдив (+0,4%). Най-силен спад има Смолян (-1,9%). София (столица) с 1 303 813 души е 20,3% от страната — повече от целия Северозападен и Северен централен район поотделно. Делът на хората на 65 и повече години е най-висок във Видин (31,6%), Смолян (31,1%) и Габрово (30,8%), а най-нисък в София (столица) — 19,2%, при 24,3% за страната.</p>
+ <div class="insight-grid">
+  <article class="insight"><h3>Градско и селско</h3><p>Най-градски са София (столица) — 95,1% градско население, Варна — 84,8% и Габрово — 79,5%. Селско мнозинство имат само три области: Кърджали (59,5% селско), Силистра (55,6%) и Разград (52,6%). За страната градското население е 73,9%.</p></article>
+  <article class="insight"><h3>Гъстота</h3><p>София (столица) — 970,5 души на кв. км, Варна — 115,4, Пловдив — 107,1. Най-рядко населени са Видин — 22,9 души на кв. км, Ловеч — 26,5 и Смолян — 27,7, при 57,9 за страната към 31.12.2025 г.</p></article>
+  <article class="insight"><h3>Естествен и механичен прираст</h3><p>Естественият прираст е най-слаб по модул в София (столица) — -2,2‰, и най-силен във Видин — -17,9‰. Механичният прираст е най-висок в Кърджали (+26,5‰), Бургас (+13,1‰) и Варна (+12,4‰), а най-нисък в Смолян (-5,7‰).</p></article>
+ </div>
+ <p class="note">Всички стойности са към 31.12.2025 г. или за календарната 2025 г., окончателни данни на НСИ. Готов процент на населението на 65 и повече години за всички 28 области НСИ не публикува в прес-съобщението за 2025 г.; тук са посочени само публикуваните крайности, без собствени изчисления от възрастовите групи. Източници: <a href="https://www.nsi.bg/file/38429/DMGR2025.pdf">НСИ: публикация „Население и демографски процеси 2025“</a>; <a href="https://www.nsi.bg/en/statistical-data/206/643">НСИ: структура по местоживеене, 2025 г.</a>; <a href="https://www.nsi.bg/en/statistical-data/45/1340">НСИ: гъстота на населението по области към 31.12.2025 г.</a></p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Заплати по райони и области, III тримесечие на 2026 г.</h2>
+ <p class="section-intro">Средната брутна месечна заплата на наетите лица за страната е 1 438 евро. София (столица) с 1 932 евро е единствената област над средната за страната — с 34,4% над нея, 1,43 пъти над втората Варна (1 351 евро) и 1,89 пъти над най-ниската Благоевград (1 021 евро). Всички останали 27 области са под националната средна, защото тя се тегли нагоре от столицата. Югозападният район като цяло (1 776 евро) изглежда висок само заради София: вътре в него Благоевград (1 021 евро) и Кюстендил (1 040 евро) са сред най-ниските в страната.</p>
+ <div class="chart-grid">
+  <div class="panel"><h3>Средна брутна заплата по райони</h3><p class="sub">Евро на месец, III тримесечие на 2026 г., наети лица · НСИ, предварителни данни</p><div class="chart"><svg viewBox="0 0 640 252" role="img" aria-label="Средна брутна месечна заплата по райони, III тримесечие 2026 г., евро: Югозападен — 1 776 €; Североизточен — 1 267 €; Югоизточен — 1 171 €; Южен централен — 1 159 €; Северозападен — 1 157 €; Северен централен — 1 135 €; България — 1 438 €"><text x="0" y="23">Югозападен</text><rect class="gold-bar" x="150" y="8" width="360" height="20" rx="3"/><text x="518" y="23">1 776 €</text><text x="0" y="57">Североизточен</text><rect class="gold-bar" x="150" y="42" width="256" height="20" rx="3"/><text x="414" y="57">1 267 €</text><text x="0" y="91">Югоизточен</text><rect class="gold-bar" x="150" y="76" width="237" height="20" rx="3"/><text x="395" y="91">1 171 €</text><text x="0" y="125">Южен централен</text><rect class="gold-bar" x="150" y="110" width="234" height="20" rx="3"/><text x="392" y="125">1 159 €</text><text x="0" y="159">Северозападен</text><rect class="gold-bar" x="150" y="144" width="234" height="20" rx="3"/><text x="392" y="159">1 157 €</text><text x="0" y="193">Северен централен</text><rect class="gold-bar" x="150" y="178" width="230" height="20" rx="3"/><text x="388" y="193">1 135 €</text><text x="0" y="227">България</text><rect class="gold-bar" x="150" y="212" width="291" height="20" rx="3"/><text x="449" y="227">1 438 €</text></svg></div></div>
+  <div class="panel"><h3>Крайности по области</h3><p class="sub">Евро на месец, III тримесечие на 2026 г. · НСИ, предварителни данни</p>
+   <p style="font-size:.85rem;color:#53677d;margin:0">Най-високи: София (столица) 1 932 €, Варна 1 351 €, София област 1 344 €, Враца 1 307 €. Най-ниски: Благоевград 1 021 €, Хасково 1 024 €, Смолян 1 029 €, Видин 1 036 €. Това е заплата на наети по трудово и служебно правоотношение от наблюдението на предприятията — не доход на всички жители; самонаетите, пенсионерите и неформалните доходи не влизат.</p></div>
+ </div>
+ <p class="note">Източници: <a href="https://www.nsi.bg/statistical-data/179/569">НСИ: средна работна заплата по статистически райони и области, III тримесечие на 2026 г.</a>; <a href="https://www.nsi.bg/statistical-data/179/570">НСИ: средна работна заплата на национално ниво</a>. Данните са предварителни и подлежат на ревизия.</p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Заетост и безработица по райони, III тримесечие на 2026 г.</h2>
+ <p class="section-intro">По Наблюдението на работната сила (НРС) коефициентът на заетост на 15–64-годишните е най-висок в Югозападния район (76,3%) и най-нисък в Северозападния (65,7%). Безработицата на 15 и повече години е 1,6% в Югозападния срещу 7,2% в Северозападния район, при 3,1% за страната. Заетостта е дял от населението 15–64 г., а безработицата — дял от работната сила; знаменателите са различни и двете не се събират до 100%.</p>
+ <div class="table-wrap">
+  <table>
+   <thead><tr><th>Район (NUTS2)</th><th>Заетост 15–64 г.</th><th>Безработица 15+ г.</th><th>Безработица 15–64 г.</th><th>Период и статус</th></tr></thead>
+   <tbody>
+    <tr><td>Северозападен</td><td>65,7%</td><td class="emph">7,2%</td><td>7,1%</td><td rowspan="7">III тримесечие на 2026 г.; извадкови оценки от НРС</td></tr>
+    <tr><td>Северен централен</td><td>68,6%</td><td>5,2%</td><td>5,4%</td></tr>
+    <tr><td>Североизточен</td><td>70,9%</td><td>3,6%</td><td>3,7%</td></tr>
+    <tr><td>Югоизточен</td><td>69,7%</td><td>3,3%</td><td>3,4%</td></tr>
+    <tr><td>Югозападен</td><td class="emph">76,3%</td><td class="emph">1,6%</td><td>1,7%</td></tr>
+    <tr><td>Южен централен</td><td>65,8%</td><td>2,3%</td><td>2,4%</td></tr>
+    <tr><td><strong>България</strong></td><td>70,8%</td><td>3,1%</td><td>3,2%</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note">НРС е извадково изследване на домакинствата; безработни са лицата на 15–74 г. без работа, на разположение и активно търсещи, по дефиницията на МОТ/ЕС. Регионалните оценки са по-несигурни от националните. Източници: <a href="https://www.nsi.bg/en/statistical-data/169/547">НСИ: коефициенти на заетост по райони</a>; <a href="https://www.nsi.bg/en/statistical-data/169/546">НСИ: коефициенти на безработица по райони</a>; <a href="https://www.nsi.bg/en/press-release/main-labour-force-survey-results-9214">НСИ: основни резултати от НРС, III тримесечие на 2026 г.</a></p>
+ <div class="callout" style="margin-top:14px"><strong>Регистрираната безработица е друг показател.</strong> По административни данни на Агенцията по заетостта тя е 5,47% за страната през август 2026 г. — от 2,02% в София до 14,70% във Видин, 12,00% в Монтана и 11,34% във Враца. Тя брои само записаните в бюрата по труда и се дели на икономически активното население от Преброяване 2021 г., затова е системно по-висока от НРС безработицата и не се сравнява пряко с нея. Източник: <a href="https://www.az.government.bg/web/files/StatsFile/495/2395/prilojenie-ei1.pdf">Агенция по заетостта, Приложение №1 по области, август 2026 г. (предварителни административни данни)</a>.</div>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Доходи и бедност по области — с важна уговорка</h2>
+ <p class="section-intro">По EU-SILC 2025 националната линия на бедност е 866,67 лв. на месец и 21,2% от населението е под нея. НСИ изчислява отделна линия за всяка област по същия метод както националната: 60% от средния общ разполагаем нетен доход на еквивалентна единица (модифицирана скала на ОИСР), изчислен за населението на самата област, а не спрямо националната стойност. Най-висока е в София (столица) — 1 304 лв., следвана от Варна (977 лв.); най-ниска е в Силистра — 580 лв., и Видин — 664 лв. Съотношението между столицата и Силистра е 2,25 пъти и е по-добрият индикатор за разликата в доходите. Делът на бедните спрямо собствената областна линия измерва неравенството вътре в областта, не абсолютния доход: най-висок е в Стара Загора (28,4%), най-нисък във Враца (10,5%), и не бива да се чете като класация на богатството на областите.</p>
+ <p class="note">Дефиницията следва точно публикацията на НСИ: линията е 60% от средния общ разполагаем нетен доход на еквивалентна единица (модифицирана скала на ОИСР). EU-SILC 2025 е извадково изследване на 10 147 домакинства; областните оценки имат стохастична грешка и малки разлики между области не са сигурна класация. Стойностите са в лева, както са публикувани, и не се смесват със заплатите в евро от 2026 г. Разбивка по NUTS2 райони в съобщението на НСИ няма. Източник: <a href="https://www.nsi.bg/en/press-release/poverty-and-social-inclusion-indicators-8998">НСИ: показатели за бедност и социално включване, EU-SILC 2025 (23.04.2026 г.)</a>.</p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Икономическа активност: регионален БВП за 2024 г.</h2>
+ <p class="section-intro">Регионалните сметки излизат с около две години закъснение, затова най-новият регионален БВП е за 2024 г. Югозападният район създава 50,7% от БВП на страната, а само София (столица) — около 43,7%. БВП на човек в стандарти на покупателна способност (PPS) е 107 в Югозападния район — единственият над средното за ЕС (100) — срещу 57 в Югоизточния, 51 в Североизточния и 41,7 в Северозападния; за страната индексът е 66. По области само София (столица) и Стара Загора са над националния БВП на човек; разликата между София (столица) и Сливен е приблизително 5,3 пъти.</p>
+ <div class="chart-grid">
+  <div class="panel"><h3>БВП на човек в PPS, 2024 г.</h3><p class="sub">Индекс, ЕС = 100 · Евростат, nama_10r_2gdp</p><div class="chart"><svg viewBox="0 0 640 286" role="img" aria-label="БВП на човек в PPS през 2024 г., индекс ЕС равно на 100: Югозападен — 107; Югоизточен — 57; Североизточен — 51; Северен централен — 43,3; Южен централен — 43; Северозападен — 41,7; България — 66; ЕС — 100"><text x="0" y="23">Югозападен</text><rect class="green-bar" x="150" y="8" width="360" height="20" rx="3"/><text x="518" y="23">107</text><text x="0" y="57">Югоизточен</text><rect class="green-bar" x="150" y="42" width="191" height="20" rx="3"/><text x="349" y="57">57</text><text x="0" y="91">Североизточен</text><rect class="green-bar" x="150" y="76" width="171" height="20" rx="3"/><text x="329" y="91">51</text><text x="0" y="125">Северен централен</text><rect class="green-bar" x="150" y="110" width="145" height="20" rx="3"/><text x="303" y="125">43,3</text><text x="0" y="159">Южен централен</text><rect class="green-bar" x="150" y="144" width="144" height="20" rx="3"/><text x="302" y="159">43</text><text x="0" y="193">Северозападен</text><rect class="green-bar" x="150" y="178" width="140" height="20" rx="3"/><text x="298" y="193">41,7</text><text x="0" y="227">България</text><rect class="green-bar" x="150" y="212" width="222" height="20" rx="3"/><text x="380" y="227">66</text><text x="0" y="261">ЕС</text><rect class="green-bar" x="150" y="246" width="336" height="20" rx="3"/><text x="494" y="261">100</text></svg></div></div>
+  <div class="panel"><h3>Предприятия и чуждестранни инвестиции</h3><p class="sub">НСИ, бизнес демография и ПЧИ</p>
+   <p style="font-size:.85rem;color:#53677d;margin:0">През 2024 г. в страната има 415 087 активни предприятия; 41,0% са в Югозападния район, а 127 627 (30,7%) — само в София (столица). Натрупаният запас от преки чуждестранни инвестиции в нефинансови предприятия към 31.12.2024 г. е около 33,9 млрд. евро, от които 53,9% са в София (столица) — това е запас към дата, не инвестиции само през 2024 г., и данните са предварителни.</p></div>
+ </div>
+ <p class="note">Показателят е индекс, а не абсолютна стойност: БВП на човек в PPS като процент от средното за ЕС (ЕС = 100); единицата на Евростат в набора nama_10r_2gdp е „PPS per inhabitant in percentage of the EU27 average“. Публикуваните индексни стойности са закръглени — някои до цяло число, други до една десета — и не бива да се четат като PPS или евро на човек. Стойностите са от регионалната публикация от февруари 2026 г.; през октомври 2026 г. НСИ ревизира националните сметки за 2018–2024 г., затова регионалната серия подлежи на ревизия и при нова публикация ще бъде обновена. Пълна секторна разбивка на брутната добавена стойност за всичките шест района съществува в Infostat и Евростат (nama_10r_2gva), но не е извлечена надеждно за тази страница и затова не е публикувана тук. Източници: <a href="https://www.nsi.bg/index.php/en/announcement/gross-domestic-product-gdp-regional-level-nuts-2-8921">НСИ: БВП на регионално ниво (NUTS2), 2024 г.</a>; <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260210-2">Евростат: регионален БВП през 2024 г.</a>; <a href="https://www.nsi.bg/en/press-release/business-demography-9087">НСИ: бизнес демография, 2024 г.</a>; <a href="https://www.nsi.bg/en/press-release/foreign-direct-investments-as-of-31-12-and-expenditure-on-acquisition-of-tangible-fixed-assets-8770">НСИ: преки чуждестранни инвестиции към 31.12.2024 г.</a></p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Образование и човешки капитал, 2025 г.</h2>
+ <p class="section-intro">Делът на висшистите на 25–64 години е 44,5% в Югозападния район срещу 27,7% в Северозападния — разлика от 16,8 процентни пункта, при 35,7% за страната и 36,9% за ЕС. Рано напусналите образование на 18–24 години са най-много в Югоизточния район — 18,9%, при 8,6% за страната и 9,1% за ЕС; в Югозападния оценката е 2,6%, но с ниска надеждност. Това са извадкови оценки от Наблюдението на работната сила, не регистърни данни.</p>
+ <div class="chart-grid">
+  <div class="panel"><h3>Висшисти на 25–64 години</h3><p class="sub">Процент от възрастовата група, 2025 г. · Евростат, edat_lfse_04 (НРС)</p><div class="chart"><svg viewBox="0 0 640 286" role="img" aria-label="Дял на висшистите на 25–64 години по райони през 2025 г., процент: Югозападен — 44,5%; Североизточен — 39,0%; Северен централен — 31,2%; Югоизточен — 30,9%; Южен централен — 29,3%; Северозападен — 27,7%; България — 35,7%; ЕС — 36,9%"><text x="0" y="23">Югозападен</text><rect class="blue-bar" x="150" y="8" width="360" height="20" rx="3"/><text x="518" y="23">44,5%</text><text x="0" y="57">Североизточен</text><rect class="blue-bar" x="150" y="42" width="315" height="20" rx="3"/><text x="473" y="57">39,0%</text><text x="0" y="91">Северен централен</text><rect class="blue-bar" x="150" y="76" width="252" height="20" rx="3"/><text x="410" y="91">31,2%</text><text x="0" y="125">Югоизточен</text><rect class="blue-bar" x="150" y="110" width="249" height="20" rx="3"/><text x="407" y="125">30,9%</text><text x="0" y="159">Южен централен</text><rect class="blue-bar" x="150" y="144" width="237" height="20" rx="3"/><text x="395" y="159">29,3%</text><text x="0" y="193">Северозападен</text><rect class="blue-bar" x="150" y="178" width="224" height="20" rx="3"/><text x="382" y="193">27,7%</text><text x="0" y="227">България</text><rect class="blue-bar" x="150" y="212" width="288" height="20" rx="3"/><text x="446" y="227">35,7%</text><text x="0" y="261">ЕС</text><rect class="blue-bar" x="150" y="246" width="298" height="20" rx="3"/><text x="456" y="261">36,9%</text></svg></div></div>
+  <div class="panel"><h3>Рано напуснали образование, 18–24 г.</h3><p class="sub">Процент, 2025 г. · Евростат, edat_lfse_16 (НРС)</p>
+   <p style="font-size:.85rem;color:#53677d;margin:0">Югоизточен 18,9%; Северозападен 15,2%; Северен централен 11,1% (ниска надеждност); Южен централен 10,9%; Североизточен 10,1%; Югозападен 2,6% (ниска надеждност). Рано напуснали са младежите с най-много основно образование, които не участват в образование или обучение през предходните четири седмици. При висшистите има прекъсване на реда около 2024 г., затова резките годишни промени се тълкуват предпазливо.</p></div>
+ </div>
+ <p class="note">Източници: <a href="https://doi.org/10.2908/EDAT_LFSE_04">Евростат, набор edat_lfse_04</a>; <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Education_and_training_statistics_at_regional_level">Евростат, Statistics Explained: образование по региони</a>; <a href="https://www.nsi.bg/en/press-release/main-labour-force-survey-results-8966">НСИ: НРС за 2025 г.</a></p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Методология и ограничения</h2>
+ <div class="definition-grid">
+  <article class="definition"><h3>Териториални единици</h3><p>Статистическите райони (NUTS2) са шест: Северозападен, Северен централен, Североизточен, Югоизточен, Югозападен и Южен централен. Областите (NUTS3) са 28. София (столица) и София област са две различни области; Югозападният район включва и двете, плюс Благоевград, Кюстендил и Перник — затова районните средни за Югозапада не описват нито столицата, нито останалите му области поотделно.</p></article>
+  <article class="definition"><h3>Различни периоди</h3><p>Населението е към 31.12.2025 г. (окончателни данни), заплатите и НРС — за III тримесечие на 2026 г. (заплатите предварителни), регистрираната безработица — за август 2026 г., бедността — EU-SILC 2025, регионалният БВП и предприятията — за 2024 г., образованието — за 2025 г. Показателите не се представят като един момент и не се комбинират в общ индекс.</p></article>
+  <article class="definition"><h3>Различни обхвати</h3><p>Заплатата е само за наети лица; НРС безработицата и регистрираната безработица са различни показатели; областните линии на бедност са относителни спрямо дохода в самата област; БВП на човек е производство на територията, разделено на населението, не доход на жителите — в София работят и хора, които живеят извън столицата.</p></article>
+  <article class="definition"><h3>Какво липсва</h3><p>Без надеждни съпоставими данни за тази страница остават: готов дял на 65+ за всички 28 области, секторна разбивка на БДС за всичките шест района, бедност по NUTS2 райони и регионален БВП след 2024 г. Те не са заменени с приблизителни оценки; при публикуване от НСИ/Евростат ще бъдат добавени с период и източник.</p></article>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Първични източници</h2>
+ <ul class="sources">
+  <li><a href="https://www.nsi.bg/en/file/35195/population_and_demographic_processes%20EN.pdf">НСИ: Население и демографски процеси — 2025 г., окончателни данни</a></li>
+  <li><a href="https://www.nsi.bg/file/38429/DMGR2025.pdf">НСИ: публикация „Население и демографски процеси 2025“</a></li>
+  <li><a href="https://www.nsi.bg/statistical-data/179/569">НСИ: средна работна заплата по райони и области, III тримесечие на 2026 г.</a></li>
+  <li><a href="https://www.nsi.bg/en/press-release/main-labour-force-survey-results-9214">НСИ: НРС, III тримесечие на 2026 г.</a></li>
+  <li><a href="https://www.az.government.bg/web/files/StatsFile/495/2395/prilojenie-ei1.pdf">Агенция по заетостта: регистрирана безработица по области, август 2026 г.</a></li>
+  <li><a href="https://www.nsi.bg/en/press-release/poverty-and-social-inclusion-indicators-8998">НСИ: бедност и социално включване, EU-SILC 2025</a></li>
+  <li><a href="https://www.nsi.bg/index.php/en/announcement/gross-domestic-product-gdp-regional-level-nuts-2-8921">НСИ: БВП на регионално ниво (NUTS2), 2024 г.</a></li>
+  <li><a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260210-2">Евростат: регионален БВП през 2024 г. (nama_10r_2gdp)</a></li>
+  <li><a href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Education_and_training_statistics_at_regional_level">Евростат: образование по региони, 2025 г.</a></li>
+  <li><a href="https://www.nsi.bg/en/press-release/business-demography-9087">НСИ: бизнес демография, 2024 г.</a></li>
+ </ul>
+ <p class="note">Всеки показател е придружен с период, единица, статус и обхват. При нова публикация числата се обновяват и се запазва посочването на използваната публикация.</p>
+</section>
+
+<section class="section">
+ <h2 class="section-heading">Свързани теми</h2>
+ <div class="related">
+  <a href="/demografia/">Демография<small>Население, възраст и миграция за страната</small></a>
+  <a href="/pazar-na-truda/">Пазар на труда<small>Заетост и безработица за страната</small></a>
+  <a href="/dohodi-bednost-pensii/">Доходи, бедност и пенсии<small>Линията на бедност и пенсиите</small></a>
+  <a href="/ikonomika-i-bvp/">Икономика и БВП<small>Производство и растеж за страната</small></a>
+ </div>
+</section>
+</main>
+<footer class="footer"><span>© 2026 България в числа. ФАКТИТЕ. БЕЗ ШУМ.</span><span><a href="/">Начало</a> · <a href="/analizi/">Анализи</a></span></footer>
+</body>
+</html>
