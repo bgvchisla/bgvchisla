@@ -1,0 +1,71 @@
+name: Refresh RSS feed
+
+on:
+  schedule:
+    - cron: "11,26,41,56 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "news.json"
+      - "analizi/articles.json"
+      - "analizi/**/index.html"
+      - "scripts/generate_rss.py"
+      - ".github/workflows/update-rss.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: rss-feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  generate-and-propose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate and validate RSS 2.0
+        run: |
+          set -euo pipefail
+          python scripts/generate_rss.py
+          python scripts/generate_rss.py --check
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          root = ET.parse(Path("feed.xml")).getroot()
+          if root.tag != "rss" or root.get("version") != "2.0":
+              raise SystemExit("Generated document is not RSS 2.0.")
+          channel = root.find("channel")
+          if channel is None:
+              raise SystemExit("RSS channel is missing.")
+          items = channel.findall("item")
+          if not items:
+              raise SystemExit("Refusing to publish an empty RSS feed.")
+          guids = [item.findtext("guid") for item in items]
+          if any(not guid for guid in guids) or len(guids) != len(set(guids)):
+              raise SystemExit("RSS GUIDs are missing or duplicated.")
+          for item in items:
+              if not item.findtext("title") or not item.findtext("link") or not item.findtext("pubDate"):
+                  raise SystemExit("RSS item is missing a required field.")
+          print(f"Validated RSS 2.0: {len(items)} items.")
+          PY
+
+      - name: Create or update the feed-only PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: bash scripts/create_or_update_rss_pr.sh
