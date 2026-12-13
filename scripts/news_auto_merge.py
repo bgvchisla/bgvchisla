@@ -72,7 +72,7 @@ def is_eligible_news_pr(
     repository: str,
     candidate: dict[str, Any],
 ) -> bool:
-    """Require an internal, open, non-draft PR that changes news.json alone."""
+    """Require an internal PR changing exactly news.json and its generated RSS feed."""
     head = pr.get("head") or {}
     base = pr.get("base") or {}
     head_repo = head.get("repo") or {}
@@ -85,7 +85,7 @@ def is_eligible_news_pr(
         and head.get("ref") == candidate["branch"]
         and head.get("sha") == candidate["sha"]
         and candidate["branch"].startswith(NEWS_BRANCH_PREFIX)
-        and sorted(filenames) == ["news.json"]
+        and sorted(filenames) == ["feed.xml", "news.json"]
     )
 
 
