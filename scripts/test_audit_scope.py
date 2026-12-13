@@ -74,7 +74,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         ):
             self.assertIn(required, self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
