@@ -88,7 +88,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"sitemap.xml"',
         ):
             self.assertIn(required, self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
         self.assertIn("post_merge_push or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
@@ -123,7 +123,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("changed == ci_policy_files", self.workflow)
         self.assertIn("post_merge_push or news_feed_only", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
-        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or not editorial_change", self.workflow)
+        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
@@ -225,6 +225,34 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('- cron: "17 5 * * 1"', self.workflow)
         # Only the two editorial evidence-pool steps are conditional; all
         # offline technical, security, dataset, regression and viewport checks run.
+        self.assertEqual(
+            self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
+            2,
+        )
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
+    def test_pr516_inflation_analysis_exception_matches_complete_file_set_only(self):
+        self.assertIn("pr516_inflation_analysis_only = (", self.workflow)
+        self.assertIn('head_branch == "analiz-inflatsia-20261215"', self.workflow)
+        expected = (
+            ".github/workflows/audit-analysis-evidence.yml",
+            "analizi/articles.json",
+            "analizi/index.html",
+            "analizi/inflatsia-41-5-za-pet-godini/index.html",
+            "index.html",
+            "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
+            "sitemap.xml",
+        )
+        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or pr516_inflation_analysis_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
         self.assertEqual(
             self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
             2,
