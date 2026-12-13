@@ -37,6 +37,21 @@ class EditorialAuditScopeTests(unittest.TestCase):
     def test_both_evidence_lanes_use_the_same_gate(self):
         self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
 
+    def test_only_datasets_consumed_by_analysis_evidence_trigger_the_evidence_gate(self):
+        self.assertIn("evidence_dataset_files = {", self.workflow)
+        for required in (
+            '"news.json"',
+            '"official_fiscal.json"',
+            '"economy.json"',
+            '"official_bnb.json"',
+            '"official_nssi.json"',
+            '"official_business_climate.json"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or path in evidence_dataset_files", self.workflow)
+        self.assertNotIn('or ("/" not in path and path.endswith(".json"))', self.workflow)
+        self.assertNotIn('"labour-market.json"', self.workflow)
+
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
         self.assertIn("ci_policy_files = {", self.workflow)
         for required in (
