@@ -149,7 +149,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('skip_editorial_evidence = (',s)
   self.assertIn('news_feed_only or news_audit_scope_policy_only',s)
   self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
-  self.assertIn('or social_links_only or ci_policy_tests_only or pr497_data_page_only or not editorial_change',s)
+  self.assertIn('or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or not editorial_change',s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
  def test_news_only_push_skips_only_editorial_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
@@ -159,7 +159,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('or news_push_scope_policy_only',s)
   self.assertIn('skip_editorial_evidence = (',s)
   self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
-  self.assertIn('or social_links_only or ci_policy_tests_only or pr497_data_page_only or not editorial_change',s)
+  self.assertIn('or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or not editorial_change',s)
   self.assertIn("fix/news-push-evidence-scope-20261201",s)
 
  def test_change_scope_is_defined_before_editorial_evidence_steps(self):
