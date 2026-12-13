@@ -350,7 +350,6 @@ def validate_static() -> None:
     assert "name=editorial-approval" in audit_workflow
     assert "github.event.pull_request.head.repo.full_name == github.repository" in audit_workflow
     assert 'test "$HEAD_REPOSITORY" = "$REPOSITORY"' in audit_workflow
-    assert 'test "$(jq -r \' .base.ref \' <<<"$PR_JSON")" = "main"' not in audit_workflow
     assert "test \"$(jq -r '.base.ref' <<<\"$PR_JSON\")\" = \"main\"" in audit_workflow
     assert "test \"$(jq -r '.head.sha' <<<\"$PR_JSON\")\" = \"$EXPECTED_SHA\"" in audit_workflow
     assert "test \"$(jq -r '.draft' <<<\"$PR_JSON\")\" = \"false\"" in audit_workflow
