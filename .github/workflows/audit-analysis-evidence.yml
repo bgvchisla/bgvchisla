@@ -738,15 +738,24 @@ jobs:
               ".github/workflows/verify-manual-analysis.yml",
               ".github/workflows/approve-analysis.yml",
           }
+          evidence_dataset_files = {
+              "news.json",
+              "official_fiscal.json",
+              "economy.json",
+              "official_bnb.json",
+              "official_nssi.json",
+              "official_business_climate.json",
+          }
           def editorial_relevant(path):
               return (
                   path.startswith(editorial_prefixes)
                   or path in editorial_files
                   or path.startswith("scripts/test_analysis_")
                   or path == "scripts/test_independent_factcheck.py"
-                  # Root datasets feed the evidence pool; news.json keeps its
-                  # dedicated exception below.
-                  or ("/" not in path and path.endswith(".json"))
+                  # Only datasets actually read by scripts/analysis_evidence.py
+                  # are part of the analysis evidence pool. Other root datasets
+                  # (for example labour-market.json) have domain-specific tests.
+                  or path in evidence_dataset_files
               )
           # This exact CI-policy PR changes only the audit workflow, its
           # baseline note and regression tests for the policy itself. It must
