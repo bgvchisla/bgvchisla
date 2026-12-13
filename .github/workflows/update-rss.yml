@@ -20,6 +20,7 @@ permissions:
 concurrency:
   group: rss-feed-refresh
   cancel-in-progress: false
+  queue: max
 
 jobs:
   generate-and-propose:
