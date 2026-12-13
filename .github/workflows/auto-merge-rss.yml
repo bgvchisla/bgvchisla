@@ -1,0 +1,36 @@
+name: Auto-merge validated RSS refresh
+
+on:
+  workflow_run:
+    workflows: ["Audit editorial evidence for analyses", "Refresh RSS feed"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: rss-feed-refresh
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  merge-validated-rss:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_branch == 'automation/rss-feed'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout trusted main-branch guard
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Run exact-commit RSS PR eligibility and merge guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/rss_auto_merge.py
