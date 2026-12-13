@@ -343,14 +343,25 @@ def validate_static() -> None:
     assert config["maximum_review_output_tokens"] == 48000
     assert len(config["official_source_domains"]) >= 10
 
-    assert "automation/fix-chart-numeric-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
-    assert "fix/debt-counter-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
     audit_workflow = (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
+    # Approval is generic for validated internal PRs, not dependent on historical branch prefixes.
     assert "checks: write" in audit_workflow
     assert 'check-runs' in audit_workflow
     assert "name=editorial-approval" in audit_workflow
-    assert "fix/news-ui-enforces-publisher-diversity-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
-    assert "fix/news-more-divider-" in (ROOT / ".github" / "workflows" / "audit-analysis-evidence.yml").read_text(encoding="utf-8")
+    assert "github.event.pull_request.head.repo.full_name == github.repository" in audit_workflow
+    assert 'test "$HEAD_REPOSITORY" = "$REPOSITORY"' in audit_workflow
+    assert 'test "$(jq -r \' .base.ref \' <<<"$PR_JSON")" = "main"' not in audit_workflow
+    assert "test \"$(jq -r '.base.ref' <<<\"$PR_JSON\")\" = \"main\"" in audit_workflow
+    assert "test \"$(jq -r '.head.sha' <<<\"$PR_JSON\")\" = \"$EXPECTED_SHA\"" in audit_workflow
+    assert "test \"$(jq -r '.draft' <<<\"$PR_JSON\")\" = \"false\"" in audit_workflow
+    assert "test \"$(jq -r '.mergeable' <<<\"$PR_JSON\")\" = \"true\"" in audit_workflow
+    for obsolete_prefix in (
+        "automation/fix-chart-numeric-",
+        "fix/debt-counter-",
+        "fix/news-ui-enforces-publisher-diversity-",
+        "fix/news-more-divider-",
+    ):
+        assert obsolete_prefix not in audit_workflow
     assert "ANALYSES_PUBLISH_ENABLED" in workflow
     assert "GEMINI_API_KEY" in workflow and "OPENAI_API_KEY" in workflow
     assert "steps.factcheck.outputs.verdict == 'PASS'" in workflow
