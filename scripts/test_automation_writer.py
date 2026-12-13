@@ -68,7 +68,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   ):
    self.assertIn(required,workflow)
   for required in (
-   'sorted(filenames) == ["news.json"]', '"audit", "editorial-approval"',
+   'sorted(filenames) == ["feed.xml", "news.json"]', '"audit", "editorial-approval"',
    'compare/main...{expected_sha}', 'branch_is_up_to_date(comparison, main_sha)',
    'expected_head_sha=', '"--squash"', '"--delete-branch"',
    'pr.get("merged") is not True', 'NEWS_BRANCH_PREFIX',
@@ -110,7 +110,9 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
    'gh pr list', 'gh pr create', 'news.json',
   ):
    self.assertIn(required,helper)
-  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" ]]',helper)
+  self.assertIn('if [[ "$OUTPUT_FILE" != "news.json" || ! -s "feed.xml" ]]',helper)
+  self.assertIn('git add -- news.json feed.xml',helper)
+  self.assertIn('git diff --cached --quiet -- news.json feed.xml',helper)
 
  def test_news_auto_merge_preflight_skip_is_exact_and_offline(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
