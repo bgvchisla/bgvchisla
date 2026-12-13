@@ -825,12 +825,12 @@ jobs:
                   "index.html",
                   "pazar-na-truda/index.html",
                   "privacy.html",
+                  "scripts/test_audit_scope.py",
                   "sitemap.xml",
                   "tseni-i-inflatsia/index.html",
               }
           )
           force_full_audit = event_name == "schedule" or (
-
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
           )
@@ -873,7 +873,6 @@ jobs:
           print(f"Точният PR-first migration набор: {migration_only}")
           print(f"Само промяна в одитния workflow: {audit_workflow_only}")
           print(f"Само точният CI policy/test набор: {ci_policy_tests_only}")
-          print(f"Само точният PR #505 технически SEO набор: {pr505_technical_seo_only}")
           print(f"Само точният PR #505 технически SEO набор: {pr505_technical_seo_only}")
           print(f"Само новинарска хронология: {news_chronology_only}")
           print(f"Само бюджетна политика: {budget_policy_only}")
