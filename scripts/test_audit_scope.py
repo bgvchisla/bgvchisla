@@ -89,7 +89,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             self.assertIn(required, self.workflow)
         self.assertIn('event_name in ("pull_request", "push")', self.workflow)
         self.assertIn("changed == ci_policy_files", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or not editorial_change", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
