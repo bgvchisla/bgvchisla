@@ -88,7 +88,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"sitemap.xml"',
         ):
             self.assertIn(required, self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change", self.workflow)
         self.assertIn("post_merge_push or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
@@ -123,6 +123,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("changed == ci_policy_files", self.workflow)
         self.assertIn("post_merge_push or news_feed_only", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
+        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
