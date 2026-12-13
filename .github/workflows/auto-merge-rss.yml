@@ -2,7 +2,7 @@ name: Auto-merge validated RSS refresh
 
 on:
   workflow_run:
-    workflows: ["Audit editorial evidence for analyses"]
+    workflows: ["Audit editorial evidence for analyses", "Refresh RSS feed"]
     types: [completed]
 
 permissions:
