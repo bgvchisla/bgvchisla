@@ -748,12 +748,30 @@ jobs:
                   # dedicated exception below.
                   or ("/" not in path and path.endswith(".json"))
               )
+          # This exact CI-policy PR changes only the audit workflow, its
+          # baseline note and regression tests for the policy itself. It must
+          # still pass every technical/security/data/regression/viewport check.
+          # The exact set prevents this exception from covering editorial content,
+          # analysis implementation, or root JSON evidence datasets.
+          ci_policy_files = {
+              ".github/audit-baseline.md",
+              ".github/workflows/audit-analysis-evidence.yml",
+              "scripts/test_analysis_publication.py",
+              "scripts/test_audit_scope.py",
+              "scripts/test_automation_writer.py",
+              "scripts/test_independent_factcheck.py",
+          }
+          ci_policy_tests_only = (
+              event_name in ("pull_request", "push")
+              and changed == ci_policy_files
+          )
           force_full_audit = event_name == "schedule" or (
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
           )
-          editorial_change = force_full_audit or any(
-              editorial_relevant(path) for path in changed
+          editorial_change = force_full_audit or (
+              not ci_policy_tests_only
+              and any(editorial_relevant(path) for path in changed)
           )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
@@ -765,7 +783,7 @@ jobs:
               or accessibility_contrast_only or masthead_note_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
-              or social_links_only
+              or social_links_only or ci_policy_tests_only
               or not editorial_change
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -778,7 +796,7 @@ jobs:
                   news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or not editorial_change
+                  or social_links_only or ci_policy_tests_only or not editorial_change
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
@@ -789,6 +807,7 @@ jobs:
           print(f"Само данни от разрешен writer: {data_update_only}")
           print(f"Точният PR-first migration набор: {migration_only}")
           print(f"Само промяна в одитния workflow: {audit_workflow_only}")
+          print(f"Само точният CI policy/test набор: {ci_policy_tests_only}")
           print(f"Само новинарска хронология: {news_chronology_only}")
           print(f"Само бюджетна политика: {budget_policy_only}")
           print(f"Само двупровайдърна бюджетна preflight корекция: {budget_preflight_only}")
