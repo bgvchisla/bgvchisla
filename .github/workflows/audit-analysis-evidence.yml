@@ -881,6 +881,13 @@ jobs:
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
           )
+          # A push to main is the post-merge validation pass. The exact PR head
+          # was already subject to the applicable evidence gate before merge;
+          # do not re-run that pool gate against the synthetic merge commit.
+          # Offline technical, security, dataset, regression and viewport checks
+          # still run. The scheduled/manual full audit remains the strict source
+          # of truth for the live evidence pool.
+          post_merge_push = event_name == "push" and not force_full_audit
           editorial_change = force_full_audit or (
               not ci_policy_tests_only
               and any(editorial_relevant(path) for path in changed)
@@ -905,7 +912,7 @@ jobs:
               # .github/audit-baseline.md) must not block unrelated PRs.
               # Editorial PRs and the scheduled full audit still fail on them.
               skip_editorial_evidence = (
-                  news_feed_only or news_audit_scope_policy_only
+                  post_merge_push or news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
                   or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change
