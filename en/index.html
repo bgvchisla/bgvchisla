@@ -45,10 +45,12 @@ a:hover{color:var(--navy)}
 .brand small{display:block;font-size:.64rem;letter-spacing:.2em;color:#d5dfeb;margin-top:3px}
 .header-side{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .header-note{font-size:.68rem;letter-spacing:.18em;color:#c4d0de;font-weight:700}
-.lang-switch{display:flex;border:1px solid #5b7189;border-radius:999px;overflow:hidden;font-size:.78rem;font-weight:800}
-.lang-switch a,.lang-switch span{padding:7px 13px;text-decoration:none;color:#d5dfeb;min-height:36px;display:inline-flex;align-items:center}
-.lang-switch a:hover{background:#315f91;color:#fff}
-.lang-switch [aria-current="true"]{background:#fff;color:var(--navy)}
+.lang-switch{display:flex;align-items:center;flex:none;font-size:.78rem;font-weight:800;letter-spacing:.14em}
+.lang-switch a,.lang-switch span{padding:7px 9px;text-decoration:none;color:#a9bccd;background:transparent;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+.lang-switch>*+*{border-left:1px solid rgba(169,188,205,.35)}
+.lang-switch [aria-current="true"]{color:#e8c37a;border-bottom-color:#c9973f}
+.lang-switch a:hover{color:#fff}
+.lang-switch a:focus-visible{outline:2px solid #c9973f;outline-offset:2px}
 .shell{max-width:1120px;margin:0 auto;padding:26px 18px 64px}
 .hero{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:15px;padding:clamp(22px,4vw,38px);box-shadow:0 4px 18px rgba(36,56,79,.055)}
 .kicker{color:var(--green);font-size:.67rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
@@ -89,8 +91,6 @@ h1{margin:9px 0 12px;color:var(--navy);font-size:clamp(2rem,5vw,3.5rem);line-hei
 <style id="mobile-polish-20261213">
 html,body{overflow-x:clip}
 img,svg,video{max-width:100%}
-.lang-switch a{background:#315f91;color:#fff;min-height:44px;padding:7px 14px}
-.lang-switch span{min-height:44px;padding:7px 14px}
 @media(max-width:680px){
 .site-header{padding:12px 14px;gap:10px}
 .topics a,.follow nav a,.footer a{min-height:44px;display:flex;align-items:center}
