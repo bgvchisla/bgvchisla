@@ -272,7 +272,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
 
     def test_pr492_fiscal_data_and_regression_test_exception_matches_exact_branch_and_files(self):
         self.assertIn("pr492_fiscal_test_update_only = (", self.workflow)
-        block = self.workflow.split("pr492_fiscal_test_update_only = (", 1)[1].split("\\n          )", 1)[0]
+        block = self.workflow.split("pr492_fiscal_test_update_only = (", 1)[1].split("          )", 1)[0]
         self.assertIn('head_branch == "automation/data-update-update-official-nsi-fiscal-data-49084693981"', block)
         self.assertIn('"official_fiscal.json"', block)
         self.assertIn('"scripts/test_debt_budget_data.py"', block)
