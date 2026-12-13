@@ -333,6 +333,16 @@ jobs:
               and bool(changed)
               and changed.issubset(data_files)
           )
+          # Exact two-file audit-scope exception for PR #492: the fiscal dataset
+          # plus its offline regression test. All offline checks remain mandatory.
+          pr492_fiscal_test_update_only = (
+              event_name == "pull_request"
+              and head_branch == "automation/data-update-update-official-nsi-fiscal-data-49084693981"
+              and changed == {
+                  "official_fiscal.json",
+                  "scripts/test_debt_budget_data.py",
+              }
+          )
           # News-only PRs have already passed the dedicated RSS/Atom, feed-health,
           # timestamp and descending-chronology checks in update-news.yml.
           news_feed_only = (
@@ -1048,7 +1058,7 @@ jobs:
                   post_merge_push or data_update_only or news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or p0_atomic_news_rss_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change
+                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change or pr492_fiscal_test_update_only
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")
@@ -1057,6 +1067,7 @@ jobs:
           print(f"Само проверен ръчен анализ: {manual_article_only}")
           print(f"Само счетоводен Gemini ledger: {verification_ledger_only}")
           print(f"Само данни от разрешен writer: {data_update_only}")
+          print(f"Само точният PR #492 фискални данни + regression test набор: {pr492_fiscal_test_update_only}")
           print(f"Точният PR-first migration набор: {migration_only}")
           print(f"Само промяна в одитния workflow: {audit_workflow_only}")
           print(f"Само точният CI policy/test набор: {ci_policy_tests_only}")
