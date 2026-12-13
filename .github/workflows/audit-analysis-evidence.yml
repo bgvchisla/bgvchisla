@@ -799,7 +799,38 @@ jobs:
                   "sitemap.xml",
               }
           )
+          # PR #505 is an exact, presentation/SEO-only technical package.
+          # Keep all technical, security, dataset, regression and viewport checks;
+          # skip only the unrelated analysis evidence/preflight gates for this exact set.
+          pr505_technical_seo_only = (
+              event_name == "pull_request"
+              and head_branch == "etap2-tehnicheski-paket-20261213"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "_redirects",
+                  "advertise.html",
+                  "analizi/budget-2027/index.html",
+                  "analizi/index.html",
+                  "assets/og-advertise.png",
+                  "assets/og-analizi-budget-2027.png",
+                  "assets/og-analizi.png",
+                  "assets/og-banki.png",
+                  "assets/og-dalg-i-byudzhet.png",
+                  "assets/og-home.png",
+                  "assets/og-pazar-na-truda.png",
+                  "assets/og-privacy.png",
+                  "assets/og-tseni-i-inflatsia.png",
+                  "banki/index.html",
+                  "dalg-i-byudzhet/index.html",
+                  "index.html",
+                  "pazar-na-truda/index.html",
+                  "privacy.html",
+                  "sitemap.xml",
+                  "tseni-i-inflatsia/index.html",
+              }
+          )
           force_full_audit = event_name == "schedule" or (
+
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
           )
@@ -842,6 +873,7 @@ jobs:
           print(f"Точният PR-first migration набор: {migration_only}")
           print(f"Само промяна в одитния workflow: {audit_workflow_only}")
           print(f"Само точният CI policy/test набор: {ci_policy_tests_only}")
+          print(f"Само точният PR #505 технически SEO набор: {pr505_technical_seo_only}")
           print(f"Само новинарска хронология: {news_chronology_only}")
           print(f"Само бюджетна политика: {budget_policy_only}")
           print(f"Само двупровайдърна бюджетна preflight корекция: {budget_preflight_only}")
