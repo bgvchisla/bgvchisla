@@ -243,6 +243,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "feed.xml",
             "index.html",
             "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
             "sitemap.xml",
         )
         block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\\n          )", 1)[0]
