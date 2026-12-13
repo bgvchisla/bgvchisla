@@ -27,6 +27,12 @@ on:
       - "banki/**"
       - "banking.json"
       - "pazar-na-truda/**"
+      - "dohodi-bednost-pensii/**"
+      - "ikonomika-i-bvp/**"
+      - "balgaria-v-es/**"
+      - "demografia/**"
+      - "regioni/**"
+      - "biznes-klimat/**"
       - "labour-market.json"
       - ".github/workflows/update-inflation.yml"
       - ".github/workflows/update-labour-market.yml"
@@ -84,6 +90,9 @@ jobs:
               "economy-charts.js", "kalkulator/index.html", "tseni-i-inflatsia/index.html",
               "dalg-i-byudzhet/index.html", "banki/index.html",
               "pazar-na-truda/index.html", "analizi/index.html",
+              "dohodi-bednost-pensii/index.html", "ikonomika-i-bvp/index.html",
+              "balgaria-v-es/index.html", "demografia/index.html",
+              "regioni/index.html", "biznes-klimat/index.html",
               "404.html", "_redirects", "_routes.json",
               "functions/en/about.js", "functions/en/contact.js",
               "functions/en/disclaimer.js", "functions/en/terms-of-service.js"
@@ -102,6 +111,8 @@ jobs:
           set -euo pipefail
           mkdir -p public/assets public/analizi public/pazar-na-truda public/kalkulator public/en
           mkdir -p public/tseni-i-inflatsia public/dalg-i-byudzhet public/banki
+          mkdir -p public/dohodi-bednost-pensii public/ikonomika-i-bvp public/balgaria-v-es
+          mkdir -p public/demografia public/regioni public/biznes-klimat
           cp -R assets/. public/assets/
           cp -R en/. public/en/
           cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml feed.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
@@ -111,6 +122,12 @@ jobs:
           cp -R tseni-i-inflatsia/. public/tseni-i-inflatsia/
           cp -R dalg-i-byudzhet/. public/dalg-i-byudzhet/
           cp -R banki/. public/banki/
+          cp -R dohodi-bednost-pensii/. public/dohodi-bednost-pensii/
+          cp -R ikonomika-i-bvp/. public/ikonomika-i-bvp/
+          cp -R balgaria-v-es/. public/balgaria-v-es/
+          cp -R demografia/. public/demografia/
+          cp -R regioni/. public/regioni/
+          cp -R biznes-klimat/. public/biznes-klimat/
 
       - name: Verify final artifact and sitemap
         run: |
@@ -120,7 +137,7 @@ jobs:
           import xml.etree.ElementTree as ET
           from pathlib import Path
           root = Path("public")
-          pages = ["en", "analizi", "pazar-na-truda", "tseni-i-inflatsia", "dalg-i-byudzhet", "banki"]
+          pages = ["en", "analizi", "pazar-na-truda", "tseni-i-inflatsia", "dalg-i-byudzhet", "banki", "dohodi-bednost-pensii", "ikonomika-i-bvp", "balgaria-v-es", "demografia", "regioni", "biznes-klimat"]
           for page in pages:
               p = root / page / "index.html"
               assert p.is_file() and p.stat().st_size > 0, f"Missing artifact: {p}"
@@ -152,7 +169,10 @@ jobs:
               assert p.is_file() and p.stat().st_size > 0, f"Missing Pages Function: {name}"
               source = p.read_text(encoding="utf-8")
               assert "status: 410" in source and "export function onRequest" in source, f"Invalid Gone handler: {name}"
-          ET.parse(root / "sitemap.xml")
+          sitemap = ET.parse(root / "sitemap.xml")
+          sitemap_locs = {node.text for node in sitemap.findall(".//{*}loc")}
+          for slug in ["dohodi-bednost-pensii", "ikonomika-i-bvp", "balgaria-v-es", "demografia", "regioni", "biznes-klimat"]:
+              assert f"https://bgvchisla.com/{slug}/" in sitemap_locs, f"Missing sitemap URL: {slug}"
           rss = ET.parse(root / "feed.xml").getroot()
           assert rss.tag == "rss" and rss.get("version") == "2.0", "Invalid RSS 2.0 feed"
           assert rss.find("channel") is not None and rss.find("channel").find("item") is not None, "RSS feed has no items"
