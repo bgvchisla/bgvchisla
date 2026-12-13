@@ -118,6 +118,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"pazar-na-truda/index.html"',
             '"regioni/index.html"',
             '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
             '"tseni-i-inflatsia/index.html"',
         ):
             self.assertIn(required, self.workflow)
