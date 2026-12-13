@@ -190,5 +190,46 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
         self.assertIn('- cron: "17 5 * * 1"', self.workflow)
 
+    def test_pr515_seo_exception_matches_complete_file_set_only(self):
+        self.assertIn("pr515_seo_only = (", self.workflow)
+        self.assertIn('head_branch == "seo-paket-20261213"', self.workflow)
+        expected = (
+            ".github/workflows/audit-analysis-evidence.yml",
+            "advertise.html",
+            "analizi/budget-2027/index.html",
+            "analizi/index.html",
+            "balgaria-v-es/index.html",
+            "banki/index.html",
+            "biznes-klimat/index.html",
+            "dalg-i-byudzhet/index.html",
+            "demografia/index.html",
+            "dohodi-bednost-pensii/index.html",
+            "en/index.html",
+            "ikonomika-i-bvp/index.html",
+            "kalkulator/index.html",
+            "pazar-na-truda/index.html",
+            "privacy.html",
+            "regioni/index.html",
+            "scripts/test_audit_scope.py",
+            "sitemap.xml",
+            "tseni-i-inflatsia/index.html",
+        )
+        block = self.workflow.split("pr515_seo_only = (", 1)[1].split("\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or pr515_seo_only", self.workflow)
+        self.assertIn("skip_editorial_evidence = (", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn('- cron: "17 5 * * 1"', self.workflow)
+        # Only the two editorial evidence-pool steps are conditional; all
+        # offline technical, security, dataset, regression and viewport checks run.
+        self.assertEqual(
+            self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
+            2,
+        )
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
