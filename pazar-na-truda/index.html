@@ -120,9 +120,39 @@ td.negative{color:var(--red);font-weight:750}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/share.css">
+<style id="mobile-polish-20261213">
+html,body{overflow-x:clip}
+img,svg,video{max-width:100%}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.lang-switch{display:flex;border:1px solid #7d93ab;border-radius:999px;overflow:hidden;font-size:.8rem;font-weight:850;flex:none}
+.lang-switch a,.lang-switch span{padding:7px 14px;text-decoration:none;color:#fff;background:#315f91;min-height:44px;display:inline-flex;align-items:center}
+.lang-switch [aria-current="true"]{background:#fff;color:#24384f}
+.lang-switch a:hover{background:#426f9b;color:#fff}
+.table-hint{display:none}
+table{min-width:0}
+th,td{white-space:normal;overflow-wrap:break-word}
+th:first-child,td:first-child{min-width:170px}
+td a{overflow-wrap:anywhere}
+@media(max-width:680px){
+.site-header{padding:12px 14px}
+.site-header>a{font-size:.68rem;line-height:1.5;min-height:44px;display:inline-flex;align-items:center}
+.table-hint{display:block;margin:0 0 8px;color:#40556c;font-size:.72rem;font-weight:700}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;box-shadow:inset -16px 0 14px -12px rgba(36,56,79,.5)}
+table{min-width:680px;font-size:.78rem}
+th,td{padding:10px 12px}
+th:first-child,td:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:150px;max-width:175px;box-shadow:6px 0 8px -6px rgba(36,56,79,.35)}
+th:first-child{background:#eff3f7;z-index:2}
+th:not(:first-child),td:not(:first-child){min-width:112px}
+th:last-child,td:last-child{min-width:220px}
+.breadcrumb a,.footer a{display:inline-flex;align-items:center;min-height:44px}
+.related a{min-height:44px}
+h1{font-size:2rem}
+}
+@media(max-width:420px){.kpi-grid,.rates-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a></header>
+<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a><nav class="lang-switch" aria-label="Език / Language"><span aria-current="true" lang="bg">BG</span><a href="/en/" hreflang="en" lang="en">EN</a></nav></header>
 <main class="shell">
 <nav class="breadcrumb" aria-label="Навигация"><a href="/">Начало</a> / Пазар на труда</nav>
 
@@ -275,7 +305,8 @@ td.negative{color:var(--red);font-weight:750}
  <div class="panel" style="margin-top:14px">
   <h3>Средна брутна заплата по икономически дейности</h3>
   <p class="sub">Септември 2026 г. · евро на месец · предварителни данни</p>
-  <div class="table-wrap">
+  <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
+ <div class="table-wrap">
    <table id="wage-september-table">
     <thead><tr><th>Икономическа дейност</th><th>Средна брутна заплата</th></tr></thead>
     <tbody></tbody>

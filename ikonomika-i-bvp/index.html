@@ -101,10 +101,40 @@ td.emph{font-weight:800;color:var(--navy)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/share.css">
+<style id="mobile-polish-20261213">
+html,body{overflow-x:clip}
+img,svg,video{max-width:100%}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.lang-switch{display:flex;border:1px solid #7d93ab;border-radius:999px;overflow:hidden;font-size:.8rem;font-weight:850;flex:none}
+.lang-switch a,.lang-switch span{padding:7px 14px;text-decoration:none;color:#fff;background:#315f91;min-height:44px;display:inline-flex;align-items:center}
+.lang-switch [aria-current="true"]{background:#fff;color:#24384f}
+.lang-switch a:hover{background:#426f9b;color:#fff}
+.table-hint{display:none}
+table{min-width:0}
+th,td{white-space:normal;overflow-wrap:break-word}
+th:first-child,td:first-child{min-width:170px}
+td a{overflow-wrap:anywhere}
+@media(max-width:680px){
+.site-header{padding:12px 14px}
+.site-header>a{font-size:.68rem;line-height:1.5;min-height:44px;display:inline-flex;align-items:center}
+.table-hint{display:block;margin:0 0 8px;color:#40556c;font-size:.72rem;font-weight:700}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;box-shadow:inset -16px 0 14px -12px rgba(36,56,79,.5)}
+table{min-width:680px;font-size:.78rem}
+th,td{padding:10px 12px}
+th:first-child,td:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:150px;max-width:175px;box-shadow:6px 0 8px -6px rgba(36,56,79,.35)}
+th:first-child{background:#eff3f7;z-index:2}
+th:not(:first-child),td:not(:first-child){min-width:112px}
+th:last-child,td:last-child{min-width:220px}
+.breadcrumb a,.footer a{display:inline-flex;align-items:center;min-height:44px}
+.related a{min-height:44px}
+h1{font-size:2rem}
+}
+@media(max-width:420px){.kpi-grid,.rates-grid{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
-<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a></header>
+<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a><nav class="lang-switch" aria-label="Език / Language"><span aria-current="true" lang="bg">BG</span><a href="/en/" hreflang="en" lang="en">EN</a></nav></header>
 <main class="shell">
 <nav class="breadcrumb" aria-label="Навигация"><a href="/">Начало</a> / Икономика и БВП</nav>
 
@@ -129,6 +159,7 @@ td.emph{font-weight:800;color:var(--navy)}
 <section class="section">
  <h2 class="section-heading">Растежът през третото тримесечие на 2026 г.</h2>
  <p class="section-intro">По предварителните данни на НСИ от 4 декември 2026 г. брутният вътрешен продукт през третото тримесечие на 2026 г. нараства с 2,5% спрямо същия период на предходната година и с 0,6% спрямо второто тримесечие, по сезонно изгладени данни. Брутната добавена стойност расте с 2,1% на годишна база и с 0,5% на тримесечна база. Тази публикация заменя експресната оценка от 13 ноември 2026 г.: темповете на БВП остават +2,5% и +0,6%, но номиналният БВП е ревизиран от 35 506,3 на 35 560,9 млн. €, БДС — от 30 962,6 на 31 113,6 млн. €, а годишният растеж на БДС — от 1,9% на 2,1%. Всички числа на тази страница са от предварителната публикация от 04.12.2026 г., освен изрично посочената ревизионна история. Данните остават предварителни и подлежат на годишно обновяване.</p>
+ <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table>
    <thead><tr><th>Показател</th><th>Промяна</th><th>Период и база</th><th>Източник</th></tr></thead>

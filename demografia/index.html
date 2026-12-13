@@ -101,9 +101,39 @@ td.emph{font-weight:800;color:var(--navy)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/share.css">
+<style id="mobile-polish-20261213">
+html,body{overflow-x:clip}
+img,svg,video{max-width:100%}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.lang-switch{display:flex;border:1px solid #7d93ab;border-radius:999px;overflow:hidden;font-size:.8rem;font-weight:850;flex:none}
+.lang-switch a,.lang-switch span{padding:7px 14px;text-decoration:none;color:#fff;background:#315f91;min-height:44px;display:inline-flex;align-items:center}
+.lang-switch [aria-current="true"]{background:#fff;color:#24384f}
+.lang-switch a:hover{background:#426f9b;color:#fff}
+.table-hint{display:none}
+table{min-width:0}
+th,td{white-space:normal;overflow-wrap:break-word}
+th:first-child,td:first-child{min-width:170px}
+td a{overflow-wrap:anywhere}
+@media(max-width:680px){
+.site-header{padding:12px 14px}
+.site-header>a{font-size:.68rem;line-height:1.5;min-height:44px;display:inline-flex;align-items:center}
+.table-hint{display:block;margin:0 0 8px;color:#40556c;font-size:.72rem;font-weight:700}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;box-shadow:inset -16px 0 14px -12px rgba(36,56,79,.5)}
+table{min-width:680px;font-size:.78rem}
+th,td{padding:10px 12px}
+th:first-child,td:first-child{position:sticky;left:0;z-index:1;background:#fff;min-width:150px;max-width:175px;box-shadow:6px 0 8px -6px rgba(36,56,79,.35)}
+th:first-child{background:#eff3f7;z-index:2}
+th:not(:first-child),td:not(:first-child){min-width:112px}
+th:last-child,td:last-child{min-width:220px}
+.breadcrumb a,.footer a{display:inline-flex;align-items:center;min-height:44px}
+.related a{min-height:44px}
+h1{font-size:2rem}
+}
+@media(max-width:420px){.kpi-grid,.rates-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a></header>
+<header class="site-header"><a href="/">БЪЛГАРИЯ В ЧИСЛА <span aria-hidden="true">/</span> ФАКТИТЕ. БЕЗ ШУМ.</a><nav class="lang-switch" aria-label="Език / Language"><span aria-current="true" lang="bg">BG</span><a href="/en/" hreflang="en" lang="en">EN</a></nav></header>
 <main class="shell">
 <nav class="breadcrumb" aria-label="Навигация"><a href="/">Начало</a> / Демография</nav>
 
@@ -128,6 +158,7 @@ td.emph{font-weight:800;color:var(--navy)}
 <section class="section">
  <h2 class="section-heading">Населението към началото на 2026 г.</h2>
  <p class="section-intro">Евростат публикува за България население от 6 423 207 души на 1 януари 2026 г. в таблицата „Population on 1 January“ (<code>tps00001</code>), която се захранва от набора <code>demo_gind</code>. НСИ публикува същия брой — 6 423 207 души — към 31 декември 2025 г. в окончателните си данни за 2025 г. Числата за двете съседни референтни дати съвпадат, но това не означава, че дефинициите и статистическите съвкупности са идентични: Евростат дефинира показателя като обикновено пребиваващо население, като допуска законно/регистрирано население, когато обикновено пребиваващото не е налично; НСИ базира националния брой и структура на Статистическия регистър на населението и документално заявения настоящ адрес. Затова тук двете измервания се посочват отделно, с източника и дефиницията на всяко. Спрямо края на 2024 г. (6 437 360 души по НСИ) населението намалява с 14 153 души, или 0,22%. Мъжете са 3 088 245 (48,1%), жените — 3 334 962 (51,9%), т.е. на 1 000 мъже се падат 1 080 жени. В градовете живеят 4 745 686 души (73,9%), в селата — 1 677 521 (26,1%).</p>
+ <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table>
    <thead><tr><th>Показател</th><th>Стойност</th><th>Референтна дата / период</th><th>Статус</th><th>Източник</th></tr></thead>
@@ -145,6 +176,7 @@ td.emph{font-weight:800;color:var(--navy)}
 <section class="section">
  <h2 class="section-heading">Възрастова структура към 31 декември 2025 г.</h2>
  <p class="section-intro">Децата до 15 години са 891 674, или 13,9% от населението, а хората на 65 и повече години — 1 557 851, или 24,3%. Коефициентът на възрастова зависимост е 61,6 на 100 души на възраст 15–64 години (61,6%): толкова са лицата под 15 и на 65 и повече години спрямо 100 лица на 15–64 години, по дефиницията на НСИ. По законовите граници за трудоспособна възраст през 2025 г. (жени до 62 години и 4 месеца, мъже до 64 години и 8 месеца) населението в трудоспособна възраст е 3 764 842 души (58,6%), над трудоспособна — 1 700 684 (26,5%), а под трудоспособна — 957 681 (14,9%). Двете групировки не са взаимозаменяеми: възрастовите групи 0–14 / 15–64 / 65+ са статистически, а под/в/над трудоспособна възраст следват пенсионното законодателство и се променят с него.</p>
+ <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table>
    <thead><tr><th>Възрастова група</th><th>Души</th><th>Дял</th><th>Дата и статус</th><th>Източник</th></tr></thead>
@@ -180,6 +212,7 @@ td.emph{font-weight:800;color:var(--navy)}
 <section class="section">
  <h2 class="section-heading">Раждания, умирания и естествен прираст през 2025 г.</h2>
  <p class="section-intro">През 2025 г. живородените деца са 50 241, а умиранията — 99 479. Естественият прираст е отрицателен: -49 238 души, или -7,7 на 1 000 души от средногодишното население; в градовете -5,8‰, в селата -12,9‰. Коефициентът на обща раждаемост е 7,8‰, на обща смъртност — 15,5‰. Тоталният коефициент на плодовитост е 1,63 живородени деца средно на жена при възрастовите коефициенти на плодовитост от 2025 г. — синтетичен показател за една година, не брой деца на реално поколение жени. Детската смъртност е 4,6 на 1 000 живородени. Очакваната продължителност на живота при раждане за периода 2023–2025 г. е 75,9 години (мъже 72,2; жени 79,6) — изчислена от смъртността през трите години, не прогноза за родените през 2025 г.</p>
+ <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table>
    <thead><tr><th>Показател</th><th>Стойност</th><th>Единица и период</th><th>Статус</th><th>Източник</th></tr></thead>
@@ -200,6 +233,7 @@ td.emph{font-weight:800;color:var(--navy)}
 <section class="section">
  <h2 class="section-heading">Миграция през 2025 г.</h2>
  <p class="section-intro">През 2025 г. 44 640 души са променили обичайното си местоживеене от чужбина към България (имигранти по определението на НСИ — включително завърнали се български граждани, 38,9% от потока, граждани на страни извън ЕС, 45,9%, и граждани на ЕС, 15,2%), а 9 555 души са променили обичайното си местоживеене от България към чужбина. Нетната миграция е положителна: +35 085 души, или +5,4 на 1 000 души от средногодишното население. Тя компенсира по-голямата част, но не цялата естествена загуба от -49 238 души; разликата е точно промяната на населението за годината, -14 153 души. Вътре в страната местоживеенето са сменили 100 203 души.</p>
+ <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table>
    <thead><tr><th>Поток</th><th>Души</th><th>Период и определение</th><th>Статус</th><th>Източник</th></tr></thead>
