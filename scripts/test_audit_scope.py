@@ -240,7 +240,6 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "analizi/articles.json",
             "analizi/index.html",
             "analizi/inflatsia-41-5-za-pet-godini/index.html",
-            "feed.xml",
             "index.html",
             "scripts/test_audit_scope.py",
             "scripts/test_automation_writer.py",
