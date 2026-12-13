@@ -74,8 +74,24 @@ class EditorialAuditScopeTests(unittest.TestCase):
         ):
             self.assertIn(required, self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+
+    def test_pr510_production_hotfix_exception_matches_the_complete_file_set_only(self):
+        self.assertIn("pr510_production_hotfix_only = (", self.workflow)
+        self.assertIn('head_branch == "fix/production-six-topic-pages-business-climate-nov-20261213"', self.workflow)
+        for required in (
+            '".github/workflows/audit-analysis-evidence.yml"',
+            '".github/workflows/deploy-production.yml"',
+            '"index.html"',
+            '"official_business_climate.json"',
+            '"scripts/test_audit_scope.py"',
+            '"scripts/test_automation_writer.py"',
+        ):
+            self.assertIn(required, self.workflow)
+        self.assertIn("or pr510_production_hotfix_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
 
     def test_ci_policy_test_changes_have_an_exact_non_editorial_scope(self):
         self.assertIn("ci_policy_files = {", self.workflow)
@@ -90,7 +106,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             self.assertIn(required, self.workflow)
         self.assertIn('event_name in ("pull_request", "push")', self.workflow)
         self.assertIn("changed == ci_policy_files", self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or not editorial_change", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
