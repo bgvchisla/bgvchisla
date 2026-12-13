@@ -149,7 +149,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('skip_editorial_evidence = (',s)
   self.assertIn('news_feed_only or news_audit_scope_policy_only',s)
   self.assertIn('or news_push_scope_policy_only or accessibility_contrast_only',s)
-  self.assertIn('post_merge_push = event_name == "push" and not force_full_audit',s)
+  self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"',s)
   self.assertIn("post_merge_push or news_feed_only",s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
  def test_news_only_push_skips_only_editorial_evidence_gate(self):
