@@ -165,7 +165,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('or p0_atomic_news_rss_only',s)
   self.assertIn('or accessibility_contrast_only',s)
   self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"',s)
-  self.assertIn("post_merge_push or news_feed_only",s)
+  self.assertIn("post_merge_push or data_update_only or news_feed_only",s)
   self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change",s)
   self.assertEqual(s.count("if: steps.change_scope.outputs.skip_editorial_evidence != \'true\'"),2)
  def test_news_only_push_skips_only_editorial_evidence_gate(self):
@@ -178,7 +178,7 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
   self.assertIn('or news_push_scope_policy_only',s)
   self.assertIn('or p0_atomic_news_rss_only',s)
   self.assertIn('or accessibility_contrast_only',s)
-  self.assertIn("post_merge_push or news_feed_only",s)
+  self.assertIn("post_merge_push or data_update_only or news_feed_only",s)
   self.assertIn("fix/news-push-evidence-scope-20261201",s)
 
  def test_change_scope_is_defined_before_editorial_evidence_steps(self):
