@@ -25,7 +25,11 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn(".github/audit-baseline.md", self.workflow)
 
     def test_post_merge_push_skips_pool_gate_but_weekly_full_audit_stays_strict(self):
-        self.assertIn('post_merge_push = event_name == "push" and not force_full_audit', self.workflow)
+        self.assertIn("verify_merged_pr_push", self.workflow)
+        self.assertIn('pull-requests: read', self.workflow)
+        self.assertIn('pr.get("merge_commit_sha") == commit_sha', self.workflow)
+        self.assertIn('{"audit", "editorial-approval"}.issubset(successful)', self.workflow)
+        self.assertIn('os.environ.get("VERIFIED_MERGED_PR_PUSH", "").lower() == "true"', self.workflow)
         self.assertIn("post_merge_push or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn('- cron: "17 5 * * 1"', self.workflow)
