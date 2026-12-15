@@ -1,7 +1,7 @@
 {
-  "month": "2026-11",
-  "spent_usd": 0.084408,
-  "calls": 14,
+  "month": "2026-12",
+  "spent_usd": 0.002548,
+  "calls": 1,
   "history": [
     {
       "date": "2026-11-27T10:22:15.181940+02:00",
@@ -96,6 +96,12 @@
       "cost_basis": "conservative_maximum_per_call_reservation",
       "token_usage_persisted": false,
       "note": "The GPT call returned a complete draft. Exact token metadata was not preserved after the failed workflow; recorded the configured maximum per-call reservation to avoid undercounting."
+    },
+    {
+      "date": "2026-12-15T10:58:55.155993+02:00",
+      "cost_usd": 0.002548,
+      "input_tokens": 7681,
+      "output_tokens": 3560
     }
   ]
 }
