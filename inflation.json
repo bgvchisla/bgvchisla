@@ -2,27 +2,27 @@
   "schema_version": 1,
   "title": "Цени и инфлация в България",
   "source": "Национален статистически институт (НСИ)",
-  "source_url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-oktomvri-2026-godina-9216",
-  "last_updated": "2026-11-25T14:29:13Z",
-  "latest_period": "2026-10",
-  "latest_label": "октомври 2026 г.",
+  "source_url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-noemvri-2026-godina-9252",
+  "last_updated": "2026-12-16T08:09:46Z",
+  "latest_period": "2026-11",
+  "latest_label": "ноември 2026 г.",
   "latest_status": "Окончателни данни на НСИ",
   "latest": {
     "cpi": {
-      "monthly": 1.2,
-      "annual": 6.0,
-      "ytd": 5.4,
-      "annual_average": 5.1,
+      "monthly": 0.3,
+      "annual": 5.9,
+      "ytd": 5.7,
+      "annual_average": 5.2,
       "accumulated_3y": 13.7,
-      "accumulated_5y": 41.5
+      "accumulated_5y": 40.0
     },
     "hicp": {
-      "monthly": 0.7,
-      "annual": 5.9,
-      "ytd": 5.6,
-      "annual_average": 4.4,
-      "accumulated_3y": 12.2,
-      "accumulated_5y": 36.4
+      "monthly": 0.2,
+      "annual": 6.0,
+      "ytd": 5.9,
+      "annual_average": 4.6,
+      "accumulated_3y": 12.1,
+      "accumulated_5y": 35.3
     },
     "small_basket": {
       "monthly": 0.7,
@@ -110,99 +110,108 @@
       "hicp_monthly": 0.7,
       "hicp_yoy": 5.9,
       "source_url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-oktomvri-2026-godina-9216"
+    },
+    {
+      "period": "2026-11",
+      "label": "Ное",
+      "cpi_monthly": 0.3,
+      "cpi_yoy": 5.9,
+      "hicp_monthly": 0.2,
+      "hicp_yoy": 6.0,
+      "source_url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-noemvri-2026-godina-9252"
     }
   ],
   "cpi_categories": [
     {
       "code": "01",
       "category": "Хранителни продукти и безалкохолни напитки",
-      "monthly_change": 0.6,
-      "ytd_change": 1.8,
-      "annual_change": 2.0
+      "monthly_change": 0.3,
+      "ytd_change": 2.2,
+      "annual_change": 2.2
     },
     {
       "code": "02",
       "category": "Алкохолни напитки, тютюневи изделия",
-      "monthly_change": 1.1,
-      "ytd_change": 7.1,
-      "annual_change": 7.5
+      "monthly_change": 1.5,
+      "ytd_change": 8.7,
+      "annual_change": 9.0
     },
     {
       "code": "03",
       "category": "Облекло и обувки",
-      "monthly_change": 7.4,
-      "ytd_change": 2.7,
-      "annual_change": 0.3
+      "monthly_change": -0.5,
+      "ytd_change": 2.2,
+      "annual_change": -0.1
     },
     {
       "code": "04",
       "category": "Жилища, вода, електроенергия, газ и други горива",
-      "monthly_change": 0.3,
-      "ytd_change": 5.6,
-      "annual_change": 5.6
+      "monthly_change": 1.0,
+      "ytd_change": 6.6,
+      "annual_change": 6.6
     },
     {
       "code": "05",
       "category": "Жилищно обзавеждане, стоки и услуги за домакинството и за обичайно поддържане на дома",
-      "monthly_change": 0.4,
-      "ytd_change": 0.1,
-      "annual_change": 0.1
+      "monthly_change": -1.4,
+      "ytd_change": -1.3,
+      "annual_change": -1.2
     },
     {
       "code": "06",
       "category": "Здравеопазване",
       "monthly_change": 0.4,
-      "ytd_change": 2.9,
-      "annual_change": 3.2
+      "ytd_change": 3.3,
+      "annual_change": 3.4
     },
     {
       "code": "07",
       "category": "Транспорт",
-      "monthly_change": 0.0,
-      "ytd_change": 23.8,
-      "annual_change": 26.2
+      "monthly_change": -1.8,
+      "ytd_change": 21.5,
+      "annual_change": 22.4
     },
     {
       "code": "08",
       "category": "Информация и комуникация",
-      "monthly_change": 0.4,
-      "ytd_change": 4.2,
-      "annual_change": 1.9
+      "monthly_change": 0.2,
+      "ytd_change": 4.4,
+      "annual_change": 3.3
     },
     {
       "code": "09",
       "category": "Развлечения, спорт и култура",
-      "monthly_change": 7.0,
-      "ytd_change": 2.2,
-      "annual_change": 9.1
+      "monthly_change": 2.0,
+      "ytd_change": 4.2,
+      "annual_change": 6.9
     },
     {
       "code": "10",
       "category": "Образователни услуги",
-      "monthly_change": 2.5,
+      "monthly_change": 0.0,
       "ytd_change": 9.1,
       "annual_change": 9.2
     },
     {
       "code": "11",
       "category": "Услуги на ресторанти и хотели",
-      "monthly_change": 0.3,
-      "ytd_change": 8.8,
-      "annual_change": 9.8
+      "monthly_change": 1.2,
+      "ytd_change": 10.0,
+      "annual_change": 10.4
     },
     {
       "code": "12",
       "category": "Застрахователни и финансови услуги",
-      "monthly_change": 0.7,
-      "ytd_change": 0.8,
-      "annual_change": 1.9
+      "monthly_change": 0.6,
+      "ytd_change": 1.4,
+      "annual_change": 1.5
     },
     {
       "code": "13",
       "category": "Лични грижи, социална защита и разни стоки и услуги",
-      "monthly_change": 0.4,
-      "ytd_change": 5.2,
-      "annual_change": 5.3
+      "monthly_change": 0.0,
+      "ytd_change": 5.1,
+      "annual_change": 4.9
     }
   ],
   "category_aggregates": [
@@ -248,6 +257,10 @@
     {
       "period": "2026-10",
       "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-oktomvri-2026-godina-9216"
+    },
+    {
+      "period": "2026-11",
+      "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-noemvri-2026-godina-9252"
     }
   ],
   "methodology": {
@@ -258,8 +271,8 @@
   },
   "source_links": [
     {
-      "title": "НСИ: Инфлация и индекси на потребителските цени — октомври 2026 г.",
-      "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-oktomvri-2026-godina-9216"
+      "title": "НСИ: Инфлация и индекси на потребителските цени — ноември 2026 г.",
+      "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-noemvri-2026-godina-9252"
     },
     {
       "title": "НСИ: Методология на ИПЦ (март 2026)",
