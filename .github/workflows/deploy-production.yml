@@ -141,7 +141,7 @@ jobs:
           path = Path("public/index.html")
           html = path.read_text(encoding="utf-8")
           pattern = re.compile(
-              r"(Последна актуализация на страницата:\\s*)\\d{2}\\.\\d{2}\\.\\d{4}(\\s*г\\.)"
+              r"(Последна актуализация на страницата:\s*)\d{2}\.\d{2}\.\d{4}(\s*г\.)"
           )
           updated, count = pattern.subn(
               lambda match: match.group(1)
