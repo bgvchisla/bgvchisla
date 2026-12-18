@@ -56,7 +56,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("or data_update_only or news_feed_only", self.workflow)
         # Only the editorial evidence-pool checks are skipped; dedicated news/RSS
         # validation and all offline security/regression checks remain required.
-        self.assertIn("Validate RSS/Atom headlines", self.workflow)
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
     def test_machine_approval_covers_internal_prs_after_audit(self):
