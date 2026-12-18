@@ -1,8 +1,388 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T19:02:12.938409+00:00",
-  "last_checked_at": "2026-12-18T19:02:12.938424+00:00",
+  "updated_at": "2026-12-18T22:42:41.940322+00:00",
+  "last_checked_at": "2026-12-18T22:42:41.940337+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
+      "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to reac",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "published": "2026-12-18T22:26:37+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:45:15+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Wall Street затвори позитивно седмицата с възстановяването на технологичните акции",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441239-wall-street-zatvori-pozitivno-sedmitsata-s-vazstanovyavaneto-na-tehnologichnite-aktsii",
+      "published": "2026-12-18T21:41:22+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+      "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.",
+      "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-18T21:30:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:18:24+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and C",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "published": "2026-12-18T20:48:02+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+      "summary": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.",
+      "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-18T20:39:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "France passes 2027 budget, but specter of financial crisis remains",
+      "summary": "France's fiscal woes will get a reprieve, but only until the presidential election.",
+      "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-18T20:29:27+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T20:23:54+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, Unit",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "published": "2026-12-18T20:06:26+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "ЕС отвори последните два преговорни клъстера за присъединяване с Украйна и Молдова",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441218-es-otvori-poslednite-dva-pregovorni-klastera-za-prisaedinyavane-s-ukrayna-i-moldova",
+      "published": "2026-12-18T20:06:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:57:35+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Турция иска да влезе в програмата Made in EU с поглед към автомобилния сектор",
+      "summary": "",
+      "url": "https://www.investor.bg/a/524-industriya/441208-turtsiya-iska-da-vleze-v-programata-made-in-eu-s-pogled-kam-avtomobilniya-sektor",
+      "published": "2026-12-18T19:56:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:55:02+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Повече хора са напуснали, отколкото пристигнали в САЩ за първи път от 1954 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441237-poveche-hora-sa-napusnali-otkolkoto-pristignali-v-sasht-za-parvi-pat-ot-1954-g",
+      "published": "2026-12-18T19:51:18+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countri",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "published": "2026-12-18T19:23:13+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-18T19:17:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has bee",
+      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+      "published": "2026-12-18T19:16:22+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "published": "2026-12-18T19:13:43+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:09:26+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -18,27 +398,8 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T18:22:59+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -56,7 +417,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -69,33 +430,14 @@
       "published": "2026-12-18T18:13:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T18:08:12+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -107,13 +449,13 @@
       "published": "2026-12-18T17:58:54+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -132,7 +474,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -145,13 +487,13 @@
       "published": "2026-12-18T17:51:44+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -170,7 +512,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -183,13 +525,13 @@
       "published": "2026-12-18T17:39:54+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -202,13 +544,13 @@
       "published": "2026-12-18T17:33:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -227,7 +569,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -240,13 +582,13 @@
       "published": "2026-12-18T17:18:16+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -259,13 +601,13 @@
       "published": "2026-12-18T17:17:44+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -284,7 +626,7 @@
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -297,13 +639,13 @@
       "published": "2026-12-18T17:02:11+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -322,7 +664,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -335,13 +677,13 @@
       "published": "2026-12-18T17:00:44+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -354,13 +696,13 @@
       "published": "2026-12-18T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -373,13 +715,13 @@
       "published": "2026-12-18T16:45:14+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 46,
+      "priority_score": 45,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 59,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -398,7 +740,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -411,13 +753,13 @@
       "published": "2026-12-18T16:29:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -430,13 +772,13 @@
       "published": "2026-12-18T16:25:48+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -449,13 +791,13 @@
       "published": "2026-12-18T16:24:59+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 87,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -468,13 +810,13 @@
       "published": "2026-12-18T16:24:32+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -487,13 +829,13 @@
       "published": "2026-12-18T16:22:31+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -506,31 +848,12 @@
       "published": "2026-12-18T16:07:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Ще съжали ли Владимир Путин за своето участие в Г-20?",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441171-shte-sazhali-li-vladimir-putin-za-svoeto-uchastie-v-g-20",
-      "published": "2026-12-18T15:58:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
       }
@@ -707,25 +1030,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ББА: Обществените поръчки не гарантират най-добрите цени за лекарствата",
-      "summary": "",
-      "url": "https://www.investor.bg/a/461-bloomberg-tv/441191-bba-obshtestvenite-porachki-ne-garantirat-nay-dobrite-tseni-za-lekarstvata",
-      "published": "2026-12-18T15:05:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Berlin Christmas market attack reshaped how Germany tackles terror",
@@ -875,25 +1179,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "КЗК наложи санкции за над 1,5 млн. евро за картел при доставка на болнична храна",
-      "summary": "",
-      "url": "https://www.investor.bg/a/521-zdraveopazvane/441216-kzk-nalozhi-sanktsii-za-nad-15-mln-evro-za-kartel-pri-dostavka-na-bolnichna-hrana",
-      "published": "2026-12-18T14:39:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     },
     {
@@ -1047,304 +1332,15 @@
         "timeliness": 92,
         "source_reliability": 87
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany news: Coalition divided over approach to AfD ban",
-      "summary": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest.",
-      "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T13:05:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Инвестициите в киберзащита не бива да изостават от тези в дигитализация",
-      "summary": "Колко струва на една компания ден, в който не може да работи заради кибератака? Цената може да се окаже много по-висока от очакваното, а последствията да се усещат дълго, след като дейността е възстановена – от пропуснати приходи до загуба на данни и доверие.",
-      "url": "https://www.economic.bg/bg/a/view/investiciite-v-kiberzashtita-ne-biva-da-izostavat-ot-tezi-v-digitalizacija",
-      "published": "2026-12-18T13:04:06+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "summary": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct i",
-      "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-      "published": "2026-12-18T12:57:51+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:49:23+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:34:50+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Japan embarks on largest postwar military buildup",
-      "summary": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.",
-      "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T12:31:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "German states approve step toward possible ban of far-right AfD",
-      "summary": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.",
-      "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-18T12:25:32+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks",
-      "summary": "The EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21).",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
-      "published": "2026-12-18T12:25:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Гълъб Донев обяви подготовката на допълнителни мерки за свиване на дефицита",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441206-galab-donev-obyavi-podgotovkata-na-dopalnitelni-merki-za-svivane-na-defitsita",
-      "published": "2026-12-18T12:17:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Търговският дефицит на България се свива наполовина за година през октомври",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441204-targovskiyat-defitsit-na-balgariya-se-sviva-napolovina-za-godina-prez-oktomvri",
-      "published": "2026-12-18T12:07:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Guatemala: Council upholds restrictive measures for another year",
-      "summary": "The Council prolonged EU restrictive measures in view of the situation in Guatemala until 13 January 2028.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
-      "published": "2026-12-18T12:00:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "„Електрохолд“ въвежда онлайн плащане на такса за възстановяване на захранването",
-      "summary": "Плащането на такса за възстановяване на електрозахранването след прекъсване вече се осъществява директно през сайта на „Електрохолд Продажби“. Новата услуга е създадена, за да улесни клиентите, като им позволява да заплатят таксата бързо, лесно и сигурно. При",
-      "url": "https://www.economic.bg/bg/a/view/elektrohold-vyvejda-onlajn-plashtane-na-taksa-za-vyzstanovjavane-na-zahranvaneto",
-      "published": "2026-12-18T11:50:16+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 37,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "UN P5 'divided between themselves' amid deadlock for Secretary-General, says expert",
-      "summary": "Dr. Jan Wouters speaks to Euronews on the final vote on the next UN Secretary-General failing to agree on a candidate.",
-      "url": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
-      "published": "2026-12-18T11:44:32+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Трима бивши министри планират проект за 12 млрд. евро край АЕЦ „Козлодуй“",
-      "summary": "Трима бивши министри на енергетиката – Делян Добрев, Николай Павлов и Румен Радев – подготвят проект на стойност около 12 млрд. евро край АЕЦ „Козлодуй“, който включва батериен комплекс и център за данни. Това става ясно от предложение от 8 декември на зам.-км",
-      "url": "https://www.economic.bg/bg/a/view/trima-bivshi-ministri-planirat-proekt-za-12-mlrd-evro-kraj-aec-kozloduj",
-      "published": "2026-12-18T11:41:31+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Русия запази основната си лихва без промяна на фона на упорито високата инфлация",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441205-rusiya-zapazi-osnovnata-si-lihva-bez-promyana-na-fona-na-uporito-visokata-inflatsiya",
-      "published": "2026-12-18T11:39:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 42,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "eurostat-news",
-        "error": "Feed redirected outside its host allowlist"
       }
     ]
   },
