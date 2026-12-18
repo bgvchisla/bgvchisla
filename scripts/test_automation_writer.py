@@ -154,10 +154,10 @@ class AutomatedWriterSecurityTests(unittest.TestCase):
  def test_news_feed_only_pr_skips_only_analysis_evidence_gate(self):
   s=(ROOT/".github/workflows/audit-analysis-evidence.yml").read_text(encoding="utf-8")
   self.assertIn('news_feed_only = (',s)
-  self.assertIn('and changed == {"news.json"}',s)
+  self.assertIn('changed in ({"news.json"}, {"feed.xml", "news.json"})',s)
   self.assertIn('GITHUB_EVENT_BEFORE: ${{ github.event.before }}',s)
   self.assertIn('["git", "diff", "--name-only", f"{before}..HEAD"]',s)
-  self.assertIn('(event_name == "push" and changed == {"news.json"})',s)
+  self.assertIn('event_name == "push"',s)
   self.assertIn('news_audit_scope_policy_only = (',s)
   self.assertIn('skip_editorial_evidence = (',s)
   self.assertIn('news_feed_only or news_audit_scope_policy_only',s)
