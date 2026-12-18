@@ -54,6 +54,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('changed in ({"news.json"}, {"feed.xml", "news.json"})', block)
         self.assertIn('event_name == "push"', block)
         self.assertIn("or data_update_only or news_feed_only", self.workflow)
+        preflight = self.workflow.split("skip_preflight = (", 1)[1].split("          )", 1)[0]
+        self.assertIn("or news_feed_only", preflight)
         # Only the editorial evidence-pool checks are skipped; dedicated news/RSS
         # validation and all offline security/regression checks remain required.
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
