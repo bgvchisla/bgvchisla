@@ -349,9 +349,9 @@ jobs:
               (
                   event_name == "pull_request"
                   and head_branch.startswith("automation/data-update-")
-                  and changed == {"news.json"}
+                  and changed in ({"news.json"}, {"feed.xml", "news.json"})
               )
-              or (event_name == "push" and changed == {"news.json"})
+              or (event_name == "push" and changed in ({"news.json"}, {"feed.xml", "news.json"}))
           )
           # Exact bootstrap scope for this policy-only PR. All offline security,
           # data and regression checks remain enabled.
@@ -1044,6 +1044,7 @@ jobs:
               or accessibility_contrast_only or masthead_note_contrast_only or hero_visibility_only or desktop_navigation_only
               or seo_h1_only or news_auto_merge_only or news_auto_merge_event_lookup_only or news_auto_merge_head_filter_only
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
+              or news_feed_only
               or p0_atomic_news_rss_only
               or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only
               or not editorial_change or pr492_fiscal_test_update_only

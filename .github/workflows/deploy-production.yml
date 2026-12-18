@@ -129,6 +129,34 @@ jobs:
           cp -R regioni/. public/regioni/
           cp -R biznes-klimat/. public/biznes-klimat/
 
+      - name: Stamp homepage deployment date
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import re
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          path = Path("public/index.html")
+          html = path.read_text(encoding="utf-8")
+          pattern = re.compile(
+              r"(Последна актуализация на страницата:\s*)\d{2}\.\d{2}\.\d{4}(\s*г\.)"
+          )
+          updated, count = pattern.subn(
+              lambda match: match.group(1)
+              + datetime.now(ZoneInfo("Europe/Sofia")).strftime("%d.%m.%Y")
+              + match.group(2),
+              html,
+          )
+          if count != 1:
+              raise SystemExit(
+                  f"Expected exactly one homepage update-date label; found {count}."
+              )
+          path.write_text(updated, encoding="utf-8")
+          print("Homepage deployment date stamped using Europe/Sofia.")
+          PY
+
       - name: Verify final artifact and sitemap
         run: |
           set -euo pipefail
