@@ -48,6 +48,19 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertEqual(self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"), 2)
 
+    def test_atomic_news_and_rss_pr_skips_unrelated_editorial_evidence_gate(self):
+        block = self.workflow.split("news_feed_only = (", 1)[1].split("\n          )", 1)[0]
+        self.assertIn('head_branch.startswith("automation/data-update-")', block)
+        self.assertIn('changed in ({"news.json"}, {"feed.xml", "news.json"})', block)
+        self.assertIn('event_name == "push"', block)
+        self.assertIn("or data_update_only or news_feed_only", self.workflow)
+        preflight = self.workflow.split("skip_preflight = (", 1)[1].split("          )", 1)[0]
+        self.assertIn("or news_feed_only", preflight)
+        # Only the editorial evidence-pool checks are skipped; dedicated news/RSS
+        # validation and all offline security/regression checks remain required.
+        self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
     def test_machine_approval_covers_internal_prs_after_audit(self):
         self.assertIn("github.event.pull_request.head.repo.full_name == github.repository", self.workflow)
         self.assertIn("context=editorial-approval", self.workflow)
