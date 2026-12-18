@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from analysis_publishing import normalize_slug, publish_article  # noqa: E402
+from analysis_publishing import normalize_slug, publish_article, update_homepage, validate_homepage  # noqa: E402
 
 
 class ModernPublishingTests(unittest.TestCase):
@@ -133,6 +133,30 @@ class ModernPublishingTests(unittest.TestCase):
                 "https://bgvchisla.com/analizi/2026-11-24-bulgarskata-ikonomika/",
                 sitemap,
             )
+
+    def test_homepage_sync_latest_three_idempotent(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            homepage = Path(temporary) / "index.html"
+            homepage.write_text(
+                "<section><!-- latest-analyses:start -->\nold\n<!-- latest-analyses:end --></section>",
+                encoding="utf-8",
+            )
+            registry = [
+                {"slug": f"a{i}", "title": f"Анализ {i}", "published_at": f"2026-12-{10+i:02d}",
+                 "lane": "bulgaria", "category": "ТЕМА", "excerpt": "Резюме"}
+                for i in range(4)
+            ]
+            update_homepage(homepage, registry)
+            first = homepage.read_text(encoding="utf-8")
+            update_homepage(homepage, registry)
+            self.assertEqual(first, homepage.read_text(encoding="utf-8"))
+            validate_homepage(homepage, registry)
+            self.assertNotIn("/analizi/a0/", first)
+            self.assertLess(first.index("/analizi/a3/"), first.index("/analizi/a2/"))
+
+    def test_production_homepage_matches_registry(self):
+        registry = json.loads((ROOT / "analizi" / "articles.json").read_text(encoding="utf-8"))
+        validate_homepage(ROOT / "index.html", registry)
 
     def test_refuses_fewer_than_four_distinct_primary_urls(self):
         with tempfile.TemporaryDirectory() as temporary:
