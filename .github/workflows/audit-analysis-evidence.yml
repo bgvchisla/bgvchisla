@@ -349,9 +349,9 @@ jobs:
               (
                   event_name == "pull_request"
                   and head_branch.startswith("automation/data-update-")
-                  and changed == {"news.json"}
+                  and changed in ({"news.json"}, {"feed.xml", "news.json"})
               )
-              or (event_name == "push" and changed == {"news.json"})
+              or (event_name == "push" and changed in ({"news.json"}, {"feed.xml", "news.json"}))
           )
           # Exact bootstrap scope for this policy-only PR. All offline security,
           # data and regression checks remain enabled.
