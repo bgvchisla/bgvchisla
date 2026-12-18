@@ -2,6 +2,7 @@
 """Validate inline JavaScript and mobile navigation ARIA markup in index.html."""
 from __future__ import annotations
 
+import json
 import re
 import subprocess
 import tempfile
@@ -63,6 +64,23 @@ class FrontendIntegrityTests(unittest.TestCase):
             stylesheet,
             r"#site-content nav#nav \.nav-title\s*\{[^}]*white-space:\s*normal\s*!important",
         )
+
+    def test_latest_analyses_sync_from_articles_json(self):
+        source = HTML_PATH.read_text(encoding="utf-8")
+        articles = json.loads((ROOT / "analizi" / "articles.json").read_text(encoding="utf-8"))
+        latest = sorted(articles, key=lambda a: a["published_at"], reverse=True)[:2]
+        self.assertIn('id="latest-analyses"', source)
+        self.assertIn('fetch("analizi/articles.json"', source)
+        for article in latest:
+            self.assertIn(f'/analizi/{article["slug"]}/', source)
+            self.assertIn("category", article)
+            self.assertIn("excerpt", article)
+
+    def test_page_updated_date_is_dynamic_not_stale(self):
+        source = HTML_PATH.read_text(encoding="utf-8")
+        self.assertIn('id="page-updated"', source)
+        self.assertIn('fetch("news.json"', source)
+        self.assertNotIn("Последна актуализация на страницата: 13.12.2026", source)
 
     def test_news_navigation_button_is_hidden_only_on_desktop(self):
         stylesheet = (ROOT / "assets" / "design-system.css").read_text(encoding="utf-8")
