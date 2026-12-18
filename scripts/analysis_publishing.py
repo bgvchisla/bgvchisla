@@ -114,6 +114,77 @@ def update_archive(path: Path, slug: str, row: dict[str, Any], date_label: str) 
     path.write_text(updated, encoding="utf-8")
 
 
+def _homepage_cards(registry: list[dict[str, Any]]) -> str:
+    rows = sorted(
+        registry,
+        key=lambda item: str(item.get("published_at") or item.get("date") or ""),
+        reverse=True,
+    )[:3]
+    cards = []
+    for index, row in enumerate(rows):
+        slug = normalize_slug(str(row["slug"]))
+        href = f"/analizi/{slug}/"
+        raw_date = str(row.get("published_at") or row.get("date") or "")
+        parts = raw_date[:10].split("-")
+        date_label = ".".join(reversed(parts)) if len(parts) == 3 else raw_date
+        lane_label = "БЪЛГАРИЯ" if row.get("lane") == "bulgaria" else "СВЯТ"
+        category = str(row.get("category") or "ИКОНОМИКА")
+        excerpt = str(row.get("excerpt") or row.get("summary") or "")
+        style = ' style="margin-top:18px"' if index else ""
+        cards.append(
+            f" <article{style}>\n"
+            f'  <p style="margin:0 0 6px;color:#9b7445;font-size:.72rem;font-weight:800;letter-spacing:.08em">'
+            f"{html.escape(lane_label)} · {html.escape(category)} · {html.escape(date_label)}</p>\n"
+            f'  <h3 style="margin:0 0 8px;color:#24384f"><a href="{href}">{html.escape(str(row["title"]))}</a></h3>\n'
+            + (f'  <p style="margin:0 0 12px;color:#52657a">{html.escape(excerpt)}</p>\n' if excerpt else "")
+            + f'  <p style="margin:0"><a href="{href}">Към анализа</a> · <a href="/analizi/">Всички анализи</a></p>\n'
+            " </article>"
+        )
+    return "\n".join(cards)
+
+
+def update_homepage(path: Path, registry: list[dict[str, Any]]) -> None:
+    """Sync only the homepage latest-analyses cards from articles.json. Idempotent."""
+    page = path.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r"(<!-- latest-analyses:start -->\n)[\s\S]*?(\n<!-- latest-analyses:end -->)"
+    )
+    updated, count = pattern.subn(
+        lambda match: match.group(1) + _homepage_cards(registry) + match.group(2),
+        page,
+        count=1,
+    )
+    if count != 1:
+        raise RuntimeError("Не е намерен еднозначен latest-analyses блок в index.html.")
+    if updated != page:
+        path.write_text(updated, encoding="utf-8")
+
+
+def validate_homepage(path: Path, registry: list[dict[str, Any]]) -> None:
+    """Fail when homepage cards do not match the registry's latest three."""
+    page = path.read_text(encoding="utf-8")
+    match = re.search(
+        r"<!-- latest-analyses:start -->([\s\S]*?)<!-- latest-analyses:end -->", page
+    )
+    if not match:
+        raise RuntimeError("Липсва latest-analyses блок в index.html.")
+    found = re.findall(r'href="/analizi/([^"/]+)/"', match.group(1))
+    # Each card links twice (title + read link); keep first occurrence order.
+    ordered = list(dict.fromkeys(found))
+    expected = [
+        normalize_slug(str(row["slug"]))
+        for row in sorted(
+            registry,
+            key=lambda item: str(item.get("published_at") or item.get("date") or ""),
+            reverse=True,
+        )[:3]
+    ]
+    if ordered != expected:
+        raise RuntimeError(
+            f"Началната страница не съвпада с регистъра: {ordered} != {expected}"
+        )
+
+
 def update_sitemap(path: Path, canonical_url: str) -> None:
     sitemap = path.read_text(encoding="utf-8")
     if canonical_url in sitemap:
@@ -193,6 +264,9 @@ def publish_article(
     )
     registry_path.write_text(json.dumps(registry[:100], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     update_archive(archive_path, slug, row, date_label)
+    homepage_path = root / "index.html"
+    if homepage_path.exists():
+        update_homepage(homepage_path, registry)
     update_sitemap(sitemap_path, f"{BASE_URL}/analizi/{slug}/")
     print(
         f"Създадена е статията /analizi/{slug}/; "
