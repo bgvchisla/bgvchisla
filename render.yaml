@@ -1,0 +1,14 @@
+services:
+  - type: cron
+    name: bgvchisla-news-external-trigger
+    runtime: python
+    plan: starter
+    branch: main
+    schedule: "*/10 * * * *"
+    buildCommand: "true"
+    startCommand: "python scripts/trigger_news_workflow.py"
+    envVars:
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GITHUB_REPOSITORY
+        value: bgvchisla/bgvchisla
