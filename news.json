@@ -1,14 +1,33 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T17:01:07.581655+00:00",
-  "last_checked_at": "2026-12-19T17:01:07.581662+00:00",
+  "updated_at": "2026-12-19T17:20:47.050927+00:00",
+  "last_checked_at": "2026-12-19T17:20:47.050945+00:00",
   "items": [
     {
       "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 19th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening",
+      "published": "2026-12-19T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
-      "title": "When will Germany ban New Year's Eve fireworks?",
-      "summary": "A Swiss referendum in favor of banning firecrackers has added momentum to calls for a ban on New Year's Eve fireworks in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.",
-      "url": "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf",
+      "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
+      "summary": "A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.",
+      "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-19T16:54:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -322,7 +341,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -1038,13 +1057,13 @@
       "published": "2026-12-19T05:13:33+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 32,
+      "priority_score": 31,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:12:39+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
