@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T13:10:51.818553+00:00",
-  "last_checked_at": "2026-12-19T13:10:51.818563+00:00",
+  "updated_at": "2026-12-19T13:31:07.148162+00:00",
+  "last_checked_at": "2026-12-19T13:31:07.148177+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Румънският президент: Дроновете, които поразиха търговски кораби в Черно море в петък, са руски",
+      "summary": "",
+      "url": "https://www.investor.bg/a/527-svyat/441247-rumanskiyat-prezident-dronovete-koito-poraziha-targovski-korabi-v-cherno-more-v-petak-sa-ruski",
+      "published": "2026-12-19T13:19:45+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -259,13 +278,13 @@
       "published": "2026-12-19T10:22:41+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 33,
+      "priority_score": 32,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -284,7 +303,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -829,13 +848,13 @@
       "published": "2026-12-19T01:17:07+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1220,25 +1239,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Повече хора са напуснали, отколкото пристигнали в САЩ за първи път от 1954 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441237-poveche-hora-sa-napusnali-otkolkoto-pristignali-v-sasht-za-parvi-pat-ot-1954-g",
-      "published": "2026-12-18T19:51:18+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "What will happen to Epstein files after Congress overrides Trump veto?",
@@ -1335,21 +1335,9 @@
     }
   ],
   "feed_status": {
-    "ok": 17,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
