@@ -1,25 +1,196 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T22:42:41.940322+00:00",
-  "last_checked_at": "2026-12-18T22:42:41.940337+00:00",
+  "updated_at": "2026-12-19T01:44:49.790745+00:00",
+  "last_checked_at": "2026-12-19T01:44:49.790763+00:00",
   "items": [
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
-      "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to reac",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "published": "2026-12-18T22:26:37+00:00",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduc",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "published": "2026-12-19T01:17:07+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 30,
+      "priority_score": 23,
       "priority_breakdown": {
-        "economic_significance": 28,
+        "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:33:50+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:28:59+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:16:22+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ES",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "published": "2026-12-19T00:16:00+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:12:39+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Trump calls Taiwan-made chips 'made in China'",
+      "summary": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+      "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-19T00:08:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:01:55+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:54:54+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:01:59+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -31,13 +202,13 @@
       "published": "2026-12-18T21:45:15+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 33,
+      "priority_score": 32,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -56,26 +227,26 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+      "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
       "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.",
-      "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-18T21:30:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -88,13 +259,13 @@
       "published": "2026-12-18T21:18:24+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -107,13 +278,13 @@
       "published": "2026-12-18T20:48:02+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -126,13 +297,13 @@
       "published": "2026-12-18T20:39:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -145,33 +316,14 @@
       "published": "2026-12-18T20:29:27+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 30,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T20:23:54+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -183,13 +335,13 @@
       "published": "2026-12-18T20:06:26+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -208,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -221,13 +373,13 @@
       "published": "2026-12-18T19:57:35+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -246,7 +398,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -259,13 +411,13 @@
       "published": "2026-12-18T19:55:02+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -284,7 +436,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1179,158 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:21:37+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
-      "summary": "European Commission Press release Brussels, 18 Dec 2026 Today, the European Union and the United Kingdom have reached an agreement securing fishing opportunities for the EU fleet of around 337,248 tonnes, with an estimated value of more than €1.55 billion base",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
-      "published": "2026-12-18T14:01:51+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 36,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-      "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email , free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to",
-      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-      "published": "2026-12-18T14:00:08+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "What Sara Duterte's ouster means for Philippine politics",
-      "summary": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-      "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T13:35:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-      "summary": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said.",
-      "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-      "published": "2026-12-18T13:29:15+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "FDA clears cancer blood test, but does it save lives?",
-      "summary": "The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?",
-      "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T13:26:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "published": "2026-12-18T13:22:23+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Чуждите инвестиции в България растат със 113% през първите десет месеца",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441209-chuzhdite-investitsii-v-balgariya-rastat-sas-113-prez-parvite-deset-mesetsa",
-      "published": "2026-12-18T13:11:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
