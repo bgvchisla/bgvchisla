@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T20:11:16.176135+00:00",
-  "last_checked_at": "2026-12-19T20:11:16.176152+00:00",
+  "updated_at": "2026-12-19T20:44:10.857482+00:00",
+  "last_checked_at": "2026-12-19T20:44:10.857498+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:38:17+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -202,13 +221,13 @@
       "published": "2026-12-19T17:22:40+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -981,13 +1000,13 @@
       "published": "2026-12-19T08:44:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1304,25 +1323,6 @@
       "published": "2026-12-19T01:58:10+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
-      "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
-      "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-19T01:54:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
       "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
