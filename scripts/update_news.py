@@ -914,6 +914,33 @@ def select_news_items(items, limit=70, top_window=10, max_per_publisher=2, now=N
         return []
     return sorted(items, key=_chronological_key, reverse=True)[:limit]
 
+def fetch_feeds(feeds, previous_items, max_workers=7):
+    """Fetch feeds concurrently, preserving configured order and last-good fallback."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def collect(feed):
+        try:
+            return feed, fetch(feed), None
+        except Exception as exc:
+            return feed, [], exc
+
+    previous_by_feed = {}
+    for item in previous_items:
+        previous_by_feed.setdefault(item.get("feed_id"), []).append(item)
+
+    all_items = []
+    failures = []
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        # executor.map preserves input order regardless of request completion order.
+        for feed, fresh, error in executor.map(collect, feeds):
+            if error is None:
+                all_items.extend(fresh)
+            else:
+                failures.append({"feed": feed["id"], "error": str(error)[:180]})
+                all_items.extend(previous_by_feed.get(feed["id"], []))
+    return all_items, failures
+
+
 def main():
     previous = {}
     if OUT.exists():
@@ -921,17 +948,8 @@ def main():
             previous = json.loads(OUT.read_text(encoding="utf-8"))
         except Exception:
             previous = {}
-    all_items = []
-    failures = []
     previous_items = previous.get("items", []) if isinstance(previous, dict) else []
-    for feed in FEEDS:
-        try:
-            fresh = fetch(feed)
-            all_items.extend(fresh)
-        except Exception as exc:
-            failures.append({"feed": feed["id"], "error": str(exc)[:180]})
-            # Keep the last known-good entries for this feed if a temporary outage occurs.
-            all_items.extend(x for x in previous_items if x.get("feed_id") == feed["id"])
+    all_items, failures = fetch_feeds(FEEDS, previous_items, max_workers=7)
     all_items = [classify_investor_section(item) for item in all_items]
     before_freshness = len(all_items)
     all_items = [item for item in all_items if is_recent_article(item)]
