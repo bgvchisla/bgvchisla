@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "2-57/5 * * * *"
   workflow_dispatch:
+    inputs:
+      trigger_source:
+        description: "Internal trigger source; use render-cron for the external fallback."
+        required: false
+        default: "manual"
+        type: string
   push:
     branches: [main]
     paths:
@@ -46,6 +52,7 @@ jobs:
         id: freshness
         env:
           EVENT_NAME: ${{ github.event_name }}
+          TRIGGER_SOURCE: ${{ inputs.trigger_source || 'manual' }}
         run: |
           python3 - <<'PY'
           import json
@@ -54,7 +61,12 @@ jobs:
           from pathlib import Path
 
           skip = False
-          if os.environ.get("EVENT_NAME") == "schedule":
+          event_name = os.environ.get("EVENT_NAME")
+          trigger_source = os.environ.get("TRIGGER_SOURCE", "manual")
+          is_automated_trigger = event_name == "schedule" or (
+              event_name == "workflow_dispatch" and trigger_source == "render-cron"
+          )
+          if is_automated_trigger:
               try:
                   data = json.loads(Path("news.json").read_text(encoding="utf-8"))
                   checked = datetime.fromisoformat(data["last_checked_at"].replace("Z", "+00:00"))
@@ -63,7 +75,7 @@ jobs:
                   age_seconds = (datetime.now(timezone.utc) - checked.astimezone(timezone.utc)).total_seconds()
                   skip = 0 <= age_seconds < 600
                   if skip:
-                      print(f"Skipping scheduled fetch: last check was {age_seconds:.0f}s ago (<600s).")
+                      print(f"Skipping automated fetch: last check was {age_seconds:.0f}s ago (<600s).")
               except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError):
                   print("Freshness timestamp unavailable or invalid; proceeding with collection.")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -78,6 +90,9 @@ jobs:
       - name: Test significance ranking, publisher diversity and event grouping
         if: steps.freshness.outputs.skip != 'true'
         run: python scripts/test_update_news.py
+      - name: Test external cron dispatcher
+        if: steps.freshness.outputs.skip != 'true'
+        run: python scripts/test_news_trigger.py
       - name: Fetch and validate RSS/Atom headlines
         if: steps.freshness.outputs.skip != 'true'
         run: python scripts/update_news.py
