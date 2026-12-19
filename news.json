@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T19:31:32.846438+00:00",
-  "last_checked_at": "2026-12-19T19:31:32.846451+00:00",
+  "updated_at": "2026-12-19T20:11:16.176135+00:00",
+  "last_checked_at": "2026-12-19T20:11:16.176152+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "САЩ подозират руското военно разузнаване за взривовете в Сърбия",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441256-sasht-podozirat-ruskoto-voenno-razuznavane-za-vzrivovete-v-sarbiya",
+      "published": "2026-12-19T20:03:33+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -202,13 +221,13 @@
       "published": "2026-12-19T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -221,13 +240,13 @@
       "published": "2026-12-19T16:54:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -240,13 +259,13 @@
       "published": "2026-12-19T16:49:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -259,13 +278,13 @@
       "published": "2026-12-19T16:48:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -278,13 +297,13 @@
       "published": "2026-12-19T16:43:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -859,25 +878,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "През втората си сесия 52-рото Народно събрание е приело 59 закона",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441243-prez-vtorata-si-sesiya-52-roto-narodno-sabranie-e-prielo-59-zakona",
-      "published": "2026-12-19T10:20:16+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "POLITICO Europe",
       "title": "Three ships hit by drones off Romania’s Black Sea coast",
@@ -1000,13 +1000,13 @@
       "published": "2026-12-19T08:00:36+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1019,13 +1019,13 @@
       "published": "2026-12-19T08:00:25+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 45,
+      "priority_score": 44,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
