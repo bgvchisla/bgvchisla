@@ -2,6 +2,8 @@
 """Regression tests for significance-first editorial news selection."""
 import sys
 import unittest
+from threading import Barrier
+from unittest.mock import patch
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -240,13 +242,46 @@ class HomepageOrderingTests(unittest.TestCase):
         self.assertIn('relatedLink.rel="noopener noreferrer"', homepage)
 
 
+class ParallelFeedCollectionTests(unittest.TestCase):
+    def test_seven_sources_fetch_concurrently_in_configured_order_and_keep_last_good(self):
+        feeds = [{"id": f"feed-{index}"} for index in range(7)]
+        barrier = Barrier(7)
+
+        def fake_fetch(feed):
+            barrier.wait(timeout=4)
+            if feed["id"] == "feed-3":
+                raise RuntimeError("temporary source outage")
+            return [{"feed_id": feed["id"], "title": f"fresh-{feed['id']}"}]
+
+        previous = [{"feed_id": "feed-3", "title": "last-known-good"}]
+        with patch.object(update_news, "fetch", side_effect=fake_fetch):
+            items, failures = update_news.fetch_feeds(feeds, previous, max_workers=7)
+
+        self.assertEqual(
+            [item["title"] for item in items],
+            ["fresh-feed-0", "fresh-feed-1", "fresh-feed-2",
+             "last-known-good", "fresh-feed-4", "fresh-feed-5", "fresh-feed-6"],
+        )
+        self.assertEqual(failures, [{"feed": "feed-3", "error": "temporary source outage"}])
+
+    def test_configured_source_count_remains_twenty_one(self):
+        self.assertEqual(len(update_news.FEEDS), 21)
+
+
 class AutomationRegressionTests(unittest.TestCase):
     def test_news_workflow_uses_staggered_schedule_and_serialized_queue(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
-        self.assertIn("7,22,37,52 * * * *", workflow)
+        self.assertIn("2-57/5 * * * *", workflow)
         self.assertIn("group: news-pipeline", workflow)
         self.assertIn("cancel-in-progress: false", workflow)
         self.assertIn("queue: max", workflow)
+
+    def test_scheduled_news_workflow_has_ten_minute_freshness_guard(self):
+        workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
+        self.assertIn("Skip redundant scheduled fetch when news is already fresh", workflow)
+        self.assertIn("age_seconds < 600", workflow)
+        self.assertIn("steps.freshness.outputs.skip != 'true'", workflow)
+        self.assertIn("2-57/5 * * * *", workflow)
 
     def test_news_collector_and_auto_merge_share_a_dedicated_queue(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")

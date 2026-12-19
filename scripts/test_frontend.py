@@ -52,6 +52,14 @@ class FrontendIntegrityTests(unittest.TestCase):
         self.assertIn("""aria-pressed="'+(i?"false":"true")+'"'+ariaCurrent+""", source)
         self.assertNotIn("""aria-pressed="'+(i?"false":"true")+' '+(i===0?""", source)
 
+    def test_only_tab_sections_are_hidden_by_global_section_rule(self):
+        source = HTML_PATH.read_text(encoding="utf-8")
+        self.assertIn('section[id^="s"]{display:none}', source)
+        self.assertIn('section[id^="s"].on{display:block}', source)
+        self.assertNotIn('section{display:none}section.on{display:block}', source)
+        for label in ("Теми", "Последни анализи", "Последвайте ни"):
+            self.assertIn(label, source)
+
     def test_all_sixteen_controlled_section_ids_exist(self):
         source = HTML_PATH.read_text(encoding="utf-8")
         for index in range(16):

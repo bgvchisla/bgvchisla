@@ -2,7 +2,7 @@ name: Update institutional news feeds
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "2-57/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -42,19 +42,52 @@ jobs:
         with:
           token: ${{ steps.automation_token.outputs.token || github.token }}
           ref: main
+      - name: Skip redundant scheduled fetch when news is already fresh
+        id: freshness
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          skip = False
+          if os.environ.get("EVENT_NAME") == "schedule":
+              try:
+                  data = json.loads(Path("news.json").read_text(encoding="utf-8"))
+                  checked = datetime.fromisoformat(data["last_checked_at"].replace("Z", "+00:00"))
+                  if checked.tzinfo is None:
+                      checked = checked.replace(tzinfo=timezone.utc)
+                  age_seconds = (datetime.now(timezone.utc) - checked.astimezone(timezone.utc)).total_seconds()
+                  skip = 0 <= age_seconds < 600
+                  if skip:
+                      print(f"Skipping scheduled fetch: last check was {age_seconds:.0f}s ago (<600s).")
+              except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError):
+                  print("Freshness timestamp unavailable or invalid; proceeding with collection.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("skip=" + ("true" if skip else "false") + "\n")
+          PY
+
       - name: Set up Python
+        if: steps.freshness.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Test significance ranking, publisher diversity and event grouping
+        if: steps.freshness.outputs.skip != 'true'
         run: python scripts/test_update_news.py
       - name: Fetch and validate RSS/Atom headlines
+        if: steps.freshness.outputs.skip != 'true'
         run: python scripts/update_news.py
       - name: Generate RSS from the exact collected news snapshot
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           python scripts/generate_rss.py
           python scripts/generate_rss.py --check
       - name: Validate feed health
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           python - <<'PY'
           import json
@@ -89,6 +122,7 @@ jobs:
           PY
 
       - name: Create a pull request for validated news and RSS
+        if: steps.freshness.outputs.skip != 'true'
         id: save
         env:
           GH_TOKEN: ${{ steps.automation_token.outputs.token || github.token }}
