@@ -1,15 +1,34 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T07:03:41.099936+00:00",
-  "last_checked_at": "2026-12-19T07:03:41.099952+00:00",
+  "updated_at": "2026-12-19T07:53:26.388119+00:00",
+  "last_checked_at": "2026-12-19T07:53:26.388135+00:00",
   "items": [
     {
       "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Тръмп нарече Китай водещ производител на чипове в света и разгневи Тайван",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441240-tramp-nareche-kitay-vodesht-proizvoditel-na-chipove-v-sveta-i-razgnevi-tayvan",
+      "published": "2026-12-19T07:46:53+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Trump administration moves to deport 4,400 Somali refugees",
-      "summary": "The US State Department cited national security concerns behind the planned deportation of thousands of Somali refugees without permanent resident status.",
-      "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-19T07:00:00+00:00",
+      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+      "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-19T07:24:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
       "priority_score": 32,
@@ -23,10 +42,67 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "По-добри от Монако: Мениджърите на богатство се прицелват към скандинавския регион",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440779-po-dobri-ot-monako-menidzharite-na-bogatstvo-se-pritselvat-kam-skandinavskiya-region",
+      "published": "2026-12-19T07:18:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Бюджет 2027 ще струва по 8714 евро на всеки българин",
+      "summary": "Бюджет 2027 предвижда по 8714 евро публични разходи на човек. Сумата е с около 130 евро под плана за 2026 г., но с над 4000 евро повече спрямо проекта за 2022 г. По сметки на ИПИ разходите за лихви ще надхвърлят с близо 50% общия бюджет за култура и спорт",
+      "url": "https://www.economic.bg/bg/a/view/budjet-2027-shte-struva-po-8714-evro-na-vseki-bylgarin",
+      "published": "2026-12-19T07:00:09+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 43,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Trump administration moves to deport 4,400 Somali refugees",
+      "summary": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
+      "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-19T07:00:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries c",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "published": "2026-12-19T06:49:56+00:00",
       "feed_id": "guardian-world",
@@ -145,13 +221,13 @@
       "published": "2026-12-19T04:47:47+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -164,13 +240,13 @@
       "published": "2026-12-19T04:05:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -677,13 +753,13 @@
       "published": "2026-12-18T19:51:18+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -696,13 +772,13 @@
       "published": "2026-12-18T19:17:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -715,13 +791,13 @@
       "published": "2026-12-18T19:16:22+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -734,13 +810,13 @@
       "published": "2026-12-18T19:13:43+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1107,25 +1183,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Русия поднови движението по Кримския мост въпреки рисковете след последните атаки",
-      "summary": "",
-      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441232-rusiya-podnovi-dvizhenieto-po-krimskiya-most-vapreki-riskovete-sled-poslednite-ataki",
-      "published": "2026-12-18T16:44:59+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "France drops 'conjugal duty' from civil code",
       "summary": "France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.",
@@ -1179,25 +1236,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 92
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "BNEF: Изграждането на нови ядрени реактори ще се забави в глобален план",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441224-bnef-izgrazhdaneto-na-novi-yadreni-reaktori-shte-se-zabavi-v-globalen-plan",
-      "published": "2026-12-18T16:07:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     },
     {
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
-      "summary": "The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.",
-      "url": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T15:35:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia",
-      "summary": "A historic Cossack-style church on Khortytsia Island in Zaporizhzhia was destroyed by fire after a Russian strike, according to Ukraine's emergency services.",
-      "url": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
-      "published": "2026-12-18T15:30:49+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
