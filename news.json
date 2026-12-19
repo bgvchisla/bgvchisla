@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T14:30:39.257428+00:00",
-  "last_checked_at": "2026-12-19T14:30:39.257446+00:00",
+  "updated_at": "2026-12-19T14:50:51.173380+00:00",
+  "last_checked_at": "2026-12-19T14:50:51.173391+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Пожар избухна в завода на голяма авиационна и отбранителна компания в Източна Франция",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441249-pozhar-izbuhna-v-zavoda-na-golyama-aviatsionna-i-otbranitelna-kompaniya-v-iztochna-frantsiya",
+      "published": "2026-12-19T14:38:56+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+      "summary": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters. They threaten freedom of navigation and European security. Europe s...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+      "published": "2026-12-19T14:10:22+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -1259,25 +1297,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ЕС отвори последните два преговорни клъстера за присъединяване с Украйна и Молдова",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441218-es-otvori-poslednite-dva-pregovorni-klastera-za-prisaedinyavane-s-ukrayna-i-moldova",
-      "published": "2026-12-18T20:06:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
@@ -1313,38 +1332,15 @@
         "timeliness": 82,
         "source_reliability": 95
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-18T19:17:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "federal-reserve",
-        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
