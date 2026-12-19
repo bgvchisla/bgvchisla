@@ -24,7 +24,8 @@ class NewsTriggerTests(unittest.TestCase):
 
     def test_workflow_limits_freshness_guard_to_schedule_and_external_dispatch(self):
         workflow = (ROOT / ".github/workflows/update-news.yml").read_text(encoding="utf-8")
-        self.assertIn('trigger_source: "render-cron"', workflow)
+        self.assertIn('trigger_source:', workflow)
+        self.assertIn('default: "manual"', workflow)
         self.assertIn('event_name == "schedule"', workflow)
         self.assertIn('trigger_source == "render-cron"', workflow)
         self.assertIn("age_seconds < 600", workflow)
