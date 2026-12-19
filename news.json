@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T17:20:47.050927+00:00",
-  "last_checked_at": "2026-12-19T17:20:47.050945+00:00",
+  "updated_at": "2026-12-19T17:31:23.484927+00:00",
+  "last_checked_at": "2026-12-19T17:31:23.484936+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:22:40+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -94,25 +113,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T16:20:25+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 95
       }
@@ -519,9 +519,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "France braces for fresh cost-of-living protests before Christmas",
-      "summary": "Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.",
-      "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "title": "France faces fresh cost-of-living protests before Christmas",
+      "summary": "Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.",
+      "url": "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-19T12:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
