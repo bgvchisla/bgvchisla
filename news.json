@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T16:21:02.521433+00:00",
-  "last_checked_at": "2026-12-19T16:21:02.521450+00:00",
+  "updated_at": "2026-12-19T16:40:31.495104+00:00",
+  "last_checked_at": "2026-12-19T16:40:31.495118+00:00",
   "items": [
     {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T16:20:25+00:00",
       "feed_id": "bbc-world",
@@ -18,6 +18,25 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T15:59:59+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
       }
@@ -284,7 +303,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -462,7 +481,7 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no long",
       "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
       "published": "2026-12-19T11:00:36+00:00",
@@ -1313,38 +1332,15 @@
         "timeliness": 82,
         "source_reliability": 95
       }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Wall Street затвори позитивно седмицата с възстановяването на технологичните акции",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441239-wall-street-zatvori-pozitivno-sedmitsata-s-vazstanovyavaneto-na-tehnologichnite-aktsii",
-      "published": "2026-12-18T21:41:22+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "un-geneva-press",
-        "error": "Remote end closed connection without response"
       }
     ]
   },
