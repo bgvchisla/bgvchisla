@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T12:40:49.348488+00:00",
-  "last_checked_at": "2026-12-19T12:40:49.348500+00:00",
+  "updated_at": "2026-12-19T12:51:05.828361+00:00",
+  "last_checked_at": "2026-12-19T12:51:05.828376+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Законовите промени за планинския туризъм са почти готови, трябва да бъдат одобрени до края на зимата",
+      "summary": "",
+      "url": "https://www.investor.bg/a/522-turizam/441246-zakonovite-promeni-za-planinskiya-turizam-sa-pochti-gotovi-tryabva-da-badat-odobreni-do-kraya-na-zimata",
+      "published": "2026-12-19T12:46:40+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -45,7 +64,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "France braces for fresh cost-of-living protests before Christmas",
-      "summary": "Shopkeepers from Paris to Marseille boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after October's riots and looting.",
+      "summary": "Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.",
       "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-19T12:16:00+00:00",
       "feed_id": "dw-world",
@@ -177,7 +196,7 @@
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Г. Пеев: Договорът с „Ивкони Експрес“ е законосъобразен, но не е в интерес на обществото",
+      "title": "Г. Пеев: Договорът с „Ивкони Експрес“ е законосъобразен, но не е в интерес на обществото*",
       "summary": "",
       "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441244-g-peev-dogovorat-s-ivkoni-ekspres-e-zakonosaobrazen-no-ne-e-v-interes-na-obshtestvoto",
       "published": "2026-12-19T10:52:19+00:00",
@@ -956,7 +975,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T23:01:59+00:00",
@@ -1258,25 +1277,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ЕК актуализира разпределението на квотите за внос на стомана в ЕС",
-      "summary": "",
-      "url": "https://www.investor.bg/a/524-industriya/441230-ek-aktualizira-razpredelenieto-na-kvotite-za-vnos-na-stomana-v-es",
-      "published": "2026-12-18T18:53:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
@@ -1335,16 +1335,12 @@
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "federal-reserve",
-        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
