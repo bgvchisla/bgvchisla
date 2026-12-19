@@ -61,6 +61,10 @@ on:
       - "scripts/test_news_auto_merge.py"
       - "scripts/create_or_update_news_pr.sh"
       - "scripts/test_automation_writer.py"
+      - "scripts/trigger_news_workflow.py"
+      - "scripts/test_news_trigger.py"
+      - "render.yaml"
+      - "docs/news-external-cron.md"
   schedule:
     # Weekly full editorial audit, independent of any PR diff.
     - cron: "17 5 * * 1"
@@ -110,6 +114,7 @@ jobs:
       - name: Run regression tests for news and NSI availability
         run: |
           python scripts/test_update_news.py
+          python scripts/test_news_trigger.py
           python scripts/test_update_business_climate.py
       - name: Run offline NSI inflation regression tests
         run: python scripts/test_inflation_data.py
@@ -126,7 +131,7 @@ jobs:
       - name: Validate article evidence and publication workflow
         run: python scripts/test_analysis_publication.py
       - name: Compile independent fact-check and budget-preflight modules
-        run: python -m py_compile scripts/test_independent_factcheck.py scripts/fact_check_analysis.py scripts/apply_ai_disclosure.py scripts/analysis_retry.py scripts/test_analysis_retry.py scripts/analysis_publishing.py scripts/test_analysis_publishing.py scripts/update_labour_market.py scripts/test_update_labour_market.py scripts/analysis_budget_preflight.py scripts/test_analysis_budget_preflight.py scripts/news_auto_merge.py scripts/test_news_auto_merge.py
+        run: python -m py_compile scripts/test_independent_factcheck.py scripts/fact_check_analysis.py scripts/apply_ai_disclosure.py scripts/analysis_retry.py scripts/test_analysis_retry.py scripts/analysis_publishing.py scripts/test_analysis_publishing.py scripts/update_labour_market.py scripts/test_update_labour_market.py scripts/analysis_budget_preflight.py scripts/test_analysis_budget_preflight.py scripts/news_auto_merge.py scripts/test_news_auto_merge.py scripts/trigger_news_workflow.py scripts/test_news_trigger.py
       - name: Test dual-provider budget preflight without API calls
         run: python scripts/test_analysis_budget_preflight.py
       - name: Install Chromium for exact viewport testing
