@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T12:51:05.828361+00:00",
-  "last_checked_at": "2026-12-19T12:51:05.828376+00:00",
+  "updated_at": "2026-12-19T13:10:51.818553+00:00",
+  "last_checked_at": "2026-12-19T13:10:51.818563+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "България е на дъното на европейската AI икономика",
+      "summary": "България е най-слабо подготвената държава в Европейския съюз (ЕС) за развитие и икономическо приложение на изкуствения интелект (AI). Проблемът далеч не се изчерпва с бавното навлизане на технологията в бизнеса, а обхваща много по-широк кръг от фактори – от из",
+      "url": "https://www.economic.bg/bg/a/view/bylgarija-e-na-dynoto-na-evropejskata-ai-ikonomika",
+      "published": "2026-12-19T13:00:25+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -278,13 +297,13 @@
       "published": "2026-12-19T10:05:15+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -303,7 +322,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1313,31 +1332,24 @@
         "timeliness": 82,
         "source_reliability": 87
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossi",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "published": "2026-12-18T17:51:44+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 17,
     "total": 21,
     "failures": [
+      {
+        "feed": "investor-bg",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "feed": "investor-economy",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "feed": "investor-finance",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
