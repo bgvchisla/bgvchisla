@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T00:20:42.166920+00:00",
-  "last_checked_at": "2026-12-20T00:20:42.166933+00:00",
+  "updated_at": "2026-12-20T00:31:13.432137+00:00",
+  "last_checked_at": "2026-12-20T00:31:13.432154+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+      "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+      "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T00:26:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -88,13 +107,13 @@
       "published": "2026-12-19T21:30:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "published": "2026-12-19T05:00:28+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     }
   ],
