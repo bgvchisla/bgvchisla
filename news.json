@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T10:10:47.186505+00:00",
-  "last_checked_at": "2026-12-20T10:10:47.186521+00:00",
+  "updated_at": "2026-12-20T10:21:05.772687+00:00",
+  "last_checked_at": "2026-12-20T10:21:05.772705+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Germany news: Magdeburg marks two years since market attack",
+      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-two-years-since-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T10:16:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -316,13 +335,13 @@
       "published": "2026-12-20T07:13:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Банско е готово да посрещне туристите си и очаква силен сезон",
-      "summary": "",
-      "url": "https://www.investor.bg/a/522-turizam/441248-bansko-e-gotovo-da-posreshtne-turistite-si-i-ochakva-silen-sezon",
-      "published": "2026-12-19T13:37:56+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
