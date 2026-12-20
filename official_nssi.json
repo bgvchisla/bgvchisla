@@ -1,33 +1,33 @@
 {
   "source": "Национален осигурителен институт",
   "source_url": "https://nssi.bg/publikacii/statistika/pensii-statistika/",
-  "workbook_url": "https://nssi.bg/wp-content/uploads/STATB22026.xls",
+  "workbook_url": "https://nssi.bg/wp-content/uploads/STATB32026.xls",
   "dataset": "Статистически бюлетин „Пенсии“",
-  "reference_date": "2026-06-30",
-  "bulletin": "Статистически бюлетин \"Пенсии\" към 30.06.2026 г. (xls)",
-  "updated_at": "2026-11-18T22:06:00Z",
+  "reference_date": "2026-09-30",
+  "bulletin": "Статистически бюлетин \"Пенсии\" към 30.09.2026 г. (xls)",
+  "updated_at": "2026-12-20T08:19:30Z",
   "metrics": {
     "pensioners_count": {
       "label": "Брой пенсионери",
-      "value": 2069079,
+      "value": 2067912,
       "unit": "лица",
       "period_type": "към датата"
     },
     "pensions_count": {
       "label": "Брой пенсии",
-      "value": 2078984,
+      "value": 2077636,
       "unit": "пенсии",
       "period_type": "към датата"
     },
     "average_pension": {
       "label": "Среден размер на пенсията на един пенсионер",
-      "value": 523.38,
+      "value": 535.12,
       "unit": "евро",
       "period_type": "средно за отчетното полугодие"
     },
     "pension_expenditure": {
       "label": "Разход за пенсии",
-      "value": 6495877043.0,
+      "value": 9962074751.57,
       "unit": "евро",
       "period_type": "натрупано от началото на годината до датата"
     }
@@ -74,6 +74,13 @@
       "pensions_count": 2078984,
       "source_url": "https://nssi.bg/wp-content/uploads/STATB22026.xls",
       "bulletin": "Статистически бюлетин \"Пенсии\" към 30.06.2026 г. (xls)"
+    },
+    {
+      "reference_date": "2026-09-30",
+      "pensioners_count": 2067912,
+      "pensions_count": 2077636,
+      "source_url": "https://nssi.bg/wp-content/uploads/STATB32026.xls",
+      "bulletin": "Статистически бюлетин \"Пенсии\" към 30.09.2026 г. (xls)"
     }
   ],
   "methodology": "Броят на пенсионерите и пенсиите е моментна стойност към отчетната дата. Историческата серия включва само тези съпоставими количествени показатели от официалните тримесечни бюлетини. Средният размер е среден за отчетния период. Разходът е натрупан от началото на годината до отчетната дата; показателите имат различна времева база и не следва да се сравняват като еднотипни месечни стойности.",
