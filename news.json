@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T15:40:26.246229+00:00",
-  "last_checked_at": "2026-12-20T15:40:26.246243+00:00",
+  "updated_at": "2026-12-20T15:50:46.314687+00:00",
+  "last_checked_at": "2026-12-20T15:50:46.314705+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+      "summary": "The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.",
+      "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T15:40:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Съперник на Зеленски се оттегли като посланик в Лондон с поглед към президентския пост в Украйна",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441255-sapernik-na-zelenski-se-ottegli-kato-poslanik-v-london-s-pogled-kam-prezidentskiya-post-v-ukrayna",
-      "published": "2026-12-19T18:24:02+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 18,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
