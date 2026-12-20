@@ -1,14 +1,71 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T10:21:05.772687+00:00",
-  "last_checked_at": "2026-12-20T10:21:05.772705+00:00",
+  "updated_at": "2026-12-20T10:40:53.204020+00:00",
+  "last_checked_at": "2026-12-20T10:40:53.204036+00:00",
   "items": [
     {
       "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The former leader had been expected in person at the rally but didn’t attend in the end. Instead he appeared on a video live-stream from what appeared to be a",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "published": "2026-12-20T10:33:55+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Битката за климата не е загубена. Ето как можем да я спечелим",
+      "summary": "",
+      "url": "https://www.investor.bg/a/519-ekologiya/440266-bitkata-za-klimata-ne-e-zagubena-eto-kak-mozhem-da-ya-spechelim",
+      "published": "2026-12-20T10:30:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+      "summary": "News of the attacks came as Moscow once again accused Kyiv of hitting the strategically important Kerch Bridge in Crimea.",
+      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-20T10:21:31+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Germany news: Magdeburg marks two years since market attack",
+      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
       "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
-      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-two-years-since-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-20T10:16:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -58,25 +115,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu Eisenkot told his cabinet meeting this morning he would “not surrender to the violence” exhibited by the protesters last night. He didn’t name Netanyahu but ca",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "published": "2026-12-20T09:56:21+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -322,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
-      "summary": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters. They threaten freedom of navigation and European security. Europe s...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
-      "published": "2026-12-19T14:10:22+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Най-изтегляните приложения за iPhone през 2026 г.",
-      "summary": "Годишните класации на Apple в 15 европейски държави разкриват възхода на конкуриращите се AI асистенти, отстъплението на някогашните фаворити и популярността на местните приложения и тези за обществени услуги, пише Euronews. Макар Apple да не разкрива броя на",
-      "url": "https://www.economic.bg/bg/a/view/naj-iztegljanite-prilojenija-za-i-phone-prez-2026-g",
-      "published": "2026-12-19T14:00:20+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
