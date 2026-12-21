@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T10:31:19.797791+00:00",
-  "last_checked_at": "2026-12-21T10:31:19.797806+00:00",
+  "updated_at": "2026-12-21T10:50:25.722463+00:00",
+  "last_checked_at": "2026-12-21T10:50:25.722479+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Sicily approves €500 per month grants for young people who stay on the island",
+      "summary": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 per year to help cover rent or education Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, a",
+      "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+      "published": "2026-12-21T10:39:38+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:36:32+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Кабинетът отмени връщането на 1.45 млрд. евро от ББР в държавния бюджет",
+      "summary": "Правителството на Румен Радев отменя решението на служебния кабинет „Гюров“ за намаляване на капитала на „Българска банка за развитие“ ЕАД (ББР) с 1.45 млрд. евро. Това става ясно от Решение № 981 на Министерския съвет от 18 декември 2026 г., с което отпада и",
+      "url": "https://www.economic.bg/bg/a/view/kabinetyt-otmeni-vryshtaneto-na-1-45-mlrd-evro-ot-bbr-v-dyrjavnija-budjet",
+      "published": "2026-12-21T10:35:21+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 36,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary": "Rightwing press accuse Ed Miliband of harming Britain’s global influence by blocking candidacy of Lana Nusseibeh UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Mond",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "published": "2026-12-21T10:34:37+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -20,6 +96,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Daily News 21 / 12 / 2026",
+      "summary": "European Commission Daily news Brussels, 21 Dec 2026 Simplified EU rules on deforestation to enter into application On 30 December 2026, the revised, simplified EU Deforestation Regulation (EUDR) will enter into ...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+      "published": "2026-12-21T10:24:02+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
       }
     },
     {
@@ -474,7 +569,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -493,7 +588,7 @@
         "national_impact": 74,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -506,13 +601,13 @@
       "published": "2026-12-21T07:38:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -880,25 +975,6 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:14:59+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
       "title": "China detains 60 people in diseased pork scandal",
       "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
@@ -1240,97 +1316,21 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "SpaceX postpones Starship launch after leak derails latest test flight",
-      "summary": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
-      "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
-      "published": "2026-12-20T22:06:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
+      "source": "Европейска комисия",
+      "title": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
+      "summary": "European Commission Press release Brussels, 21 Dec 2026 The European Commission has approved, under EU State aid rules, France's plans to compensate La Poste for its universal postal service obligation, its territorial presence mission and its press transport",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+      "published": "2026-12-20T23:00:00+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 43,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-      "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
-      "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
-      "published": "2026-12-20T21:44:04+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Serbia to seek international help over arms factory blast",
-      "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
-      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T21:28:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 30,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
+        "household_business_impact": 59,
         "strategic_significance": 54,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T20:05:13+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
-      "summary": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
-      "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-      "published": "2026-12-20T19:08:41+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
+        "timeliness": 92,
+        "source_reliability": 99
       }
     }
   ],
