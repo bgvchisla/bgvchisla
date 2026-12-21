@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T17:01:21.472305+00:00",
-  "last_checked_at": "2026-12-21T17:01:21.472320+00:00",
+  "updated_at": "2026-12-21T17:20:57.756705+00:00",
+  "last_checked_at": "2026-12-21T17:20:57.756725+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 21st, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening",
+      "published": "2026-12-21T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -20,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Israel increases security minister’s protection after violent rightwing protests",
+      "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by oppositio",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "published": "2026-12-21T16:50:44+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -139,8 +177,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Anglo American mine’s toxic spill into Chile river prompts environmental crisis",
-      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills contaminating waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a ri",
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Ch",
       "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "published": "2026-12-21T16:32:03+00:00",
       "feed_id": "guardian-world",
@@ -406,7 +444,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "UK man gets life sentence for drugging, raping his wife",
-      "summary": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges that involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
+      "summary": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
       "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-21T15:10:00+00:00",
       "feed_id": "dw-world",
@@ -582,13 +620,13 @@
       "published": "2026-12-21T14:20:08+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -601,13 +639,13 @@
       "published": "2026-12-21T14:08:16+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска централна банка",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "published": "2026-12-21T11:00:00+00:00",
-      "feed_id": "ecb-press",
-      "publisher": "ЕЦБ",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска централна банка",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-      "published": "2026-12-21T11:00:00+00:00",
-      "feed_id": "ecb-press",
-      "publisher": "ЕЦБ",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 99
       }
     }
   ],
