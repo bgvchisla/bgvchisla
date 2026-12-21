@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T19:20:52.629546+00:00",
-  "last_checked_at": "2026-12-21T19:20:52.629562+00:00",
+  "updated_at": "2026-12-21T19:40:43.769792+00:00",
+  "last_checked_at": "2026-12-21T19:40:43.769807+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Европейските акции поскъпнаха след силни резултати в технологиите и отбраната",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441331-evropeyskite-aktsii-poskapnaha-sled-silni-rezultati-v-tehnologiite-i-otbranata",
+      "published": "2026-12-21T19:31:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -215,8 +234,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Israel increases security minister’s protection after violent rightwing protests",
-      "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by oppositio",
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by o",
       "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
       "published": "2026-12-21T16:50:44+00:00",
       "feed_id": "guardian-world",
@@ -303,7 +322,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -316,13 +335,13 @@
       "published": "2026-12-21T16:37:32+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -335,13 +354,13 @@
       "published": "2026-12-21T16:32:03+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -354,13 +373,13 @@
       "published": "2026-12-21T16:31:47+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 49,
+      "priority_score": 48,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 74,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -373,13 +392,13 @@
       "published": "2026-12-21T16:24:39+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany: Resistance is mounting against the far-right AfD's measures",
-      "summary": "For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.",
-      "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T11:51:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
