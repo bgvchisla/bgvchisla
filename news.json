@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T13:51:01.595211+00:00",
-  "last_checked_at": "2026-12-21T13:51:01.595227+00:00",
+  "updated_at": "2026-12-21T14:01:38.435952+00:00",
+  "last_checked_at": "2026-12-21T14:01:38.435967+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "\"Галъп\": Близо 40% от българите очакват добра 2027 г. за себе си и семействата си",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441302-galap-blizo-40-ot-balgarite-ochakvat-dobra-2027-g-za-sebe-si-i-semeystvata-si",
+      "published": "2026-12-21T14:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, furthe",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "published": "2026-12-21T13:49:18+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -658,13 +696,13 @@
       "published": "2026-12-21T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -677,13 +715,13 @@
       "published": "2026-12-21T11:00:00+00:00",
       "feed_id": "ecb-press",
       "publisher": "ЕЦБ",
-      "priority_score": 30,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -696,13 +734,13 @@
       "published": "2026-12-21T11:00:00+00:00",
       "feed_id": "ecb-press",
       "publisher": "ЕЦБ",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Сметната палата ще проверя столичната „Топлофикация“ шест години назад",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441270-smetnata-palata-shte-proverya-stolichnata-toplofikatsiya-shest-godini-nazad",
-      "published": "2026-12-21T07:46:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Кой първи посегна на бакшишите в България",
-      "summary": "Миналата седмица министърът на финансите Гълъб Донев направи няколко важни признания. Първо, че глобата заради прекомерния дефицит е неизбежна, и второ, бакшиши не трябва да се дават, а ако се дават, трябва да се облагат с 10% подоходен данък. Именно второто п",
-      "url": "https://www.economic.bg/bg/a/view/koj-pyrvi-posegna-na-bakshishite-v-bylgarija",
-      "published": "2026-12-21T07:39:08+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 52,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 74,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
       }
     }
   ],
