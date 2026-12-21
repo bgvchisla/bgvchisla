@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T18:20:30.144614+00:00",
-  "last_checked_at": "2026-12-21T18:20:30.144628+00:00",
+  "updated_at": "2026-12-21T18:30:59.380186+00:00",
+  "last_checked_at": "2026-12-21T18:30:59.380199+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "SOFIX продължава с низходящото движение в края на годината",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441328-sofix-prodalzhava-s-nizhodyashtoto-dvizhenie-v-kraya-na-godinata",
+      "published": "2026-12-21T18:26:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "POLITICO Europe",
@@ -392,13 +411,13 @@
       "published": "2026-12-21T15:28:41+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 46,
+      "priority_score": 45,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -411,13 +430,13 @@
       "published": "2026-12-21T15:23:05+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -436,7 +455,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1313,43 +1332,12 @@
         "timeliness": 92,
         "source_reliability": 95
       }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Eurostar suffers cyberattack affecting customer data",
-      "summary": "Incident comes as people will be using Eurostar services to travel home from Christmas.",
-      "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-21T11:22:02+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
     }
   ],
   "feed_status": {
-    "ok": 17,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
