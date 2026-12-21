@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T03:31:10.036019+00:00",
-  "last_checked_at": "2026-12-21T03:31:10.036032+00:00",
+  "updated_at": "2026-12-21T09:31:09.658399+00:00",
+  "last_checked_at": "2026-12-21T09:31:09.658410+00:00",
   "items": [
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:20:39+00:00",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T09:28:34+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 28,
@@ -23,14 +23,90 @@
       }
     },
     {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "България след първата година в еврозоната: 11 предизвикателства пред икономиката",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441279-balgariya-sled-parvata-godina-v-evrozonata-11-predizvikatelstva-pred-ikonomikata",
+      "published": "2026-12-21T09:27:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Българският фондов пазар - номер 1 в света за 2026 г. благодарение на еврото",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441277-balgarskiyat-fondov-pazar-nomer-1-v-sveta-za-2026-g-blagodarenie-na-evroto",
+      "published": "2026-12-21T09:21:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Домашната грижа за възрастни и хора с увреждания продължава до 2029 г.",
+      "summary": "Грижата за самотноживеещи възрастни и хора с увреждания в домашна среда ще продължи до 2029 г., а за нея са осигурени над 64 млн. евро допълнителен ресурс. Това става ясно от писмен отговор на министъра на труда и социалната политика, Наталия Ефремова, на въпр",
+      "url": "https://www.economic.bg/bg/a/view/domashnata-grija-za-vyzrastni-i-hora-s-uvrejdanija-prodyljava-do-2029-g",
+      "published": "2026-12-21T09:18:48+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
       "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
-      "summary": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
-      "url": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-21T03:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
+      "source": "Euronews",
+      "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
+      "summary": "Indian media reports say the number of missing miners could be higher than initially estimated because some workers may have entered the mine without registering.",
+      "url": "https://www.euronews.com/2026/12/21/families-demand-answers-week-after-deadly-coal-mine-blast-in-east-india-killed-42",
+      "published": "2026-12-21T09:11:47+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Over 120 migrants found on Thai island in human trafficking probe",
+      "summary": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
+      "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T09:00:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
       "priority_score": 23,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -38,16 +114,35 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 92
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
+      "summary": "European Commission News Brussels, 21 Dec 2026 President of the European Commission, Ursula von der Leyen, was in Barič last week to express the EU's solidarity with Serbia following the devastating factory...",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
+      "published": "2026-12-21T08:56:01+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
       }
     },
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Mick Gatto charged with fraud and weapons offences",
-      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences",
+      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+      "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Well-known Melbourne identity Mick Gatto has de",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "published": "2026-12-21T02:38:07+00:00",
+      "published": "2026-12-21T08:42:47+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 23,
@@ -58,6 +153,823 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "По-евтина раздяла с телекомите: Отпадат част от неустойките по договорите",
+      "summary": "Предсрочното прекратяване на договор с мобилен оператор в България ще стане по-евтино, а потребителите ще получат повече свобода при избора на абонаментен план. От 1 февруари 2027 г. телекомите вече няма да изискват от клиентите си да възстановяват получените",
+      "url": "https://www.economic.bg/bg/a/view/po-evtina-razdjala-s-telekomite-otpadat-chast-ot-neustojkite-po-dogovorite",
+      "published": "2026-12-21T08:39:23+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Thousands of Santas run and ride across southern Europe",
+      "summary": "Thousands of Santas fill the streets of Greece, Spain and Portugal, celebrating Christmas with festive races, charity initiatives and motorcycle parades.",
+      "url": "https://www.euronews.com/video/2026/12/21/thousands-of-santas-run-and-ride-across-southern-europe",
+      "published": "2026-12-21T08:33:33+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-atta",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "published": "2026-12-21T08:31:35+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Alphabet е платила едва 362 млн. долара данъци при 100 млрд. долара приходи в ЕС",
+      "summary": "",
+      "url": "https://www.investor.bg/a/566-novini-i-analizi/441275-alphabet-e-platila-edva-362-mln-dolara-danatsi-pri-100-mlrd-dolara-prihodi-v-es",
+      "published": "2026-12-21T08:28:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Подобрените настроения около AI сектора оцветиха азиатските индекси в зелено",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441274-podobrenite-nastroeniya-okolo-ai-sektora-otsvetiha-aziatskite-indeksi-v-zeleno",
+      "published": "2026-12-21T08:27:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Тренд: Близо две трети от българите са били щастливи през 2026 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441273-trend-blizo-dve-treti-ot-balgarite-sa-bili-shtastlivi-prez-2026-g",
+      "published": "2026-12-21T08:09:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Australian comedian says no laws broken after planting tracking device on UK aircraft carrier",
+      "summary": "Australia's defence ministry did not respond to a request for comment and the federal police declined to comment on the legality of the escapade.",
+      "url": "https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr",
+      "published": "2026-12-21T07:56:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Китай запази основните лихвени проценти без промяна за 19-и пореден месец",
+      "summary": "",
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441272-kitay-zapazi-osnovnite-lihveni-protsenti-bez-promyana-za-19-i-poreden-mesets",
+      "published": "2026-12-21T07:55:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Сметната палата ще проверя столичната „Топлофикация“ шест години назад",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441270-smetnata-palata-shte-proverya-stolichnata-toplofikatsiya-shest-godini-nazad",
+      "published": "2026-12-21T07:46:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Кой първи посегна на бакшишите в България",
+      "summary": "Миналата седмица министърът на финансите Гълъб Донев направи няколко важни признания. Първо, че глобата заради прекомерния дефицит е неизбежна, и второ, бакшиши не трябва да се дават, а ако се дават, трябва да се облагат с 10% подоходен данък. Именно второто п",
+      "url": "https://www.economic.bg/bg/a/view/koj-pyrvi-posegna-na-bakshishite-v-bylgarija",
+      "published": "2026-12-21T07:39:08+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 52,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 74,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "India news: Opposition demands debate on SIR in Parliament",
+      "summary": "The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.",
+      "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T07:38:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Петролът поскъпва за четвърти пореден ден на фона на атаките срещу кораби*",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441269-petrolat-poskapva-za-chetvarti-poreden-den-na-fona-na-atakite-sreshtu-korabi",
+      "published": "2026-12-21T07:30:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T07:25:04+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T06:32:34+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T06:24:40+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Европа крие от САЩ данни за украински цели в Русия, фокусът на фронта се стесни до Донбас",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441266-evropa-krie-ot-sasht-danni-za-ukrainski-tseli-v-rusiya-fokusat-na-fronta-se-stesni-do-donbas",
+      "published": "2026-12-21T06:13:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "published": "2026-12-21T06:12:59+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T06:10:07+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "OpenAI спря експериментален модел, след като агенти създават AI „дъщеря“ и организират сватба",
+      "summary": "В събота OpenAI е спрял експериментален модел с изкуствен интелект за вътрешна употреба, след като някои от агентите започнали да дават приоритет на собствените си цели пред възложените им задачи, сочат предварителните констатации на компанията. Агентите, на к",
+      "url": "https://www.economic.bg/bg/a/view/open-ai-sprja-eksperimentalen-model-sled-kato-agenti-syzdavat-ai-dyshterja-i-organizirat-svatba",
+      "published": "2026-12-21T06:05:57+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We aske",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+      "published": "2026-12-21T06:02:24+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+      "summary": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.",
+      "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T06:02:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 21st, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-morning",
+      "published": "2026-12-21T06:00:32+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+      "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the ci",
+      "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+      "published": "2026-12-21T06:00:26+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The ca",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "published": "2026-12-21T05:58:56+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "published": "2026-12-21T05:45:55+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Си Дзинпин се готви за битки и у дома, и на международно ниво през 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441265-si-dzinpin-se-gotvi-za-bitki-i-u-doma-i-na-mezhdunarodno-nivo-prez-2027-g",
+      "published": "2026-12-21T05:43:24+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "AI wedding bells set off alarm bells at OpenAI",
+      "summary": "OpenAI said that agents in an experiment prioritized \"self-selected goals\" like writing poetry, organizing a virtual wedding and creating an AI \"daughter.\" The company blamed an engineer who bypassed security measures.",
+      "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T05:40:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Four Seasons singer Frankie Valli has died aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:35:00+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+      "summary": "The death toll from the latest wave of torrential rains and flash floods stood at nine, but authorities uncovered another 10 bodies on Sunday. Local officials have warned that the death toll may continue to climb.",
+      "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+      "published": "2026-12-21T05:31:37+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:29:11+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Капанът на ниските заплати подхранва гнева на вече недоволните французи",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441053-kapanat-na-niskite-zaplati-podhranva-gneva-na-veche-nedovolnite-frantsuzi",
+      "published": "2026-12-21T05:29:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:14:59+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "China detains 60 people in diseased pork scandal",
+      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:06:46+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+      "summary": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use.",
+      "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
+      "published": "2026-12-21T04:56:58+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T04:56:57+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "published": "2026-12-21T04:51:16+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+      "summary": "Eisenkot, who ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
+      "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+      "published": "2026-12-21T04:37:49+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+      "summary": "Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition bestimmte und bis heute die St",
+      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-21T04:30:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "published": "2026-12-21T04:07:50+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T03:20:39+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+      "summary": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
+      "url": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-21T03:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:48:47+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T02:09:25+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -69,33 +981,52 @@
       "published": "2026-12-21T02:00:16+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs a",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "published": "2026-12-21T01:18:53+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
+      "source": "BBC News – Свят",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:28:22+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:27:51+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -138,13 +1069,13 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "published": "2026-12-21T00:09:06+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "source": "BBC News – Свят",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:12:22+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
       "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -152,26 +1083,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years af",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-      "published": "2026-12-20T23:31:20+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
+        "source_reliability": 95
       }
     },
     {
@@ -191,25 +1103,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T22:19:15+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     },
     {
@@ -259,25 +1152,34 @@
       "published": "2026-12-20T21:28:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 31,
+      "priority_score": 30,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
-      },
-      "related_items": [
-        {
-          "source": "BBC News – Свят",
-          "publisher": "BBC",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T02:00:53+00:00"
-        }
-      ],
-      "related_count": 1
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T20:05:13+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 21,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
     },
     {
       "section": "europe",
@@ -288,33 +1190,14 @@
       "published": "2026-12-20T19:08:41+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "published": "2026-12-20T19:07:28+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -326,13 +1209,13 @@
       "published": "2026-12-20T19:05:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -340,18 +1223,37 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+      "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
       "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-20T19:04:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 32,
+      "priority_score": 31,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:20:30+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 21,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -364,33 +1266,14 @@
       "published": "2026-12-20T18:04:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 34,
+      "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T17:12:28+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     },
     {
@@ -400,462 +1283,6 @@
       "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
       "published": "2026-12-20T17:00:26+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Europe’s US charm offensive faces reality check",
-      "summary": "EU lawmakers will head to Washington to talk trade, AI and Ukraine, but are unsure what reception they will receive.",
-      "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T17:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
-      "summary": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
-      "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
-      "published": "2026-12-20T16:42:17+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T16:23:27+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
-      "summary": "Tokyo's new security strategy aims to prepare the country for prolonged conflicts, drawing lessons from the war in Ukraine, as regional powers offer sharply different responses.",
-      "url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
-      "published": "2026-12-20T16:01:23+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, moun",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "published": "2026-12-20T15:52:00+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-      "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
-      "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T15:40:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T15:29:13+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incide",
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-      "published": "2026-12-20T15:28:15+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-      "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
-      "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T15:15:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Седмични новини: Батерия и дейта център за €12 млрд. край Козлодуй; По-големи санкции за работа без трудов договор",
-      "summary": "Какво може да се построи за 12 млрд. евро край АЕЦ „Козлодуй“? Трима бивши енергийни министри планират огромна батерия и център за данни. Междувременно КЕВР предупреди, че въпреки непроменената цена на тока застудяването ще се усети в сметките на домакинствата",
-      "url": "https://www.economic.bg/bg/a/view/baterija-i-dejta-centyr-za-12-mlrd-kraj-kozloduj-po-golemi-sankcii-za-rabota-bez-trudov-dogovor",
-      "published": "2026-12-20T15:00:35+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 41,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-      "summary": "\"I thank the FBI and French intelligence, who made it possible to arrest people who wanted to kill us,\" said the leader of the far-left France Unbowed movement.",
-      "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T14:37:02+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-      "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night again",
-      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "published": "2026-12-20T14:31:02+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Какви икономически данни ще бъдат във фокуса на пазарите през новата седмица?",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441264-kakvi-ikonomicheski-danni-shte-badat-vav-fokusa-na-pazarite-prez-novata-sedmitsa",
-      "published": "2026-12-20T14:30:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "published": "2026-12-20T14:09:17+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T13:11:23+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Най-желаните места за зимна почивка в Европа",
-      "summary": "Airbnb представи подбор на някои от най-често добавяните в списъците с желания места за настаняване в платформата, сред които се нареждат и редица предложения за снежна почивка в Европа, пише Euronews. Класацията се основава на списъците с желания на потребите",
-      "url": "https://www.economic.bg/bg/a/view/naj-jelanite-mesta-za-zimna-pochivka-v-evropa",
-      "published": "2026-12-20T13:00:39+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-      "summary": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
-      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T12:52:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "JD Vance booed by young conservatives at Turning Point event",
-      "summary": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.",
-      "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T12:02:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Jordan executes nine people convicted of terrorism offences",
-      "summary": "The European Union has condemned the hangings, calling it a \"deeply regrettable step\" and urging Jordan to \"reinstate its moratorium on executions.\"",
-      "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-      "published": "2026-12-20T11:48:45+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Jordan executes three men over deadly church shooting",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T11:32:25+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Мечтаете за снежна Коледа? Тази година може да имате късмет",
-      "summary": "В части от Европа, където семействата отдавна са свикнали с голи дървета и кафява трева, тази Коледа се очаква сняг. И то не само в планините. От Залцбург и Мюнхен до Осло и Рейкявик, последните прогнози дават добър шанс за снеговалеж по Коледа в редица европе",
-      "url": "https://www.economic.bg/bg/a/view/mechtaete-za-snejna-koleda-tazi-godina-moje-da-imate-kysmet",
-      "published": "2026-12-20T11:30:07+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Бумът на първичните публични предлагания в Хонконг губи инерция",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441262-bumat-na-parvichnite-publichni-predlaganiya-v-honkong-gubi-inertsiya",
-      "published": "2026-12-20T11:30:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T11:14:22+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | December 20th, 2026 – Midday",
-      "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
-      "published": "2026-12-20T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 38,
@@ -870,220 +1297,11 @@
     },
     {
       "section": "europe",
-      "source": "Euronews",
-      "title": "Australia's home affairs department hit by cyberattack",
-      "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
-      "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-      "published": "2026-12-20T10:56:02+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Битката за климата не е загубена. Ето как можем да я спечелим",
-      "summary": "",
-      "url": "https://www.investor.bg/a/519-ekologiya/440266-bitkata-za-klimata-ne-e-zagubena-eto-kak-mozhem-da-ya-spechelim",
-      "published": "2026-12-20T10:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "POLITICO Europe",
-      "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-      "summary": "News of the attacks came as Moscow once again accused Kyiv of hitting the strategically important Kerch Bridge in Crimea.",
-      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T10:21:31+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.",
-      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T10:16:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "След като изигра Тръмп: Себастиан Стан ще влезе в ролята на Володимир Зеленски",
-      "summary": "Холивуд подготвя биографичен филм за украинския президент Володимир Зеленски, в който главната роля ще бъде поверена на Себастиан Стан. Актьорът вече е играл Доналд Тръмп в „Стажантът“ на Али Абаси – нещо, което социалните мрежи не са забравили, пише Euronews.",
-      "url": "https://www.economic.bg/bg/a/view/sled-kato-izigra-trymp-sebastian-stan-shte-vleze-v-roljata-na-volodimir-zelenski",
-      "published": "2026-12-20T10:00:10+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Китай планира по-активна фискална политика през 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441261-kitay-planira-po-aktivna-fiskalna-politika-prez-2027-g",
-      "published": "2026-12-20T10:00:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Santa bringing smart glasses? Privacy authorities have a warning for you.",
-      "summary": "Only St. Nick should see you when you're sleeping.",
-      "url": "https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T10:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
-      "summary": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step. The acts of terrorism committed by those convicted were abhor...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
-      "published": "2026-12-20T09:51:15+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T09:37:08+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Сенатът на САЩ утвърди Дъглас Холдър за посланик в България",
-      "summary": "Сенатът на САЩ утвърди Дъглас Холдър за посланик в България. Пред сенаторите той заяви, че ще насърчава американския износ и българските инвестиции в САЩ. Сред приоритетите му са енергетиката, изкуственият интелект и критичните минерали",
-      "url": "https://www.economic.bg/bg/a/view/senatyt-na-sa-sht-utvyrdi-dyglas-holdyr-za-poslanik-v-bylgarija",
-      "published": "2026-12-20T09:08:28+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Световна карта на оптимизма за 2027 г.: Къде се нарежда България?",
-      "summary": "Изкуственият интелект, инвестициите и икономическият растеж подхранват положителните очаквания, но геополитическата нестабилност продължава да тежи Светът влиза в 2027 г. с неравномерно разпределен оптимизъм. Докато технологичният напредък, инвестициите в енер",
-      "url": "https://www.economic.bg/bg/a/view/svetovna-karta-na-optimizma-za-2027-g-kyde-se-narejda-bylgarija",
-      "published": "2026-12-20T09:00:14+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
-      "summary": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revolution. Wie die Bundeswehr auf diese seismis",
-      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T08:42:35+00:00",
+      "title": "Europe’s US charm offensive faces reality check",
+      "summary": "EU lawmakers will head to Washington to talk trade, AI and Ukraine, but are unsure what reception they will receive.",
+      "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-20T17:00:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
       "priority_score": 21,
@@ -1099,267 +1317,27 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
-      "summary": "On Sunday, the Saudi-led coalition forces said the Houthis had launched a drone attack on a gas storage facility in the port city of Jeddah. A coalition spokesperson vowed a \"firm response.\"",
-      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
-      "published": "2026-12-20T08:35:38+00:00",
+      "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "summary": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+      "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+      "published": "2026-12-20T16:42:17+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 31,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Austrian aid group supports Romania's poorest children",
-      "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T08:07:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Дългият път на Румъния и Унгария към еврото",
-      "summary": "След като България се присъедини към еврозоната, Букурещ и Будапеща отново поставиха общата европейска валута в центъра на икономическия си дневен ред. Но пътят към еврото и за двете страни ще бъде дълъг – и ще премине през сериозно преструктуриране на публичн",
-      "url": "https://www.economic.bg/bg/a/view/dylgijat-pyt-na-rumynija-i-ungarija-kym-evroto",
-      "published": "2026-12-20T08:00:31+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Сенатът на САЩ утвърди над 100 кандидати на Тръмп за постове в изпълнителната власт",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441258-senatat-na-sasht-utvardi-nad-100-kandidati-na-tramp-za-postove-v-izpalnitelnata-vlast",
-      "published": "2026-12-20T08:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-      "summary": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
-      "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-      "published": "2026-12-20T07:53:06+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "2026 г. е била най-опасната година за търговското корабоплаване от поне четири десетилетия",
-      "summary": "",
-      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441257-2026-g-e-bila-nay-opasnata-godina-za-targovskoto-koraboplavane-ot-pone-chetiri-desetiletiya",
-      "published": "2026-12-20T07:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Australia's Home Affairs Department hit in latest cyberattack",
-      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T07:13:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Светът напредва, България отстъпва в защитата на собствеността",
-      "summary": "Докато три от всеки четири държави подобряват защитата на правото на собственост, България върви в обратната посока. Страната губи седем места и се нарежда на 44-то място от 121 държави – между Ботсвана и Катар – в Международния индекс „Право на собственост“ з",
-      "url": "https://www.economic.bg/bg/a/view/svetyt-napredva-bylgarija-otstypva-v-zashtitata-na-sobstvenostta",
-      "published": "2026-12-20T07:00:14+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Акция на седмицата: „Българска фондова борса“ АД",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441236-aktsiya-na-sedmitsata-balgarska-fondova-borsa-ad",
-      "published": "2026-12-20T07:00:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "Ukraine set for EU bid despite ‘all the challenges,’ says farm minister",
-      "summary": "Ukraine is moving one step closer to joining the EU, but the last-minute green light to open agriculture negotiations leaves all the controversial issues for later.",
-      "url": "https://www.politico.eu/article/ukraine-set-eu-bid-despite-challenges-says-farm-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-20T07:00:00+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Army divers join rescue efforts at coal mine",
-      "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.",
-      "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T06:45:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Самотата на Си Дзинпин: власт без доверие и лоялност без гаранции",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/440938-samotata-na-si-dzinpin-vlast-bez-doverie-i-loyalnost-bez-garantsii",
-      "published": "2026-12-20T06:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-      "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a right",
-      "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-      "published": "2026-12-20T06:00:59+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     }
   ],
   "feed_status": {
-    "ok": 17,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
