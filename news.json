@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T16:10:45.461409+00:00",
-  "last_checked_at": "2026-12-21T16:10:45.461429+00:00",
+  "updated_at": "2026-12-21T16:30:24.568061+00:00",
+  "last_checked_at": "2026-12-21T16:30:24.568075+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "French pilot Killian Rousseau wins Drone Racing World Cup in Macau",
+      "summary": "International pilots raced neon-lit drones in Macau, where French champion Killian Rousseau won the 2026 Drone Racing World Cup open category.",
+      "url": "https://www.euronews.com/video/2026/12/21/french-pilot-killian-rousseau-wins-drone-racing-world-cup-in-macau",
+      "published": "2026-12-21T16:17:20+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -197,7 +216,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "UK man gets life sentence for drugging, raping his wife",
-      "summary": "Philip Young is being sentenced to life after pleading guilty to 56 charges that involved drugging and raping wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
+      "summary": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges that involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
       "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-21T15:10:00+00:00",
       "feed_id": "dw-world",
@@ -563,13 +582,13 @@
       "published": "2026-12-21T13:26:08+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -582,13 +601,13 @@
       "published": "2026-12-21T13:25:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -601,13 +620,13 @@
       "published": "2026-12-21T13:23:29+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -620,13 +639,13 @@
       "published": "2026-12-21T13:22:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -639,13 +658,13 @@
       "published": "2026-12-21T13:15:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Deadly flash floods leave a trail of destruction in Ecuador",
-      "summary": "Deadly flash floods destroy homes, roads and a cemetery in Ecuador's San Vicente, as rescue teams search for victims and residents recover belongings.",
-      "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
-      "published": "2026-12-21T09:45:57+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
