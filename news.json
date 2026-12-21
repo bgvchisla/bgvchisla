@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T13:31:26.824144+00:00",
-  "last_checked_at": "2026-12-21T13:31:26.824159+00:00",
+  "updated_at": "2026-12-21T13:51:01.595211+00:00",
+  "last_checked_at": "2026-12-21T13:51:01.595227+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "The world is failing to protect children in conflict zones, warns education expert",
+      "summary": "Speaking to Euronews at the Doha Forum, Professor Maleiha Malik of the Education Above All Foundation argued that education should be treated as a “humanitarian need” alongside emergency food and healthcare.",
+      "url": "https://www.euronews.com/2026/12/21/the-world-is-failing-to-protect-children-in-conflict-zones-warns-education-expert",
+      "published": "2026-12-21T13:44:17+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Why deadly mining accidents persist across Asia",
+      "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
+      "url": "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T13:44:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Iran accuses UAE of 'interference' after ex-commander's strike claims",
+      "summary": "Foreign Ministry spokesman Ismail Baghaei said Khaled Mazrouei's account of Emirati air strikes on Iran increases the UAE's \"international responsibility\". The UAE has not commented on the claims, which have remained unverified, and the podcast interview in wh",
+      "url": "https://www.euronews.com/2026/12/21/iran-accuses-uae-of-interference-after-ex-commanders-strike-claims",
+      "published": "2026-12-21T13:36:41+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Why are Iran's top universities slipping in the rankings?",
+      "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.",
+      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T13:36:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -64,7 +140,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Germany handball: Silver, pride, and structural problems",
-      "summary": "Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges.",
+      "summary": "Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.",
       "url": "https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-21T13:22:00+00:00",
       "feed_id": "dw-world",
@@ -639,13 +715,13 @@
       "published": "2026-12-21T10:43:28+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -658,13 +734,13 @@
       "published": "2026-12-21T10:39:38+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -677,13 +753,13 @@
       "published": "2026-12-21T10:35:21+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 36,
+      "priority_score": 35,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -696,13 +772,13 @@
       "published": "2026-12-21T10:34:37+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1255,82 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Opposition demands debate on SIR in Parliament",
-      "summary": "The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.",
-      "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T07:38:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T07:25:04+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:24:40+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Европа крие от САЩ данни за украински цели в Русия, фокусът на фронта се стесни до Донбас",
-      "summary": "",
-      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441266-evropa-krie-ot-sasht-danni-za-ukrainski-tseli-v-rusiya-fokusat-na-fronta-se-stesni-do-donbas",
-      "published": "2026-12-21T06:13:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
