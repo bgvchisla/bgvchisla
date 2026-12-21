@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T18:41:05.624916+00:00",
-  "last_checked_at": "2026-12-21T18:41:05.624928+00:00",
+  "updated_at": "2026-12-21T19:10:24.604945+00:00",
+  "last_checked_at": "2026-12-21T19:10:24.604952+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "\"Трейс Груп Холд\" подаде заявление до БФБ за преместване на акциите на EuroBridge",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441329-treys-grup-hold-podade-zayavlenie-do-bfb-za-premestvane-na-aktsiite-na-eurobridge",
+      "published": "2026-12-21T19:01:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+      "summary": "\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official.",
+      "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
+      "published": "2026-12-21T18:47:22+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -360,7 +398,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -373,13 +411,13 @@
       "published": "2026-12-21T15:54:41+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -392,13 +430,13 @@
       "published": "2026-12-21T15:51:00+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 47,
+      "priority_score": 46,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 87,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Белгийският imec ще развива стартъпи за чипове в България",
-      "summary": "Да разработиш технология за нов тип сензор, да проектираш интегрална схема или да създадеш по-ефективен електронен компонент е едно. Да намериш клиенти, капитал и път към серийното производство е съвсем друго. Именно в пространството между научната разработка",
-      "url": "https://www.economic.bg/bg/a/view/belgijskijat-imec-shte-razviva-startypi-za-chipove-v-bylgarija",
-      "published": "2026-12-21T11:29:56+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "За първи път от 65 години американският Сенат не подкрепи бюджета на Пентагона",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441287-za-parvi-pat-ot-65-godini-amerikanskiyat-senat-ne-podkrepi-byudzheta-na-pentagona",
-      "published": "2026-12-21T11:28:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
