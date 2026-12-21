@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T16:50:31.071004+00:00",
-  "last_checked_at": "2026-12-21T16:50:31.071017+00:00",
+  "updated_at": "2026-12-21T17:01:21.472305+00:00",
+  "last_checked_at": "2026-12-21T17:01:21.472320+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Украинските атаки свиха руския петролен добив до 23-годишно дъно",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441296-ukrainskite-ataki-sviha-ruskiya-petrolen-dobiv-do-23-godishno-dano",
+      "published": "2026-12-21T17:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Кибератаките с AI изпреварват възможностите на бизнеса да се защитава",
+      "summary": "Главният изпълнителен директор на Microsoft, Сатя Надела, предупреди в неделя, че изкуственият интелект (AI) прави кибератаките по-бързи и по-лесни за осъществяване, принуждавайки компаниите да харчат повече само за да поддържат досегашното си ниво на сигурнос",
+      "url": "https://www.economic.bg/bg/a/view/kiberatakite-s-ai-izprevarvat-vyzmojnostite-na-biznesa-da-se-zashtitava",
+      "published": "2026-12-21T16:50:08+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -582,13 +620,13 @@
       "published": "2026-12-21T14:00:39+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -601,13 +639,13 @@
       "published": "2026-12-21T14:00:38+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -626,7 +664,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T10:43:28+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-      "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grappl",
-      "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-      "published": "2026-12-21T10:39:38+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
