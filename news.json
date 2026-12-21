@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T18:30:59.380186+00:00",
-  "last_checked_at": "2026-12-21T18:30:59.380199+00:00",
+  "updated_at": "2026-12-21T18:41:05.624916+00:00",
+  "last_checked_at": "2026-12-21T18:41:05.624928+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "България събира по-малко приходи от данъци и осигурителни вноски от средното ниво в ЕС",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441324-balgariya-sabira-po-malko-prihodi-ot-danatsi-i-osiguritelni-vnoski-ot-srednoto-nivo-v-es",
+      "published": "2026-12-21T18:33:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 46,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -392,13 +411,13 @@
       "published": "2026-12-21T15:40:07+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "AfD's Alice Weidel maintains questionable China contacts — report",
-      "summary": "Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.",
-      "url": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T11:27:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
