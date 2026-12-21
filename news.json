@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T11:10:43.821448+00:00",
-  "last_checked_at": "2026-12-21T11:10:43.821461+00:00",
+  "updated_at": "2026-12-21T11:21:06.459098+00:00",
+  "last_checked_at": "2026-12-21T11:21:06.459112+00:00",
   "items": [
     {
       "section": "europe",
@@ -20,6 +20,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 21st, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-midday",
+      "published": "2026-12-21T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
       }
     },
     {
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive Ameri",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "published": "2026-12-21T00:19:42+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
