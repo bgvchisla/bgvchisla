@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T22:01:35.698626+00:00",
-  "last_checked_at": "2026-12-21T22:01:35.698641+00:00",
+  "updated_at": "2026-12-21T22:21:08.118358+00:00",
+  "last_checked_at": "2026-12-21T22:21:08.118375+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Защо „Топлофикация София“ се отказва от отпадната топлина на заводите в разгара на кризата",
+      "summary": "",
+      "url": "https://www.investor.bg/a/461-bloomberg-tv/441330-zashto-toplofikatsiya-sofiya-se-otkazva-ot-otpadnata-toplina-na-zavodite-v-razgara-na-krizata",
+      "published": "2026-12-21T22:20:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+      "summary": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general.",
+      "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+      "published": "2026-12-21T22:07:30+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "published": "2026-12-21T21:56:46+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -43,9 +100,28 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T21:43:20+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "The Guardian – World",
       "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman Hotel scandal. The AFL club confirmed on Mond",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter",
       "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "published": "2026-12-21T21:41:01+00:00",
       "feed_id": "guardian-world",
@@ -290,6 +366,25 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T19:58:49+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Iceland kills two stray polar bears over public safety concerns",
       "summary": "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.",
@@ -335,13 +430,13 @@
       "published": "2026-12-21T19:12:03+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -360,7 +455,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -821,25 +916,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "България преговаря за мащабни инвестиции в автомобилната и отбранителната индустрия",
@@ -1256,92 +1332,12 @@
         "timeliness": 92,
         "source_reliability": 87
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-      "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, furthe",
-      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-      "published": "2026-12-21T13:49:18+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "The world is failing to protect children in conflict zones, warns education expert",
-      "summary": "Speaking to Euronews at the Doha Forum, Professor Maleiha Malik of the Education Above All Foundation argued that education should be treated as a “humanitarian need” alongside emergency food and healthcare.",
-      "url": "https://www.euronews.com/2026/12/21/the-world-is-failing-to-protect-children-in-conflict-zones-warns-education-expert",
-      "published": "2026-12-21T13:44:17+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Why Asia continues to struggle with deadly mining accidents",
-      "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-      "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T13:44:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Iran accuses UAE of 'interference' after ex-commander's strike claims",
-      "summary": "Foreign Ministry spokesman Ismail Baghaei said Khaled Mazrouei's account of Emirati air strikes on Iran increases the UAE's \"international responsibility\". The UAE has not commented on the claims, which have remained unverified, and the podcast interview in wh",
-      "url": "https://www.euronews.com/2026/12/21/iran-accuses-uae-of-interference-after-ex-commanders-strike-claims",
-      "published": "2026-12-21T13:36:41+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
