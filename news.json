@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T10:10:42.913992+00:00",
-  "last_checked_at": "2026-12-21T10:10:42.914006+00:00",
+  "updated_at": "2026-12-21T10:31:19.797791+00:00",
+  "last_checked_at": "2026-12-21T10:31:19.797806+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Turkey prosecutors launch fresh probe into 2007 murder of Turkish-Armenian journalist Hrant Dink",
+      "summary": "Hrant Dink's murder plunged Turkey's Armenian community into mourning and sparked a sprawling years-long trial involving senior security officials accused of knowing about the murder plot but failing to act.",
+      "url": "https://www.euronews.com/2026/12/21/turkey-prosecutors-launch-fresh-probe-into-2007-murder-of-turkish-armenian-journalist-hran",
+      "published": "2026-12-21T10:24:46+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "В Норвегия призовават за по-малко американски позиции в суверенния фонд",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441282-v-norvegiya-prizovavat-za-po-malko-amerikanski-pozitsii-v-suverenniya-fond",
+      "published": "2026-12-21T10:14:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -493,7 +531,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -506,13 +544,13 @@
       "published": "2026-12-21T07:25:04+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "summary": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T19:05:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-20T19:04:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
