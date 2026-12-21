@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T09:50:59.740613+00:00",
-  "last_checked_at": "2026-12-21T09:50:59.740627+00:00",
+  "updated_at": "2026-12-21T10:10:42.913992+00:00",
+  "last_checked_at": "2026-12-21T10:10:42.914006+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise atta",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "published": "2026-12-21T10:00:31+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -44,7 +63,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T09:41:29+00:00",
@@ -101,8 +120,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
-      "summary": "Dar es Salaam suffers a deluge and Galicia sees 100mph winds. Plus, temperatures due to plunge in the western United States Much of the western coastline of Spain and Portugal has been in a red warning over the weekend, as the passing of Storm Diane brought st",
+      "title": "Storm Diane batters Spain with 20-metre waves",
+      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought st",
       "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "published": "2026-12-21T09:28:17+00:00",
       "feed_id": "guardian-world",
@@ -367,18 +386,18 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Australian comedian says no laws broken after planting tracking device on UK aircraft carrier",
-      "summary": "Australia's defence ministry did not respond to a request for comment and the federal police declined to comment on the legality of the escapade.",
+      "title": "UK navy investigating Australian comedians' claim of planting tracker on aircraft carrier",
+      "summary": "Australia does not permit foreign military bases on its soil, but hosts US Marines for exercises for six months of the year in Darwin.",
       "url": "https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr",
       "published": "2026-12-21T07:56:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 30,
       "priority_breakdown": {
-        "economic_significance": 0,
+        "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 32,
+        "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 91
       }
@@ -1013,7 +1032,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T02:48:47+00:00",
@@ -1190,13 +1209,13 @@
       "published": "2026-12-20T22:06:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1310,25 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T18:20:30+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
       }
