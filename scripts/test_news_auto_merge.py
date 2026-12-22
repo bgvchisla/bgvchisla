@@ -193,6 +193,28 @@ class PRScopeTests(unittest.TestCase):
                 )
 
 
+    def test_accepts_official_data_pr_with_exact_mapped_file(self):
+        candidate = candidate_from_event(audit_event(), REPOSITORY)
+        pr = eligible_pr(title="Update official NSI inflation data")
+        self.assertTrue(
+            is_eligible_news_pr(pr, ["inflation.json"], REPOSITORY, candidate)
+        )
+
+    def test_rejects_official_data_pr_with_wrong_or_extra_files(self):
+        candidate = candidate_from_event(audit_event(), REPOSITORY)
+        pr = eligible_pr(title="Update official NSI inflation data")
+        for filenames in (
+            ["official_fiscal.json"],
+            ["inflation.json", "index.html"],
+            ["news.json", "feed.xml"],
+            [],
+        ):
+            with self.subTest(filenames=filenames):
+                self.assertFalse(
+                    is_eligible_news_pr(pr, filenames, REPOSITORY, candidate)
+                )
+
+
 class BranchFreshnessTests(unittest.TestCase):
     def test_requires_current_main_to_be_an_ancestor_of_the_pr_head(self):
         current_main = "b" * 40

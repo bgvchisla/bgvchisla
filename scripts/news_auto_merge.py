@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Guarded auto-merge for the validated news-feed PR only.
+"""Guarded auto-merge for validated news and official-data PRs.
 
 This script runs from the trusted default branch after the independent
 editorial-evidence workflow completes. It never checks out or executes PR code.
@@ -17,6 +17,21 @@ AUDIT_WORKFLOW_NAME = "Audit editorial evidence for analyses"
 NEWS_PR_TITLE = "Update Bulgarian and international news"
 NEWS_BRANCH_PREFIX = "automation/data-update-"
 REQUIRED_CHECKS = ("audit", "editorial-approval")
+# Official-data workflows each publish exactly one validated dataset through
+# scripts/create_data_update_pr.sh. Before 2026-12-22 only the news PR was
+# auto-merged, so validated data PRs (e.g. NSI inflation for 2026-11, PRs
+# #543/#549/#557) piled up open and the site kept showing the old period.
+# Map each automation PR title to the single file it may change.
+OFFICIAL_DATA_PR_FILES = {
+    "Check official Bulgarian data sources": "source_status.json",
+    "Update official Eurostat series": "economy.json",
+    "Update official BNB monetary data": "official_bnb.json",
+    "Update official NSI business climate data": "official_business_climate.json",
+    "Update official NSI inflation data": "inflation.json",
+    "Update Employment Agency vacancy count": "labour-market.json",
+    "Update official NSI monthly fiscal data": "official_fiscal.json",
+    "Update official NSSI pension data": "official_nssi.json",
+}
 
 
 def candidate_from_event(event: dict[str, Any], repository: str) -> dict[str, Any] | None:
@@ -72,20 +87,30 @@ def is_eligible_news_pr(
     repository: str,
     candidate: dict[str, Any],
 ) -> bool:
-    """Require an internal PR changing exactly news.json and its generated RSS feed."""
+    """Require an internal automation PR with an exact approved file scope.
+
+    Either the atomic news PR (news.json + feed.xml) or an official-data PR
+    changing exactly the one dataset file mapped to its title.
+    """
     head = pr.get("head") or {}
     base = pr.get("base") or {}
     head_repo = head.get("repo") or {}
+    title = pr.get("title")
+    if title == NEWS_PR_TITLE:
+        scope_ok = sorted(filenames) == ["feed.xml", "news.json"]
+    elif title in OFFICIAL_DATA_PR_FILES:
+        scope_ok = list(filenames) == [OFFICIAL_DATA_PR_FILES[title]]
+    else:
+        scope_ok = False
     return (
         pr.get("state") == "open"
         and pr.get("draft") is False
-        and pr.get("title") == NEWS_PR_TITLE
+        and scope_ok
         and base.get("ref") == "main"
         and head_repo.get("full_name") == repository
         and head.get("ref") == candidate["branch"]
         and head.get("sha") == candidate["sha"]
         and candidate["branch"].startswith(NEWS_BRANCH_PREFIX)
-        and sorted(filenames) == ["feed.xml", "news.json"]
     )
 
 
@@ -165,7 +190,9 @@ def _update_branch(repository: str, number: int, expected_sha: str) -> None:
     )
 
 
-def _close_superseded_news_prs(repository: str, merged_number: int) -> None:
+def _close_superseded_news_prs(
+    repository: str, merged_number: int, merged_title: str = NEWS_PR_TITLE
+) -> None:
     try:
         open_prs = _gh_json(
             f"repos/{repository}/pulls?state=open&per_page=100"
@@ -181,7 +208,7 @@ def _close_superseded_news_prs(repository: str, merged_number: int) -> None:
         if (
             isinstance(number, int)
             and number < merged_number
-            and old.get("title") == NEWS_PR_TITLE
+            and old.get("title") == merged_title
             and branch.startswith(NEWS_BRANCH_PREFIX)
         ):
             result = _gh_run(
@@ -191,7 +218,7 @@ def _close_superseded_news_prs(repository: str, merged_number: int) -> None:
                 "--repo",
                 repository,
                 "--comment",
-                f"Затворен автоматично: новинарските данни са заменени от успешно публикувания PR #{merged_number}.",
+                f"Затворен автоматично: данните са заменени от успешно публикувания PR #{merged_number}.",
                 "--delete-branch",
                 check=False,
             )
@@ -322,7 +349,7 @@ def run() -> int:
         f"Successfully merged news PR #{number} ({expected_sha}). "
         "The push to main triggers the existing production deployment workflow."
     )
-    _close_superseded_news_prs(repository, number)
+    _close_superseded_news_prs(repository, number, pr.get("title") or NEWS_PR_TITLE)
     return 0
 
 
