@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T06:41:10.027150+00:00",
-  "last_checked_at": "2026-12-22T06:41:10.027160+00:00",
+  "updated_at": "2026-12-22T07:00:31.122740+00:00",
+  "last_checked_at": "2026-12-22T07:00:31.122751+00:00",
   "items": [
     {
       "section": "europe",
@@ -9,7 +9,7 @@
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T06:38:41+00:00",
+      "published": "2026-12-22T06:54:51+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 44,
@@ -17,6 +17,63 @@
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+      "summary": "In the United States, Trump's Democratic rivals swept congressional elections in part on anger over the US joining Netanyahu in attacking Iran and many Democrats have sought to slash support for Israel.",
+      "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+      "published": "2026-12-22T06:54:30+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Petros the pelican keeps Mykonos tradition alive amid tourist crowds",
+      "summary": "Petros the pelican keeps a Mykonos tradition alive, strolling the alleys with caretaker Eirini as tourism and photo-hungry crowds increasingly stress him.",
+      "url": "https://www.euronews.com/video/2026/12/22/petros-the-pelican-keeps-mykonos-tradition-alive-amid-tourist-crowds",
+      "published": "2026-12-22T06:46:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "US Congress approves restrictions on chip exports",
+      "summary": "The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
+      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T06:45:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 38,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
         "strategic_significance": 54,
         "timeliness": 100,
         "source_reliability": 95
@@ -343,25 +400,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "US Congress approves restrictions on chip exports",
-      "summary": "The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law.",
-      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T23:49:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     },
     {
@@ -829,13 +867,13 @@
       "published": "2026-12-21T18:58:37+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -848,13 +886,13 @@
       "published": "2026-12-21T18:47:22+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1291,44 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "България преговаря за мащабни инвестиции в автомобилната и отбранителната индустрия",
-      "summary": "България води активни преговори за привличането на мащабни производствени инвестиции в автомобилната и отбранителната индустрия. За структурирането и финансирането на тези стратегически проекти правителството възнамерява да използва Българската банка за развит",
-      "url": "https://www.economic.bg/bg/a/view/bylgarija-pregovarja-za-mashtabni-investicii-v-avtomobilnata-i-otbranitelnata-industrija",
-      "published": "2026-12-21T15:51:00+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 45,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 87,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
-      "summary": "Without the changes, around 70% of the two-way electric vehicle trade would have faced new duties, the industry estimates.​",
-      "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-21T15:40:07+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 92
       }
