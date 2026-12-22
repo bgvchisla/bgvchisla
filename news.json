@@ -1,8 +1,122 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T16:31:22.587792+00:00",
-  "last_checked_at": "2026-12-22T16:31:22.587809+00:00",
+  "updated_at": "2026-12-22T16:50:53.489699+00:00",
+  "last_checked_at": "2026-12-22T16:50:53.489716+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T16:48:48+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "Zelenskyy picks new ambassadors to US and UK",
+      "summary": "The appointments come days after Valerii Zaluzhnyi resigned as ambassador to the U.K.",
+      "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-22T16:44:54+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Вечерни новини: Бюджет 2027 влиза в сила; БНБ затяга кредитирането; България води по скъпи горива",
+      "summary": "Бюджет 2027 вече е обнародван, банките ще трябва да заделят повече капитал, а горивата в България са поскъпнали с близо 35% за година. Междувременно Брюксел дава нов срок за овладяване на дефицита. Най-важното от деня – във вечерния обзор на Economic.bg",
+      "url": "https://www.economic.bg/bg/a/view/vecherni-novini-budjet-2027-vliza-v-sila-bnb-zatjaga-kreditiraneto-bylgarija-vodi-po-skypi-goriva",
+      "published": "2026-12-22T16:44:45+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 57,
+      "priority_breakdown": {
+        "economic_significance": 68,
+        "national_impact": 74,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Nasdaq се понижава за първи път от пет дни, повлечен от производителите на чипове*",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441380-nasdaq-se-ponizhava-za-parvi-pat-ot-pet-dni-povlechen-ot-proizvoditelite-na-chipove",
+      "published": "2026-12-22T16:43:33+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+      "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
+      "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T16:42:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T16:34:13+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 33,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -20,25 +134,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:22:21+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -601,13 +696,13 @@
       "published": "2026-12-22T13:44:12+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -626,7 +721,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -854,25 +949,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:42:34+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 95
       }
@@ -1255,82 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "„Стара планина холд“ отчита над 8% ръст на консолидираните продажби към края на ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441357-stara-planina-hold-otchita-nad-8-rast-na-konsolidiranite-prodazhbi-kam-kraya-na-noemvri",
-      "published": "2026-12-22T10:51:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Iran vows revenge over 'assassinations' in Iraq",
-      "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
-      "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-22T10:48:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-      "summary": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although",
-      "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-      "published": "2026-12-22T10:40:07+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Daily News 22 / 12 / 2026",
-      "summary": "European Commission Daily news Brussels, 22 Dec 2026 Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan Today, the European Commission disbursed nearly €10 billion to Ukr...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2910",
-      "published": "2026-12-22T10:37:35+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
       }
     }
   ],
