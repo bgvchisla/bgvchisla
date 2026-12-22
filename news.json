@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T10:11:05.567129+00:00",
-  "last_checked_at": "2026-12-22T10:11:05.567146+00:00",
+  "updated_at": "2026-12-22T10:31:07.208126+00:00",
+  "last_checked_at": "2026-12-22T10:31:07.208140+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "По-малко бюрокрация при работа в чужбина: Какво планира ЕС",
+      "summary": "На 16 декември правителствата на държавите членки се споразумяха да разширят правомощията на Европейския орган по труда (ELA), за да осигурят по-добра защита на работниците в целия Европейски съюз. На 7 декември те постигнаха и обща позиция относно цифровия Ев",
+      "url": "https://www.economic.bg/bg/a/view/po-malko-burokracija-pri-rabota-v-chujbina-kakvo-planira-es",
+      "published": "2026-12-22T10:18:10+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 46,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -20,6 +39,25 @@
         "strategic_significance": 54,
         "timeliness": 100,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
+      "summary": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7C Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "published": "2026-12-22T10:04:43+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -455,27 +493,8 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-      "summary": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7C Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "published": "2026-12-22T07:26:22+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -487,13 +506,13 @@
       "published": "2026-12-22T07:25:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 34,
+      "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -512,7 +531,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -525,13 +544,13 @@
       "published": "2026-12-22T07:12:12+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1076,13 +1095,13 @@
       "published": "2026-12-21T22:20:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 19,
+      "priority_score": 18,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1095,13 +1114,13 @@
       "published": "2026-12-21T22:13:31+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "UN food agency scales up efforts to prevent famine in South Sudan",
-      "summary": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.",
-      "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T20:46:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
