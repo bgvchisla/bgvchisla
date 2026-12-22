@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T07:21:02.015745+00:00",
-  "last_checked_at": "2026-12-22T07:21:02.015757+00:00",
+  "updated_at": "2026-12-22T07:40:27.400420+00:00",
+  "last_checked_at": "2026-12-22T07:40:27.400438+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Footballers hit the ground as bees invade pitch in Benin",
+      "summary": "A swarm of bees halted a Benin first-division match in Savalou, sending players and fans scrambling for cover before play resumed in a 2-2 draw.",
+      "url": "https://www.euronews.com/video/2026/12/22/footballers-hit-the-ground-as-bees-invade-pitch-in-benin",
+      "published": "2026-12-22T07:37:42+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Волатилният фондов пазар е възможност за пестене от данъци",
+      "summary": "Волатилността на фондовия пазар се отразява положително на заможните инвеститори – повече възможности да реализират инвестиционни загуби и да намалят данъчните си задължения, коментират финансови консултанти пред CNBC. През последните четири години двуцифрения",
+      "url": "https://www.economic.bg/bg/a/view/volatilnijat-fondov-pazar-e-vyzmojnost-za-pestene-ot-danyci",
+      "published": "2026-12-22T07:27:29+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 39,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+      "summary": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7C Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "published": "2026-12-22T07:26:22+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Властта вижда България като бъдещ разпределителен център за китайски стоки към Европа",
+      "summary": "",
+      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441242-vlastta-vizhda-balgariya-kato-badesht-razpredelitelen-tsentar-za-kitayski-stoki-kam-evropa",
+      "published": "2026-12-22T07:25:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -139,9 +215,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "US Congress approves restrictions on chip exports",
-      "summary": "The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
-      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+      "title": "US Congress approves restrictions on AI chip exports",
+      "summary": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
+      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-22T06:45:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -207,25 +283,6 @@
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Austra",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "published": "2026-12-22T06:07:11+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
@@ -392,13 +449,13 @@
       "published": "2026-12-22T04:30:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 92
       }
     },
@@ -476,6 +533,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 92
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T00:34:03+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -886,13 +962,13 @@
       "published": "2026-12-21T19:31:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1256,92 +1332,12 @@
         "timeliness": 82,
         "source_reliability": 87
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most infl",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published": "2026-12-21T16:37:32+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
-      "summary": "European Commission Statement Brussels, 21 Dec 2026 The EU regrets the adoption by the US Congress of the MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act). The EU and the US are strong pa...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902",
-      "published": "2026-12-21T16:36:54+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "published": "2026-12-21T16:32:03+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Вечерни новини: Капиталът на ББР няма да се намалява; По-евтина раздяла с телекомите",
-      "summary": "По-евтина смяна на мобилния оператор се задава от февруари, след като КЗП договори отпадането на част от неустойките. Кабинетът отменя връщането на 1.45 млрд. евро от ББР в бюджета, а България преговаря за инвестиции в автомобилната и отбранителната индустрия.",
-      "url": "https://www.economic.bg/bg/a/view/kapitalyt-na-bbr-njama-da-se-namaljava-po-evtina-razdjala-s-telekomite",
-      "published": "2026-12-21T16:31:47+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 47,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
