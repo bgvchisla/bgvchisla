@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T10:31:07.208126+00:00",
-  "last_checked_at": "2026-12-22T10:31:07.208140+00:00",
+  "updated_at": "2026-12-22T10:50:48.389033+00:00",
+  "last_checked_at": "2026-12-22T10:50:48.389040+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
+      "summary": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although",
+      "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
+      "published": "2026-12-22T10:40:07+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Даренията за предизборната кампания за президент надхвърлят 1,28 млн. евро",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441354-dareniyata-za-predizbornata-kampaniya-za-prezident-nadhvarlyat-128-mln-evro",
+      "published": "2026-12-22T10:36:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
+      "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victori",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "published": "2026-12-22T10:19:12+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -39,25 +96,6 @@
         "strategic_significance": 54,
         "timeliness": 100,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-      "summary": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7C Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "published": "2026-12-22T10:04:43+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -234,9 +272,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "AI advances heighten cybersecurity risks for digital banking",
+      "title": "How AI is raising cybersecurity risks for digital banking",
       "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
-      "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-22T09:04:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -430,13 +468,13 @@
       "published": "2026-12-22T07:46:08+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -449,13 +487,13 @@
       "published": "2026-12-22T07:44:21+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -468,13 +506,13 @@
       "published": "2026-12-22T07:37:42+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1050,6 +1088,44 @@
     },
     {
       "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission disburses more than €29 billion to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia under NextGenerationEU",
+      "summary": "European Commission Press release Brussels, 22 Dec 2026 Today, the European Commission disbursed more than €29 billion to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia in support of key investments and reforms set out in their nation",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905",
+      "published": "2026-12-21T23:00:00+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 43,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 54,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Европейска комисия",
+      "title": "Commission partially registers a European Citizens' Initiative on the extension of the scope of the European Disability Card",
+      "summary": "European Commission Press release Brussels, 22 Dec 2026 Today, the European Commission partially registered the European Citizens' Initiative (ECI) entitled ‘Extension of the European Disability Card for workers and Measures to ensure medicine reimbursement'.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2886",
+      "published": "2026-12-21T23:00:00+00:00",
+      "feed_id": "commission-press",
+      "publisher": "Европейска комисия",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 92,
+        "source_reliability": 99
+      }
+    },
+    {
+      "section": "europe",
       "source": "BBC News – Свят",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
@@ -1057,13 +1133,13 @@
       "published": "2026-12-21T22:46:57+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1076,13 +1152,13 @@
       "published": "2026-12-21T22:44:35+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1246,82 +1322,6 @@
       "url": "https://www.investor.bg/a/516-politika/441333-erdogan-turtsiya-shte-otvarne-ako-bade-izklyuchena-ot-initsiativata-made-in-europe",
       "published": "2026-12-21T21:15:00+00:00",
       "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "POLITICO Europe",
-      "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-      "summary": "Jared Kushner names the price for considering an American security guarantee to Kyiv as European officials push back.",
-      "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published": "2026-12-21T21:00:37+00:00",
-      "feed_id": "politico-europe",
-      "publisher": "POLITICO",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "published": "2026-12-21T21:00:00+00:00",
-      "feed_id": "federal-reserve",
-      "publisher": "Федерален резерв",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
-      "summary": "Macron said French soldiers were carrying out a \"demanding and dangerous mission\" in southern Lebanon, calling it \"essential to the security of the entire region.\"",
-      "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
-      "published": "2026-12-21T20:55:49+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Завръщането на цикличността през 2026 г. пренареди суровинните пазари",
-      "summary": "",
-      "url": "https://www.investor.bg/a/461-bloomberg-tv/441295-zavrashtaneto-na-tsiklichnostta-prez-2026-g-prenaredi-surovinnite-pazari",
-      "published": "2026-12-21T20:51:00+00:00",
-      "feed_id": "investor-finance",
       "publisher": "investor.bg",
       "priority_score": 21,
       "priority_breakdown": {
