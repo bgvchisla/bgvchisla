@@ -1,12 +1,50 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T17:51:05.880289+00:00",
-  "last_checked_at": "2026-12-22T17:51:05.880306+00:00",
+  "updated_at": "2026-12-22T18:02:07.258609+00:00",
+  "last_checked_at": "2026-12-22T18:02:07.258627+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Михаил Димитров: Сделките за „Шелли“ и ПИБ могат да донесат нов ресурс на БФБ",
+      "summary": "",
+      "url": "https://www.investor.bg/a/461-bloomberg-tv/441377-mihail-dimitrov-sdelkite-za-shelli-i-pib-mogat-da-donesat-nov-resurs-na-bfb",
+      "published": "2026-12-22T18:00:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Trump announces deal to sell Red Cross Building to his library foundation",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:58:06+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
       "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T17:49:16+00:00",
@@ -210,25 +248,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:48:48+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -601,13 +620,13 @@
       "published": "2026-12-22T15:00:06+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -626,7 +645,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1221,25 +1240,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Италия разширява разследване за неплатен ДДС към Spotify, TikTok и Google",
-      "summary": "",
-      "url": "https://www.investor.bg/a/566-novini-i-analizi/441363-italiya-razshiryava-razsledvane-za-neplaten-dds-kam-spotify-tiktok-i-google",
-      "published": "2026-12-22T12:15:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "Santa Claus brings Christmas joy to remote riverside children in Brazil",
       "summary": "Dressed as Santa Claus, Jorge Alberto Barrozo brings toys and handmade gifts by boat to remote riverside children near Manaus, Brazil.",
@@ -1335,9 +1335,13 @@
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 19,
     "total": 21,
     "failures": [
+      {
+        "feed": "parliament-news",
+        "error": "<urlopen error timed out>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
