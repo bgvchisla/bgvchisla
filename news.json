@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T03:41:18.189707+00:00",
-  "last_checked_at": "2026-12-22T03:41:18.189723+00:00",
+  "updated_at": "2026-12-22T04:01:06.451993+00:00",
+  "last_checked_at": "2026-12-22T04:01:06.451999+00:00",
   "items": [
     {
       "section": "europe",
@@ -25,8 +25,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
-      "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their p",
+      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "published": "2026-12-22T03:29:38+00:00",
       "feed_id": "guardian-world",
@@ -462,8 +462,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home. Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emerge",
+      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
+      "summary": "The 24-year-old has been charged with the murder of her son at a home in Seven Hills in Sydney’s west. Get our breaking news email , free app or daily news podcast A mother who allegedly waited for 11 hours before her toddler was taken to hospital with a fatal",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "published": "2026-12-21T20:43:50+00:00",
       "feed_id": "guardian-world",
@@ -1076,13 +1076,13 @@
       "published": "2026-12-21T16:00:28+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 92
       }
     },
@@ -1095,13 +1095,13 @@
       "published": "2026-12-21T15:51:00+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 46,
+      "priority_score": 45,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 87,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -1335,16 +1335,12 @@
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "un-geneva-press",
-        "error": "Remote end closed connection without response"
       }
     ]
   },
