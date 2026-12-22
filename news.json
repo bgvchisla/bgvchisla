@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T02:51:04.155475+00:00",
-  "last_checked_at": "2026-12-22T02:51:04.155492+00:00",
+  "updated_at": "2026-12-22T03:01:25.178947+00:00",
+  "last_checked_at": "2026-12-22T03:01:25.178964+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "POLITICO Europe",
+      "title": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+      "summary": "Power cuts, missile alerts and 14 flights of stairs: Welcome to my daily routine.",
+      "url": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-12-22T03:00:00+00:00",
+      "feed_id": "politico-europe",
+      "publisher": "POLITICO",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 92
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -1247,13 +1266,13 @@
       "published": "2026-12-21T15:00:42+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1313,38 +1332,15 @@
         "timeliness": 82,
         "source_reliability": 94
       }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Thailand finds 240 migrants on uninhabited islands amid human trafficking probe",
-      "summary": "A Thai national has reportedly been arrested and charged with unlawful detention, kidnapping for ransom and related offences.",
-      "url": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe",
-      "published": "2026-12-21T14:20:08+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "un-geneva-press",
-        "error": "Remote end closed connection without response"
       }
     ]
   },
