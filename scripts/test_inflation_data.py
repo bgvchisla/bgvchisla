@@ -73,12 +73,26 @@ class InflationImporterTests(unittest.TestCase):
         self.assertNotIn("предварителна оценка", label.lower())
 
     def test_final_release_parses_all_indicators_and_thirteen_cpi_groups(self):
+        # The fixture is the October 2026 release. Build a previous payload
+        # from the published file but pinned before the fixture period, so
+        # this offline test keeps passing after newer months are published
+        # (the regression guard in parse_release must not fire on fixtures).
+        previous = json.loads((ROOT / "inflation.json").read_text(encoding="utf-8"))
+        previous["latest_period"] = "2026-09"
+        previous["history"] = [
+            row for row in previous.get("history", []) if row.get("period", "") < "2026-10"
+        ]
+        previous["source_history"] = [
+            row
+            for row in previous.get("source_history", [])
+            if row.get("period", "") < "2026-10"
+        ]
         payload = updater.parse_release(
             "2026-10",
             "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-9216",
             "Инфлация и индекси на потребителските цени - октомври 2026 година",
             release_fixture(),
-            json.loads((ROOT / "inflation.json").read_text(encoding="utf-8")),
+            previous,
         )
         self.assertEqual(payload["latest_period"], "2026-10")
         self.assertEqual(payload["latest_label"], "октомври 2026 г.")

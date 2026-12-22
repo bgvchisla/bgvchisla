@@ -11,6 +11,13 @@ const VIEWPORTS = [
   { name: "desktop-1440x900", width: 1440, height: 900, mobile: false, navColumns: 5 },
 ];
 
+// Expected inflation values come from the published dataset itself, so the
+// monthly validated data update does not break this viewport test.
+const inflationData = await (await fetch(new URL("inflation.json", SITE_URL))).json();
+const bgPercent = value => value.toFixed(1).replace(".", ",") + "%";
+const EXPECTED_CPI_ANNUAL = bgPercent(inflationData.latest.cpi.annual);
+const EXPECTED_HICP_ANNUAL = bgPercent(inflationData.latest.hicp.annual);
+
 const browser = await chromium.launch({ headless: true, args: ["--no-sandbox"] });
 try {
   for (const viewport of VIEWPORTS) {
@@ -463,12 +470,12 @@ try {
     const inflationResponse = await page.goto(inflationUrl, { waitUntil: "domcontentloaded", timeout: 20000 });
     assert.ok(inflationResponse && inflationResponse.ok(), viewport.name + ": inflation resource did not load");
     await page.waitForSelector("#annual-chart svg", { timeout: 10000 });
-    await page.waitForFunction(() => {
+    await page.waitForFunction(expectedCpiAnnual => {
       const rows = document.querySelectorAll("#history-table tbody tr");
       const categories = document.querySelectorAll("#category-table tbody tr");
       return rows.length >= 10 && categories.length >= 10 &&
-        document.querySelector("#cpi-annual")?.textContent?.trim() === "6,0%";
-    }, null, { timeout: 10000 });
+        document.querySelector("#cpi-annual")?.textContent?.trim() === expectedCpiAnnual;
+    }, EXPECTED_CPI_ANNUAL, { timeout: 10000 });
     const inflationMetrics = await page.evaluate(() => ({
       innerWidth: window.innerWidth,
       clientWidth: document.documentElement.clientWidth,
@@ -488,9 +495,9 @@ try {
       viewport.name + ": inflation page has horizontal overflow");
     assert.ok(inflationMetrics.title.includes("Цени и инфлация"),
       viewport.name + ": inflation page title is missing");
-    assert.equal(inflationMetrics.cpiAnnual, "6,0%",
+    assert.equal(inflationMetrics.cpiAnnual, EXPECTED_CPI_ANNUAL,
       viewport.name + ": official CPI annual value did not load");
-    assert.equal(inflationMetrics.hicpAnnual, "5,9%",
+    assert.equal(inflationMetrics.hicpAnnual, EXPECTED_HICP_ANNUAL,
       viewport.name + ": official HICP annual value did not load");
     assert.ok(inflationMetrics.annualChart && inflationMetrics.monthlyChart,
       viewport.name + ": inflation charts failed to render");
