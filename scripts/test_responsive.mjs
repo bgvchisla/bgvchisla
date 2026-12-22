@@ -546,8 +546,8 @@ try {
       viewport.name + ": debt and budget page title is missing");
     assert.ok(debtMetrics.stateDebt.includes("35,255"),
       viewport.name + ": official state debt value did not load");
-    assert.ok(debtMetrics.octoberDeficit.includes("5,200"),
-      viewport.name + ": preliminary October KFP deficit did not load");
+    assert.ok(debtMetrics.octoberDeficit.includes("5,0"),
+      viewport.name + ": preliminary November KFP deficit did not load");
     for (const chart of [
       "kfpChart", "monthlyBalanceChart", "monthlyFlowsChart", "maastrichtDebtChart",
       "debtForecastChart", "debtGdpChart", "kfpForecastChart", "generalGovernmentForecastChart"
