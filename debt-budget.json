@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Дълг и бюджет на България",
-  "last_updated": "2026-11-25T15:10:00Z",
+  "last_updated": "2026-12-22T13:18:00Z",
   "latest_period": "2026-09",
   "latest_label": "Септември 2026 г. — последен пълен месечен отчет",
   "latest": {
@@ -21,15 +21,15 @@
       "source_url": "https://www.minfin.bg/bg/news/880-9/13559"
     },
     "kfp_preliminary": {
-      "period": "2026-10",
+      "period": "2026-11",
       "status": "Предварителна оценка на МФ",
-      "balance_mio_eur": -5200,
-      "balance_pct_forecast_gdp": -4,
-      "expenditure_mio_eur": 42700,
-      "expenditure_pct_annual_plan": 75.1,
-      "revenue_mio_eur": null,
-      "source_url": "https://www.minfin.bg/bg/news/955-3/13563",
-      "note": "Пълният отчет за касовото изпълнение към октомври не е заменен с тази предварителна оценка."
+      "balance_mio_eur": -5000,
+      "balance_pct_forecast_gdp": -3.8,
+      "expenditure_mio_eur": 47300,
+      "expenditure_pct_annual_plan": 83.3,
+      "revenue_mio_eur": 42300,
+      "source_url": "https://www.minfin.bg/en/news/13589",
+      "note": "Предварителни данни и оценки на МФ от 02.12.2026 г.; окончателният информационен бюлетин за ноември е обявен за края на декември 2026 г."
     },
     "state_debt": {
       "reference_date": "2026-09-30",

@@ -140,7 +140,7 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertEqual(data["latest"]["state_debt"]["nominal_mio_eur"], 35254.8)
         self.assertEqual(data["latest"]["central_government_subsector_debt"]["nominal_mio_eur"], 37416.3)
         self.assertEqual(data["latest"]["guaranteed_debt"]["nominal_mio_eur"], 746.8)
-        self.assertEqual(data["latest"]["kfp_preliminary"]["balance_mio_eur"], -5200.0)
+        self.assertEqual(data["latest"]["kfp_preliminary"]["balance_mio_eur"], -5000.0)
         self.assertIn("central_government_balance", [row["id"] for row in fiscal["series"]])
         self.assertIn("social_security_funds_balance", [row["id"] for row in fiscal["series"]])
         self.assertIn("касов", data["definitions"]["kfp"])
