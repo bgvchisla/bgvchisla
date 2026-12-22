@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T19:20:57.971215+00:00",
-  "last_checked_at": "2026-12-22T19:20:57.971228+00:00",
+  "updated_at": "2026-12-22T19:31:16.969901+00:00",
+  "last_checked_at": "2026-12-22T19:31:16.969913+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Франция планира да емитира рекордните 340 млрд. евро държавен дълг през 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/514-ikonomika-i-politika/441385-frantsiya-planira-da-emitira-rekordnite-340-mlrd-evro-darzhaven-dalg-prez-2027-g",
+      "published": "2026-12-22T19:30:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -563,13 +582,13 @@
       "published": "2026-12-22T16:27:41+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Горивата и смазочните материали са поскъпнали най-много в България сред ЕС през ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441366-gorivata-i-smazochnite-materiali-sa-poskapnali-nay-mnogo-v-balgariya-sred-es-prez-noemvri",
-      "published": "2026-12-22T12:54:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
