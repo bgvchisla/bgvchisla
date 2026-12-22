@@ -168,10 +168,15 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn('href="/tseni-i-inflatsia/"', homepage)
         self.assertIn("<loc>https://bgvchisla.com/tseni-i-inflatsia/</loc>", sitemap)
 
-        self.assertEqual(data["latest_period"], "2026-10")
-        self.assertEqual(data["latest"]["cpi"]["annual"], 6.0)
-        self.assertEqual(data["latest"]["hicp"]["annual"], 5.9)
-        self.assertEqual(len(data["history"]), 10)
+        # Period-agnostic: the published dataset advances monthly through
+        # validated automation, so assert internal consistency instead of a
+        # hardcoded month that would block every new release.
+        self.assertRegex(data["latest_period"], r"^\d{4}-\d{2}$")
+        self.assertEqual(data["latest"]["cpi"]["annual"], data["history"][-1]["cpi_yoy"])
+        self.assertEqual(data["latest"]["cpi"]["monthly"], data["history"][-1]["cpi_monthly"])
+        self.assertEqual(data["latest"]["hicp"]["annual"], data["history"][-1]["hicp_yoy"])
+        self.assertEqual(data["latest"]["hicp"]["monthly"], data["history"][-1]["hicp_monthly"])
+        self.assertGreaterEqual(len(data["history"]), 10)
         self.assertEqual(data["history"][-1]["period"], data["latest_period"])
         self.assertGreaterEqual(len(data["cpi_categories"]), 10)
         self.assertIn("cpi", data["methodology"])
