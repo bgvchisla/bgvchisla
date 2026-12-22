@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T05:40:53.126398+00:00",
-  "last_checked_at": "2026-12-22T05:40:53.126414+00:00",
+  "updated_at": "2026-12-22T06:00:36.680728+00:00",
+  "last_checked_at": "2026-12-22T06:00:36.680744+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Камарата на представителите затегна контрола върху износа на AI чипове",
+      "summary": "Камарата на представителите на САЩ одобри в понеделник законопроект, който цели да предотврати достъпа на враждебно настроени държави до най-модерните компютърни чипове на американските компании. Въпросът се превърна в приоритет, след като представители и на д",
+      "url": "https://www.economic.bg/bg/a/view/kamarata-na-predstavitelite-zategna-kontrola-vyrhu-iznosa-na-ai-chipove",
+      "published": "2026-12-22T05:58:39+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the s",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "published": "2026-12-22T05:35:15+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -183,25 +221,6 @@
       "published": "2026-12-22T03:00:00+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 92
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women w",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "published": "2026-12-22T02:35:45+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
       "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -209,7 +228,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 92,
-        "source_reliability": 94
+        "source_reliability": 92
       }
     },
     {
@@ -848,13 +867,13 @@
       "published": "2026-12-21T17:59:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -867,13 +886,13 @@
       "published": "2026-12-21T17:57:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1313,38 +1332,15 @@
         "timeliness": 82,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Judge overturns Memphis man's murder conviction after nearly two decades",
-      "summary": "A Tennessee judge delivered an emotional speech as he overturned the murder conviction of Andrew Hayes, who spent nearly two decades in prison for a crime he did not commit.",
-      "url": "https://www.euronews.com/2026/12/21/judge-overturns-memphis-mans-murder-conviction-after-nearly-two-decades",
-      "published": "2026-12-21T15:10:37+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "federal-reserve",
-        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
