@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T05:21:28.465764+00:00",
-  "last_checked_at": "2026-12-22T05:21:28.465780+00:00",
+  "updated_at": "2026-12-22T05:40:53.126398+00:00",
+  "last_checked_at": "2026-12-22T05:40:53.126414+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Европейската офанзива за спечелване на САЩ се сблъсква с реалността",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441301-evropeyskata-ofanziva-za-spechelvane-na-sasht-se-sblaskva-s-realnostta",
+      "published": "2026-12-22T05:33:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -44,18 +63,18 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
-      "summary": "Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.",
-      "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+      "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
+      "summary": "Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.",
+      "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-22T04:51:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 23,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 32,
+        "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
       }
@@ -83,7 +102,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "summary": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has ha",
+      "summary": "‘No evidence’ the Minns government’s tough approach is working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime appr",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
       "published": "2026-12-22T04:20:53+00:00",
       "feed_id": "guardian-world",
@@ -183,13 +202,13 @@
       "published": "2026-12-22T02:35:45+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -867,13 +886,13 @@
       "published": "2026-12-21T17:22:26+00:00",
       "feed_id": "politico-europe",
       "publisher": "POLITICO",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 92
       }
     },
@@ -1313,34 +1332,19 @@
         "timeliness": 82,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "UK man gets life sentence for drugging, raping his wife",
-      "summary": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
-      "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-21T15:10:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 19,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "feed": "federal-reserve",
+        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
