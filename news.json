@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T14:40:32.625761+00:00",
-  "last_checked_at": "2026-12-23T14:40:32.625774+00:00",
+  "updated_at": "2026-12-23T15:01:39.486579+00:00",
+  "last_checked_at": "2026-12-23T15:01:39.486597+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Българският туризъм отчита ръст на приходите, но губи позиции в международен план",
+      "summary": "",
+      "url": "https://www.investor.bg/a/522-turizam/441410-balgarskiyat-turizam-otchita-rast-na-prihodite-no-gubi-pozitsii-v-mezhdunaroden-plan",
+      "published": "2026-12-23T15:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Новите данни за инфлацията в САЩ помрачават настроенията на Wall Street*",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441432-novite-danni-za-inflatsiyata-v-sasht-pomrachavat-nastroeniyata-na-wall-street",
+      "published": "2026-12-23T14:58:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Турция ще продаде военен кораб и системи за защита от дронове на Румъния",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441430-turtsiya-shte-prodade-voenen-korab-i-sistemi-za-zashtita-ot-dronove-na-rumaniya",
+      "published": "2026-12-23T14:56:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Ивкова: Националната детска болница ще бъде изградена в рамките на мандата",
+      "summary": "",
+      "url": "https://www.investor.bg/a/521-zdraveopazvane/441431-ivkova-natsionalnata-detska-bolnitsa-shte-bade-izgradena-v-ramkite-na-mandata",
+      "published": "2026-12-23T14:45:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -20,6 +96,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+      "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversi",
+      "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+      "published": "2026-12-23T14:33:16+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -64,7 +159,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing 5-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, ahead of forecasts of a further",
+      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a",
       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
       "published": "2026-12-23T14:22:17+00:00",
       "feed_id": "guardian-world",
@@ -423,6 +518,25 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T12:36:17+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Новият парламент на Испания започна работа на фона на несигурност около управлението",
       "summary": "",
@@ -626,7 +740,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -639,13 +753,13 @@
       "published": "2026-12-23T11:56:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 30,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -658,13 +772,13 @@
       "published": "2026-12-23T11:55:29+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -683,7 +797,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -702,7 +816,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -721,7 +835,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -955,25 +1069,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-      "published": "2026-12-23T10:47:26+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Европейска комисия",
       "title": "Daily News 23 / 12 / 2026",
       "summary": "European Commission Daily news Brussels, 23 Dec 2026 Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU * Today, the European Commis...",
@@ -1008,25 +1103,6 @@
         "strategic_significance": 54,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Сръбските студенти избраха бившия гуверньор на централната банка Йосип Шошкич за премиер",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441408-srabskite-studenti-izbraha-bivshiya-guvernyor-na-tsentralnata-banka-yosip-shoshkich-za-premier",
-      "published": "2026-12-23T10:25:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     },
     {
@@ -1163,25 +1239,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Радев: България получава днес над 1,76 млрд. евро по последното плащане по ПВУ",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441398-radev-balgariya-poluchava-dnes-nad-176-mlrd-evro-po-poslednoto-plashtane-po-pvu",
-      "published": "2026-12-23T09:27:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Европейска комисия",
       "title": "Factsheet: Europe chooses science - 2026 in review",
@@ -1274,63 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Factsheet: EU support to European farmers",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: EU support to European farmers Factsheet: EU support to European farmers",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
-      "published": "2026-12-23T09:22:08+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "САЩ не планират удари срещу Иран, заяви Тръмп след срещата с новия израелски премиер",
-      "summary": "",
-      "url": "https://www.investor.bg/a/527-svyat/441395-sasht-ne-planirat-udari-sreshtu-iran-zayavi-tramp-sled-sreshtata-s-noviya-izraelski-premier",
-      "published": "2026-12-23T09:19:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-      "summary": "Israel told Nepal on Tuesday that it would change how its troops engage in Syria after the deaths of members of the peacekeeping force.",
-      "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
-      "published": "2026-12-23T09:17:51+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
