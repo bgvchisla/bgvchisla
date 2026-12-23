@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T18:30:38.343816+00:00",
-  "last_checked_at": "2026-12-23T18:30:38.343835+00:00",
+  "updated_at": "2026-12-23T18:50:46.198447+00:00",
+  "last_checked_at": "2026-12-23T18:50:46.198462+00:00",
   "items": [
     {
       "section": "europe",
@@ -9,7 +9,7 @@
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T18:21:04+00:00",
+      "published": "2026-12-23T18:43:15+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -20,6 +20,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Six people arrested in Panama over deaths of two American women",
+      "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Ly",
+      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+      "published": "2026-12-23T18:40:47+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -392,13 +411,13 @@
       "published": "2026-12-23T15:46:42+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -411,13 +430,13 @@
       "published": "2026-12-23T15:46:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -430,13 +449,13 @@
       "published": "2026-12-23T15:37:13+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 30,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -691,7 +710,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a",
+      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in",
       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
       "published": "2026-12-23T14:22:17+00:00",
       "feed_id": "guardian-world",
@@ -1310,25 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
-      "summary": "An Argentine court has sentenced three members of Diego Maradona's medical team to between eight and 10 years in prison for their criminal responsibility in the football legend's death. Maradona's daughters said they were relieved after years of seeking justic",
-      "url": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
-      "published": "2026-12-23T10:55:42+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 91
       }
