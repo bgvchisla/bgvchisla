@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T18:20:27.733473+00:00",
-  "last_checked_at": "2026-12-23T18:20:27.733492+00:00",
+  "updated_at": "2026-12-23T18:30:38.343816+00:00",
+  "last_checked_at": "2026-12-23T18:30:38.343835+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T18:21:04+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -430,13 +449,13 @@
       "published": "2026-12-23T15:26:37+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -829,25 +848,6 @@
       "published": "2026-12-23T13:41:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T13:37:26+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
       "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
