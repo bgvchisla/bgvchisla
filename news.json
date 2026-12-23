@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T14:20:33.127750+00:00",
-  "last_checked_at": "2026-12-23T14:20:33.127765+00:00",
+  "updated_at": "2026-12-23T14:40:32.625761+00:00",
+  "last_checked_at": "2026-12-23T14:40:32.625774+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Инвестиции чрез чуждестранни брокери - какви са данъчните задължения на българските инвеститори?",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441422-investitsii-chrez-chuzhdestranni-brokeri-kakvi-sa-danachnite-zadalzheniya-na-balgarskite-investitori",
+      "published": "2026-12-23T14:38:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Седмичните молби за помощи при безработица в САЩ остават на исторически ниски нива",
+      "summary": "",
+      "url": "https://www.investor.bg/a/517-pazar-na-truda/441429-sedmichnite-molbi-za-pomoshti-pri-bezrabotitsa-v-sasht-ostavat-na-istoricheski-niski-niva",
+      "published": "2026-12-23T14:31:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "БНБ понижи прогнозата за икономическия растеж на България до 2,3% за 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441420-bnb-ponizhi-prognozata-za-ikonomicheskiya-rastezh-na-balgariya-do-23-za-2027-g",
+      "published": "2026-12-23T14:27:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing 5-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, ahead of forecasts of a further",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "published": "2026-12-23T14:22:17+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -58,6 +134,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T14:08:12+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -639,13 +734,13 @@
       "published": "2026-12-23T11:39:04+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -658,13 +753,13 @@
       "published": "2026-12-23T11:27:28+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 44,
+      "priority_score": 43,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 74,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1236,101 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Азиатските пазари приключиха борсовата сесия в сряда със смесени резултати",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441399-aziatskite-pazari-priklyuchiha-borsovata-sesiya-v-sryada-sas-smeseni-rezultati",
-      "published": "2026-12-23T09:17:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
-      "summary": "With reports estimating up to 700,000 Russian soldiers killed since 2022, Russia is increasingly turning to recruits from across Asia, Africa, and Latin America.",
-      "url": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
-      "published": "2026-12-23T09:11:32+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "„ЕндуроСат“ се готви да вложи много повече от €100 млн. в Доброславци",
-      "summary": "Българската космическа компания „ЕндуроСат“ (EnduroSat) се готви да инвестира значително повече от първоначално предвидените 100 млн. евро в трансформацията на бившето военно летище в Доброславци край София. Това стана ясно в началото на заседанието на Министе",
-      "url": "https://www.economic.bg/bg/a/view/enduro-sat-se-gotvi-da-vloji-mnogo-poveche-ot-100-mln-v-dobroslavci",
-      "published": "2026-12-23T08:50:51+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 24,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "SpaceX recovers both stages of Starship rocket for the first time",
-      "summary": "SpaceX recovers both stages of its giant Starship for the first time, catching them at Starbase after deploying Starlink satellites in orbit.",
-      "url": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time",
-      "published": "2026-12-23T08:48:34+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
-      "summary": "Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.",
-      "url": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-23T08:45:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
