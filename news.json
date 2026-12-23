@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T20:20:27.420000+00:00",
-  "last_checked_at": "2026-12-23T20:20:27.420016+00:00",
+  "updated_at": "2026-12-23T20:40:30.595091+00:00",
+  "last_checked_at": "2026-12-23T20:40:30.595098+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "El Nino fueled mudslides kill dozens in Peru",
+      "summary": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.",
+      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T20:33:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -240,13 +259,13 @@
       "published": "2026-12-23T17:27:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -259,13 +278,13 @@
       "published": "2026-12-23T17:21:09+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -880,7 +899,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T14:08:12+00:00",
@@ -1302,25 +1321,6 @@
       "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2747 of 14 December 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
       "published": "2026-12-23T11:53:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-      "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2729 of 10 December 2026 implementing Decision 2010/788/CFSP concerning restrictive measures in view of the situa",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-      "published": "2026-12-23T11:46:00+00:00",
       "feed_id": "council-press",
       "publisher": "Съвет на ЕС",
       "priority_score": 28,
