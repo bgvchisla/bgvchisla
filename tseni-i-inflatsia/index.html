@@ -158,24 +158,24 @@ h1{font-size:2rem}
  <p class="hero-lead">Колко се променят потребителските цени, кои групи движат инфлацията и как националният индекс се различава от хармонизирания показател за сравнение в ЕС. Страницата използва официални данни на НСИ и Евростат, с ясно посочени периоди и методология.</p>
  <div class="meta-line">
   <span class="status" id="data-status">Окончателни данни на НСИ</span>
-  <span>Последен отчетен период: <strong id="period-label">октомври 2026 г.</strong></span>
-  <span>Обновено: <time id="last-updated" datetime="2026-11-25">25 ноември 2026 г.</time></span>
+  <span>Последен отчетен период: <strong id="period-label">ноември 2026 г.</strong></span>
+  <span>Обновено: <time id="last-updated" datetime="2026-12-17">17 декември 2026 г.</time></span>
  </div>
 </section>
 
-<section class="kpi-grid" aria-label="Основни показатели за октомври 2026 г.">
- <article class="kpi red"><span class="value" id="cpi-annual">6,0%</span><span class="label">Годишна инфлация · ИПЦ</span><span class="note">Октомври 2026 спрямо октомври 2025</span></article>
- <article class="kpi red"><span class="value" id="cpi-monthly">+1,2%</span><span class="label">Месечна инфлация · ИПЦ</span><span class="note">Октомври спрямо септември 2026</span></article>
- <article class="kpi blue"><span class="value" id="hicp-annual">5,9%</span><span class="label">Годишна инфлация · ХИПЦ</span><span class="note">Хармонизиран показател за ЕС</span></article>
- <article class="kpi blue"><span class="value" id="hicp-monthly">+0,7%</span><span class="label">Месечна инфлация · ХИПЦ</span><span class="note">Октомври спрямо септември 2026</span></article>
+<section class="kpi-grid" aria-label="Основни показатели за ноември 2026 г." id="kpi-grid">
+ <article class="kpi red"><span class="value" id="cpi-annual">5,9%</span><span class="label">Годишна инфлация · ИПЦ</span><span class="note" id="cpi-annual-note">Ноември 2026 спрямо ноември 2025</span></article>
+ <article class="kpi red"><span class="value" id="cpi-monthly">+0,3%</span><span class="label">Месечна инфлация · ИПЦ</span><span class="note" id="cpi-monthly-note">Ноември спрямо октомври 2026</span></article>
+ <article class="kpi blue"><span class="value" id="hicp-annual">6,0%</span><span class="label">Годишна инфлация · ХИПЦ</span><span class="note">Хармонизиран показател за ЕС</span></article>
+ <article class="kpi blue"><span class="value" id="hicp-monthly">+0,2%</span><span class="label">Месечна инфлация · ХИПЦ</span><span class="note" id="hicp-monthly-note">Ноември спрямо октомври 2026</span></article>
 </section>
 
 <section class="section">
  <h2 class="section-heading">Какво показват последните данни</h2>
  <div class="insight-grid">
   <article class="insight">
-   <h3>Поскъпването се ускорява през октомври</h3>
-   <p id="insight-monthly">Месечният ИПЦ нараства с 1,2%. Най-силни увеличения са отчетени при облеклото и обувките (7,4%), развлеченията, спорта и културата (7,0%) и образователните услуги (2,5%).</p>
+   <h3 id="insight-monthly-heading">Поскъпването се забавя през ноември</h3>
+   <p id="insight-monthly">Месечният ИПЦ нараства с 0,3%. Най-силни увеличения са отчетени при развлеченията, спорта и културата (2,0%), алкохолните напитки и тютюневите изделия (1,5%) и услугите на ресторанти и хотели (1,2%).</p>
   </article>
   <article class="insight">
    <h3>Годишният ръст остава над този в ЕС</h3>
@@ -183,11 +183,11 @@ h1{font-size:2rem}
   </article>
   <article class="insight">
    <h3>Храните се движат по-умерено</h3>
-   <p id="insight-food">Хранителните продукти и безалкохолните напитки поскъпват с 0,6% за месеца и с 2,0% на годишна база по ИПЦ.</p>
+   <p id="insight-food">Хранителните продукти и безалкохолните напитки се променят с +0,3% за месеца и 2,2% на годишна база по ИПЦ.</p>
   </article>
   <article class="insight">
    <h3>Малката потребителска кошница</h3>
-   <p id="insight-small-basket">Индексът на малката кошница се увеличава с 0,7% за месеца и с 2,4% на годишна база. Той следи кошницата на най-нискодоходните 20% от домакинствата.</p>
+   <p id="insight-small-basket">Индексът на малката кошница се увеличава с +0,7% за месеца и с 2,4% на годишна база. Той следи кошницата на най-нискодоходните 20% от домакинствата.</p>
   </article>
  </div>
 </section>
@@ -198,7 +198,7 @@ h1{font-size:2rem}
  <div class="chart-grid">
   <article class="panel">
    <h3>Годишна инфлация (%)</h3>
-   <p class="sub">ИПЦ и ХИПЦ · януари–октомври 2026 г.</p>
+   <p class="sub">ИПЦ и ХИПЦ · януари–ноември 2026 г.</p>
    <div class="chart" id="annual-chart" aria-live="polite"></div>
    <div class="legend"><span><i class="red"></i>ИПЦ</span><span><i class="blue"></i>ХИПЦ</span></div>
   </article>
@@ -223,6 +223,7 @@ h1{font-size:2rem}
     <tr><td>Август</td><td>+0,6%</td><td>5,1%</td><td>+0,8%</td><td>5,0%</td></tr>
     <tr><td>Септември</td><td>−0,2%</td><td>5,7%</td><td>0,0%</td><td>5,6%</td></tr>
     <tr><td>Октомври</td><td>+1,2%</td><td>6,0%</td><td>+0,7%</td><td>5,9%</td></tr>
+    <tr><td>Ноември</td><td>+0,3%</td><td>5,9%</td><td>+0,2%</td><td>6,0%</td></tr>
    </tbody>
   </table>
  </div>
@@ -231,35 +232,35 @@ h1{font-size:2rem}
 
 <section class="section">
  <h2 class="section-heading">Кои потребителски групи поскъпват най-много</h2>
- <p class="section-intro">Разбивка на националния ИПЦ за октомври 2026 г. Показателят „от началото на годината“ сравнява октомври с декември 2025 г., а годишният — октомври 2026 г. с октомври 2025 г.</p>
+ <p class="section-intro">Разбивка на националния ИПЦ за ноември 2026 г. Показателят „от началото на годината“ сравнява ноември с декември 2025 г., а годишният — ноември 2026 г. с ноември 2025 г.</p>
  <p class="table-hint">Таблицата се плъзга настрани — първата колона остава видима.</p>
  <div class="table-wrap">
   <table id="category-table">
    <thead><tr><th>Потребителска група</th><th>Месечно</th><th>От началото на 2026 г.</th><th>Годишно</th></tr></thead>
    <tbody>
-    <tr><td>Хранителни продукти и безалкохолни напитки</td><td>+0,6%</td><td>+1,8%</td><td>+2,0%</td></tr>
-    <tr><td>Алкохолни напитки и тютюневи изделия</td><td>+1,1%</td><td>+7,1%</td><td>+7,5%</td></tr>
-    <tr><td>Облекло и обувки</td><td>+7,4%</td><td>+2,7%</td><td>+0,3%</td></tr>
-    <tr><td>Жилища, вода, електроенергия, газ и други горива</td><td>+0,3%</td><td>+5,6%</td><td>+5,6%</td></tr>
-    <tr><td>Жилищно обзавеждане и поддържане на дома</td><td>+0,4%</td><td>+0,1%</td><td>+0,1%</td></tr>
-    <tr><td>Здравеопазване</td><td>+0,4%</td><td>+2,9%</td><td>+3,2%</td></tr>
-    <tr><td>Транспорт</td><td>0,0%</td><td>+23,8%</td><td>+26,2%</td></tr>
-    <tr><td>Информация и комуникация</td><td>+0,4%</td><td>+4,2%</td><td>+1,9%</td></tr>
-    <tr><td>Развлечения, спорт и култура</td><td>+7,0%</td><td>+2,2%</td><td>+9,1%</td></tr>
-    <tr><td>Образователни услуги</td><td>+2,5%</td><td>+9,1%</td><td>+9,2%</td></tr>
-    <tr><td>Услуги на ресторанти и хотели</td><td>+0,3%</td><td>+8,8%</td><td>+9,8%</td></tr>
-    <tr><td>Застрахователни и финансови услуги</td><td>+0,7%</td><td>+0,8%</td><td>+1,9%</td></tr>
-    <tr><td>Лични грижи, социална защита и разни стоки и услуги</td><td>+0,4%</td><td>+5,2%</td><td>+5,3%</td></tr>
+    <tr><td>Хранителни продукти и безалкохолни напитки</td><td>+0,3%</td><td>+2,2%</td><td>+2,2%</td></tr>
+    <tr><td>Алкохолни напитки, тютюневи изделия</td><td>+1,5%</td><td>+8,7%</td><td>+9,0%</td></tr>
+    <tr><td>Облекло и обувки</td><td>−0,5%</td><td>+2,2%</td><td>−0,1%</td></tr>
+    <tr><td>Жилища, вода, електроенергия, газ и други горива</td><td>+1,0%</td><td>+6,6%</td><td>+6,6%</td></tr>
+    <tr><td>Жилищно обзавеждане, стоки и услуги за домакинството и за обичайно поддържане на дома</td><td>−1,4%</td><td>−1,3%</td><td>−1,2%</td></tr>
+    <tr><td>Здравеопазване</td><td>+0,4%</td><td>+3,3%</td><td>+3,4%</td></tr>
+    <tr><td>Транспорт</td><td>−1,8%</td><td>+21,5%</td><td>+22,4%</td></tr>
+    <tr><td>Информация и комуникация</td><td>+0,2%</td><td>+4,4%</td><td>+3,3%</td></tr>
+    <tr><td>Развлечения, спорт и култура</td><td>+2,0%</td><td>+4,2%</td><td>+6,9%</td></tr>
+    <tr><td>Образователни услуги</td><td>0,0%</td><td>+9,1%</td><td>+9,2%</td></tr>
+    <tr><td>Услуги на ресторанти и хотели</td><td>+1,2%</td><td>+10,0%</td><td>+10,4%</td></tr>
+    <tr><td>Застрахователни и финансови услуги</td><td>+0,6%</td><td>+1,4%</td><td>+1,5%</td></tr>
+    <tr><td>Лични грижи, социална защита и разни стоки и услуги</td><td>0,0%</td><td>+5,1%</td><td>+4,9%</td></tr>
    </tbody>
   </table>
  </div>
- <p class="table-note">Източник: НСИ, Таблица 1 — индекси на потребителските цени за октомври 2026 г. Изменението в таблицата е изчислено като публикувания индекс минус 100.</p>
+ <p class="table-note">Източник: НСИ, Таблица 1 — индекси на потребителските цени за ноември 2026 г. Изменението в таблицата е изчислено като публикувания индекс минус 100.</p>
 </section>
 
 <section class="section comparison">
  <article class="panel">
   <h2 class="section-heading" style="font-size:1.12rem;margin-bottom:6px">България спрямо ЕС</h2>
-  <p class="section-intro" style="margin:0">Годишна инфлация по ХИПЦ · октомври 2026 г.</p>
+  <p class="section-intro" style="margin:0">Годишна инфлация по ХИПЦ · октомври 2026 г. (последно сравнение с ЕС)</p>
   <div class="compare-bars" id="comparison-bars">
    <div class="compare-row"><span>България</span><div class="compare-track"><div class="compare-fill bulgaria" style="width:73.75%"></div></div><strong>5,9%</strong></div>
    <div class="compare-row"><span>ЕС (27)</span><div class="compare-track"><div class="compare-fill" style="width:50%"></div></div><strong>4,0%</strong></div>
@@ -271,10 +272,10 @@ h1{font-size:2rem}
   <h2 class="section-heading" style="font-size:1.12rem;margin-bottom:6px">Натрупано поскъпване</h2>
   <p class="section-intro" style="margin:0 0 12px">Изменение на общия ценови индекс за посочения период.</p>
   <div class="kpi-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:0">
-   <div class="kpi"><span class="value" id="cpi-3y">13,7%</span><span class="label">ИПЦ · последните 3 години</span><span class="note">Октомври 2026 спрямо октомври 2023</span></div>
-   <div class="kpi"><span class="value" id="cpi-5y">41,5%</span><span class="label">ИПЦ · последните 5 години</span><span class="note">Октомври 2026 спрямо октомври 2021</span></div>
-   <div class="kpi"><span class="value" id="hicp-3y">12,2%</span><span class="label">ХИПЦ · последните 3 години</span><span class="note">Октомври 2026 спрямо октомври 2023</span></div>
-   <div class="kpi"><span class="value" id="hicp-5y">36,4%</span><span class="label">ХИПЦ · последните 5 години</span><span class="note">Октомври 2026 спрямо октомври 2021</span></div>
+   <div class="kpi"><span class="value" id="cpi-3y">13,7%</span><span class="label">ИПЦ · последните 3 години</span><span class="note">Ноември 2026 спрямо ноември 2023</span></div>
+   <div class="kpi"><span class="value" id="cpi-5y">40,0%</span><span class="label">ИПЦ · последните 5 години</span><span class="note">Ноември 2026 спрямо ноември 2021</span></div>
+   <div class="kpi"><span class="value" id="hicp-3y">12,1%</span><span class="label">ХИПЦ · последните 3 години</span><span class="note">Ноември 2026 спрямо ноември 2023</span></div>
+   <div class="kpi"><span class="value" id="hicp-5y">35,3%</span><span class="label">ХИПЦ · последните 5 години</span><span class="note">Ноември 2026 спрямо ноември 2021</span></div>
   </div>
  </article>
 </section>
@@ -284,7 +285,7 @@ h1{font-size:2rem}
  <div class="method-grid">
   <article class="method"><h3>Индекс на потребителските цени · ИПЦ</h3><p>Официалният национален измерител на инфлацията. Отразява паричните потребителски разходи на резидентните български домакинства на територията на страната. Теглата следват структурата на разходите на домакинствата.</p></article>
   <article class="method"><h3>Хармонизиран индекс · ХИПЦ</h3><p>Сравнима мярка за инфлацията в държавите от ЕС. Използва хармонизирани определения и обхват, включително разходите на нерезидентни и институционални домакинства на територията на страната.</p></article>
-  <article class="method"><h3>Индекс на малката кошница · ИЦМК</h3><p>Проследява ценовото изменение на потребителската кошница за най-нискодоходните 20% от резидентните български домакинства. За октомври 2026 г. годишното изменение е 2,4%.</p></article>
+  <article class="method"><h3>Индекс на малката кошница · ИЦМК</h3><p>Проследява ценовото изменение на потребителската кошница за най-нискодоходните 20% от резидентните български домакинства. За ноември 2026 г. годишното изменение е 2,4%.</p></article>
  </div>
  <div class="callout" style="margin-top:13px">
   <strong>Методологична промяна от 2026 г.</strong> От януари 2026 г. НСИ използва базисна 2025=100 и новата класификация ECOICOP v2 за ИПЦ, ХИПЦ и ИЦМК. Хазартните игри са включени в група „Развлечения, спорт и култура“. При сравнения с по-ранни периоди трябва да се отчита тази промяна.
@@ -304,7 +305,7 @@ h1{font-size:2rem}
 <section class="section">
  <h2 class="section-heading">Първични източници и методология</h2>
  <ul class="sources" id="source-list">
-  <li><a href="https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-9216">НСИ: окончателни данни за октомври 2026 г.</a></li>
+  <li><a href="https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-noemvri-2026-godina-9252">НСИ: окончателни данни за ноември 2026 г.</a></li>
   <li><a href="https://www.nsi.bg/sites/default/files/files/metadata/CPI_methodology_2026-BG.pdf">НСИ: методология на ИПЦ, актуализирана март 2026 г.</a></li>
   <li><a href="https://www.nsi.bg/sites/default/files/files/metadata/HICP_methodology_2026_BG.pdf">НСИ: методология на ХИПЦ, актуализирана март 2026 г.</a></li>
   <li><a href="https://www.nsi.bg/metadata/indeksi-na-potrebitelskite-ceni-ipc-57">НСИ: метаданни за индексите на потребителските цени</a></li>
@@ -399,7 +400,7 @@ function monthlyChart(hostId,points){
 }
 function render(data){
  var latest=data.latest,period=monthName(data.latest_period);
- $("period-label").textContent=period;
+ $("period-label").textContent=period;var cap=period.charAt(0).toUpperCase()+period.slice(1);var prev=new Date(data.latest_period+"-01T00:00:00Z");prev.setUTCMonth(prev.getUTCMonth()-1);var prevName=monthName(prev.toISOString().slice(0,7)).replace(/ г\.$/,"");var yearAgo=(Number(data.latest_period.slice(0,4))-1);$("kpi-grid").setAttribute("aria-label","Основни показатели за "+period);$("cpi-annual-note").textContent=cap+" спрямо "+period.split(" ")[0]+" "+yearAgo;$("cpi-monthly-note").textContent=cap.split(" ")[0]+" спрямо "+prevName;$("hicp-monthly-note").textContent=cap.split(" ")[0]+" спрямо "+prevName;$("insight-monthly-heading").textContent="Поскъпването през "+period.split(" ")[0];
  $("cpi-annual").textContent=pct(latest.cpi.annual,false);
  $("cpi-monthly").textContent=pct(latest.cpi.monthly,true);
  $("hicp-annual").textContent=pct(latest.hicp.annual,false);

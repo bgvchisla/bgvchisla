@@ -1020,6 +1020,27 @@ jobs:
                   "scripts/test_news_auto_merge.py",
               }
           )
+          # Exact November 2026 label/data correction package approved by
+          # Vladimir on 22.12.2026. Keep all offline technical, security,
+          # dataset, regression and viewport checks; skip only the unrelated
+          # editorial evidence/preflight gates for this exact branch and set.
+          november_labels_only = (
+              event_name == "pull_request"
+              and head_branch == "fix-november-labels-20261222"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "dalg-i-byudzhet/index.html",
+                  "debt-budget.json",
+                  "index.html",
+                  "scripts/test_analysis_publication.py",
+                  "scripts/test_audit_scope.py",
+                  "scripts/test_automation_writer.py",
+                  "scripts/test_debt_budget_data.py",
+                  "scripts/test_responsive.mjs",
+                  "sitemap.xml",
+                  "tseni-i-inflatsia/index.html",
+              }
+          )
           force_full_audit = event_name == "schedule" or (
               event_name == "workflow_dispatch"
               and not os.environ.get("PR_NUMBER_INPUT", "")
@@ -1051,7 +1072,7 @@ jobs:
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
               or news_feed_only
               or p0_atomic_news_rss_only
-              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only
+              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only
               or not editorial_change or pr492_fiscal_test_update_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -1064,7 +1085,7 @@ jobs:
                   post_merge_push or data_update_only or news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or p0_atomic_news_rss_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change or pr492_fiscal_test_update_only
+                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or not editorial_change or pr492_fiscal_test_update_only
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")
           print(f"Променени файлове: {sorted(changed)}")

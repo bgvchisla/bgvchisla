@@ -67,10 +67,10 @@ class DebtBudgetResourceTests(unittest.TestCase):
         )
         self.assertEqual(reported["balance_mio_eur"], -3669.2)
         self.assertEqual(reported["interest_payments_kfp_mio_eur"], 974.5)
-        self.assertEqual(preliminary["period"], "2026-10")
-        self.assertEqual(preliminary["balance_mio_eur"], -5200.0)
-        self.assertEqual(preliminary["balance_pct_forecast_gdp"], -4.0)
-        self.assertIsNone(preliminary["revenue_mio_eur"])
+        self.assertEqual(preliminary["period"], "2026-11")
+        self.assertEqual(preliminary["balance_mio_eur"], -5000.0)
+        self.assertEqual(preliminary["balance_pct_forecast_gdp"], -3.8)
+        self.assertEqual(preliminary["revenue_mio_eur"], 42300.0)
         self.assertIn("Предварителна", preliminary["status"])
 
     def test_forecasts_keep_kfp_and_esa2010_series_separate(self):
