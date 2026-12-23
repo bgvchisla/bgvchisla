@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T15:31:12.272753+00:00",
-  "last_checked_at": "2026-12-23T15:31:12.272768+00:00",
+  "updated_at": "2026-12-23T15:51:05.795239+00:00",
+  "last_checked_at": "2026-12-23T15:51:05.795257+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "София може да обяви поръчката за метрото към „Студентски град“ през 2027 г.",
+      "summary": "Столична община може да обяви през 2027 г. обществената поръчка за изграждане на разширението на втората метролиния към „Студентски град“, ако бъде осигурено необходимото финансиране. Идейният проект за близо петкилометровото трасе с пет подземни станции се оч",
+      "url": "https://www.economic.bg/bg/a/view/sofija-moje-da-objavi-porychkata-za-metroto-kym-studentski-grad-prez-2027-g",
+      "published": "2026-12-23T15:46:42+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 61,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Myanmar military announces Christmas ceasefire",
+      "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military have yet to declare their position on the ceasefire.",
+      "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T15:46:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of wh",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "published": "2026-12-23T15:37:13+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -292,7 +349,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Pakistan's mineral ambitions hampered by division, violence",
-      "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+      "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
       "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-23T14:15:00+00:00",
       "feed_id": "dw-world",
@@ -443,7 +500,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T13:37:26+00:00",
@@ -537,6 +594,25 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T13:25:05+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "The Guardian – World",
       "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
       "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain tow",
@@ -582,13 +658,13 @@
       "published": "2026-12-23T12:38:02+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -601,13 +677,13 @@
       "published": "2026-12-23T12:37:45+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 37,
+      "priority_score": 36,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 74,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -620,13 +696,13 @@
       "published": "2026-12-23T12:36:17+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -639,14 +715,33 @@
       "published": "2026-12-23T12:35:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T12:30:29+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -1236,101 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
-      "summary": "Former US energy diplomat Amos Hochstein told Euronews that Iran will not give up the crucial waterway, and that Hormuz is \"open\" only because of a large US military presence.",
-      "url": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-      "published": "2026-12-23T09:56:48+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-      "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the European Commission disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms included in their national recovery",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-      "published": "2026-12-23T09:53:25+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 43,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 54,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Factsheet: Europe chooses science - 2026 in review",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-      "published": "2026-12-23T09:26:54+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Изкуственият интелект пренарежда офис пазара в София",
-      "summary": "Изкуственият интелект ще пренареди офис пазара в София през 2027 г., прогнозира Cushman & Wakefield | Forton. IT и аутсорсинг компаниите ще губят тежест като двигател на търсенето, а професионалните услуги, здравеопазването, финансите и търговията на едро мога",
-      "url": "https://www.economic.bg/bg/a/view/izkustvenijat-intelekt-prenarejda-ofis-pazara-v-sofija",
-      "published": "2026-12-23T09:26:35+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Factsheet: A strong Europe in a volatile world",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-      "published": "2026-12-23T09:25:58+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
       }
     }
   ],
