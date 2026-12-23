@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T22:40:30.372925+00:00",
-  "last_checked_at": "2026-12-23T22:40:30.372942+00:00",
+  "updated_at": "2026-12-23T22:51:06.478254+00:00",
+  "last_checked_at": "2026-12-23T22:51:06.478270+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
+      "summary": "Santa Claus is making his final preparations for his traditional Christmas Eve journey around the world. In the snow-covered landscapes of Rovaniemi, in Finnish Lapland, Father Christmas is feeding his reindeer and taking sleigh rides ahead of the big night.",
+      "url": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home",
+      "published": "2026-12-23T22:40:38+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -64,7 +83,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks,",
+      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
       "published": "2026-12-23T22:12:05+00:00",
       "feed_id": "guardian-world",
@@ -1052,7 +1071,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomi",
+      "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoo",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
       "published": "2026-12-23T14:00:37+00:00",
       "feed_id": "guardian-world",
@@ -1313,34 +1332,19 @@
         "timeliness": 92,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Биткойнът се готви за една последна възможна криза тази година",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441413-bitkoynat-se-gotvi-za-edna-posledna-vazmozhna-kriza-tazi-godina",
-      "published": "2026-12-23T12:06:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 18,
     "total": 21,
     "failures": [
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "feed": "un-geneva-press",
+        "error": "Remote end closed connection without response"
       },
       {
         "feed": "politico-europe",
