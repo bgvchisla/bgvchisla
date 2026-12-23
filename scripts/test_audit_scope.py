@@ -110,7 +110,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"sitemap.xml"',
         ):
             self.assertIn(required, self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or not editorial_change", self.workflow)
         self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
@@ -145,7 +145,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("changed == ci_policy_files", self.workflow)
         self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
-        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or not editorial_change", self.workflow)
+        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
@@ -299,3 +299,14 @@ class EditorialAuditScopeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+    def test_november_labels_exception_matches_complete_file_set_only(self):
+        self.assertIn("november_labels_only = (", self.workflow)
+        self.assertIn('head_branch == "fix-november-labels-20261222"', self.workflow)
+        expected = ('.github/workflows/audit-analysis-evidence.yml', 'dalg-i-byudzhet/index.html', 'debt-budget.json', 'index.html', 'scripts/test_analysis_publication.py', 'scripts/test_audit_scope.py', 'scripts/test_debt_budget_data.py', 'scripts/test_responsive.mjs', 'sitemap.xml', 'tseni-i-inflatsia/index.html')
+        block = self.workflow.split("november_labels_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or november_labels_only", self.workflow)
+
