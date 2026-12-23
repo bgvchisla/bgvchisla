@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T15:01:39.486579+00:00",
-  "last_checked_at": "2026-12-23T15:01:39.486597+00:00",
+  "updated_at": "2026-12-23T15:20:33.268235+00:00",
+  "last_checked_at": "2026-12-23T15:20:33.268252+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "От петия опит: НКЖИ възложи модернизацията на жп участъка Ямбол – Зимница",
+      "summary": "След четири неуспешни обществени поръчки Национална компания „Железопътна инфраструктура“ (НКЖИ) най-накрая успя да възложи модернизацията на жп участъка Ямбол – Зимница, при гара Завой. Договорът на стойност над 13.6 млн. евро без ДДС е подписан на 30 ноември",
+      "url": "https://www.economic.bg/bg/a/view/nkji-vyzloji-modernizacijata-na-jp-uchastyka-jambol-zimnica",
+      "published": "2026-12-23T15:06:10+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Трейдър: 2026 г. мина под знака на корекциите – късите продажби изпревариха дългите стратегии",
+      "summary": "",
+      "url": "https://www.investor.bg/a/461-bloomberg-tv/441428-treydar-2026-g-mina-pod-znaka-na-korektsiite-kasite-prodazhbi-izprevariha-dalgite-strategii",
+      "published": "2026-12-23T15:03:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -43,6 +81,25 @@
     },
     {
       "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries c",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "published": "2026-12-23T14:57:51+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Турция ще продаде военен кораб и системи за защита от дронове на Румъния",
       "summary": "",
@@ -58,6 +115,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to",
+      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+      "published": "2026-12-23T14:53:08+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -196,9 +272,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Balochistan attack hits Pakistan's mineral ambitions",
+      "title": "Pakistan's mineral ambitions hampered by division, violence",
       "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
-      "url": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-23T14:15:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -555,44 +631,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-      "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been tra",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "published": "2026-12-23T12:33:43+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
-      "summary": "State broadcaster RTVE announces country is pulling out of event for second consecutive year as a protest Spain will not take part in next year’s Eurovision song contest in protest at Israel’s participation in the event, the state broadcaster RTVE has said. Sp",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
-      "published": "2026-12-23T12:28:34+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Economic.bg",
       "title": "АПИ получи €500 млн. за разплащане на стари задължения към строителите",
@@ -620,13 +658,13 @@
       "published": "2026-12-23T12:14:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -639,13 +677,13 @@
       "published": "2026-12-23T12:11:39+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -658,13 +696,13 @@
       "published": "2026-12-23T12:09:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -677,13 +715,13 @@
       "published": "2026-12-23T12:08:24+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -702,7 +740,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -715,13 +753,13 @@
       "published": "2026-12-23T12:03:53+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 44,
+      "priority_score": 43,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 42,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1283,44 +1321,6 @@
       "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
       "published": "2026-12-23T09:25:58+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Factsheet: EU Solidarity in action in 2026",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-      "published": "2026-12-23T09:24:33+00:00",
-      "feed_id": "commission-press",
-      "publisher": "Европейска комисия",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Европейска комисия",
-      "title": "Factsheet: A safe, fair and sovereign digital Europe",
-      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A safe, fair and sovereign digital Europe Factsheet: A safe, fair and sovereign digital Europe",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
-      "published": "2026-12-23T09:23:43+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
       "priority_score": 28,
