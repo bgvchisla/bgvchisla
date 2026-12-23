@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T21:51:07.688155+00:00",
-  "last_checked_at": "2026-12-23T21:51:07.688172+00:00",
+  "updated_at": "2026-12-23T22:20:43.600345+00:00",
+  "last_checked_at": "2026-12-23T22:20:43.600358+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+      "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks,",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "published": "2026-12-23T22:12:05+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -164,13 +183,13 @@
       "published": "2026-12-23T19:18:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -189,7 +208,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1313,31 +1332,16 @@
         "timeliness": 92,
         "source_reliability": 99
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Serbia's Student List nominates economics professor as prime minister",
-      "summary": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
-      "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-23T11:56:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 18,
     "total": 21,
     "failures": [
+      {
+        "feed": "parliament-news",
+        "error": "<urlopen error timed out>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
