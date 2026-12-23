@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T12:50:39.198526+00:00",
-  "last_checked_at": "2026-12-23T12:50:39.198542+00:00",
+  "updated_at": "2026-12-23T13:01:19.700707+00:00",
+  "last_checked_at": "2026-12-23T13:01:19.700722+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Турция готви парична награда за подаден сигнал за финансови престъпления",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441417-turtsiya-gotvi-parichna-nagrada-za-podaden-signal-za-finansovi-prestapleniya",
+      "published": "2026-12-23T13:00:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -778,7 +797,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -791,13 +810,13 @@
       "published": "2026-12-23T09:56:48+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 30,
+      "priority_score": 29,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -810,13 +829,13 @@
       "published": "2026-12-23T09:53:25+00:00",
       "feed_id": "commission-press",
       "publisher": "Европейска комисия",
-      "priority_score": 44,
+      "priority_score": 43,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 54,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 99
       }
     },
@@ -1241,9 +1260,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Hollywood monument Clint Eastwood has died",
-      "summary": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
-      "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+      "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+      "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+      "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-23T07:57:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "България получава последните 1.8 млрд. евро по ПВУ",
-      "summary": "Днес, 23 декември, България ще получи последното, пето плащане по Плана за възстановяване и устойчивост (ПВУ) на стойност 1.762 млрд. евро. Това обяви министър-председателят Румен Радев преди началото на редовното правителствено заседание в сряда. Само за няко",
-      "url": "https://www.economic.bg/bg/a/view/bylgarija-poluchava-poluchava-poslednite-1-8-mlrd-evro-po-pvu",
-      "published": "2026-12-23T07:34:42+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 74,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
       }
     }
   ],
