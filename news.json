@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T18:50:46.198447+00:00",
-  "last_checked_at": "2026-12-23T18:50:46.198462+00:00",
+  "updated_at": "2026-12-23T19:01:11.954671+00:00",
+  "last_checked_at": "2026-12-23T19:01:11.954682+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Дъщерното на \"Пейсера\" „Колектив Пропъртис“ е привлякло 315 хил. евро от „Витоша Венчърс\"",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441433-dashternoto-na-peysera-kolektiv-propartis-e-privlyaklo-315-hil-evro-ot-vitosha-venchars",
+      "published": "2026-12-23T18:52:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Latest news bulletin | December 23rd, 2026 – Midday",
-      "summary": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday",
-      "published": "2026-12-23T11:00:16+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
