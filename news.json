@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T21:10:42.241687+00:00",
-  "last_checked_at": "2026-12-23T21:10:42.241710+00:00",
+  "updated_at": "2026-12-23T21:31:19.173310+00:00",
+  "last_checked_at": "2026-12-23T21:31:19.173327+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Ukraine: Christmas holiday ceasefire goes into effect",
+      "summary": "A much-awaited Christmas ceasefire is set to go into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital Kyiv.",
+      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T21:24:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -82,8 +101,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service Space X said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite in October over suspected unauthorised drone use. The restrictions",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite in October over suspected unauthorised drone use. The restrictions h",
       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
       "published": "2026-12-23T19:28:27+00:00",
       "feed_id": "guardian-world",
@@ -183,13 +202,13 @@
       "published": "2026-12-23T18:16:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -202,13 +221,13 @@
       "published": "2026-12-23T18:15:12+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Съвет на Европейския съюз",
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
-      "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2747 of 14 December 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-      "published": "2026-12-23T11:53:00+00:00",
-      "feed_id": "council-press",
-      "publisher": "Съвет на ЕС",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 99
       }
     }
   ],
