@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T01:10:32.768416+00:00",
-  "last_checked_at": "2026-12-23T01:10:32.768433+00:00",
+  "updated_at": "2026-12-23T02:20:48.299002+00:00",
+  "last_checked_at": "2026-12-23T02:20:48.299017+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "summary": "Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break a",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "published": "2026-12-23T02:12:44+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 43,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -107,13 +126,13 @@
       "published": "2026-12-22T23:00:15+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -126,13 +145,13 @@
       "published": "2026-12-22T22:52:59+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -145,13 +164,13 @@
       "published": "2026-12-22T22:22:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -164,13 +183,13 @@
       "published": "2026-12-22T22:17:03+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "България отново е първа в ЕС по поскъпване на горивата",
-      "summary": "България отново оглави класацията на Европейския съюз (ЕС) по поскъпване на горивата въпреки забавянето в темпа на растеж. Данните на европейската статистическа служба Евростат за ноември сочат, че тогава цените на горивата и смазочните материали за личен тран",
-      "url": "https://www.economic.bg/bg/a/view/bylgarija-otnovo-e-pyrva-v-es-po-poskypvane-na-gorivata",
-      "published": "2026-12-22T14:48:00+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 43,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
       }
     }
   ],
