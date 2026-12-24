@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T07:50:34.729970+00:00",
-  "last_checked_at": "2026-12-24T07:50:34.729987+00:00",
+  "updated_at": "2026-12-24T08:01:30.852171+00:00",
+  "last_checked_at": "2026-12-24T08:01:30.852185+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Съвет на Европейския съюз",
+      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+      "summary": "Statement by the President of the European Council, the President of the European Commission, the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Pola",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "published": "2026-12-24T07:55:00+00:00",
+      "feed_id": "council-press",
+      "publisher": "Съвет на ЕС",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 99
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -202,13 +221,13 @@
       "published": "2026-12-24T04:56:33+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -221,13 +240,13 @@
       "published": "2026-12-24T04:50:47+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -734,13 +753,13 @@
       "published": "2026-12-23T19:55:03+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 34,
+      "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1309,25 +1328,6 @@
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Турция ще продаде военен кораб и системи за защита от дронове на Румъния",
-      "summary": "",
-      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441430-turtsiya-shte-prodade-voenen-korab-i-sistemi-za-zashtita-ot-dronove-na-rumaniya",
-      "published": "2026-12-23T14:56:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
