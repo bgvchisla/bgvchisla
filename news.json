@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T23:50:33.220536+00:00",
-  "last_checked_at": "2026-12-23T23:50:33.220552+00:00",
+  "updated_at": "2026-12-24T00:11:01.972300+00:00",
+  "last_checked_at": "2026-12-24T00:11:01.972314+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T23:54:02+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -278,13 +297,13 @@
       "published": "2026-12-23T20:55:41+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T12:36:17+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
