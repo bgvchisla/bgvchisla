@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T13:10:49.507303+00:00",
-  "last_checked_at": "2026-12-24T13:10:49.507317+00:00",
+  "updated_at": "2026-12-24T13:31:24.630946+00:00",
+  "last_checked_at": "2026-12-24T13:31:24.630954+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:27:00+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -20,6 +39,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, a",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published": "2026-12-24T13:07:52+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -176,25 +214,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, a",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "published": "2026-12-24T12:42:38+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -257,25 +276,6 @@
       "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
       "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:22:55+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:14:10+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -506,13 +506,13 @@
       "published": "2026-12-24T10:30:31+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -531,7 +531,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -550,7 +550,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 54,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
