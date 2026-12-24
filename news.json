@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T16:31:04.804992+00:00",
-  "last_checked_at": "2026-12-24T16:31:04.805006+00:00",
+  "updated_at": "2026-12-24T16:50:55.234123+00:00",
+  "last_checked_at": "2026-12-24T16:50:55.234137+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:40:54+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -424,8 +443,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
-      "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks,",
+      "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+      "summary": "Proposal for extension of 48-hour Christmas truces comes as each side says the other has carried out military attacks The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended",
       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "published": "2026-12-24T13:52:43+00:00",
       "feed_id": "guardian-world",
@@ -664,25 +683,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:32:00+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
       }
