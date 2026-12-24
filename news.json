@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T00:31:17.633340+00:00",
-  "last_checked_at": "2026-12-24T00:31:17.633356+00:00",
+  "updated_at": "2026-12-24T00:50:49.856257+00:00",
+  "last_checked_at": "2026-12-24T00:50:49.856274+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
+      "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email , free app or daily news podcast A man previously charged with murdering teenage",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+      "published": "2026-12-24T00:40:01+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -246,7 +265,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -259,13 +278,13 @@
       "published": "2026-12-23T21:43:40+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-      "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a yo",
-      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-      "published": "2026-12-23T12:38:02+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
