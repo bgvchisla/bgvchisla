@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T13:50:33.699331+00:00",
-  "last_checked_at": "2026-12-24T13:50:33.699348+00:00",
+  "updated_at": "2026-12-24T14:01:46.112312+00:00",
+  "last_checked_at": "2026-12-24T14:01:46.112326+00:00",
   "items": [
     {
       "section": "europe",
@@ -48,6 +48,25 @@
       "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T13:27:00+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:22:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -455,7 +474,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -468,13 +487,13 @@
       "published": "2026-12-24T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -493,7 +512,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1050,13 +1069,13 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her po",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "published": "2026-12-24T02:00:38+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
+      "source": "BBC News – Свят",
+      "title": "Watch: Santa's many faces and festivities around the world",
+      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T02:57:57+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
       "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1064,6 +1083,25 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 92,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her po",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "published": "2026-12-24T02:00:38+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 21,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "published": "2026-12-23T20:55:41+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "El Nino fueled mudslides kill dozens in Peru",
-      "summary": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.",
-      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-23T20:33:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
