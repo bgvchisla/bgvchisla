@@ -116,6 +116,7 @@ try {
           return {
             id,
             dividerPresent: dividerIndex >= 0,
+            totalCount: articles.length,
             leadCount: leadChildren.length,
             publicationTimes,
             leadAgeHours,
@@ -175,8 +176,12 @@ try {
         assert.equal(section.freshnessNotePresent, true,
           viewport.name + ": missing notice when a populated feed has no story within the 18-hour lead window");
       }
-      assert.ok(section.dividerPresent,
-        viewport.name + ": " + section.id + " must visibly separate additional headlines");
+      // The divider only exists when there are headlines beyond the lead
+      // window; a quiet section with 10 or fewer stories has nothing to separate.
+      if (section.totalCount > 10) {
+        assert.ok(section.dividerPresent,
+          viewport.name + ": " + section.id + " must visibly separate additional headlines");
+      }
       assert.ok(section.leadCount <= 10,
         viewport.name + ": " + section.id + " has an invalid lead-headline count");
       assert.ok(section.publicationTimes.every(Number.isFinite),
