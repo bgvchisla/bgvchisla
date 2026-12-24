@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T16:11:22.850439+00:00",
-  "last_checked_at": "2026-12-24T16:11:22.850447+00:00",
+  "updated_at": "2026-12-24T16:31:04.804992+00:00",
+  "last_checked_at": "2026-12-24T16:31:04.805006+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Three dead, seven injured in Damascus taxi explosion",
+      "summary": "The bombing occurred on Christmas Eve, and no group has claimed responsibility for it so far.",
+      "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+      "published": "2026-12-24T16:29:22+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+      "summary": "Some Damascus locals say the scaled-back celebrations come against the backdrop of the insecurity that Syrian Christians have faced in recent times.",
+      "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+      "published": "2026-12-24T16:11:33+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -411,13 +449,13 @@
       "published": "2026-12-24T13:27:00+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -430,13 +468,13 @@
       "published": "2026-12-24T13:22:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1266,13 +1304,13 @@
       "published": "2026-12-24T04:17:18+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1283,44 +1321,6 @@
       "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T04:06:39+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "US, China extend trade truce by six months amid AI chip tensions",
-      "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
-      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-24T03:37:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T03:20:17+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 21,
