@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T07:10:46.614927+00:00",
-  "last_checked_at": "2026-12-25T07:10:46.614944+00:00",
+  "updated_at": "2026-12-25T07:31:09.558389+00:00",
+  "last_checked_at": "2026-12-25T07:31:09.558405+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+      "summary": "More than 7,400 flights were delayed and 749 cancelled nationwide on Thursday, as a Delta plane slid off a snowy runway in Minneapolis. Forecasters warn that heavy snow, rain, and flooding will persist across the Great Lakes and the eastern US.",
+      "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+      "published": "2026-12-25T07:28:53+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "Economic.bg",
@@ -183,13 +202,13 @@
       "published": "2026-12-25T04:29:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -202,13 +221,13 @@
       "published": "2026-12-25T04:15:30+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -430,13 +449,13 @@
       "published": "2026-12-24T19:30:36+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -449,13 +468,13 @@
       "published": "2026-12-24T19:16:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 34,
+      "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Швейцария иска да намали скоростта по магистралите до 80 км/ч",
-      "summary": "Цената на дизела на моменти надхвърля 2 евро за литър от началото на войната с Иран и мащабната блокада на Ормузкия проток. На 23 декември в Швейцария литър дизел струва средно 1.79 швейцарски франка (1.93 евро), а цената на бензина е 1.79 евро за литър, пише",
-      "url": "https://www.economic.bg/bg/a/view/shvejcarija-iska-da-namali-skorostta-po-magistralite-do-80-km-ch",
-      "published": "2026-12-24T11:00:43+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
