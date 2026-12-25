@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T14:50:48.078097+00:00",
-  "last_checked_at": "2026-12-25T14:50:48.078112+00:00",
+  "updated_at": "2026-12-25T15:10:47.689900+00:00",
+  "last_checked_at": "2026-12-25T15:10:47.689912+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "King Charles III leads royal family at Sandringham Christmas service",
+      "summary": "King Charles III leads the royal family at Sandringham’s Christmas service, while Queen Camilla misses the event as she recovers from seasonal flu.",
+      "url": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
+      "published": "2026-12-25T15:00:53+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Economic.bg",
+      "title": "Колко уязвимо е дигиталното банкиране в ерата на AI?",
+      "summary": "Докато изкуственият интелект се развива с главоломна скорост, нововъзникващите заплахи за киберсигурността засилват тревогите за сигурността на дигиталната инфраструктура, върху която се основават онлайн банкирането, криптовалутите и по-широката финансова сист",
+      "url": "https://www.economic.bg/bg/a/view/kolko-ujazvimo-e-digitalnoto-bankirane-v-erata-na-ai",
+      "published": "2026-12-25T15:00:10+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” during his traditional Christmas message while reiterating warnings over the risks associated with artifi",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "published": "2026-12-25T14:57:53+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -271,6 +328,25 @@
     },
     {
       "section": "europe",
+      "source": "Euronews",
+      "title": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
+      "summary": "Pope Leo XIV leads Christmas Eve Mass at St Peter's Basilica, urging hope, solidarity and compassion, and calling for Christmas peace worldwide.",
+      "url": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace",
+      "published": "2026-12-25T11:59:56+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
       "source": "The Guardian – World",
       "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
       "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in",
@@ -278,13 +354,13 @@
       "published": "2026-12-25T11:58:39+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -297,13 +373,13 @@
       "published": "2026-12-25T11:56:56+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -406,7 +482,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-      "summary": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+      "summary": "A Christmas ceasefire was still holding as of Friday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
       "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-25T10:03:00+00:00",
       "feed_id": "dw-world",
@@ -419,6 +495,25 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
+      "summary": "Relatives of fallen Ukrainian soldiers gathered at a Lviv cemetery on Christmas Eve, honouring loved ones amid a fragile Ukraine-Russia ceasefire.",
+      "url": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
+      "published": "2026-12-25T09:59:02+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 91
       }
     },
     {
@@ -791,13 +886,13 @@
       "published": "2026-12-25T02:59:32+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1226,101 +1321,6 @@
       "summary": "Some Damascus locals say the scaled-back celebrations come against the backdrop of the insecurity that Syrian Christians have faced in recent times.",
       "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
       "published": "2026-12-24T16:11:33+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Why the AfD wants to unravel the COVID debate again",
-      "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.",
-      "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-24T16:05:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Щатските индекси започват с ръст по-кратката сесия заради Бъдни вечер*",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441458-shtatskite-indeksi-zapochvat-s-rast-po-kratkata-sesiya-zaradi-badni-vecher",
-      "published": "2026-12-24T15:38:50+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:31:12+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods",
-      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "published": "2026-12-24T15:23:55+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-      "summary": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people.",
-      "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
-      "published": "2026-12-24T15:21:07+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 21,
