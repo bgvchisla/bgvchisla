@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T07:50:58.736601+00:00",
-  "last_checked_at": "2026-12-25T07:50:58.736610+00:00",
+  "updated_at": "2026-12-25T08:10:31.710678+00:00",
+  "last_checked_at": "2026-12-25T08:10:31.710693+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
+      "summary": "NORAD’s Christmas tradition continues as volunteers in Colorado track Santa’s global journey, logging billions of gifts delivered in real time.",
+      "url": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts",
+      "published": "2026-12-25T08:05:21+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the conti",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "published": "2026-12-25T08:00:47+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -164,13 +202,13 @@
       "published": "2026-12-25T05:00:46+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -183,13 +221,13 @@
       "published": "2026-12-25T05:00:43+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -430,13 +468,13 @@
       "published": "2026-12-24T19:53:56+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Удължаването на търговското примирие между САЩ и Китай подкрепи азиатските борси",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441453-udalzhavaneto-na-targovskoto-primirie-mezhdu-sasht-i-kitay-podkrepi-aziatskite-borsi",
-      "published": "2026-12-24T11:31:23+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-      "summary": "Christmas shopping is underway across Tehran, attracting both Christian and Muslim customers seeking trees, ornaments, wreaths and Father Christmas figurines. The seasonal demand reflects the growing appeal of Christmas traditions beyond Iran’s Christian commu",
-      "url": "https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran",
-      "published": "2026-12-24T11:14:33+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
