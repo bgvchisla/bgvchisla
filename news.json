@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T04:31:33.842186+00:00",
-  "last_checked_at": "2026-12-25T04:31:33.842201+00:00",
+  "updated_at": "2026-12-25T05:10:57.813052+00:00",
+  "last_checked_at": "2026-12-25T05:10:57.813066+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "published": "2026-12-25T05:00:46+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire vill",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "published": "2026-12-25T05:00:43+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -430,13 +468,13 @@
       "published": "2026-12-24T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -449,13 +487,13 @@
       "published": "2026-12-24T16:58:08+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -468,13 +506,13 @@
       "published": "2026-12-24T16:40:54+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1294,48 +1332,10 @@
         "timeliness": 82,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
-      "summary": "Iran's Revolutionary Guards also announced in the early hours of Thursday the \"destruction of the fourth unmanned US vessel\" in the Strait of Hormuz.",
-      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
-      "published": "2026-12-24T09:28:07+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Може ли Европа да защити отбранителната си индустрия от руски саботажи?",
-      "summary": "Докато пълномащабната руска инвазия в Украйна продължава, европейската отбранителна индустрия се оказва на фронтовата линия на друг вид война – кампания от саботажи на европейска територия, зад които се подозира, че стои Русия. Поредица от инциденти, насочени",
-      "url": "https://www.economic.bg/bg/a/view/moje-li-evropa-da-zashtiti-otbranitelnata-si-industrija-ot-ruski-sabotaji",
-      "published": "2026-12-24T09:00:35+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 18,
     "total": 21,
     "failures": [
       {
@@ -1345,6 +1345,10 @@
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "feed": "federal-reserve",
+        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
