@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T10:20:54.683194+00:00",
-  "last_checked_at": "2026-12-25T10:20:54.683208+00:00",
+  "updated_at": "2026-12-25T10:50:38.848737+00:00",
+  "last_checked_at": "2026-12-25T10:50:38.848749+00:00",
   "items": [
     {
       "section": "europe",
@@ -55,6 +55,25 @@
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Китайските фондови пазари изпратиха най-лошата си седмица от месеци",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441467-kitayskite-fondovi-pazari-izpratiha-nay-loshata-si-sedmitsa-ot-mesetsi",
+      "published": "2026-12-25T09:49:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
@@ -183,13 +202,13 @@
       "published": "2026-12-25T07:28:53+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1310,25 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:35:23+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 95
       }
