@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T09:11:13.104876+00:00",
-  "last_checked_at": "2026-12-25T09:11:13.104893+00:00",
+  "updated_at": "2026-12-25T09:31:26.760618+00:00",
+  "last_checked_at": "2026-12-25T09:31:26.760631+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Парите по ПВУ свършиха. А реформите?",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441436-parite-po-pvu-svarshiha-a-reformite",
+      "published": "2026-12-25T09:27:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -189,7 +208,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -468,13 +487,13 @@
       "published": "2026-12-24T21:31:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1313,35 +1332,12 @@
         "timeliness": 82,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
-      "summary": "A teenager was arrested after \"trainsurfing\" on a high-speed ICE train between two German cities. Police warned that such activities are not only illegal but also highly dangerous.",
-      "url": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-24T12:29:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 18,
+    "ok": 19,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
