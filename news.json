@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T15:31:03.963317+00:00",
-  "last_checked_at": "2026-12-25T15:31:03.963332+00:00",
+  "updated_at": "2026-12-25T15:50:26.636389+00:00",
+  "last_checked_at": "2026-12-25T15:50:26.636405+00:00",
   "items": [
     {
       "section": "europe",
@@ -64,19 +64,38 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” during his traditional Christmas message while reiterating warnings over the risks associated with artifi",
+      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his tra",
       "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
       "published": "2026-12-25T14:57:53+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 0,
+        "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:55:53+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -322,7 +341,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1179,25 +1198,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'",
-      "summary": "Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.",
-      "url": "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-24T18:17:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     },
     {
