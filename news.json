@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T15:10:47.689900+00:00",
-  "last_checked_at": "2026-12-25T15:10:47.689912+00:00",
+  "updated_at": "2026-12-25T15:31:03.963317+00:00",
+  "last_checked_at": "2026-12-25T15:31:03.963332+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Първото примирие в Украйна изтича - доближаваме ли се до мирни преговори?",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441470-parvoto-primirie-v-ukrayna-izticha-doblizhavame-li-se-do-mirni-pregovori",
+      "published": "2026-12-25T15:14:10+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -316,13 +335,13 @@
       "published": "2026-12-25T12:30:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1164,6 +1183,25 @@
     },
     {
       "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'",
+      "summary": "Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.",
+      "url": "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-24T18:17:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 21,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Стурнарас: Гърция има за цел да си върне кредитния рейтинг от категория A",
       "summary": "",
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Three dead, seven injured in Damascus taxi explosion",
-      "summary": "The bombing occurred on Christmas Eve, and no group has claimed responsibility for it so far.",
-      "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-      "published": "2026-12-24T16:29:22+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-      "summary": "Some Damascus locals say the scaled-back celebrations come against the backdrop of the insecurity that Syrian Christians have faced in recent times.",
-      "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-      "published": "2026-12-24T16:11:33+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
