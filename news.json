@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T18:20:24.588518+00:00",
-  "last_checked_at": "2026-12-25T18:20:24.588533+00:00",
+  "updated_at": "2026-12-25T18:40:31.379600+00:00",
+  "last_checked_at": "2026-12-25T18:40:31.379611+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Saudi pop music is thriving — but for the right reasons?",
+      "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
+      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T18:30:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+      "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T18:28:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -1285,44 +1323,6 @@
       "published": "2026-12-24T18:24:18+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Стурнарас: Гърция има за цел да си върне кредитния рейтинг от категория A",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441461-sturnaras-gartsiya-ima-za-tsel-da-si-varne-kreditniya-reyting-ot-kategoriya-a",
-      "published": "2026-12-24T17:56:50+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 68,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T17:33:06+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
       "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1330,7 +1330,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 68,
-        "source_reliability": 95
+        "source_reliability": 87
       }
     }
   ],
