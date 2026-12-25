@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T20:06:48.565046+00:00",
-  "last_checked_at": "2026-12-25T20:06:48.565059+00:00",
+  "updated_at": "2026-12-25T21:00:25.678174+00:00",
+  "last_checked_at": "2026-12-25T21:00:25.678186+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T20:54:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -100,25 +119,6 @@
     },
     {
       "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Sudan's rival armies clash near Ethiopian border, both claim victory",
-      "summary": "Fighting erupted near the Al-Qallabat border crossing on Friday after Sudan's forces accused RSF paramilitaries of attacking from Ethiopian territory. Artillery fire struck Ethiopian towns, injuring dozens of civilians.",
-      "url": "https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-25T17:49:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
@@ -126,13 +126,13 @@
       "published": "2026-12-25T17:30:13+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -810,13 +810,13 @@
       "published": "2026-12-25T09:00:19+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -829,13 +829,13 @@
       "published": "2026-12-25T08:50:57+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1184,6 +1184,25 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T00:02:53+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 21,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 82,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
@@ -1266,13 +1285,13 @@
       "published": "2026-12-24T20:56:02+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 21,
+      "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 95
       }
     },
@@ -1283,25 +1302,6 @@
       "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
       "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T20:54:43+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T19:53:56+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 20,
@@ -1317,10 +1317,10 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Why talk of US military action against Cuba is growing",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T19:30:36+00:00",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:53:56+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 20,
