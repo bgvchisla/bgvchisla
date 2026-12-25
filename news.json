@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T11:20:50.388286+00:00",
-  "last_checked_at": "2026-12-25T11:20:50.388298+00:00",
+  "updated_at": "2026-12-25T12:00:42.901903+00:00",
+  "last_checked_at": "2026-12-25T12:00:42.901921+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Япония ще похарчи рекордните 78,5 млрд. долара за отбрана догодина",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441468-yaponiya-shte-poharchi-rekordnite-785-mlrd-dolara-za-otbrana-dogodina",
+      "published": "2026-12-25T11:56:56+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -208,7 +227,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -221,13 +240,13 @@
       "published": "2026-12-25T08:50:57+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -582,13 +601,13 @@
       "published": "2026-12-24T23:45:25+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India and Pakistan close 2026 with old rows, new accusations",
-      "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
-      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-24T12:56:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
