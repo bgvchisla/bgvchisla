@@ -991,6 +991,7 @@ jobs:
               event_name == "pull_request"
               and head_branch == "seo/first-package-20261226"
               and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
                   "sitemap.xml",
                   "_redirects",
                   "analizi/index.html",
