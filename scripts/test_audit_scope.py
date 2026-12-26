@@ -297,6 +297,20 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
+    def test_ai_vidimost_exception_matches_complete_file_set_only(self):
+        self.assertIn("ai_vidimost_only = (", self.workflow)
+        self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)
+        block = self.workflow.split("ai_vidimost_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in (
+            "llms.txt",
+            "en/index.html",
+            "scripts/generate_llms_txt.py",
+            "scripts/test_audit_scope.py",
+            "tseni-i-inflatsia/index.html",
+        ):
+            self.assertIn(f'"{path}"', block)
+        self.assertIn("or ai_vidimost_only", self.workflow)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
