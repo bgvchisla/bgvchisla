@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T16:30:37.037735+00:00",
-  "last_checked_at": "2026-12-26T16:30:37.037751+00:00",
+  "updated_at": "2026-12-26T16:40:41.025854+00:00",
+  "last_checked_at": "2026-12-26T16:40:41.025872+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Инфлационен пожар задушава огнеборците в САЩ",
+      "summary": "",
+      "url": "https://www.investor.bg/a/527-svyat/440745-inflatsionen-pozhar-zadushava-ognebortsite-v-sasht",
+      "published": "2026-12-26T16:40:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Mada Masr case in Egypt puts independent journalism on trial",
+      "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+      "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T16:36:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -20,6 +58,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni gover",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "published": "2026-12-26T16:23:08+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -278,13 +335,13 @@
       "published": "2026-12-26T13:34:44+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 33,
+      "priority_score": 32,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1266,63 +1323,6 @@
       "published": "2026-12-25T18:50:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Saudi pop music is thriving — but for the right reasons?",
-      "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
-      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-25T18:30:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-25T18:28:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:42:42+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
       "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
