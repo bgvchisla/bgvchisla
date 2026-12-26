@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T12:30:47.596009+00:00",
+  "checked_at": "2026-12-26T11:52:26.219814+00:00",
   "scope": "source_availability_and_page_topic",
   "ok": 6,
   "total": 7,
@@ -14,7 +14,7 @@
       "expected": "Данни по държавния бюджет и месечни таблици за изпълнението",
       "status": "restricted",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T12:30:41.557485+00:00",
+      "checked_at": "2026-12-26T11:52:18.993154+00:00",
       "note": "Автоматизираната среда е ограничена от сървъра на източника; това не означава, че официалната страница е недостъпна за посетители."
     },
     {
@@ -29,8 +29,8 @@
       "content_type": "text/html",
       "final_url": "https://www.bnb.bg/Statistics/StMonetaryInterestRate/StMonetaryStatistics/index.htm",
       "download_links_detected": 16,
-      "checked_at": "2026-12-25T12:30:42.533109+00:00",
-      "response_seconds": 0.98,
+      "checked_at": "2026-12-26T11:52:20.523730+00:00",
+      "response_seconds": 1.53,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     },
     {
@@ -45,8 +45,8 @@
       "content_type": "text/html",
       "final_url": "https://www.bnb.bg/Statistics/StMonetaryInterestRate/StDepositsAndLoans/StDCDeposits/StDCDepositsQuarterlyData/index.htm",
       "download_links_detected": 9,
-      "checked_at": "2026-12-25T12:30:43.598733+00:00",
-      "response_seconds": 1.07,
+      "checked_at": "2026-12-26T11:52:21.763923+00:00",
+      "response_seconds": 1.24,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     },
     {
@@ -61,8 +61,8 @@
       "content_type": "text/html",
       "final_url": "https://www.bnb.bg/Statistics/StMonetaryInterestRate/StInterestRate/StIRInterestRate/",
       "download_links_detected": 7,
-      "checked_at": "2026-12-25T12:30:44.433511+00:00",
-      "response_seconds": 0.83,
+      "checked_at": "2026-12-26T11:52:23.047063+00:00",
+      "response_seconds": 1.28,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     },
     {
@@ -77,8 +77,8 @@
       "content_type": "text/html; charset=UTF-8",
       "final_url": "https://www.nsi.bg/ddb2.1/?l=bg",
       "download_links_detected": 40,
-      "checked_at": "2026-12-25T12:30:44.770963+00:00",
-      "response_seconds": 0.34,
+      "checked_at": "2026-12-26T11:52:23.327852+00:00",
+      "response_seconds": 0.28,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     },
     {
@@ -93,8 +93,8 @@
       "content_type": "text/html; charset=utf-8",
       "final_url": "https://www.nsi.bg/statistical-data/146",
       "download_links_detected": 14,
-      "checked_at": "2026-12-25T12:30:45.694582+00:00",
-      "response_seconds": 0.92,
+      "checked_at": "2026-12-26T11:52:24.227491+00:00",
+      "response_seconds": 0.9,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     },
     {
@@ -109,8 +109,8 @@
       "content_type": "text/html",
       "final_url": "https://www.nssi.bg/publikacii/statistika/pensii-statistika/",
       "download_links_detected": 79,
-      "checked_at": "2026-12-25T12:30:47.595970+00:00",
-      "response_seconds": 1.9,
+      "checked_at": "2026-12-26T11:52:26.219778+00:00",
+      "response_seconds": 1.99,
       "note": "HTTP достъпността и очакваните тематични термини са проверени; това не потвърждава актуалността на всяка статистическа серия."
     }
   ],
