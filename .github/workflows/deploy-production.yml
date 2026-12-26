@@ -13,6 +13,7 @@ on:
       - "analizi/**"
       - "privacy.html"
       - "sitemap.xml"
+      - "llms.txt"
       - "feed.xml"
       - "kalkulator/**"
       - "advertise.html"
@@ -115,7 +116,7 @@ jobs:
           mkdir -p public/demografia public/regioni public/biznes-klimat
           cp -R assets/. public/assets/
           cp -R en/. public/en/
-          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt sitemap.xml feed.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
+          cp index.html advertise.html data.json economy.json economy-charts.js privacy.html robots.txt llms.txt sitemap.xml feed.xml news.json source_status.json official_fiscal.json official_bnb.json official_nssi.json official_business_climate.json labour-market.json inflation.json debt-budget.json banking.json _headers _redirects _routes.json 404.html public/
           cp -R kalkulator/. public/kalkulator/
           cp -R analizi/. public/analizi/
           cp -R pazar-na-truda/. public/pazar-na-truda/
