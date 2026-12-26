@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T08:40:54.421561+00:00",
-  "last_checked_at": "2026-12-26T08:40:54.421574+00:00",
+  "updated_at": "2026-12-26T09:10:24.696150+00:00",
+  "last_checked_at": "2026-12-26T09:10:24.696168+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Взривовете в завода за експлозиви усложняват политическия преход в Сърбия",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441476-vzrivovete-v-zavoda-za-eksplozivi-uslozhnyavat-politicheskiya-prehod-v-sarbiya",
+      "published": "2026-12-26T09:05:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Парите по ПВУ свършиха. А реформите?",
+      "summary": "Министерският съвет обяви, че България получи последното плащане по Плана за възстановяване и устойчивост (ПВУ) в размер 1.762 млрд. евро. След години на забавяне, политическа нестабилност и опасения от сериозни финансови загуби правителството отчита получаван",
+      "url": "https://www.economic.bg/bg/a/view/parite-po-pvu-svyrshiha-a-reformite",
+      "published": "2026-12-26T09:00:27+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -373,13 +411,13 @@
       "published": "2026-12-26T06:00:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -639,13 +677,13 @@
       "published": "2026-12-25T20:54:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1258,25 +1296,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "И руснаците се сбогуват с евтиния газ и горива при свитите приходи от износа",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441466-i-rusnatsite-se-sboguvat-s-evtiniya-gaz-i-goriva-pri-svitite-prihodi-ot-iznosa",
-      "published": "2026-12-25T09:57:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Китайските фондови пазари изпратиха най-лошата си седмица от месеци",
@@ -1304,33 +1323,14 @@
       "published": "2026-12-25T09:03:19+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 21,
+      "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Дядо Коледа и тази година подмина Уолстрийт",
-      "summary": "Последните дни на декември традиционно са благоприятни за американските акции. Данни за последните 20 години показват, че европейските пазари обикновено отчитат още по-големи ръстове през същия празничен период, докато технологичният индекс Nasdaq почти не усе",
-      "url": "https://www.economic.bg/bg/a/view/djado-koleda-i-tazi-godina-podmina-uolstrijt",
-      "published": "2026-12-25T09:00:19+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
