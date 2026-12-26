@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T04:01:36.465600+00:00",
-  "last_checked_at": "2026-12-26T04:01:36.465616+00:00",
+  "updated_at": "2026-12-26T04:21:05.102853+00:00",
+  "last_checked_at": "2026-12-26T04:21:05.102873+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T04:14:53+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -77,25 +96,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T02:03:46+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -316,13 +316,13 @@
       "published": "2026-12-25T16:09:00+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1171,13 +1171,13 @@
       "published": "2026-12-25T04:15:30+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 21,
+      "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 94
       }
     },
