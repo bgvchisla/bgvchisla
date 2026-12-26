@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T21:00:27.908391+00:00",
-  "last_checked_at": "2026-12-26T21:00:27.908408+00:00",
+  "updated_at": "2026-12-26T21:20:59.351692+00:00",
+  "last_checked_at": "2026-12-26T21:20:59.351710+00:00",
   "items": [
     {
       "section": "europe",
@@ -10,6 +10,25 @@
       "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T20:45:16+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:33:37+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -962,13 +981,13 @@
       "published": "2026-12-26T09:05:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1310,25 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Coal mine blast in Meghalaya kills 8",
-      "summary": "An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.",
-      "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-26T04:56:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
       }
