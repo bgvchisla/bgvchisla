@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import re
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, timezone
 import subprocess
 import tempfile
 import unittest
@@ -79,6 +81,83 @@ class FrontendIntegrityTests(unittest.TestCase):
             '#site-content nav#nav button[data-i="15"]{display:none!important}',
             stylesheet,
         )
+
+
+def sitemap_entries() -> list[tuple[str, str]]:
+    """Return (loc, lastmod) pairs from sitemap.xml."""
+    tree = ET.parse(ROOT / "sitemap.xml")
+    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    entries = []
+    for url in tree.getroot().findall("sm:url", ns):
+        loc = url.findtext("sm:loc", default="", namespaces=ns).strip()
+        lastmod = url.findtext("sm:lastmod", default="", namespaces=ns).strip()
+        entries.append((loc, lastmod))
+    return entries
+
+
+def sitemap_file_for(loc: str) -> Path:
+    """Map a canonical sitemap URL to its file in the repository."""
+    path = loc.removeprefix("https://bgvchisla.com")
+    if path in ("", "/"):
+        return ROOT / "index.html"
+    if path.endswith("/"):
+        return ROOT / path.strip("/") / "index.html"
+    return ROOT / (path.strip("/") + ".html")
+
+
+class SeoIntegrityTests(unittest.TestCase):
+    """Guard the canonical URLs Google is asked to index."""
+
+    def test_sitemap_urls_are_canonical_indexable_and_exist(self):
+        entries = sitemap_entries()
+        self.assertGreaterEqual(len(entries), 20, "Sitemap lost canonical pages.")
+        for loc, _lastmod in entries:
+            with self.subTest(loc=loc):
+                page = sitemap_file_for(loc)
+                self.assertTrue(page.is_file(), f"Sitemap URL has no file: {loc} -> {page}")
+                source = page.read_text(encoding="utf-8")
+                canonical = re.search(r'<link rel="canonical" href="([^"]+)"', source)
+                self.assertIsNotNone(canonical, f"No canonical link on {loc}")
+                self.assertEqual(canonical.group(1), loc, f"Canonical mismatch on {loc}")
+                robots = re.search(r'<meta name="robots" content="([^"]+)"', source)
+                if robots:
+                    self.assertNotIn("noindex", robots.group(1).lower(), f"noindex on {loc}")
+
+    def test_sitemap_lastmod_is_not_in_the_future(self):
+        today = datetime.now(timezone.utc).date()
+        for loc, lastmod in sitemap_entries():
+            with self.subTest(loc=loc):
+                self.assertTrue(lastmod, f"Missing lastmod for {loc}")
+                parsed = date.fromisoformat(lastmod)
+                self.assertLessEqual(parsed, today, f"Future lastmod for {loc}: {lastmod}")
+
+    def test_key_pages_have_one_h1_title_and_description(self):
+        for loc, _lastmod in sitemap_entries():
+            with self.subTest(loc=loc):
+                source = sitemap_file_for(loc).read_text(encoding="utf-8")
+                self.assertEqual(
+                    len(re.findall(r"<h1\b", source, flags=re.IGNORECASE)), 1,
+                    f"Expected exactly one H1 on {loc}",
+                )
+                title = re.search(r"<title>([^<]+)</title>", source, flags=re.IGNORECASE)
+                self.assertIsNotNone(title, f"No title on {loc}")
+                self.assertTrue(title.group(1).strip(), f"Empty title on {loc}")
+                description = re.search(
+                    r'<meta name="description" content="([^"]+)"', source, flags=re.IGNORECASE
+                )
+                self.assertIsNotNone(description, f"No meta description on {loc}")
+                self.assertTrue(description.group(1).strip(), f"Empty meta description on {loc}")
+
+    def test_internal_links_to_topics_and_analyses_exist(self):
+        known = {loc.removeprefix("https://bgvchisla.com") or "/" for loc, _ in sitemap_entries()}
+        known.add("/feed.xml")
+        for loc, _lastmod in sitemap_entries():
+            source = sitemap_file_for(loc).read_text(encoding="utf-8")
+            for href in re.findall(r'href="(/[^"#?]*)"', source):
+                if href.startswith("/assets/"):
+                    continue
+                with self.subTest(page=loc, href=href):
+                    self.assertIn(href, known, f"{loc} links to unknown internal URL {href}")
 
 
 if __name__ == "__main__":
