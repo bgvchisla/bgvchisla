@@ -305,6 +305,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "llms.txt",
             "en/index.html",
             "scripts/generate_llms_txt.py",
+            "scripts/test_automation_writer.py",
             "scripts/test_audit_scope.py",
             "tseni-i-inflatsia/index.html",
         ):

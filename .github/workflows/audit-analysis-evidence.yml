@@ -1089,6 +1089,7 @@ jobs:
                   "robots.txt",
                   "scripts/analysis_publishing.py",
                   "scripts/generate_llms_txt.py",
+                  "scripts/test_automation_writer.py",
                   "scripts/test_audit_scope.py",
                   "scripts/test_frontend.py",
                   "sitemap.xml",
