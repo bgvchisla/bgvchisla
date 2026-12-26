@@ -148,6 +148,38 @@ class SeoIntegrityTests(unittest.TestCase):
                 self.assertIsNotNone(description, f"No meta description on {loc}")
                 self.assertTrue(description.group(1).strip(), f"Empty meta description on {loc}")
 
+    def test_llms_txt_covers_every_sitemap_page(self):
+        llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
+        self.assertIn("Как да цитирате", llms)
+        for loc, _lastmod in sitemap_entries():
+            with self.subTest(loc=loc):
+                self.assertIn(loc, llms, f"llms.txt is missing {loc}")
+
+    def test_topic_pages_have_a_short_answer(self):
+        topics = (
+            "tseni-i-inflatsia", "dalg-i-byudzhet", "banki",
+            "dohodi-bednost-pensii", "pazar-na-truda", "ikonomika-i-bvp",
+            "balgaria-v-es", "demografia", "regioni", "biznes-klimat",
+        )
+        for topic in topics:
+            with self.subTest(topic=topic):
+                source = (ROOT / topic / "index.html").read_text(encoding="utf-8")
+                self.assertIn('id="short-answer"', source)
+                self.assertIn("Кратък отговор:", source)
+
+    def test_homepage_kpi_grid_has_static_fallback_numbers(self):
+        source = HTML_PATH.read_text(encoding="utf-8")
+        grid = re.search(r'<div class="g" id="k0">(.*?)</div>\s*<div class="tip">', source, flags=re.S)
+        self.assertIsNotNone(grid, "Homepage KPI grid k0 not found")
+        self.assertIn("Годишна инфлация", grid.group(1))
+        self.assertIn("Дефицит по КФП", grid.group(1))
+
+    def test_english_page_is_not_stale(self):
+        source = (ROOT / "en" / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("Annual consumer price inflation in October 2026", source)
+        self.assertNotIn("balance to October 2026", source)
+        self.assertIn("Bulgarian version is updated first", source)
+
     def test_internal_links_to_topics_and_analyses_exist(self):
         known = {loc.removeprefix("https://bgvchisla.com") or "/" for loc, _ in sitemap_entries()}
         known.add("/feed.xml")
