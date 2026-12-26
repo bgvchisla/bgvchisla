@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T09:51:03.061477+00:00",
-  "last_checked_at": "2026-12-26T09:51:03.061494+00:00",
+  "updated_at": "2026-12-26T10:10:33.556595+00:00",
+  "last_checked_at": "2026-12-26T10:10:33.556605+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery r",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "published": "2026-12-26T10:00:18+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -297,13 +316,13 @@
       "published": "2026-12-26T07:09:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -316,13 +335,13 @@
       "published": "2026-12-26T07:05:51+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -341,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -360,7 +379,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -519,9 +538,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-      "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
-      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+      "title": "India: Coal mine blast in Meghalaya kills 8",
+      "summary": "An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.",
+      "url": "https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-26T04:56:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -658,13 +677,13 @@
       "published": "2026-12-25T21:54:32+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1285,13 +1304,13 @@
       "published": "2026-12-25T10:03:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 21,
+      "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
+        "timeliness": 68,
         "source_reliability": 95
       }
     },
@@ -1304,25 +1323,6 @@
       "published": "2026-12-25T09:59:02+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Китайските фондови пазари изпратиха най-лошата си седмица от месеци",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441467-kitayskite-fondovi-pazari-izpratiha-nay-loshata-si-sedmitsa-ot-mesetsi",
-      "published": "2026-12-25T09:49:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
       "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1330,7 +1330,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 68,
-        "source_reliability": 87
+        "source_reliability": 91
       }
     }
   ],
