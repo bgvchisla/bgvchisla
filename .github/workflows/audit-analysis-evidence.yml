@@ -1085,6 +1085,7 @@ jobs:
           )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
+              or pr1039_first_seo_package_only
               or audit_policy_only or manual_article_only
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
