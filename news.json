@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T04:21:05.102853+00:00",
-  "last_checked_at": "2026-12-26T04:21:05.102873+00:00",
+  "updated_at": "2026-12-26T04:41:15.604719+00:00",
+  "last_checked_at": "2026-12-26T04:41:15.604732+00:00",
   "items": [
     {
       "section": "europe",
@@ -20,6 +20,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this we",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "published": "2026-12-26T04:12:09+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -297,13 +316,13 @@
       "published": "2026-12-25T16:29:51+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1152,25 +1171,6 @@
       "published": "2026-12-25T04:29:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and uns",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "published": "2026-12-25T04:15:30+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
       "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1178,7 +1178,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 68,
-        "source_reliability": 94
+        "source_reliability": 95
       }
     },
     {
@@ -1335,9 +1335,21 @@
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 16,
     "total": 21,
     "failures": [
+      {
+        "feed": "investor-bg",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "feed": "investor-economy",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "feed": "investor-finance",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
