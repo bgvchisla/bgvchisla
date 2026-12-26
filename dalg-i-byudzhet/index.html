@@ -45,6 +45,7 @@ a:hover{color:var(--navy)}
 .kicker{color:var(--gold);font-size:.67rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
 h1{margin:9px 0 12px;color:var(--navy);font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.045em}
 .hero-lead{max-width:900px;margin:0;color:#52677e;font-size:1.04rem;line-height:1.65}
+.short-answer{max-width:900px;margin:16px 0 0;padding:14px 16px;border-left:4px solid var(--accent,#a8732e);background:#f7f4ee;color:#24384f;font-size:1rem;line-height:1.6}
 .meta-line{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:.73rem}
 .status{display:inline-flex;align-items:center;gap:7px;border:1px solid #c7d9d0;background:#f2f8f4;color:#26634f;padding:5px 9px;border-radius:99px;font-weight:750}
 .status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
@@ -155,6 +156,8 @@ h1{font-size:2rem}
  <div class="kicker">ПУБЛИЧНИ ФИНАНСИ · БЪЛГАРИЯ</div>
  <h1>Дълг и бюджет на България</h1>
  <p class="hero-lead">Колко дължи държавата, как се изпълнява бюджетът и какви са средносрочните фискални планове. Разделяме касовото изпълнение на консолидираната фискална програма от начисления дефицит по ESA 2010, както и държавния дълг от по-широките показатели за подсектор „Централно управление“ и сектор „Държавно управление“.</p>
+ <p class="short-answer" id="short-answer"><strong>Кратък отговор:</strong> Държавният дълг по регистъра на МФ е 35,255 млрд. €, 27,0% от БВП към 30 септември 2026 г., а дефицитът по КФП е 5,0 млрд. €, 3,8% от прогнозния БВП към ноември 2026 г., по предварителна оценка на МФ.</p>
+<script>fetch("/debt-budget.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.latest)return;var f=function(x){return String(x).replace(".",",")};var debt=d.latest.state_debt,pre=d.latest.kfp_preliminary;document.getElementById("short-answer").innerHTML="<strong>Кратък отговор:</strong> Държавният дълг по регистъра на МФ е "+f((debt.nominal_mio_eur/1000).toFixed(3))+" млрд. €, "+f(debt.gdp_pct)+"% от БВП към "+debt.reference_date+", а дефицитът по КФП е "+f(Math.abs(pre.balance_mio_eur/1000))+" млрд. €, "+f(Math.abs(pre.balance_pct_forecast_gdp))+"% от прогнозния БВП, по предварителна оценка на МФ за "+pre.period+"."}).catch(function(){});</script>
  <div class="meta-line">
   <span class="status" id="reported-status">Отчет: септември 2026 г.</span>
   <span class="status warning">Ноември: предварителна оценка</span>
@@ -434,6 +437,9 @@ h1{font-size:2rem}
  <div class="related">
   <a href="/analizi/budget-2027/">Бюджет 2027: дефицитът и фискалните рискове<small>Задълбочен анализ на приходните мерки, разходите, дълга и средносрочната устойчивост.</small></a>
   <a href="/analizi/defitsit-5-mlrd-evro-noemvri-2026/">Дефицитът е 5,0 млрд. евро към ноември<small>Касов дефицит по КФП и дълг на централното управление по данни на МФ.</small></a>
+  <a href="/banki/">Банки<small>Кредити, депозити и лихви.</small></a>
+  <a href="/ikonomika-i-bvp/">Икономика и БВП<small>Растежът, от който зависи дълговата тежест.</small></a>
+  <a href="/dohodi-bednost-pensii/">Доходи, бедност и пенсии<small>Социалните разходи в бюджета.</small></a>
   <a href="/analizi/">Всички задълбочени анализи<small>Редакционни анализи за публичните финанси, икономиката и политиките.</small></a>
  </div>
 </section>

@@ -268,6 +268,11 @@ def publish_article(
     if homepage_path.exists():
         update_homepage(homepage_path, registry)
     update_sitemap(sitemap_path, f"{BASE_URL}/analizi/{slug}/")
+    # llms.txt is the plain-text map for AI agents; keep it in step with the
+    # sitemap and the analysis registry instead of letting it go stale.
+    from generate_llms_txt import render_llms_txt
+
+    (root / "llms.txt").write_text(render_llms_txt(root), encoding="utf-8")
     print(
         f"Създадена е статията /analizi/{slug}/; "
         f"думи={article.get('_words', 0)}; източници={len(source_urls)}."
