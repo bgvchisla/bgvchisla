@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T14:01:29.317890+00:00",
-  "last_checked_at": "2026-12-26T14:01:29.317906+00:00",
+  "updated_at": "2026-12-26T14:21:07.580207+00:00",
+  "last_checked_at": "2026-12-26T14:21:07.580223+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T13:50:26+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -83,7 +102,7 @@
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T13:05:14+00:00",
       "feed_id": "bbc-world",
@@ -202,13 +221,13 @@
       "published": "2026-12-26T11:16:16+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -227,7 +246,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -330,7 +349,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
-      "summary": "Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.",
+      "summary": "Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output. DW has the latest.",
       "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-26T10:47:00+00:00",
       "feed_id": "dw-world",
@@ -672,7 +691,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-      "summary": "Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
+      "summary": "Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
       "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-26T07:09:00+00:00",
       "feed_id": "dw-world",
@@ -962,13 +981,13 @@
       "published": "2026-12-26T02:14:08+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
-      "summary": "President Shavkat Mirziyoyev used Javokhir Sindarov's world chess title to highlight the achievements of a new generation of Uzbeks and the importance of education.",
-      "url": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
-      "published": "2026-12-25T14:42:15+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 43,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
