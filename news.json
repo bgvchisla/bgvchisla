@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T16:00:37.921426+00:00",
-  "last_checked_at": "2026-12-26T16:00:37.921444+00:00",
+  "updated_at": "2026-12-26T16:11:08.792605+00:00",
+  "last_checked_at": "2026-12-26T16:11:08.792621+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T16:03:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -221,13 +240,13 @@
       "published": "2026-12-26T13:09:31+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -240,13 +259,13 @@
       "published": "2026-12-26T13:05:14+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -265,7 +284,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1304,25 +1323,6 @@
       "published": "2026-12-25T16:09:00+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Първото примирие в Украйна изтича - доближаваме ли се до мирни преговори?",
-      "summary": "",
-      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441470-parvoto-primirie-v-ukrayna-izticha-doblizhavame-li-se-do-mirni-pregovori",
-      "published": "2026-12-25T15:14:10+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
       "priority_score": 20,
       "priority_breakdown": {
         "economic_significance": 0,
@@ -1330,7 +1330,7 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 68,
-        "source_reliability": 87
+        "source_reliability": 95
       }
     }
   ],
