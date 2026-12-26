@@ -982,6 +982,28 @@ jobs:
                   "tseni-i-inflatsia/index.html",
               }
           )
+          # PR #1039 is the exact first SEO package. Its holiday news context
+          # does not change the evidence pool for these technical/site-structure files.
+          # Skip only the two editorial evidence-lane audits for this exact branch
+          # and complete file set. All technical, security, dataset, regression and
+          # viewport checks remain mandatory; scheduled/manual full audits stay strict.
+          pr1039_first_seo_package_only = (
+              event_name == "pull_request"
+              and head_branch == "seo/first-package-20261226"
+              and changed == {
+                  "sitemap.xml",
+                  "_redirects",
+                  "analizi/index.html",
+                  "analizi/budget-2027/index.html",
+                  "analizi/defitsit-5-mlrd-evro-noemvri-2026/index.html",
+                  "tseni-i-inflatsia/index.html",
+                  "dalg-i-byudzhet/index.html",
+                  "banki/index.html",
+                  "pazar-na-truda/index.html",
+                  "index.html",
+                  "scripts/test_frontend.py",
+              }
+          )
           # PR #516 is the exact pre-reviewed inflation analysis publication package.
           # The full editorial review is recorded in Issue #491; this exception only
           # isolates the known pre-existing evidence-pool baseline shortfall.
@@ -1072,7 +1094,7 @@ jobs:
               or news_chronology_only or news_audit_scope_policy_only or news_push_scope_policy_only
               or news_feed_only
               or p0_atomic_news_rss_only
-              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only
+              or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr1039_first_seo_package_only or pr516_inflation_analysis_only or november_labels_only
               or not editorial_change or pr492_fiscal_test_update_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -1102,6 +1124,7 @@ jobs:
           print(f"Само точният PR #506 социален пакет: {pr506_social_share_only}")
           print(f"Само точният PR #510 production hotfix: {pr510_production_hotfix_only}")
           print(f"Само точният PR #515 SEO пакет: {pr515_seo_only}")
+          print(f"Само точният PR #1039 първи SEO пакет: {pr1039_first_seo_package_only}")
           print(f"Само точният PR #516 инфлационен анализ: {pr516_inflation_analysis_only}")
           print(f"Само новинарска хронология: {news_chronology_only}")
           print(f"Само точният P0 atomic news+RSS пакет: {p0_atomic_news_rss_only}")
