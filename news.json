@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T12:40:37.664298+00:00",
-  "last_checked_at": "2026-12-27T12:40:37.664314+00:00",
+  "updated_at": "2026-12-27T12:50:53.409425+00:00",
+  "last_checked_at": "2026-12-27T12:50:53.409442+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Иран дава приоритет на разходите за отбрана под натиска на войната",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441498-iran-dava-prioritet-na-razhodite-za-otbrana-pod-natiska-na-voynata",
+      "published": "2026-12-27T12:45:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -202,13 +221,13 @@
       "published": "2026-12-27T09:49:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -221,13 +240,13 @@
       "published": "2026-12-27T09:46:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -240,13 +259,13 @@
       "published": "2026-12-27T09:45:53+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -265,7 +284,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1304,25 +1323,6 @@
       "published": "2026-12-26T16:14:23+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-      "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-26T16:03:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
       "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
