@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T07:50:51.177955+00:00",
-  "last_checked_at": "2026-12-27T07:50:51.177975+00:00",
+  "updated_at": "2026-12-27T08:10:28.757930+00:00",
+  "last_checked_at": "2026-12-27T08:10:28.757945+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Американската военна активност около Куба продължава да се засилва",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441490-amerikanskata-voenna-aktivnost-okolo-kuba-prodalzhava-da-se-zasilva",
+      "published": "2026-12-27T08:00:53+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Четиригодишният цикъл на биткойн е изправен пред сериозно изпитание през 2027 г.",
-      "summary": "Биткойн е напът да отчете две поредни години на спад за първи път в историята си, което повдига въпроса дали досега надеждният четиригодишен пазарен цикъл на криптовалутата не започва да се разпада. В исторически план цикълът се състои от три последователни го",
-      "url": "https://www.economic.bg/bg/a/view/chetirigodishnijat-cikyl-na-bitkojn-e-izpraven-pred-seriozno-izpitanie-prez-2027-g",
-      "published": "2026-12-26T11:00:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
