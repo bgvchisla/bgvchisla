@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T02:10:43.340792+00:00",
-  "last_checked_at": "2026-12-27T02:10:43.340805+00:00",
+  "updated_at": "2026-12-27T02:31:24.417245+00:00",
+  "last_checked_at": "2026-12-27T02:31:24.417257+00:00",
   "items": [
     {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electr",
+      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electr",
       "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
       "published": "2026-12-27T01:57:17+00:00",
       "feed_id": "guardian-world",
@@ -37,6 +37,25 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as hou",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "published": "2026-12-27T01:28:23+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
       }
@@ -107,13 +126,13 @@
       "published": "2026-12-26T23:28:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1313,31 +1332,24 @@
         "timeliness": 82,
         "source_reliability": 94
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day afte",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "published": "2026-12-26T07:15:27+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 16,
     "total": 21,
     "failures": [
+      {
+        "feed": "investor-bg",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "feed": "investor-economy",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "feed": "investor-finance",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
