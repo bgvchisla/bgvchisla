@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T05:20:27.170552+00:00",
-  "last_checked_at": "2026-12-27T05:20:27.170566+00:00",
+  "updated_at": "2026-12-27T05:40:24.362595+00:00",
+  "last_checked_at": "2026-12-27T05:40:24.362615+00:00",
   "items": [
     {
       "section": "europe",
@@ -58,6 +58,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "published": "2026-12-27T05:12:28+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -273,7 +292,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the cl",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "published": "2026-12-26T21:51:28+00:00",
       "feed_id": "guardian-world",
@@ -449,13 +468,13 @@
       "published": "2026-12-26T17:30:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "САЩ засилват натиска върху Куба, но във Вашингтон няма единна позиция за военна намеса",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441475-sasht-zasilvat-natiska-varhu-kuba-no-vav-vashington-nyama-edinna-pozitsiya-za-voenna-namesa",
-      "published": "2026-12-26T08:01:49+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
