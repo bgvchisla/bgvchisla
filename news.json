@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T11:01:31.909219+00:00",
-  "last_checked_at": "2026-12-27T11:01:31.909234+00:00",
+  "updated_at": "2026-12-27T11:20:50.923602+00:00",
+  "last_checked_at": "2026-12-27T11:20:50.923616+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 27th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
+      "published": "2026-12-27T11:00:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Страхът от съкращения кара служителите да работят „шумно“",
+      "summary": "Изпращате служебни имейли в един през нощта. Разменяте си съобщения с колеги в неделя. Изтъквате постиженията си на всяка екипна среща. Във време на всеобща несигурност за професионалното бъдеще, някои служители демонстрират особено усърдие в работата си. А ос",
+      "url": "https://www.economic.bg/bg/a/view/strahyt-ot-sykrashtenija-kara-slujitelite-da-rabotjat-shumno",
+      "published": "2026-12-27T11:00:10+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -291,9 +329,9 @@
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Продължаващото АІ търсене подкрепа печалбата на индустриалния сектор в Китай",
+      "title": "Продължаващото АІ търсене подкрепя печалбата на индустриалния сектор в Китай",
       "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441492-prodalzhavashtoto-a-tarsene-podkrepa-pechalbata-na-industrialniya-sektor-v-kitay",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441492-prodalzhavashtoto-a-tarsene-podkrepya-pechalbata-na-industrialniya-sektor-v-kitay",
       "published": "2026-12-27T08:27:55+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
@@ -322,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -335,13 +373,13 @@
       "published": "2026-12-27T08:14:37+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -810,13 +848,13 @@
       "published": "2026-12-26T23:06:43+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -829,13 +867,13 @@
       "published": "2026-12-26T23:05:52+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "US storm continues to disrupt holiday travel",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T15:12:08+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Популярните европейски забележителности, които затварят за ремонт през 2027 г.",
-      "summary": "Вече планирате почивките си за 2027 г.? Рим може да попадне в списъка ви заради повторното отваряне на школата за гладиатори, а Берлин - заради предстоящото частично отваряне на Пергамския музей през юни, пише Euronews. Това, което може би не сте взели предвид",
-      "url": "https://www.economic.bg/bg/a/view/populjarnite-evropejski-zabelejitelnosti-koito-zatvarjat-za-remont-prez-2027-g",
-      "published": "2026-12-26T15:00:34+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
