@@ -1,15 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T09:01:24.612149+00:00",
-  "last_checked_at": "2026-12-27T09:01:24.612162+00:00",
+  "updated_at": "2026-12-27T09:21:02.018966+00:00",
+  "last_checked_at": "2026-12-27T09:21:02.018984+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:18:03+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:13:58+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Four killed in helicopter crash in Nepal",
       "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
       "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-27T08:52:00+00:00",
+      "published": "2026-12-27T09:12:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
       "priority_score": 23,
@@ -20,6 +58,44 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Хакери откраднаха „малка сума“ от корпоративните средства на Coinbase",
+      "summary": "",
+      "url": "https://www.investor.bg/a/541-kriptopazar-i-digitalni-aktivi/441493-hakeri-otkradnaha-malka-suma-ot-korporativnite-sredstva-na-coinbase",
+      "published": "2026-12-27T09:01:53+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Ще стигне ли Ел Ниньо до цените в магазина?",
+      "summary": "Ел Ниньо е затопляне на повърхностните води в централната и източната част на Тихия океан. То отслабва пасатите и мести дъждовете – едни райони остават без вода, други получават повече от нужното. Сегашният епизод е най-силният от началото на съвременните набл",
+      "url": "https://www.economic.bg/bg/a/view/shte-stigne-li-el-ninio-do-cenite-v-magazina",
+      "published": "2026-12-27T09:00:28+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
       }
     },
     {
@@ -134,25 +210,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:45:52+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -373,13 +430,13 @@
       "published": "2026-12-27T06:17:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -637,25 +694,6 @@
       "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
       "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T23:05:52+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T23:03:13+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 22,
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:05:14+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "AI „хакпокалипсисът“ идва – ето как да се подготвите",
-      "summary": "Може би сте чували прогнозите за задаващ се „хакпокалипсис“ – срив на киберсигурността, подхранван от AI и толкова тежък, че съвременният живот да блокира трайно или дори необратимо. Имам добра и лоша новина: според експертите опасенията са реални – просто пос",
-      "url": "https://www.economic.bg/bg/a/view/ai-hakpokalipsisyt-idva-eto-kak-da-se-podgotvite",
-      "published": "2026-12-26T13:00:49+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
