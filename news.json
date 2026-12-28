@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T08:00:57.235209+00:00",
-  "last_checked_at": "2026-12-28T08:00:57.235226+00:00",
+  "updated_at": "2026-12-28T08:20:26.252302+00:00",
+  "last_checked_at": "2026-12-28T08:20:26.252315+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -44,7 +44,7 @@
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Тръмп: САЩ нанесоха \"прецизен удар\" срещу Куба",
+      "title": "Тръмп: САЩ нанесоха \"прецизен удар\" срещу Куба*",
       "summary": "",
       "url": "https://www.investor.bg/a/527-svyat/441505-tramp-sasht-nanesoha-pretsizen-udar-sreshtu-kuba",
       "published": "2026-12-28T07:42:19+00:00",
@@ -115,6 +115,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:15:27+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -259,13 +278,13 @@
       "published": "2026-12-28T05:03:56+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -278,13 +297,13 @@
       "published": "2026-12-28T05:02:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Историята на финансовите балони – три века обещания за бързи пари",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441495-istoriyata-na-finansovite-baloni-tri-veka-obeshtaniya-za-barzi-pari",
-      "published": "2026-12-27T10:30:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
