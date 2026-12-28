@@ -1,14 +1,33 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T11:31:31.935979+00:00",
-  "last_checked_at": "2026-12-28T11:31:31.935995+00:00",
+  "updated_at": "2026-12-28T11:50:26.283767+00:00",
+  "last_checked_at": "2026-12-28T11:50:26.283782+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T11:41:32+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Светът осъжда удара на САЩ срещу Куба",
+      "title": "Светът осъжда ударите на САЩ срещу Куба",
       "summary": "",
-      "url": "https://www.investor.bg/a/527-svyat/441508-svetat-osazhda-udara-na-sasht-sreshtu-kuba",
+      "url": "https://www.investor.bg/a/527-svyat/441508-svetat-osazhda-udarite-na-sasht-sreshtu-kuba",
       "published": "2026-12-28T11:23:17+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
@@ -26,7 +45,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana tha",
+      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana tha",
       "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
       "published": "2026-12-28T11:09:04+00:00",
       "feed_id": "guardian-world",
@@ -153,25 +172,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T10:28:26+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -424,19 +424,19 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "US strikes Cuba drone facility, Trump says",
+      "title": "US strikes Cuba drone facility, Havana denies posing a threat",
       "summary": "The US president said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
-      "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-28T08:42:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
