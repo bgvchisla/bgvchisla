@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T13:00:39.006053+00:00",
-  "last_checked_at": "2026-12-28T13:00:39.006065+00:00",
+  "updated_at": "2026-12-28T13:11:06.629802+00:00",
+  "last_checked_at": "2026-12-28T13:11:06.629815+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T13:10:17+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Touns",
+      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "published": "2026-12-28T13:02:52+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "published": "2026-12-28T13:00:20+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Рокада на върха при най-надеждните автомобилни марки за 2027 г.",
+      "summary": "Надеждността е сред основните критерии при покупката на нов автомобил, особено предвид дългосрочните разходи за неговата експлоатация. Инфографиката класира 26 автомобилни марки според прогнозната надеждност на новите им автомобили за 2027 г. Тя се базира на д",
+      "url": "https://www.economic.bg/bg/a/view/rokada-na-vyrha-pri-naj-nadejdnite-avtomobilni-marki-za-2027-g",
+      "published": "2026-12-28T13:00:19+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -39,25 +115,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T12:28:29+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -392,13 +449,13 @@
       "published": "2026-12-28T10:07:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T17:51:10+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-      "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
-      "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-27T17:38:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-      "summary": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
-      "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-      "published": "2026-12-27T17:22:03+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
