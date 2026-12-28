@@ -1,13 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T07:40:33.173557+00:00",
-  "last_checked_at": "2026-12-28T07:40:33.173577+00:00",
+  "updated_at": "2026-12-28T07:50:45.959374+00:00",
+  "last_checked_at": "2026-12-28T07:50:45.959389+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Тръмп: САЩ нанесоха \"прецизен удар\" срещу Куба",
+      "summary": "",
+      "url": "https://www.investor.bg/a/527-svyat/441505-tramp-sasht-nanesoha-pretsizen-udar-sreshtu-kuba",
+      "published": "2026-12-28T07:42:19+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Germany news: Job market faces 'lackluster' 2027",
+      "summary": "Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.",
+      "url": "https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T07:41:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Trump says US military launched strike on Cuba",
-      "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard.",
+      "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
       "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-28T07:36:00+00:00",
       "feed_id": "dw-world",
@@ -1278,25 +1316,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Русия се затруднява да възстанови тока и водата в ключово арктическо пристанище",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441494-rusiya-se-zatrudnyava-da-vazstanovi-toka-i-vodata-v-klyuchovo-arktichesko-pristanishte",
-      "published": "2026-12-27T09:45:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "At least 31 police officers injured as anti-government protests continue in Israel",
       "summary": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:18:03+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
