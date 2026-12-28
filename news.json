@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T11:11:02.090581+00:00",
-  "last_checked_at": "2026-12-28T11:11:02.090596+00:00",
+  "updated_at": "2026-12-28T11:31:31.935979+00:00",
+  "last_checked_at": "2026-12-28T11:31:31.935995+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Светът осъжда удара на САЩ срещу Куба",
+      "summary": "",
+      "url": "https://www.investor.bg/a/527-svyat/441508-svetat-osazhda-udara-na-sasht-sreshtu-kuba",
+      "published": "2026-12-28T11:23:17+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana tha",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "published": "2026-12-28T11:09:04+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US presid",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "published": "2026-12-28T11:06:54+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -58,6 +115,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T10:58:53+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -197,7 +273,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Extreme snowfall kills at least nine in Kashmir region",
-      "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latte",
+      "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter reg",
       "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
       "published": "2026-12-28T09:36:50+00:00",
       "feed_id": "guardian-world",
@@ -349,7 +425,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "US strikes Cuba drone facility, Trump says",
-      "summary": "The US president said he had ordered a \"precision strike\" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.",
+      "summary": "The US president said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country'. DW has more.",
       "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-28T08:42:00+00:00",
       "feed_id": "dw-world",
@@ -373,13 +449,13 @@
       "published": "2026-12-28T08:29:23+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -392,13 +468,13 @@
       "published": "2026-12-28T08:24:07+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -818,25 +894,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-      "summary": "New airline’s first plane arrives as it makes pitch of putting fun back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the coun",
-      "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
-      "published": "2026-12-28T01:18:43+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Иран: Ядрената активност продължава въпреки атаките",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441503-iran-yadrenata-aktivnost-prodalzhava-vapreki-atakite",
-      "published": "2026-12-27T16:02:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Италия напредва в усвояването на средствата от ЕС за възстановяване, но ефектът остава ограничен",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441502-italiya-napredva-v-usvoyavaneto-na-sredstvata-ot-es-za-vazstanovyavaneno-efektat-ostava-ogranichen",
-      "published": "2026-12-27T15:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-      "summary": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
-      "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-      "published": "2026-12-27T15:26:28+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
