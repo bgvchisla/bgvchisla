@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T08:40:54.081127+00:00",
-  "last_checked_at": "2026-12-28T08:40:54.081137+00:00",
+  "updated_at": "2026-12-28T09:01:10.652403+00:00",
+  "last_checked_at": "2026-12-28T09:01:10.652417+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Germany: 11 missing after apartment building collapse",
+      "summary": "Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.",
+      "url": "https://www.dw.com/en/germany-11-missing-after-apartment-building-collapse/a-80303577?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T08:53:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "US strikes Cuba drone facility, Trump says",
+      "summary": "The US president said he had ordered a \"precision strike\" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.",
+      "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T08:42:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -259,13 +297,13 @@
       "published": "2026-12-28T06:00:33+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1294,48 +1332,10 @@
         "timeliness": 82,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Страхът от съкращения кара служителите да работят „шумно“",
-      "summary": "Изпращате служебни имейли в един през нощта. Разменяте си съобщения с колеги в неделя. Изтъквате постиженията си на всяка екипна среща. Във време на всеобща несигурност за професионалното бъдеще, някои служители демонстрират особено усърдие в работата си. А ос",
-      "url": "https://www.economic.bg/bg/a/view/strahyt-ot-sykrashtenija-kara-slujitelite-da-rabotjat-shumno",
-      "published": "2026-12-27T11:00:10+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Протестите в Израел продължават след призива на Нетаняху срещу „враговете на демокрацията“",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441496-protestite-v-izrael-prodalzhavat-sled-priziva-na-netanyahu-sreshtu-vragovete-na-demokratsiyata",
-      "published": "2026-12-27T11:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 18,
     "total": 21,
     "failures": [
       {
@@ -1345,6 +1345,10 @@
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "feed": "federal-reserve",
+        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
