@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T07:27:30.739208+00:00",
-  "last_checked_at": "2026-12-28T07:27:30.739218+00:00",
+  "updated_at": "2026-12-28T07:40:33.173557+00:00",
+  "last_checked_at": "2026-12-28T07:40:33.173577+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Trump says US military launched strike on Cuba",
+      "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard.",
+      "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T07:36:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Тръмп ще позволи ограниченията върху чиповете за Китай да станат закон без подписа му",
+      "summary": "",
+      "url": "https://www.investor.bg/a/527-svyat/441504-tramp-shte-pozvoli-ogranicheniyata-varhu-chipovete-za-kitay-da-stanat-zakon-bez-podpisa-mu",
+      "published": "2026-12-28T07:35:10+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -1294,62 +1332,12 @@
         "timeliness": 82,
         "source_reliability": 95
       }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:13:58+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Four killed in helicopter crash in Nepal",
-      "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
-      "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-27T09:12:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 16,
+    "ok": 19,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "<urlopen error [Errno -2] Name or service not known>"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "<urlopen error [Errno -2] Name or service not known>"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "<urlopen error [Errno -2] Name or service not known>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
