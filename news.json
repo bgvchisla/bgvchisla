@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T19:02:22.992780+00:00",
-  "last_checked_at": "2026-12-28T19:02:22.992796+00:00",
+  "updated_at": "2026-12-28T19:20:57.977205+00:00",
+  "last_checked_at": "2026-12-28T19:20:57.977221+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Кризата в Куба повдига въпроси относно способността на демократите да контролират Тръмп",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441519-krizata-v-kuba-povdiga-vaprosi-otnosno-sposobnostta-na-demokratite-da-kontrolirat-tramp",
+      "published": "2026-12-28T19:20:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+      "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+      "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+      "published": "2026-12-28T19:10:34+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -354,13 +392,13 @@
       "published": "2026-12-28T16:16:31+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -379,7 +417,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -840,25 +878,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Президентът на Куба: Претекстът на САЩ за атаките е клеветнически и неверен*",
-      "summary": "",
-      "url": "https://www.investor.bg/a/527-svyat/441509-prezidentat-na-kuba-pretekstat-na-sasht-za-atakite-e-klevetnicheski-i-neveren",
-      "published": "2026-12-28T11:50:24+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Beau Greaves: History-making darts player aiming for world title",
@@ -1285,13 +1304,13 @@
       "published": "2026-12-28T07:15:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1313,29 +1332,10 @@
         "timeliness": 82,
         "source_reliability": 85
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossib",
-      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "published": "2026-12-28T06:40:12+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 18,
+    "ok": 19,
     "total": 21,
     "failures": [
       {
@@ -1345,10 +1345,6 @@
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "federal-reserve",
-        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
