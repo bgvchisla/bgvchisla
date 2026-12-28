@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T13:11:06.629802+00:00",
-  "last_checked_at": "2026-12-28T13:11:06.629815+00:00",
+  "updated_at": "2026-12-28T13:31:26.627331+00:00",
+  "last_checked_at": "2026-12-28T13:31:26.627346+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "„Росатом“ е започнала физическото задействане на първия енергоблок на турската АЕЦ „Аккую“",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441513-rosatom-e-zapochnala-fizicheskoto-zadeystvane-na-parviya-energoblok-na-turskata-aets-akkuyu",
+      "published": "2026-12-28T13:27:09+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -20,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "published": "2026-12-28T13:06:30+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -253,7 +291,7 @@
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
-      "title": "Президентът на Куба: Претекстът на САЩ за атаките е клеветнически и неверен",
+      "title": "Президентът на Куба: Претекстът на САЩ за атаките е клеветнически и неверен*",
       "summary": "",
       "url": "https://www.investor.bg/a/527-svyat/441509-prezidentat-na-kuba-pretekstat-na-sasht-za-atakite-e-klevetnicheski-i-neveren",
       "published": "2026-12-28T11:50:24+00:00",
@@ -411,13 +449,13 @@
       "published": "2026-12-28T10:15:03+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -430,13 +468,13 @@
       "published": "2026-12-28T10:14:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -666,25 +704,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "published": "2026-12-28T08:24:07+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     },
     {
@@ -1095,13 +1114,13 @@
       "published": "2026-12-28T01:13:42+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1302,25 +1321,6 @@
       "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military",
       "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
       "published": "2026-12-27T18:18:58+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "published": "2026-12-27T18:09:21+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 21,
