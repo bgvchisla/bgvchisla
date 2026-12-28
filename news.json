@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T06:50:37.531504+00:00",
-  "last_checked_at": "2026-12-28T06:50:37.531519+00:00",
+  "updated_at": "2026-12-28T07:00:45.907640+00:00",
+  "last_checked_at": "2026-12-28T07:00:45.907658+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossib",
+      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "published": "2026-12-28T06:40:12+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Ще стигне ли Ел Ниньо до цените в магазина?",
-      "summary": "Ел Ниньо е затопляне на повърхностните води в централната и източната част на Тихия океан. То отслабва пасатите и мести дъждовете – едни райони остават без вода, други получават повече от нужното. Сегашният епизод е най-силният от началото на съвременните набл",
-      "url": "https://www.economic.bg/bg/a/view/shte-stigne-li-el-ninio-do-cenite-v-magazina",
-      "published": "2026-12-27T09:00:28+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
