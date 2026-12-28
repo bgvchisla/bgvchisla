@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T07:00:45.907640+00:00",
-  "last_checked_at": "2026-12-28T07:00:45.907658+00:00",
+  "updated_at": "2026-12-28T07:10:58.680435+00:00",
+  "last_checked_at": "2026-12-28T07:10:58.680451+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:07:03+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Близо 40 000 българи получиха държавна подкрепа за рехабилитация през 2026 г.",
+      "summary": "Близо 40 000 българи са се възползвали през 2026 г. от програмата за профилактика и рехабилитация на Националния осигурителен институт (НОИ). Към 9 декември са издадени 39845 удостоверения и са платени разходите по 38723 от тях, показват данните в последния за",
+      "url": "https://www.economic.bg/bg/a/view/blizo-40-000-bylgari-poluchiha-dyrjavna-podkrepa-za-rehabilitacija-prez-2026-g",
+      "published": "2026-12-28T07:00:42+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 44,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 74,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -153,25 +191,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T04:52:41+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -487,13 +506,13 @@
       "published": "2026-12-27T19:07:14+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Хакери откраднаха „малка сума“ от корпоративните средства на Coinbase",
-      "summary": "",
-      "url": "https://www.investor.bg/a/541-kriptopazar-i-digitalni-aktivi/441493-hakeri-otkradnaha-malka-suma-ot-korporativnite-sredstva-na-coinbase",
-      "published": "2026-12-27T09:01:53+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
