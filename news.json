@@ -1,22 +1,41 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T06:01:22.341946+00:00",
-  "last_checked_at": "2026-12-28T06:01:22.341963+00:00",
+  "updated_at": "2026-12-28T06:20:49.793503+00:00",
+  "last_checked_at": "2026-12-28T06:20:49.793518+00:00",
   "items": [
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Trump says he won’t sign chips export control bill",
-      "summary": "Trump says he won’t sign chips export control bill but it will become law without him",
-      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-      "published": "2026-12-28T05:39:33+00:00",
+      "title": "Latest news bulletin | December 28th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
+      "published": "2026-12-28T06:00:33+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 40,
       "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Trump refuses to sign chip export controls but lets them become law",
+      "summary": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind.",
+      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+      "published": "2026-12-28T05:39:33+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 35,
+      "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
-        "household_business_impact": 25,
+        "household_business_impact": 0,
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 91
@@ -183,13 +202,13 @@
       "published": "2026-12-28T03:20:17+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -202,13 +221,13 @@
       "published": "2026-12-28T03:10:33+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -449,13 +468,13 @@
       "published": "2026-12-27T18:18:58+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -468,13 +487,13 @@
       "published": "2026-12-27T18:09:21+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1304,25 +1323,6 @@
       "published": "2026-12-27T08:44:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:33:11+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
       "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
