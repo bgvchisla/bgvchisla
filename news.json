@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T05:40:49.567924+00:00",
-  "last_checked_at": "2026-12-28T05:40:49.567942+00:00",
+  "updated_at": "2026-12-28T06:01:22.341946+00:00",
+  "last_checked_at": "2026-12-28T06:01:22.341963+00:00",
   "items": [
     {
       "section": "europe",
@@ -215,19 +215,19 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Sheikh Hasina on her way to Bangladesh border — reports",
-      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country.",
-      "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+      "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
+      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at the Petrapole-Benapole border on the Indian side. Dhaka insists she will be arrested if she enters the country.",
+      "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-28T02:53:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
+        "strategic_significance": 0,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -487,13 +487,13 @@
       "published": "2026-12-27T17:51:10+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1335,7 +1335,7 @@
     }
   ],
   "feed_status": {
-    "ok": 18,
+    "ok": 19,
     "total": 21,
     "failures": [
       {
@@ -1345,10 +1345,6 @@
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "feed": "federal-reserve",
-        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
