@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T08:31:32.936130+00:00",
-  "last_checked_at": "2026-12-29T08:31:32.936147+00:00",
+  "updated_at": "2026-12-29T08:51:34.727556+00:00",
+  "last_checked_at": "2026-12-29T08:51:34.727574+00:00",
   "items": [
     {
       "section": "bulgaria",
@@ -58,6 +58,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T07:58:59+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -316,13 +335,13 @@
       "published": "2026-12-29T05:34:15+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -620,13 +639,13 @@
       "published": "2026-12-28T20:40:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1302,25 +1321,6 @@
       "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return",
       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
       "published": "2026-12-28T13:06:30+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-      "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Touns",
-      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "published": "2026-12-28T13:02:52+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 21,
