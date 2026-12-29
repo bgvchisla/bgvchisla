@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T17:00:37.680460+00:00",
-  "last_checked_at": "2026-12-29T17:00:37.680477+00:00",
+  "updated_at": "2026-12-29T17:21:13.418795+00:00",
+  "last_checked_at": "2026-12-29T17:21:13.418810+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:09:57+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 29th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
+      "published": "2026-12-29T17:00:26+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+      "summary": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "published": "2026-12-29T16:58:14+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Финанси",
@@ -449,13 +506,13 @@
       "published": "2026-12-29T14:14:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "8 графики, които определиха годината на световните пазари",
-      "summary": "Войната, изкуственият интелект и заплахата от кибервойна с помощта на AI бяха водещите световни теми през 2026 г., предизвиквайки резки колебания на пазарите на акции, облигации и суровини. Непредсказуемата политика на американския президент Доналд Тръмп продъ",
-      "url": "https://www.economic.bg/bg/a/view/8-grafiki-koito-opredeliha-godinata-na-svetovnite-pazari",
-      "published": "2026-12-29T07:33:18+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-      "summary": "Protesters in New York and Washington rally against US strikes on Cuba, condemning military intervention and backing Cuban sovereignty.",
-      "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-      "published": "2026-12-29T07:17:22+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Seven Naga men shot dead in Manipur",
-      "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
-      "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T06:44:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
