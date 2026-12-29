@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T16:49:45.847327+00:00",
-  "last_checked_at": "2026-12-29T16:49:45.847341+00:00",
+  "updated_at": "2026-12-29T17:00:37.680460+00:00",
+  "last_checked_at": "2026-12-29T17:00:37.680477+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Сенатът в Италия одобри бюджета за 2027 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441573-senatat-v-italiya-odobri-byudzheta-za-2027-g",
+      "published": "2026-12-29T16:50:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -449,13 +468,13 @@
       "published": "2026-12-29T13:55:30+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -468,13 +487,13 @@
       "published": "2026-12-29T13:52:30+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1025,25 +1044,6 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Турция планира да се откаже от повишението на данъка за потребление на горива",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441543-turtsiya-planira-da-se-otkazhe-ot-povishenieto-na-danaka-za-potreblenie-na-goriva",
-      "published": "2026-12-29T10:22:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 42,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
       }
