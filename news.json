@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T10:20:36.811416+00:00",
-  "last_checked_at": "2026-12-29T10:20:36.811427+00:00",
+  "updated_at": "2026-12-29T10:40:37.392284+00:00",
+  "last_checked_at": "2026-12-29T10:40:37.392301+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Турция планира да се откаже от повишението на данъка за потребление на горива",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441543-turtsiya-planira-da-se-otkazhe-ot-povishenieto-na-danaka-za-potreblenie-na-goriva",
+      "published": "2026-12-29T10:22:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 43,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 42,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Chilean protesters clash with police over river pollution",
+      "summary": "Thousands rally in Santiago against Anglo American, blaming its copper mines for polluting the Mapocho River and demanding closure and cleanup.",
+      "url": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+      "published": "2026-12-29T10:20:24+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -360,7 +398,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -379,7 +417,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -398,7 +436,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Economic.bg",
-      "title": "Amazon срещу Walmart: Голямата надпревара за по-бързи доставки",
-      "summary": "Един чифт коледни чорапи може да се окаже добър пример за това как се променя конкуренцията между двата най-големи онлайн търговци в САЩ. Експеримент на BBC в Сан Франциско показва, че в надпреварата за по-бързи доставки предимството на Amazon или Walmart до г",
-      "url": "https://www.economic.bg/bg/a/view/amazon-sreshtu-walmart-goljamata-nadprevara-za-po-byrzi-dostavki",
-      "published": "2026-12-28T15:00:24+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-      "summary": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
-      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-      "published": "2026-12-28T14:56:56+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
