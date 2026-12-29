@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T17:41:01.437744+00:00",
-  "last_checked_at": "2026-12-29T17:41:01.437762+00:00",
+  "updated_at": "2026-12-29T18:01:57.700956+00:00",
+  "last_checked_at": "2026-12-29T18:01:57.700972+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Руснаците ограничават разходите за елхи преди Нова година под натиска на инфлацията",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441571-rusnatsite-ogranichavat-razhodite-za-elhi-predi-nova-godina-pod-natiska-na-inflatsiyata",
+      "published": "2026-12-29T18:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:54:00+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Европейските борси записаха най-дългата си положителна серия от май 2025 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441577-evropeyskite-borsi-zapisaha-nay-dalgata-si-polozhitelna-seriya-ot-may-2025-g",
+      "published": "2026-12-29T17:50:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:48:33+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -120,8 +196,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-      "summary": "About 85 people have been killed in airstrikes and shootings since Gadi Eisenkot took power, with more than 75,000 Palestinians dead since 2023 More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombard",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings s",
       "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
       "published": "2026-12-29T16:58:14+00:00",
       "feed_id": "guardian-world",
@@ -525,13 +601,13 @@
       "published": "2026-12-29T14:57:07+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -550,7 +626,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -1011,25 +1087,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "НАП не успява да поиска от Meta сваляне на нелегална реклама на хазарт",
-      "summary": "",
-      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441549-nap-ne-uspyava-da-poiska-ot-meta-svalyane-na-nelegalna-reklama-na-hazart",
-      "published": "2026-12-29T11:30:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -1141,25 +1198,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Азиатските индекси поеха нагоре, подкрепени от производителите на чипове",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441546-aziatskite-indeksi-poeha-nagore-podkrepeni-ot-proizvoditelite-na-chipove",
-      "published": "2026-12-29T10:40:37+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     },
     {
@@ -1283,44 +1321,6 @@
       "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more tha",
       "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
       "published": "2026-12-29T09:24:16+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Близо 88 млн. евро за нови технологии и иновации в българските региони",
-      "summary": "Български компании, университети и научни организации ще могат да разработват съвместни иновации и технологични решения с европейско финансиране. За целта са осигурени близо 88 млн. евро по Програма „Научни изследвания, иновации и дигитализация за интелигентна",
-      "url": "https://www.economic.bg/bg/a/view/blizo-88-mln-evro-za-novi-tehnologii-i-inovacii-v-bylgarskite-regioni",
-      "published": "2026-12-29T09:18:44+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 43,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 74,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers,",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "published": "2026-12-29T08:56:50+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 22,
