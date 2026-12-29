@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T22:10:54.084532+00:00",
-  "last_checked_at": "2026-12-29T22:10:54.084550+00:00",
+  "updated_at": "2026-12-29T23:21:10.056496+00:00",
+  "last_checked_at": "2026-12-29T23:21:10.056513+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New So",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "published": "2026-12-29T23:05:41+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -240,13 +259,13 @@
       "published": "2026-12-29T20:16:21+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -259,13 +278,13 @@
       "published": "2026-12-29T20:04:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -284,7 +303,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -297,13 +316,13 @@
       "published": "2026-12-29T19:48:10+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -316,13 +335,13 @@
       "published": "2026-12-29T19:26:38+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1313,25 +1332,6 @@
         "timeliness": 92,
         "source_reliability": 95
       }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T11:19:52+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
@@ -1339,12 +1339,12 @@
     "total": 21,
     "failures": [
       {
-        "feed": "bta-bulgaria",
-        "error": "HTTP Error 403: Forbidden"
+        "feed": "parliament-news",
+        "error": "<urlopen error timed out>"
       },
       {
-        "feed": "euronews",
-        "error": "HTTP Error 406: Not Acceptable"
+        "feed": "bta-bulgaria",
+        "error": "HTTP Error 403: Forbidden"
       },
       {
         "feed": "politico-europe",
