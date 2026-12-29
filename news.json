@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T20:01:11.615051+00:00",
-  "last_checked_at": "2026-12-29T20:01:11.615066+00:00",
+  "updated_at": "2026-12-29T20:20:32.192419+00:00",
+  "last_checked_at": "2026-12-29T20:20:32.192432+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "After sweeping victories, Serbia's Student List must now get to work",
+      "summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.",
+      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T20:04:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -20,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T19:53:33+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -64,7 +102,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of internation",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack",
       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "published": "2026-12-29T19:06:27+00:00",
       "feed_id": "guardian-world",
@@ -316,13 +354,13 @@
       "published": "2026-12-29T17:19:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1294,54 +1332,12 @@
         "timeliness": 92,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-      "summary": "The United States said it succeeded in destroying a military facility on Monday and alleged stockpiles of drones that it deemed a threat to US national security.",
-      "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-      "published": "2026-12-29T10:00:40+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-      "summary": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's main religion. The selection process is often fraught with geopolitical tension, with China on one side and the Dalai Lama on the other.",
-      "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-      "published": "2026-12-29T09:38:05+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
     }
   ],
   "feed_status": {
-    "ok": 18,
+    "ok": 19,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
