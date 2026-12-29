@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T13:00:28.859928+00:00",
-  "last_checked_at": "2026-12-29T13:00:28.859944+00:00",
+  "updated_at": "2026-12-29T13:20:33.020320+00:00",
+  "last_checked_at": "2026-12-29T13:20:33.020338+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Лошите кредити на домакинствата растат с близо 16% за девет месеца",
+      "summary": "Необслужваните кредити на домакинствата в България растат за трето поредно тримесечие. Към края на септември увеличението е с около 15.6% спрямо края на 2025 г., показват изчисления на Economic.bg по данни на БНБ. Само през третото тримесечие проблемните заеми",
+      "url": "https://www.economic.bg/bg/a/view/loshite-krediti-na-domakinstvata-rastat-s-blizo-16-za-devet-meseca",
+      "published": "2026-12-29T13:08:25+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 44,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 74,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Русия не намери нови купувачи за петрола си и го продава с отстъпка от над 40 долара",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441556-rusiya-ne-nameri-novi-kupuvachi-za-petrola-si-i-go-prodava-s-otstapka-ot-nad-40-dolara",
+      "published": "2026-12-29T13:05:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-ge",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "published": "2026-12-29T13:00:54+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+      "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and",
+      "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "published": "2026-12-29T13:00:54+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -430,13 +506,13 @@
       "published": "2026-12-29T10:20:24+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -449,13 +525,13 @@
       "published": "2026-12-29T10:17:52+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 51,
+      "priority_score": 50,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -468,13 +544,13 @@
       "published": "2026-12-29T10:17:49+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -487,13 +563,13 @@
       "published": "2026-12-29T10:00:48+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -506,13 +582,13 @@
       "published": "2026-12-29T10:00:40+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -898,25 +974,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on t",
-      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-      "published": "2026-12-29T06:40:41+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Germany news: Several still missing after Leverkusen building collapse",
       "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.",
@@ -979,25 +1036,6 @@
       "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
       "published": "2026-12-29T05:53:47+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after preside",
-      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-      "published": "2026-12-29T05:34:15+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 22,
@@ -1133,13 +1171,13 @@
       "published": "2026-12-29T01:01:47+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-      "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
-      "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-      "published": "2026-12-28T19:10:34+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:00:14+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
