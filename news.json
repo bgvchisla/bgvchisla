@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T19:30:59.928983+00:00",
-  "last_checked_at": "2026-12-29T19:30:59.929002+00:00",
+  "updated_at": "2026-12-29T19:50:41.031530+00:00",
+  "last_checked_at": "2026-12-29T19:50:41.031550+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Historic French paper mill keeps centuries-old craft alive",
+      "summary": "The Richard-de-Bas mill in central France preserves 15th-century papermaking, using plant pulp and petals for sheets famed by artists and historic documents.",
+      "url": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
+      "published": "2026-12-29T19:48:10+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -341,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -354,13 +373,13 @@
       "published": "2026-12-29T16:47:43+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 46,
+      "priority_score": 45,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -373,13 +392,13 @@
       "published": "2026-12-29T16:44:33+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -398,7 +417,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1313,31 +1332,16 @@
         "timeliness": 92,
         "source_reliability": 91
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Berlin: Police locate illegal pyrotechnics warehouse",
-      "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
-      "url": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T09:30:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 18,
     "total": 21,
     "failures": [
+      {
+        "feed": "parliament-news",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
