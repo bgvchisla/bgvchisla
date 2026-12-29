@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T19:50:41.031530+00:00",
-  "last_checked_at": "2026-12-29T19:50:41.031550+00:00",
+  "updated_at": "2026-12-29T20:01:11.615051+00:00",
+  "last_checked_at": "2026-12-29T20:01:11.615066+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "САЩ разкритикуваха мерките на ЕС срещу обезлесяването",
+      "summary": "",
+      "url": "https://www.investor.bg/a/519-ekologiya/441580-sasht-razkritikuvaha-merkite-na-es-sreshtu-obezlesyavaneto",
+      "published": "2026-12-29T20:00:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
@@ -83,7 +102,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know The UK “can’t support” Donald Trump’s military strikes on Cuba,",
+      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump",
       "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "published": "2026-12-29T18:57:39+00:00",
       "feed_id": "guardian-world",
@@ -316,13 +335,13 @@
       "published": "2026-12-29T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -335,13 +354,13 @@
       "published": "2026-12-29T16:58:14+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -936,25 +955,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Русия не намери нови купувачи за петрола си и го продава с отстъпка от над 40 долара",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441556-rusiya-ne-nameri-novi-kupuvachi-za-petrola-si-i-go-prodava-s-otstapka-ot-nad-40-dolara",
-      "published": "2026-12-29T13:05:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "The Guardian – World",
       "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
       "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-ge",
@@ -1340,7 +1340,7 @@
     "failures": [
       {
         "feed": "parliament-news",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        "error": "<urlopen error timed out>"
       },
       {
         "feed": "bta-bulgaria",
