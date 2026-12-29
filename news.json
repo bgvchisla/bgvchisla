@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T09:41:10.575924+00:00",
-  "last_checked_at": "2026-12-29T09:41:10.575938+00:00",
+  "updated_at": "2026-12-29T10:01:54.566351+00:00",
+  "last_checked_at": "2026-12-29T10:01:54.566366+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+      "summary": "The United States said it succeeded in destroying a military facility on Monday and alleged stockpiles of drones that it deemed a threat to US national security.",
+      "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+      "published": "2026-12-29T10:00:40+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -121,7 +140,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-      "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justi",
+      "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen any evidence to “j",
       "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "published": "2026-12-29T09:05:45+00:00",
       "feed_id": "guardian-world",
@@ -309,25 +328,6 @@
     },
     {
       "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Seven Naga men shot dead in Manipur",
-      "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
-      "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T06:44:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Investor.bg – Икономика и политика",
       "title": "Украйна влезе в \"балистичния клуб\", готви се за тъмно и студено посрещане на 2027 г.",
       "summary": "",
@@ -341,8 +341,27 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "India news: Seven Naga men shot dead in Manipur",
+      "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
+      "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T06:44:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 92,
+        "source_reliability": 95
       }
     },
     {
@@ -1313,31 +1332,24 @@
         "timeliness": 82,
         "source_reliability": 87
       }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Why has the US launched an attack on Cuba?",
-      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T14:19:07+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 16,
     "total": 21,
     "failures": [
+      {
+        "feed": "investor-bg",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "feed": "investor-economy",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "feed": "investor-finance",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
       {
         "feed": "bta-bulgaria",
         "error": "HTTP Error 403: Forbidden"
