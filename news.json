@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T15:10:33.418023+00:00",
-  "last_checked_at": "2026-12-29T15:10:33.418035+00:00",
+  "updated_at": "2026-12-29T15:21:07.043245+00:00",
+  "last_checked_at": "2026-12-29T15:21:07.043260+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Продукцията в селското стопанство у нас се увеличава с близо 20% през 2026 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/520-zemedelie/441564-produktsiyata-v-selskoto-stopanstvo-u-nas-se-uvelichava-s-blizo-20-prez-2026-g",
+      "published": "2026-12-29T15:14:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -20,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
+      "summary": "Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.",
+      "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T15:07:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -392,13 +430,13 @@
       "published": "2026-12-29T12:14:48+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -411,13 +449,13 @@
       "published": "2026-12-29T12:12:18+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1069,25 +1107,6 @@
     },
     {
       "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Украйна влезе в \"балистичния клуб\", готви се за тъмно и студено посрещане на 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441527-ukrayna-vleze-v-balistichniya-klub-gotvi-se-za-tamno-i-studeno-posreshtane-na-2027-g",
-      "published": "2026-12-29T06:44:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "India news: Seven Naga men shot dead in Manipur",
       "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
@@ -1302,25 +1321,6 @@
       "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
       "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T01:01:47+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:08:40+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 21,
