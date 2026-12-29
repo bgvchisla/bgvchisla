@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T09:20:54.049695+00:00",
-  "last_checked_at": "2026-12-29T09:20:54.049709+00:00",
+  "updated_at": "2026-12-29T09:41:10.575924+00:00",
+  "last_checked_at": "2026-12-29T09:41:10.575938+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Свързаният с АІ внос доведе търговския дефицит на САЩ при стоките до нов рекорд",
+      "summary": "",
+      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441541-svarzaniyat-s-a-vnos-dovede-targovskiya-defitsit-na-sasht-pri-stokite-do-nov-rekord",
+      "published": "2026-12-29T09:40:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+      "summary": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's main religion. The selection process is often fraught with geopolitical tension, with China on one side and the Dalai Lama on the other.",
+      "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+      "published": "2026-12-29T09:38:05+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Berlin: Police locate illegal pyrotechnics warehouse",
+      "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
+      "url": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T09:30:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more tha",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published": "2026-12-29T09:24:16+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Economic.bg",
@@ -45,7 +121,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-      "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justify",
+      "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justi",
       "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "published": "2026-12-29T09:05:45+00:00",
       "feed_id": "guardian-world",
@@ -153,25 +229,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "published": "2026-12-29T07:27:41+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -297,13 +354,13 @@
       "published": "2026-12-29T06:40:41+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -316,13 +373,13 @@
       "published": "2026-12-29T06:24:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -387,7 +444,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go",
+      "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after preside",
       "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
       "published": "2026-12-29T05:34:15+00:00",
       "feed_id": "guardian-world",
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Can Africa build its own humanoid robots?",
-      "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
-      "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-28T14:09:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-      "summary": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
-      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-      "published": "2026-12-28T13:31:22+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 47,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 54,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "„Росатом“ е започнала физическото задействане на първия енергоблок на турската АЕЦ „Аккую“",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441513-rosatom-e-zapochnala-fizicheskoto-zadeystvane-na-parviya-energoblok-na-turskata-aets-akkuyu",
-      "published": "2026-12-28T13:27:09+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
