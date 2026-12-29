@@ -1,12 +1,31 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T14:01:38.055940+00:00",
-  "last_checked_at": "2026-12-29T14:01:38.055960+00:00",
+  "updated_at": "2026-12-29T14:21:02.770779+00:00",
+  "last_checked_at": "2026-12-29T14:21:02.770795+00:00",
   "items": [
     {
       "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+      "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
+      "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T14:14:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Euronews",
-      "title": "Astronauts conduct third spacewalk to fix International Space Station pump",
+      "title": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
       "summary": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
       "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
       "published": "2026-12-29T13:55:30+00:00",
@@ -468,13 +487,13 @@
       "published": "2026-12-29T11:19:52+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -487,13 +506,13 @@
       "published": "2026-12-29T11:09:31+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -512,7 +531,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -525,13 +544,13 @@
       "published": "2026-12-29T11:05:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 41,
+      "priority_score": 40,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 61,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T20:03:17+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
