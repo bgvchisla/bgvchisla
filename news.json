@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T21:00:29.917476+00:00",
-  "last_checked_at": "2026-12-30T21:00:29.917485+00:00",
+  "updated_at": "2026-12-30T21:10:45.433057+00:00",
+  "last_checked_at": "2026-12-30T21:10:45.433068+00:00",
   "items": [
     {
       "section": "europe",
@@ -272,7 +272,7 @@
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "title": "Ukrainians hope for respite as two-day ceasefire begins",
       "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
       "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T18:33:47+00:00",
@@ -354,13 +354,13 @@
       "published": "2026-12-30T18:09:47+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -373,13 +373,13 @@
       "published": "2026-12-30T18:09:22+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -392,13 +392,13 @@
       "published": "2026-12-30T18:02:06+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -411,13 +411,13 @@
       "published": "2026-12-30T18:02:05+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1345,21 +1345,9 @@
     }
   ],
   "feed_status": {
-    "ok": 17,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
