@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T04:50:31.618185+00:00",
-  "last_checked_at": "2026-12-30T04:50:31.618199+00:00",
+  "updated_at": "2026-12-30T05:01:27.706122+00:00",
+  "last_checked_at": "2026-12-30T05:01:27.706130+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "North Korean leader condemns US attack on Cuba, pledging bigger nuclear arsenal to 'protect' Pyongyang",
+      "summary": "In a speech Tuesday to the Supreme People's Assembly, the country's rubber-stamp parliament, Kim called the United States a \"rogue state\" that has destabilised the international order.",
+      "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+      "published": "2026-12-30T04:58:20+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -772,13 +791,13 @@
       "published": "2026-12-29T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Лошите кредити на домакинствата растат с близо 16% за девет месеца",
-      "summary": "Необслужваните кредити на домакинствата в България растат за трето поредно тримесечие. Към края на септември увеличението е с около 15.6% спрямо края на 2025 г., показват изчисления на Economic.bg по данни на БНБ. Само през третото тримесечие проблемните заеми",
-      "url": "https://www.economic.bg/bg/a/view/loshite-krediti-na-domakinstvata-rastat-s-blizo-16-za-devet-meseca",
-      "published": "2026-12-29T13:08:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 42,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 74,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
