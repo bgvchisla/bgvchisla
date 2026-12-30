@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T04:01:23.631011+00:00",
-  "last_checked_at": "2026-12-30T04:01:23.631026+00:00",
+  "updated_at": "2026-12-30T04:21:15.083939+00:00",
+  "last_checked_at": "2026-12-30T04:21:15.083955+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements co",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "published": "2026-12-30T04:00:10+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -145,13 +164,13 @@
       "published": "2026-12-30T01:03:49+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -159,7 +178,7 @@
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
-      "summary": "The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.",
+      "summary": "The F-16 jets were assigned to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.",
       "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
       "published": "2026-12-30T01:00:00+00:00",
       "feed_id": "dw-world",
@@ -273,7 +292,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of internation",
       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "published": "2026-12-29T21:44:29+00:00",
       "feed_id": "guardian-world",
@@ -867,13 +886,13 @@
       "published": "2026-12-29T16:20:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -886,13 +905,13 @@
       "published": "2026-12-29T16:07:07+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "„Илевън кепитъл“ е получило над 204 хил. евро дивидент от „Бизнесмап“",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441545-ilevan-kepital-e-poluchilo-nad-204-hil-evro-divident-ot-biznesmap",
-      "published": "2026-12-29T12:57:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 25,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
