@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T18:10:33.859270+00:00",
-  "last_checked_at": "2026-12-30T18:10:33.859286+00:00",
+  "updated_at": "2026-12-30T18:20:54.236494+00:00",
+  "last_checked_at": "2026-12-30T18:20:54.236510+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Очертава се най-силното поскъпване на земеделската реколта в света от пет години",
+      "summary": "",
+      "url": "https://www.investor.bg/a/520-zemedelie/441601-ochertava-se-nay-silnoto-poskapvane-na-zemedelskata-rekolta-v-sveta-ot-pet-godini",
+      "published": "2026-12-30T18:12:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -44,10 +63,29 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published": "2026-12-30T17:58:34+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
       "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
       "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion hous",
       "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-      "published": "2026-12-30T17:54:41+00:00",
+      "published": "2026-12-30T17:57:32+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 23,
@@ -229,25 +267,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published": "2026-12-30T17:17:26+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -1054,7 +1073,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1067,13 +1086,13 @@
       "published": "2026-12-30T15:14:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1322,25 +1341,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Производствените цени в България бележат над 23% годишен ръст през ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441614-proizvodstvenite-tseni-v-balgariya-belezhat-nad-23-godishen-rast-prez-noemvri",
-      "published": "2026-12-30T13:48:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
