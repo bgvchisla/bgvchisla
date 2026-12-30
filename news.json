@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T06:40:33.695298+00:00",
-  "last_checked_at": "2026-12-30T06:40:33.695312+00:00",
+  "updated_at": "2026-12-30T07:00:51.097821+00:00",
+  "last_checked_at": "2026-12-30T07:00:51.097841+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+      "summary": "Before New Year, Russian authorities try to create an illusion of normal peaceful life. In year five of the full-scale war on Ukraine, over 3 billion roubles (€34 million) go on festive decorations in Russian cities.",
+      "url": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
+      "published": "2026-12-30T06:59:58+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -278,13 +297,13 @@
       "published": "2026-12-30T04:00:10+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -297,13 +316,13 @@
       "published": "2026-12-30T03:43:45+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -753,13 +772,13 @@
       "published": "2026-12-29T19:00:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -772,13 +791,13 @@
       "published": "2026-12-29T18:57:39+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
-      "summary": "Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.",
-      "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T15:07:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
