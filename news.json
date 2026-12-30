@@ -1,15 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T03:20:59.604805+00:00",
-  "last_checked_at": "2026-12-30T03:20:59.604820+00:00",
+  "updated_at": "2026-12-30T03:41:17.779897+00:00",
+  "last_checked_at": "2026-12-30T03:41:17.779913+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+      "summary": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.",
+      "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-30T03:36:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:31:51+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T03:05:57+00:00",
+      "published": "2026-12-30T03:24:29+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -981,13 +1019,13 @@
       "published": "2026-12-29T15:37:59+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -1000,13 +1038,13 @@
       "published": "2026-12-29T15:25:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1019,13 +1057,13 @@
       "published": "2026-12-29T15:24:40+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Милиардерите планират да увеличат инвестициите си в акции и инфраструктура през 2027 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441555-miliarderite-planirat-da-uvelichat-investitsiite-si-v-aktsii-i-infrastruktura-prez-2027-g",
-      "published": "2026-12-29T12:52:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Hasina's failed return poses a dilemma for India",
-      "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
-      "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T12:24:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
       }
     }
   ],
