@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T22:50:44.790298+00:00",
-  "last_checked_at": "2026-12-30T22:50:44.790312+00:00",
+  "updated_at": "2026-12-30T23:01:06.770046+00:00",
+  "last_checked_at": "2026-12-30T23:01:06.770062+00:00",
   "items": [
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Yemen’s Houthis attack Saudi ports, airport and power station",
+      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
       "summary": "Strikes come after British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British mari",
       "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
       "published": "2026-12-30T22:30:00+00:00",
@@ -221,13 +221,13 @@
       "published": "2026-12-30T19:59:03+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -240,13 +240,13 @@
       "published": "2026-12-30T19:58:33+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1061,8 +1061,8 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
-      "summary": "Attacks came as Trump said fresh call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and ne",
       "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
       "published": "2026-12-30T16:02:46+00:00",
       "feed_id": "guardian-world",
@@ -1345,9 +1345,13 @@
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 19,
     "total": 21,
     "failures": [
+      {
+        "feed": "parliament-news",
+        "error": "<urlopen error timed out>"
+      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
