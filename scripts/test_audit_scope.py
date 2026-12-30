@@ -299,7 +299,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
 
     def test_pr1311_business_climate_data_only_exception_matches_exact_branch_and_files(self):
         self.assertIn("pr1311_business_climate_data_only = (", self.workflow)
-        block = self.workflow.split("pr1311_business_climate_data_only = (", 1)[1].split("\\n          )", 1)[0]
+        block = self.workflow.split("pr1311_business_climate_data_only = (", 1)[1].split("\n          )", 1)[0]
         self.assertIn('head_branch == "data/biznes-klimat-2026-12"', block)
         for path in (
             "official_business_climate.json",
