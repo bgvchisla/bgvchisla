@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_successful_update": "2026-12-29T13:16:51.948360+00:00",
+  "last_successful_update": "2026-12-30T12:31:15.765161+00:00",
   "indicators": [],
   "series": [
     {
@@ -12,7 +12,7 @@
       "dataset": "nama_10_pc",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=EN&freq=A&unit=CP_EUR_HAB&na_item=B1GQ&geo=BG",
       "note": "По текущи цени; не измерва самостоятелно реалния растеж.",
-      "updated_at": "2026-12-29T13:16:43.606996+00:00",
+      "updated_at": "2026-12-30T12:31:10.941316+00:00",
       "points": [
         {
           "year": 1995,
@@ -180,7 +180,7 @@
       "dataset": "nama_10_gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=EN&freq=A&unit=CLV_PCH_PRE&na_item=B1GQ&geo=BG",
       "note": "Годишен процентен темп при верижно свързани обеми.",
-      "updated_at": "2026-12-29T13:16:43.967177+00:00",
+      "updated_at": "2026-12-30T12:31:11.319767+00:00",
       "points": [
         {
           "year": 1996,
@@ -343,7 +343,7 @@
       "dataset": "une_rt_a",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?lang=EN&freq=A&unit=PC_ACT&sex=T&age=Y15-74&geo=BG",
       "note": "Годишен коефициент на безработица.",
-      "updated_at": "2026-12-29T13:16:44.693581+00:00",
+      "updated_at": "2026-12-30T12:31:12.042202+00:00",
       "points": [
         {
           "year": 2009,
@@ -441,7 +441,7 @@
       "dataset": "demo_pjan",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=EN&freq=A&unit=NR&sex=T&age=TOTAL&geo=BG",
       "note": "Население към 1 януари; отчетени стойности.",
-      "updated_at": "2026-12-29T13:16:45.059333+00:00",
+      "updated_at": "2026-12-30T12:31:12.407188+00:00",
       "points": [
         {
           "year": 1960,
@@ -784,7 +784,7 @@
       "dataset": "lfsi_emp_a",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?lang=EN&freq=A&indic_em=EMP_LFS&unit=PC_POP&sex=T&age=Y20-64&geo=BG",
       "note": "Коефициент на заетост за възраст 20–64 години.",
-      "updated_at": "2026-12-29T13:16:44.334750+00:00",
+      "updated_at": "2026-12-30T12:31:11.686539+00:00",
       "points": [
         {
           "year": 2009,
@@ -882,7 +882,7 @@
       "dataset": "tec00114",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00114?lang=EN&freq=A&indic_ppp=VI_PPS_EU27_2020_HAB&ppp_cat18=GDP&geo=BG",
       "note": "Индекс спрямо средното за ЕС (ЕС=100).",
-      "updated_at": "2026-12-29T13:16:45.433796+00:00",
+      "updated_at": "2026-12-30T12:31:12.776024+00:00",
       "points": [
         {
           "year": 2014,
@@ -955,7 +955,7 @@
       "dataset": "ext_lt_intertrd",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_lt_intertrd?lang=EN&freq=A&indic_et=MIO_EXP_VAL&sitc06=TOTAL&partner=WORLD&geo=BG",
       "note": "Износ на стоки към всички партньори, млн. евро.",
-      "updated_at": "2026-12-29T13:16:45.896479+00:00",
+      "updated_at": "2026-12-30T12:31:13.181989+00:00",
       "points": [
         {
           "year": 2002,
@@ -1088,7 +1088,7 @@
       "dataset": "ext_lt_intertrd",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ext_lt_intertrd?lang=EN&freq=A&indic_et=MIO_IMP_VAL&sitc06=TOTAL&partner=WORLD&geo=BG",
       "note": "Внос на стоки от всички партньори, млн. евро.",
-      "updated_at": "2026-12-29T13:16:46.259732+00:00",
+      "updated_at": "2026-12-30T12:31:13.530885+00:00",
       "points": [
         {
           "year": 2002,
@@ -1221,7 +1221,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG31",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:47.220400+00:00",
+      "updated_at": "2026-12-30T12:31:13.889018+00:00",
       "points": [
         {
           "year": 2000,
@@ -1359,7 +1359,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG32",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:48.144047+00:00",
+      "updated_at": "2026-12-30T12:31:14.271704+00:00",
       "points": [
         {
           "year": 2000,
@@ -1497,7 +1497,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG33",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:49.137429+00:00",
+      "updated_at": "2026-12-30T12:31:14.625201+00:00",
       "points": [
         {
           "year": 2000,
@@ -1635,7 +1635,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG34",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:50.065997+00:00",
+      "updated_at": "2026-12-30T12:31:14.992111+00:00",
       "points": [
         {
           "year": 2000,
@@ -1773,7 +1773,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG41",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:50.985120+00:00",
+      "updated_at": "2026-12-30T12:31:15.387939+00:00",
       "points": [
         {
           "year": 2000,
@@ -1911,7 +1911,7 @@
       "dataset": "nama_10r_2gdp",
       "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?lang=EN&freq=A&unit=PPS_EU27_2020_HAB&geo=BG42",
       "note": "Регионален БВП на човек в PPS; NUTS 2.",
-      "updated_at": "2026-12-29T13:16:51.948271+00:00",
+      "updated_at": "2026-12-30T12:31:15.765081+00:00",
       "points": [
         {
           "year": 2000,
