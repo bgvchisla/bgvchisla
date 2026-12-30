@@ -1,13 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T23:01:06.770046+00:00",
-  "last_checked_at": "2026-12-30T23:01:06.770062+00:00",
+  "updated_at": "2026-12-30T23:20:55.127530+00:00",
+  "last_checked_at": "2026-12-30T23:20:55.127545+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Leverkusen building collapse: crews clear debris after eight killed",
+      "summary": "Emergency workers remove debris from a collapsed apartment building where eight people were killed in Leverkusen, Germany, on 30 December 2026.",
+      "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+      "published": "2026-12-30T23:14:59+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "'Germany sticks together' says Merz in New Year's address",
+      "summary": "German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight \"radical forces\" and xenophobia.",
+      "url": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-30T23:00:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-      "summary": "Strikes come after British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British mari",
+      "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reporte",
       "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
       "published": "2026-12-30T22:30:00+00:00",
       "feed_id": "guardian-world",
@@ -208,7 +246,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1304,54 +1342,12 @@
         "timeliness": 92,
         "source_reliability": 90
       }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Акциите в медийния и развлекателен сектор изпращат най-лошата си година от 2022 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441613-aktsiite-v-mediyniya-i-razvlekatelen-sektor-izprashtat-nay-loshata-si-godina-ot-2022-g",
-      "published": "2026-12-30T15:33:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Заплатите на учителите в училищата и в детските градини ще се увеличат със 7,5 процента от 1 януари 2027 година",
-      "summary": "Със 7,5 процента ще се увеличат основните заплати на учителите и на останалите педагогически специалисти в училищата и детските градини от 1 януари 2027 г. За целта със Закона за държавния бюджет за 2027 г. правителството осигури увеличение на средствата за пр",
-      "url": "https://www.bta.bg/bg/news/lik/1275395-zaplatite-na-uchitelite-v-uchilishtata-i-v-detskite-gradini-shte-se-uvelichat-sa",
-      "published": "2026-12-30T15:32:50+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 54,
-      "priority_breakdown": {
-        "economic_significance": 68,
-        "national_impact": 61,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
