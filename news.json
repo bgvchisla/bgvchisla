@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T09:31:27.428736+00:00",
-  "last_checked_at": "2026-12-30T09:31:27.428751+00:00",
+  "updated_at": "2026-12-30T09:50:28.466620+00:00",
+  "last_checked_at": "2026-12-30T09:50:28.466636+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+      "summary": "Russian strikes on Zaporizhzhia killed three and injured several, including a child, damaging homes and power lines and causing a fresh blackout.",
+      "url": "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia",
+      "published": "2026-12-30T09:45:30+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Финанси",
+      "title": "Азиатските индекси остават под напрежение заради предпазливостта в технологичния сектор",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441594-aziatskite-indeksi-ostavat-pod-naprezhenie-zaradi-predpazlivostta-v-tehnologichniya-sektor",
+      "published": "2026-12-30T09:45:00+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Поскъпване на газа от Азербайджан ще натежи на \"Булгаргаз\" през януари",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441593-poskapvane-na-gaza-ot-azerbaydzhan-shte-natezhi-na-bulgargaz-prez-yanuari",
+      "published": "2026-12-30T09:35:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -512,7 +569,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -943,13 +1000,13 @@
       "published": "2026-12-29T21:34:32+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 27,
+      "priority_score": 26,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1239,25 +1296,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Руснаците ограничават разходите за елхи преди Нова година под натиска на инфлацията",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441571-rusnatsite-ogranichavat-razhodite-za-elhi-predi-nova-godina-pod-natiska-na-inflatsiyata",
-      "published": "2026-12-29T18:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
       "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Европейските борси записаха най-дългата си положителна серия от май 2025 г.",
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-      "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-29T17:33:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 26,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "summary": "Maria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "published": "2026-12-29T17:31:55+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
       }
     }
   ],
