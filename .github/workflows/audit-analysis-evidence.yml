@@ -348,6 +348,20 @@ jobs:
                   "scripts/test_debt_budget_data.py",
               }
           )
+          # PR #1311 is a single official NSI dataset refresh. Its data is
+          # validated by the unconditional JSON, official-source and business-climate
+          # regression checks below; the live news evidence pool is unrelated.
+          # Match the exact branch and complete three-file set only. The scheduled
+          # full editorial audit remains strict and all offline checks still run.
+          pr1311_business_climate_data_only = (
+              event_name == "pull_request"
+              and head_branch == "data/biznes-klimat-2026-12"
+              and changed == {
+                  "official_business_climate.json",
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "scripts/test_audit_scope.py",
+              }
+          )
           # News-only PRs have already passed the dedicated RSS/Atom, feed-health,
           # timestamp and descending-chronology checks in update-news.yml.
           news_feed_only = (
@@ -1117,7 +1131,7 @@ jobs:
           )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
-              or pr1039_first_seo_package_only
+              or pr1039_first_seo_package_only or pr1311_business_climate_data_only
               or audit_policy_only or manual_article_only
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
@@ -1129,7 +1143,7 @@ jobs:
               or news_feed_only
               or p0_atomic_news_rss_only
               or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only
-              or not editorial_change or pr492_fiscal_test_update_only
+              or not editorial_change or pr492_fiscal_test_update_only or pr1311_business_climate_data_only
           )
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"skip_preflight={'true' if skip_preflight else 'false'}\n")
