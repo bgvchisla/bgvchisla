@@ -267,7 +267,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "scripts/test_automation_writer.py",
             "sitemap.xml",
         )
-        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\\n          )", 1)[0]
+        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\n          )", 1)[0]
         for path in expected:
             with self.subTest(path=path):
                 self.assertIn(f'"{path}"', block)
@@ -295,6 +295,28 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("or not editorial_change or pr492_fiscal_test_update_only", preflight)
         self.assertIn("python scripts/test_debt_budget_data.py", self.workflow)
         self.assertIn("python scripts/test_automation_writer.py", self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+
+    def test_pr1311_business_climate_data_only_exception_matches_exact_branch_and_files(self):
+        self.assertIn("pr1311_business_climate_data_only = (", self.workflow)
+        block = self.workflow.split("pr1311_business_climate_data_only = (", 1)[1].split("\n          )", 1)[0]
+        self.assertIn('head_branch == "data/biznes-klimat-2026-12"', block)
+        for path in (
+            "official_business_climate.json",
+            ".github/workflows/audit-analysis-evidence.yml",
+            "scripts/test_audit_scope.py",
+        ):
+            self.assertIn(f'"{path}"', block)
+        self.assertIn("changed == {", block)
+        self.assertIn("or pr1311_business_climate_data_only", self.workflow)
+        preflight = self.workflow.split("skip_preflight = (", 1)[1].split("          )", 1)[0]
+        self.assertIn("or pr1311_business_climate_data_only", preflight)
+        self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
+        self.assertEqual(
+            self.workflow.count("if: steps.change_scope.outputs.skip_editorial_evidence != 'true'"),
+            2,
+        )
+        self.assertIn("python scripts/test_update_business_climate.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
