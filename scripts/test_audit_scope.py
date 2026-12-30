@@ -267,7 +267,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "scripts/test_automation_writer.py",
             "sitemap.xml",
         )
-        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\\n          )", 1)[0]
+        block = self.workflow.split("pr516_inflation_analysis_only = (", 1)[1].split("\n          )", 1)[0]
         for path in expected:
             with self.subTest(path=path):
                 self.assertIn(f'"{path}"', block)
