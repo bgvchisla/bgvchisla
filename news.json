@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T07:20:59.383681+00:00",
-  "last_checked_at": "2026-12-30T07:20:59.383696+00:00",
+  "updated_at": "2026-12-30T07:31:11.623596+00:00",
+  "last_checked_at": "2026-12-30T07:31:11.623613+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Задават ли се по-високи данъци в България?",
+      "summary": "Възможностите за заобиколно увеличение на данъците се изчерпват и натискът от бюджетните разходи може да принуди властта да вдигне директно ставките. Това мнение изрази Стоян Панчев, икономист от Експертния клуб за икономика и политика (ЕКИП), в отговор на въп",
+      "url": "https://www.economic.bg/bg/a/view/zadavat-li-se-po-visoki-danyci-v-bylgarija",
+      "published": "2026-12-30T07:21:02+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 41,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Eighth body uncovered in Leverkusen house collapse",
+      "summary": "The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused the explosion.",
+      "url": "https://www.dw.com/en/eighth-body-uncovered-in-leverkusen-house-collapse/a-79708217?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-30T07:18:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -772,13 +810,13 @@
       "published": "2026-12-29T19:26:38+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Бордът на „Шелли“ прие офертата на Schneider Electric за 433 млн. евро",
-      "summary": "Членове на борда на „Шелли Груп“ и свързани с тях дружества приеха офертата на Schneider Electric за акции на стойност 433.3 млн. евро. Пакетът представлява 33.84% от капитала на българската технологична компания. Сред приелите предложението от 70 евро на акци",
-      "url": "https://www.economic.bg/bg/a/view/bordyt-na-shelli-prie-ofertata-na-schneider-electric-za-433-mln-evro",
-      "published": "2026-12-29T15:24:40+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Продукцията в селското стопанство у нас се увеличава с близо 20% през 2026 г.",
-      "summary": "",
-      "url": "https://www.investor.bg/a/520-zemedelie/441564-produktsiyata-v-selskoto-stopanstvo-u-nas-se-uvelichava-s-blizo-20-prez-2026-g",
-      "published": "2026-12-29T15:14:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
