@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T08:31:04.827027+00:00",
-  "last_checked_at": "2026-12-30T08:31:04.827043+00:00",
+  "updated_at": "2026-12-30T08:50:55.503951+00:00",
+  "last_checked_at": "2026-12-30T08:50:55.503960+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Thousands carry flaming torches through Edinburgh to kick off Hogmanay",
+      "summary": "Around 15,000 torchbearers lit up Edinburgh’s Old Town as Hogmanay began, with Vikings, Celtic performers and pipe bands leading a fiery procession.",
+      "url": "https://www.euronews.com/video/2026/12/30/thousands-carry-flaming-torches-through-edinburgh-to-kick-off-hogmanay",
+      "published": "2026-12-30T08:40:57+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Икономика и политика",
@@ -20,6 +39,44 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+      "summary": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?",
+      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-30T08:28:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T08:25:19+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -105,6 +162,25 @@
       "summary": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States, a claim rejected by Havana and questioned by analysts.",
       "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
       "published": "2026-12-30T07:55:19+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
+      "summary": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach with music, dance and offerings as they pray for peace and unity.",
+      "url": "https://www.euronews.com/video/2026/12/30/afro-brazilian-worshippers-honour-sea-goddess-yemanja-on-copacabana-beach",
+      "published": "2026-12-30T07:42:31+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
       "priority_score": 23,
@@ -392,13 +468,13 @@
       "published": "2026-12-30T05:40:44+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1255,82 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Анализатор: Геоикономически интереси може да стоят зад политиката на САЩ спрямо Куба",
-      "summary": "",
-      "url": "https://www.investor.bg/a/527-svyat/441550-analizator-geoikonomicheski-interesi-mozhe-da-stoyat-zad-politikata-na-sasht-spryamo-kuba",
-      "published": "2026-12-29T16:28:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "През 2026 г. Украйна инсталира повече вятърни турбини, отколкото за всички години война",
-      "summary": "",
-      "url": "https://www.investor.bg/a/518-energetika/441565-prez-2026-g-ukrayna-instalira-poveche-vyatarni-turbini-otkolkoto-za-vsichki-godini-voyna",
-      "published": "2026-12-29T16:20:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "UN chief Guterres says US strikes on Cuba violated international law",
-      "summary": "The attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.",
-      "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-      "published": "2026-12-29T16:07:07+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Как батерии с размерите на раница помагат на бизнеса да намали сметките си за ток?",
-      "summary": "Светът все по-активно преминава към използването на електроенергия – термопомпите заменят отоплителните системи на газ и течно гориво, а електромобилите заемат мястото на бензиновите коли. Това води до нарастващо търсене на електроенергия, а от там – до ръст н",
-      "url": "https://www.economic.bg/bg/a/view/kak-baterii-s-razmerite-na-ranica-pomagat-na-biznesa-da-namali-smetkite-si-za-tok",
-      "published": "2026-12-29T16:00:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 46,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 42,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
