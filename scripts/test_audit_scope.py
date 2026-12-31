@@ -319,6 +319,87 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("python scripts/test_update_business_climate.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
+    def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
+        import re
+        import textwrap
+
+        marker = "pr1367_banking_business_climate_data_only = ("
+        self.assertIn(marker, self.workflow)
+        block = self.workflow.split(marker, 1)[1].split(
+            "# News-only PRs have already passed", 1
+        )[0]
+        self.assertIn('event_name == "pull_request"', block)
+        self.assertIn('head_branch == "fix/biznes-klimat-banki-2026-12-31"', block)
+        expected = {
+            ".github/workflows/audit-analysis-evidence.yml",
+            "banki/index.html",
+            "banking.json",
+            "official_business_climate.json",
+            "scripts/test_analysis_publication.py",
+            "scripts/test_audit_scope.py",
+            "scripts/test_banking_data.py",
+            "scripts/test_responsive.mjs",
+            "sitemap.xml",
+        }
+        changed_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
+        actual = set(re.findall(r'"([^"]+)"', changed_set))
+        self.assertEqual(actual, expected)
+        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in actual))
+
+        # Execute the complete predicate copied from the workflow, including the
+        # exact changed-file equality. No network, runner environment or API call.
+        definition = textwrap.dedent("          " + marker + block).strip()
+        def evaluate(event, branch, files):
+            namespace = {
+                "event_name": event,
+                "head_branch": branch,
+                "changed": set(files),
+            }
+            exec(compile(definition, "<pr1367-scope>", "exec"), namespace)
+            return namespace["pr1367_banking_business_climate_data_only"]
+
+        self.assertTrue(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected))
+        self.assertFalse(evaluate("pull_request", "fix/another-branch", expected))
+        self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected | {"analizi/new-article/index.html"}))
+        self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected - {"banking.json"}))
+        self.assertFalse(evaluate("push", "fix/biznes-klimat-banki-2026-12-31", expected))
+        self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
+        evidence_gate = self.workflow.split("skip_editorial_evidence = (", 1)[1].split("\\n          )", 1)[0]
+        self.assertIn("pr1367_banking_business_climate_data_only", evidence_gate)
+        preflight_gate = self.workflow.split("skip_preflight = (", 1)[1].split("\\n          )", 1)[0]
+        self.assertIn("pr1367_banking_business_climate_data_only", preflight_gate)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+        self.assertIn("python scripts/test_banking_data.py", self.workflow)
+
+    def test_ai_vidimost_exception_matches_complete_file_set_only(self):
+        self.assertIn("ai_vidimost_only = (", self.workflow)
+        self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)
+        block = self.workflow.split("ai_vidimost_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in (
+            "llms.txt",
+            "en/index.html",
+            "scripts/generate_llms_txt.py",
+            "scripts/test_automation_writer.py",
+            "scripts/test_audit_scope.py",
+            "tseni-i-inflatsia/index.html",
+        ):
+            self.assertIn(f'"{path}"', block)
+        self.assertIn("or ai_vidimost_only", self.workflow)
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
+
+    def test_november_labels_exception_matches_complete_file_set_only(self):
+        self.assertIn("november_labels_only = (", self.workflow)
+        self.assertIn('head_branch == "fix-november-labels-20261222"', self.workflow)
+        expected = ('.github/workflows/audit-analysis-evidence.yml', 'dalg-i-byudzhet/index.html', 'debt-budget.json', 'index.html', 'scripts/test_analysis_publication.py', 'scripts/test_audit_scope.py', 'scripts/test_debt_budget_data.py', 'scripts/test_responsive.mjs', 'sitemap.xml', 'tseni-i-inflatsia/index.html')
+        block = self.workflow.split("november_labels_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or november_labels_only", self.workflow)
+
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
         self.assertIn("ai_vidimost_only = (", self.workflow)
         self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)

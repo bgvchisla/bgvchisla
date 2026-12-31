@@ -46,8 +46,8 @@ class BankingDataTests(unittest.TestCase):
     def test_monetary_and_balance_sheet_scopes_are_kept_separate(self):
         m = self.data["monetary_statistics"]
         b = self.data["banking_system"]
-        self.assertEqual(m["non_government_loans_mio_eur"], 67693)
-        self.assertEqual(m["non_government_deposits_mio_eur"], 87590)
+        self.assertEqual(m["non_government_loans_mio_eur"], 69004)
+        self.assertEqual(m["non_government_deposits_mio_eur"], 88357)
         self.assertEqual(b["gross_loans_advances_bn_eur"], 83.8)
         self.assertEqual(b["deposits_bn_eur"], 103.6)
         self.assertIn("не са взаимозаменяеми", m["note"])
