@@ -320,10 +320,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
     def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
-        import json
-        import os
-        import subprocess
-        import tempfile
+        import re
+        import textwrap
 
         marker = "pr1367_banking_business_climate_data_only = ("
         self.assertIn(marker, self.workflow)
@@ -342,34 +340,22 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "sitemap.xml",
         }
         changed_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
-        import re
         actual = set(re.findall(r'"([^"]+)"', changed_set))
         self.assertEqual(actual, expected)
         self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in actual))
 
-        predicate = block.split("and changed == {", 1)[0].strip()
+        # Execute the complete predicate copied from the workflow, including the
+        # exact changed-file equality. No network, runner environment or API call.
+        definition = textwrap.dedent("          " + marker + block).strip()
         def evaluate(event, branch, files):
-            source = (
-                "event_name = " + repr(event) + "\\n"
-                "head_branch = " + repr(branch) + "\\n"
-                "changed = " + repr(set(files)) + "\\n"
-                "decision = " + predicate + "\\n"
-                "print(json.dumps({'decision': decision}))"
-            )
-            result = subprocess.run(
-                ["python", "-c", source],
-                capture_output=True,
-                text=True,
-                check=True,
-            )
-            return json.loads(result.stdout)["decision"]
+            namespace = {
+                "event_name": event,
+                "head_branch": branch,
+                "changed": set(files),
+            }
+            exec(compile(definition, "<pr1367-scope>", "exec"), namespace)
+            return namespace["pr1367_banking_business_climate_data_only"]
 
-        expression = (
-            'event_name == "pull_request" and '
-            'head_branch == "fix/biznes-klimat-banki-2026-12-31" and '
-            'changed == ' + repr(expected)
-        )
-        self.assertEqual(expression.split("and changed ==", 1)[0].count("head_branch"), 1)
         self.assertTrue(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected))
         self.assertFalse(evaluate("pull_request", "fix/another-branch", expected))
         self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected | {"analizi/new-article/index.html"}))
