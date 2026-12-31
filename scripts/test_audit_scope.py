@@ -319,6 +319,30 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("python scripts/test_update_business_climate.py", self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
+    def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
+        self.assertIn("pr1367_banking_business_climate_data_only = (", self.workflow)
+        block = self.workflow.split("pr1367_banking_business_climate_data_only = (", 1)[1].split("\\n          )", 1)[0]
+        self.assertIn('event_name == "pull_request"', block)
+        self.assertIn('head_branch == "fix/biznes-klimat-banki-2026-12-31"', block)
+        expected = {
+            "banki/index.html",
+            "banking.json",
+            "official_business_climate.json",
+            "scripts/test_analysis_publication.py",
+            "scripts/test_banking_data.py",
+            "scripts/test_responsive.mjs",
+            "sitemap.xml",
+        }
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("changed == {", block)
+        self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
+        self.assertNotIn('"analizi/', block)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+        self.assertIn("python scripts/test_banking_data.py", self.workflow)
+
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
         self.assertIn("ai_vidimost_only = (", self.workflow)
         self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)
