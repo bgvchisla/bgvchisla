@@ -98,8 +98,8 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn("<loc>https://bgvchisla.com/banki/</loc>", sitemap)
 
         self.assertEqual(data["latest_period"], "2026-11")
-        self.assertEqual(data["monetary_statistics"]["non_government_loans_mio_eur"], 67693)
-        self.assertEqual(data["monetary_statistics"]["non_government_deposits_mio_eur"], 87590)
+        self.assertEqual(data["monetary_statistics"]["non_government_loans_mio_eur"], 69004)
+        self.assertEqual(data["monetary_statistics"]["non_government_deposits_mio_eur"], 88357)
         self.assertEqual(data["banking_system"]["assets_bn_eur"], 124.4)
         self.assertEqual(data["banking_system"]["npl_gross_ratio_pct"], 2.59)
         self.assertEqual(data["interest_rates"]["household"]["housing_loan_rate_pct"], 2.41)
