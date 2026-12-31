@@ -331,10 +331,12 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('event_name == "pull_request"', block)
         self.assertIn('head_branch == "fix/biznes-klimat-banki-2026-12-31"', block)
         expected = {
+            ".github/workflows/audit-analysis-evidence.yml",
             "banki/index.html",
             "banking.json",
             "official_business_climate.json",
             "scripts/test_analysis_publication.py",
+            "scripts/test_audit_scope.py",
             "scripts/test_banking_data.py",
             "scripts/test_responsive.mjs",
             "sitemap.xml",
