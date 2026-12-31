@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T17:51:14.832543+00:00",
-  "last_checked_at": "2026-12-31T17:51:14.832558+00:00",
+  "updated_at": "2026-12-31T18:01:23.872453+00:00",
+  "last_checked_at": "2026-12-31T18:01:23.872465+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
+      "summary": "The spectacular show was witnessed by more than 400,000 people who watched on from both sides of Victoria Harbour.",
+      "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
+      "published": "2026-12-31T17:59:33+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T17:53:40+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -455,7 +493,7 @@
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 85
       }
     },
@@ -468,13 +506,13 @@
       "published": "2026-12-31T14:55:56+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -898,25 +936,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T13:29:33+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "The Guardian – World",
       "title": "Palestinian-American goes on hunger strike in Israeli detention",
       "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detenti",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Си Дзинпин: Китай изпълни основните си икономически цели за тази година",
-      "summary": "",
-      "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/441652-si-dzinpin-kitay-izpalni-osnovnite-si-ikonomicheski-tseli-za-tazi-godina",
-      "published": "2026-12-31T11:37:07+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
