@@ -1,15 +1,34 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T01:40:37.749099+00:00",
-  "last_checked_at": "2026-12-31T01:40:37.749115+00:00",
+  "updated_at": "2026-12-31T02:20:27.563880+00:00",
+  "last_checked_at": "2026-12-31T02:20:27.563896+00:00",
   "items": [
     {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T01:34:18+00:00",
+      "published": "2026-12-31T02:19:56+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T01:52:39+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -26,7 +45,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in New So",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the Ne",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
       "published": "2026-12-31T01:31:06+00:00",
       "feed_id": "guardian-world",
@@ -88,13 +107,13 @@
       "published": "2026-12-30T23:19:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -107,13 +126,13 @@
       "published": "2026-12-30T23:18:16+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -126,13 +145,13 @@
       "published": "2026-12-30T23:17:53+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -145,13 +164,13 @@
       "published": "2026-12-30T23:14:59+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -164,13 +183,13 @@
       "published": "2026-12-30T23:00:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1322,25 +1341,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Заплатите на служителите в столичната зоологическа градина ще бъдат увеличени с 30%",
-      "summary": "",
-      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441619-zaplatite-na-sluzhitelite-v-stolichnata-zoologicheska-gradina-shte-badat-uvelicheni-s-30",
-      "published": "2026-12-30T15:45:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
       }
     }
   ],
