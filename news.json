@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T07:00:48.860876+00:00",
-  "last_checked_at": "2026-12-31T07:00:48.860893+00:00",
+  "updated_at": "2026-12-31T07:11:10.872752+00:00",
+  "last_checked_at": "2026-12-31T07:11:10.872768+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+      "summary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
+      "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+      "published": "2026-12-31T07:02:15+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "АПИ избра кой да обнови платежната инфраструктура на тол системата",
+      "summary": "Агенция „Пътна инфраструктура“ (АПИ) избра „Сървис Центрикс“ ООД за изпълнител на обществената поръчка за обновяване на платежната инфраструктура на тол системата. Компанията предлага да изпълни дейностите срещу 4.09 млн. евро без ДДС (4.91 млн. евро с ДДС), с",
+      "url": "https://www.economic.bg/bg/a/view/api-izbra-koj-da-obnovi-platejnata-infrastruktura-na-tol-sistemata",
+      "published": "2026-12-31T07:00:25+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -20,6 +58,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "summary": "Crash occurred as coach bound for George to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killin",
+      "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+      "published": "2026-12-31T06:57:46+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -1273,63 +1330,6 @@
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Как AI променя изискванията към служителите?",
-      "summary": "",
-      "url": "https://www.investor.bg/a/517-pazar-na-truda/441615-kak-ai-promenya-iziskvaniyata-kam-sluzhitelite",
-      "published": "2026-12-30T19:23:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T19:17:46+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T18:49:24+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
         "source_reliability": 95
       }
     }
