@@ -339,10 +339,44 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("changed == {", block)
         self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
         # The YAML script block contains later unrelated rules; validate the exact changed-set literal instead.
-        exact_set = block.split("and changed == {", 1)[1].split("\\n              }", 1)[0]
-        exact_set = exact_set.split("\\n          )", 1)[0]
-        self.assertNotIn('"analizi/', exact_set)
-        self.assertNotIn("analysis/", exact_set)
+        import re
+        exact_set = block.split("and changed == {", 1)[1]
+        exact_paths = set(re.findall(r'^\\s+"([^"]+)",?
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+        self.assertIn("python scripts/test_banking_data.py", self.workflow)
+
+    def test_ai_vidimost_exception_matches_complete_file_set_only(self):
+        self.assertIn("ai_vidimost_only = (", self.workflow)
+        self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)
+        block = self.workflow.split("ai_vidimost_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in (
+            "llms.txt",
+            "en/index.html",
+            "scripts/generate_llms_txt.py",
+            "scripts/test_automation_writer.py",
+            "scripts/test_audit_scope.py",
+            "tseni-i-inflatsia/index.html",
+        ):
+            self.assertIn(f'"{path}"', block)
+        self.assertIn("or ai_vidimost_only", self.workflow)
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
+
+    def test_november_labels_exception_matches_complete_file_set_only(self):
+        self.assertIn("november_labels_only = (", self.workflow)
+        self.assertIn('head_branch == "fix-november-labels-20261222"', self.workflow)
+        expected = ('.github/workflows/audit-analysis-evidence.yml', 'dalg-i-byudzhet/index.html', 'debt-budget.json', 'index.html', 'scripts/test_analysis_publication.py', 'scripts/test_audit_scope.py', 'scripts/test_debt_budget_data.py', 'scripts/test_responsive.mjs', 'sitemap.xml', 'tseni-i-inflatsia/index.html')
+        block = self.workflow.split("november_labels_only = (", 1)[1].split("\\n          )", 1)[0]
+        for path in expected:
+            with self.subTest(path=path):
+                self.assertIn(f'"{path}"', block)
+        self.assertIn("or november_labels_only", self.workflow)
+
+, exact_set, re.MULTILINE))
+        self.assertEqual(exact_paths, expected)
+        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in exact_paths))
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
         self.assertIn("python scripts/test_banking_data.py", self.workflow)
