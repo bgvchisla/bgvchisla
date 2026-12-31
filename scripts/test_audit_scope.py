@@ -408,13 +408,6 @@ if __name__ == "__main__":
                 self.assertIn(f'"{path}"', block)
         self.assertIn("or november_labels_only", self.workflow)
 
-, exact_set, re.MULTILINE))
-        self.assertEqual(exact_paths, expected)
-        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in exact_paths))
-        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
-        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
-        self.assertIn("python scripts/test_banking_data.py", self.workflow)
-
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
         self.assertIn("ai_vidimost_only = (", self.workflow)
         self.assertIn('head_branch == "feat/ai-vidimost-20261226"', self.workflow)
