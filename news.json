@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T05:21:08.484397+00:00",
-  "last_checked_at": "2026-12-31T05:21:08.484411+00:00",
+  "updated_at": "2026-12-31T05:40:38.998287+00:00",
+  "last_checked_at": "2026-12-31T05:40:38.998301+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Двама души са загинали, а един човек е пострадал при пожари през последното денонощие",
+      "summary": "Двама души са загинали, а един човек е пострадал при пожари през последното денонощие, съобщиха на сайта си от Главна дирекция \"Пожарна безопасност и защита на населението\" (ГДПБЗН), позовавайки се на данните за оперативната обстановка в страната към 6:00 часа",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275527-dvama-dushi-sa-zaginali-a-edin-chovek-e-postradal-pri-pozhari-prez-poslednoto-d",
+      "published": "2026-12-31T05:31:02+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Действията на Тръмп спрямо Куба подлагат на изпитание лидерството на САЩ",
+      "summary": "",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441569-deystviyata-na-tramp-spryamo-kuba-podlagat-na-izpitanie-liderstvoto-na-sasht",
+      "published": "2026-12-31T05:30:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T05:26:06+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -175,25 +232,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T04:30:42+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 40,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "БТА",
       "title": "Метрото в София ще работи през цялата новогодишна нощ",
@@ -335,13 +373,13 @@
       "published": "2026-12-31T02:29:02+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1057,13 +1095,13 @@
       "published": "2026-12-30T17:31:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1076,13 +1114,13 @@
       "published": "2026-12-30T17:30:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 31,
+      "priority_score": 30,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 22,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 90
       }
     },
@@ -1095,13 +1133,13 @@
       "published": "2026-12-30T17:22:24+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1114,13 +1152,13 @@
       "published": "2026-12-30T17:22:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1294,54 +1332,12 @@
         "timeliness": 82,
         "source_reliability": 90
       }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общинският съвет в Белоградчик одобри кандидатстването с проекти по „Красива България“ и изменение на етичния си кодекс",
-      "summary": "Общинският съвет в Белоградчик даде съгласие Общината да кандидатства с проектни предложения по Кампания 2027 на Проект „Красива България“ и прие Наредба за изменение и допълнение на етичния си кодекс. Това съобщи за БТА председателят на съвета Ангел Георгиев.",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275447-obshtinskiyat-savet-v-belogradchik-odobri-kandidatstvaneto-s-proekti-po-krasiva",
-      "published": "2026-12-30T16:46:43+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Областният управител на Варна изисква информация от Общината и екоинспекцията заради проблеми с боклука в града",
-      "summary": "Областният управител на Варна Марио Смърков изисква информация от Община Варна и Регионалната инспекция по околната среда и водите (РИОСВ) за сметосъбирането и сметоизвозването в града, съобщиха от администрацията. Реакцията на Смърков е продиктуваната от пост",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275445-oblastniyat-upravitel-na-varna-iziskva-informatsiya-ot-obshtinata-i-ekoinspektsi",
-      "published": "2026-12-30T16:36:46+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 18,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
