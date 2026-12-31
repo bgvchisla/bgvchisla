@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T07:31:16.206187+00:00",
-  "last_checked_at": "2026-12-31T07:31:16.206204+00:00",
+  "updated_at": "2026-12-31T07:50:52.559197+00:00",
+  "last_checked_at": "2026-12-31T07:50:52.559212+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "New Year's Eve live: World ushers in 2027",
+      "summary": "DW has all the updates as the world celebrates the end of 2026 and looks forward to 2027. Stay with us for more as we ring out the old and ring in the new.",
+      "url": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T07:40:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Биткойнът мина прага от 51 хил. долара след консенсус за подобряването на сигурността",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441636-bitkoynat-mina-praga-ot-51-hil-dolara-sled-konsensus-za-podobryavaneto-na-sigurnostta",
+      "published": "2026-12-31T07:38:35+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "На 25 януари отваря системата за прием на деца в детски градини и яслени групи в община Стара Загора",
+      "summary": "На 25 януари, понеделник, ще отвори системата за подаване на заявления за класиране в съществуващите групи в общински детски градини и яслени групи в детските градини в община Стара Загора. Това съобщиха на официалната страница на местната администрация. За пъ",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275567-na-25-yanuari-otvarya-sistemata-za-priem-na-detsa-v-detski-gradini-i-yasleni-gru",
+      "published": "2026-12-31T07:36:52+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -197,7 +254,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-      "summary": "Crash occurred as coach bound for George to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killin",
+      "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killi",
       "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
       "published": "2026-12-31T06:57:46+00:00",
       "feed_id": "guardian-world",
@@ -840,25 +897,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "От днес до 3 януари се ограничава движението на камиони над 12 т. по автомагистралите „Тракия\", „Струма\", „Хемус“ и други пътни участъци",
-      "summary": "На 31 декември от 15:00 ч. до 20:00 ч., временно ще се ограничава движението на товарните автомобили над 12 тона по автомагистралите „Тракия“, „Струма“, „Хемус“ от София до пътната връзка към кръговото кръстовище с път I-4 при 87-ми км, както и по първокласния",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1274531-ot-dnes-do-3-yanuari-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-avtomagi",
-      "published": "2026-12-31T05:00:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 25,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
@@ -867,13 +905,13 @@
       "published": "2026-12-31T04:49:39+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the s",
-      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "published": "2026-12-30T19:58:33+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "published": "2026-12-30T19:50:05+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
