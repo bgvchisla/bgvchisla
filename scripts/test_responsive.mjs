@@ -604,9 +604,9 @@ try {
       viewport.name + ": banking page title is missing");
     assert.ok(bankMetrics.assets.includes("124,4"),
       viewport.name + ": banking assets value did not load");
-    assert.ok(bankMetrics.loans.includes("67,693"),
+    assert.ok(bankMetrics.loans.includes("69,004"),
       viewport.name + ": monetary credit aggregate did not load");
-    assert.ok(bankMetrics.deposits.includes("87,590"),
+    assert.ok(bankMetrics.deposits.includes("88,357"),
       viewport.name + ": monetary deposit aggregate did not load");
     assert.equal(bankMetrics.nplRatio, "2,59%",
       viewport.name + ": supervisory NPL ratio did not load");
