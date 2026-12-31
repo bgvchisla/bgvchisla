@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T18:50:24.667881+00:00",
-  "last_checked_at": "2026-12-31T18:50:24.667888+00:00",
+  "updated_at": "2026-12-31T19:01:12.413615+00:00",
+  "last_checked_at": "2026-12-31T19:01:12.413628+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T18:59:27+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
@@ -335,13 +354,13 @@
       "published": "2026-12-31T15:55:50+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -360,7 +379,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -685,25 +704,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T14:48:18+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     },
     {
@@ -1335,9 +1335,13 @@
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 19,
     "total": 21,
     "failures": [
+      {
+        "feed": "parliament-news",
+        "error": "<urlopen error timed out>"
+      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
