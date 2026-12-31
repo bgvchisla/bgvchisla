@@ -1,15 +1,91 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T13:31:04.187539+00:00",
-  "last_checked_at": "2026-12-31T13:31:04.187556+00:00",
+  "updated_at": "2026-12-31T13:50:51.872926+00:00",
+  "last_checked_at": "2026-12-31T13:50:51.872937+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Войната с Иран отново е на ръба на ескалация, петролът поскъпва с 6%",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441664-voynata-s-iran-otnovo-e-na-raba-na-eskalatsiya-petrolat-poskapva-s-6",
+      "published": "2026-12-31T13:45:33+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
+      "summary": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
+      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T13:45:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
+      "summary": "Auckland’s Sky Tower lit up in changing colours and fireworks as New Zealand became one of the first countries to ring in 2027 in style.",
+      "url": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+      "published": "2026-12-31T13:39:32+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
-      "title": "Ограничението за тежкотоварни автомобили над 12 тона отпада днес до 20:00 часа",
+      "title": "Да се стремим към вечния живот и да живеем в мир с хората, призова патриарх Даниил",
+      "summary": "Да подражаваме в живота си на Господ Иисус Христос, да се стремим към вечния живот и да живеем в мир с хората. Това призова българският патриарх Даниил от Ловеч на прага на 2027 година. „Всеки един ден от годината е осветен от живота най-напред на Господ Иисус",
+      "url": "https://www.bta.bg/bg/news/lik/1275821-da-se-stremim-kam-vechniya-zhivot-i-da-zhiveem-v-mir-s-horata-prizova-patriarh-",
+      "published": "2026-12-31T13:31:14+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Ограничението за тежкотоварни автомобили над 12 тона за днес отпада, съобщиха от Агенция „Пътна инфраструктура\"",
       "summary": "Отпада ограничението за движение на тежкотоварни автомобили над 12 тона по основните направления на изход София за времето от 15:00 ч. до 20:00 ч., съобщиха от от Агенция „Пътна инфраструктура“ (АПИ). Възстановяването на тежкотоварния трафик се въвежда поради",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275823-ogranichenieto-za-tezhkotovarni-avtomobili-nad-12-tona-otpada-dnes-do-20-00-chas",
-      "published": "2026-12-31T13:30:53+00:00",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275823-ogranichenieto-za-tezhkotovarni-avtomobili-nad-12-tona-za-dnes-otpada-saobshtih",
+      "published": "2026-12-31T13:30:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 25,
@@ -26,7 +102,7 @@
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T13:29:33+00:00",
       "feed_id": "bbc-world",
@@ -39,6 +115,44 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Reports highlight Chinese clampdown on unofficial Christian groups in 2026",
+      "summary": "Guardian review of data from church and rights organisations reveals string of raids and arrests across country over past year China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups through",
+      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "published": "2026-12-31T13:26:34+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "summary": "Hatem al-Mohtasib being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his dete",
+      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "published": "2026-12-31T13:24:24+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -446,7 +560,7 @@
       "title": "Над 250 участници от група „Сурва“ пазят традицията на станчинарските игри в Петрич",
       "summary": "Станчинарските игри в Петрич са древен ритуал, съхранен през поколенията, който продължава да привлича все повече участници. Една от най-старите групи в града – „Сурва“ към квартал „Дълбошница“, събира над 250 души, които с подготовка, танци и характерните за",
       "url": "https://www.bta.bg/bg/news/lik/1275780-nad-250-uchastnitsi-ot-grupa-surva-pazyat-traditsiyata-na-stanchinarskite-igri",
-      "published": "2026-12-31T12:29:49+00:00",
+      "published": "2026-12-31T12:29:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 23,
@@ -685,25 +799,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Котленските килими създават уют и имат място в съвременния дом не само на пода, но и на стената, каза авторка на книга по темата",
-      "summary": "Котленските килими могат да имат много по-разнообразно приложение в съвременния дом – не само като подови настилки, но и като стенни пана, декоративни акценти, аксесоари и предмети от ежедневието. Това разказа авторката на редица книги за котленските килими До",
-      "url": "https://www.bta.bg/bg/news/lik/1275739-kotlenskite-kilimi-sazdavat-uyut-i-imat-myasto-v-savremenniya-dom-ne-samo-na-pod",
-      "published": "2026-12-31T12:00:34+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -1000,13 +1095,13 @@
       "published": "2026-12-31T10:48:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1236,101 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-      "summary": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones.",
-      "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
-      "published": "2026-12-31T09:38:04+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "India news: Scores feared dead after avalanche buries Kashmir village",
-      "summary": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.",
-      "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-31T09:38:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Свръхдефицит, висока инфлация и растящ дълг: Първата година на България в еврозоната",
-      "summary": "България изпраща първата си година в еврозоната с плавен преход към еврото, но и със задълбочаващи се бюджетни проблеми. Годишната инфлация се ускори от 3,5% през януари до 6% през ноември – най-високата във валутния съюз. Според ЕЦБ обаче самото въвеждане на",
-      "url": "https://www.economic.bg/bg/a/view/svryhdeficit-visoka-inflacija-i-rastjasht-dylg-pyrvata-godina-na-bylgarija-v-evrozonata",
-      "published": "2026-12-31T09:00:25+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 50,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 61,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "ООН одобри бюджет от 3,39 млрд. долара за догодина",
-      "summary": "",
-      "url": "https://www.investor.bg/a/527-svyat/441638-oon-odobri-byudzhet-ot-339-mlrd-dolara-za-dogodina",
-      "published": "2026-12-31T09:00:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
-      "summary": "Heavy snow and rain have paralysed much of the region, stranding tens of thousands of tourists and residents, cutting electricity supplies and blocking major highways.",
-      "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-      "published": "2026-12-31T08:37:20+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
