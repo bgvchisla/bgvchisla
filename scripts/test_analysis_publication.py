@@ -97,7 +97,7 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn('href="/banki/"', homepage)
         self.assertIn("<loc>https://bgvchisla.com/banki/</loc>", sitemap)
 
-        self.assertEqual(data["latest_period"], "2026-09")
+        self.assertEqual(data["latest_period"], "2026-11")
         self.assertEqual(data["monetary_statistics"]["non_government_loans_mio_eur"], 67693)
         self.assertEqual(data["monetary_statistics"]["non_government_deposits_mio_eur"], 87590)
         self.assertEqual(data["banking_system"]["assets_bn_eur"], 124.4)
