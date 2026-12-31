@@ -320,8 +320,10 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
     def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
+        import re
+
         self.assertIn("pr1367_banking_business_climate_data_only = (", self.workflow)
-        block = self.workflow.split("pr1367_banking_business_climate_data_only = (", 1)[1].split("\\n          )", 1)[0]
+        block = self.workflow.split("pr1367_banking_business_climate_data_only = (", 1)[1]
         self.assertIn('event_name == "pull_request"', block)
         self.assertIn('head_branch == "fix/biznes-klimat-banki-2026-12-31"', block)
         expected = {
@@ -333,15 +335,11 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "scripts/test_responsive.mjs",
             "sitemap.xml",
         }
-        for path in expected:
-            with self.subTest(path=path):
-                self.assertIn(f'"{path}"', block)
-        self.assertIn("changed == {", block)
+        exact_set = block.split("and changed == {", 1)[1].split("\n          )", 1)[0]
+        exact_paths = set(re.findall(r'^\s+"([^"]+)",?$', exact_set, re.MULTILINE))
+        self.assertEqual(exact_paths, expected)
+        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in exact_paths))
         self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
-        # The YAML script block contains later unrelated rules; validate the exact changed-set literal instead.
-        import re
-        exact_set = block.split("and changed == {", 1)[1]
-        exact_paths = set(re.findall(r'^\\s+"([^"]+)",?
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
         self.assertIn("python scripts/test_banking_data.py", self.workflow)
