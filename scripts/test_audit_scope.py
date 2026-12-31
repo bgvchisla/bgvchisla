@@ -322,8 +322,11 @@ class EditorialAuditScopeTests(unittest.TestCase):
     def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
         import re
 
-        self.assertIn("pr1367_banking_business_climate_data_only = (", self.workflow)
-        block = self.workflow.split("pr1367_banking_business_climate_data_only = (", 1)[1]
+        marker = "pr1367_banking_business_climate_data_only = ("
+        self.assertIn(marker, self.workflow)
+        block = self.workflow.split(marker, 1)[1].split(
+            "# News-only PRs have already passed", 1
+        )[0]
         self.assertIn('event_name == "pull_request"', block)
         self.assertIn('head_branch == "fix/biznes-klimat-banki-2026-12-31"', block)
         expected = {
@@ -335,10 +338,10 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "scripts/test_responsive.mjs",
             "sitemap.xml",
         }
-        exact_set = block.split("and changed == {", 1)[1].split("\n          )", 1)[0]
-        exact_paths = set(re.findall(r'^\s+"([^"]+)",?$', exact_set, re.MULTILINE))
-        self.assertEqual(exact_paths, expected)
-        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in exact_paths))
+        changed_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
+        actual = set(re.findall(r'"([^"]+)"', changed_set))
+        self.assertEqual(actual, expected)
+        self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in actual))
         self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
