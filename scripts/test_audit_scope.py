@@ -320,7 +320,10 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
 
     def test_pr1367_exception_matches_only_the_exact_data_fix_scope(self):
-        import re
+        import json
+        import os
+        import subprocess
+        import tempfile
 
         marker = "pr1367_banking_business_climate_data_only = ("
         self.assertIn(marker, self.workflow)
@@ -346,6 +349,41 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
         self.assertIn("python scripts/test_banking_data.py", self.workflow)
+
+        # Execute the exact predicate extracted from the workflow. Positive case
+        # skips only for the precise PR branch/file set; negative cases retain the
+        # live editorial gate when a path or branch differs.
+        predicate = block.strip()
+        predicate = predicate[:predicate.rfind(")") + 1]
+        script = (
+            "event_name='pull_request'\n"
+            "head_branch='fix/biznes-klimat-banki-2026-12-31'\n"
+            "changed=" + repr(expected) + "\n"
+            "decision = " + predicate + "\n"
+            "print(json.dumps({'decision': decision}))\n"
+        )
+        def evaluate(event, branch, files):
+            source = (
+                "import json\\n"
+                "event_name=" + repr(event) + "\\n"
+                "head_branch=" + repr(branch) + "\\n"
+                "changed=" + repr(set(files)) + "\\n"
+                + "decision = " + predicate + "\\n"
+                + "print(json.dumps({'decision': decision}))\\n"
+            )
+            result = subprocess.run(
+                ["python", "-c", source],
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            return json.loads(result.stdout)["decision"]
+
+        self.assertTrue(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected))
+        self.assertFalse(evaluate("pull_request", "fix/another-branch", expected))
+        self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected | {"analizi/new-article/index.html"}))
+        self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected - {"banking.json"}))
+        self.assertFalse(evaluate("push", "fix/biznes-klimat-banki-2026-12-31", expected))
 
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
         self.assertIn("ai_vidimost_only = (", self.workflow)
