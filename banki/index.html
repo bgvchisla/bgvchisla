@@ -160,20 +160,20 @@ h1{font-size:2rem}
  <div class="kicker">ФИНАНСОВ СЕКТОР · БЪЛГАРИЯ</div>
  <h1>Банки в България – кредити, депозити и лихвени проценти</h1>
  <p class="hero-lead">Колко кредитират банките, колко спестяват домакинствата и фирмите, каква е цената на новото кредитиране и как се променя качеството на активите. Данните на БНБ са разделени по статистически обхват: парична статистика, тримесечни салда по сектори и надзорни показатели за банковата система.</p>
- <p class="short-answer" id="short-answer"><strong>Кратък отговор:</strong> Кредитите за неправителствения сектор са 67,693 млрд. €, а депозитите 87,590 млрд. € през септември 2026 г., по паричната статистика на БНБ; домакинствата държат около 1,7 пъти повече в банки, отколкото дължат.</p>
+ <p class="short-answer" id="short-answer"><strong>Кратък отговор:</strong> Кредитите за неправителствения сектор са 69,004 млрд. €, а депозитите 88,357 млрд. € през ноември 2026 г., по паричната статистика на БНБ; домакинствата държат около 1,7 пъти повече в банки, отколкото дължат.</p>
 <script>fetch("/banking.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.monetary_statistics)return;var m=d.monetary_statistics;var f=function(x){return String(x).replace(".",",")};document.getElementById("short-answer").innerHTML="<strong>Кратък отговор:</strong> Кредитите за неправителствения сектор са "+f((m.non_government_loans_mio_eur/1000).toFixed(3))+" млрд. €, а депозитите "+f((m.non_government_deposits_mio_eur/1000).toFixed(3))+" млрд. € през "+d.latest_label+", по паричната статистика на БНБ."}).catch(function(){});</script>
  <div class="meta-line">
   <span class="status" id="monetary-status">Официални данни на БНБ</span>
-  <span>Парична и лихвена статистика: <strong>септември 2026 г.</strong></span>
+  <span>Парична статистика: <strong>ноември 2026 г.</strong></span>
   <span>Надзорни данни: <strong>30.09.2026 г.</strong></span>
-  <span>Последно обновяване на месечния набор: <time id="last-updated">25.11.2026 г.</time></span>
+  <span>Последно обновяване на месечния набор: <time id="last-updated">31.12.2026 г.</time></span>
  </div>
 </section>
 
 <section class="kpi-grid" aria-label="Основни показатели за банковата система">
  <article class="kpi blue"><span class="value" id="assets">124,4 млрд. €</span><span class="label">Активи на банковата система</span><span class="note">Към 30.09.2026 г. · +2,8% за тримесечие</span></article>
- <article class="kpi"><span class="value" id="loans">67,693 млрд. €</span><span class="label">Кредити към неправителствения сектор</span><span class="note">Парична статистика · +15,8% на годишна база</span></article>
- <article class="kpi green"><span class="value" id="deposits">87,590 млрд. €</span><span class="label">Депозити на неправителствения сектор</span><span class="note">Парична статистика · +12,9% на годишна база</span></article>
+ <article class="kpi"><span class="value" id="loans">69,004 млрд. €</span><span class="label">Кредити към неправителствения сектор</span><span class="note">Парична статистика, ноември 2026 · +14,7% на годишна база</span></article>
+ <article class="kpi green"><span class="value" id="deposits">88,357 млрд. €</span><span class="label">Депозити на неправителствения сектор</span><span class="note">Парична статистика, ноември 2026 · +12,1% на годишна база</span></article>
  <article class="kpi gold"><span class="value" id="npl-ratio">2,59%</span><span class="label">Брутни необслужвани кредити</span><span class="note">Дял от брутните кредити и аванси · −0,06 пр. п. за тримесечие</span></article>
 </section>
 
@@ -182,11 +182,11 @@ h1{font-size:2rem}
  <div class="insight-grid">
   <article class="insight">
    <h3>Кредитите на домакинствата растат най-бързо</h3>
-   <p id="insight-households">Кредитите на домакинствата и НТООД достигат 33,115 млрд. евро в края на септември, с годишен растеж 20,7%. Жилищните кредити са 19,646 млрд. евро и нарастват с 24,8%.</p>
+   <p id="insight-households">Кредитите на домакинствата и НТООД достигат 34,169 млрд. евро в края на ноември 2026 г., с годишен растеж 20,6%. Жилищните кредити са 20,361 млрд. евро и нарастват с 23,9%, а средната лихва по новите жилищни кредити е 2,41% през ноември 2026 г. по БНБ.</p>
   </article>
   <article class="insight">
    <h3>Депозитите остават основен източник на финансиране</h3>
-   <p id="insight-deposits">Депозитите на неправителствения сектор са 87,590 млрд. евро, а депозитите на домакинствата и НТООД достигат 57,222 млрд. евро.</p>
+   <p id="insight-deposits">Депозитите на неправителствения сектор са 88,357 млрд. евро през ноември 2026 г., а депозитите на домакинствата и НТООД достигат 57,901 млрд. евро.</p>
   </article>
   <article class="insight">
    <h3>Качеството на кредитния портфейл се подобрява</h3>
@@ -255,9 +255,9 @@ h1{font-size:2rem}
   <div class="legend"><span><i class="blue"></i>Жилищни кредити</span><span><i class="green"></i>Потребителски кредити</span><span><i class="gold"></i>Други кредити</span></div>
  </article>
  <div class="kpi-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:13px">
-  <div class="kpi blue"><span class="value" id="housing-loans">19,646 млрд. €</span><span class="label">Жилищни кредити</span><span class="note">+24,8% на годишна база</span></div>
-  <div class="kpi green"><span class="value" id="consumer-loans">12,419 млрд. €</span><span class="label">Потребителски кредити</span><span class="note">+16,0% на годишна база</span></div>
-  <div class="kpi gold"><span class="value" id="other-loans">296,2 млн. €</span><span class="label">Други кредити</span><span class="note">+10,1% на годишна база</span></div>
+  <div class="kpi blue"><span class="value" id="housing-loans">20,361 млрд. €</span><span class="label">Жилищни кредити, ноември 2026</span><span class="note">+23,9% на годишна база · лихва по новите 2,41%</span></div>
+  <div class="kpi green"><span class="value" id="consumer-loans">12,725 млрд. €</span><span class="label">Потребителски кредити, ноември 2026</span><span class="note">+16,5% на годишна база</span></div>
+  <div class="kpi gold"><span class="value" id="other-loans">292,7 млн. €</span><span class="label">Други кредити, ноември 2026</span><span class="note">+6,8% на годишна база</span></div>
  </div>
  <p class="note">Трите категории са отделни серии и не изчерпват всички кредити на домакинствата и НТООД. Не ги сумираме като общ портфейл.</p>
 </section>
@@ -438,8 +438,8 @@ function renderSnapshot(data){
  $("loans").textContent=fmtBn(m.non_government_loans_mio_eur);
  $("deposits").textContent=fmtBn(m.non_government_deposits_mio_eur);
  $("npl-ratio").textContent=fmt(sys.npl_gross_ratio_pct,2)+"%";
- $("insight-households").textContent="Кредитите на домакинствата и НТООД достигат "+fmtBn(data.sector_quarterly.loans.households_npish.at(-1).value)+" в края на септември, с годишен растеж "+fmt(data.sector_quarterly.annual_growth_pct.loans.households_npish,1)+"%. Жилищните кредити са "+fmtBn(house.housing_mio_eur)+" и нарастват с "+fmt(house.housing_yoy_pct,1)+"%.";
- $("insight-deposits").textContent="Депозитите на неправителствения сектор са "+fmtBn(m.non_government_deposits_mio_eur)+", а депозитите на домакинствата и НТООД достигат "+fmtBn(data.sector_quarterly.deposits.households_npish.at(-1).value)+".";
+ $("insight-households").textContent="Кредитите на домакинствата и НТООД достигат 34,169 млрд. € в края на ноември 2026 г., с годишен растеж 20,6%. Жилищните кредити са "+fmtBn(house.housing_mio_eur)+" и нарастват с "+fmt(house.housing_yoy_pct,1)+"%, а средната лихва по новите жилищни кредити е 2,41% през ноември 2026 г. по БНБ.";
+ $("insight-deposits").textContent="Депозитите на неправителствения сектор са "+fmtBn(m.non_government_deposits_mio_eur)+" през ноември 2026 г., а депозитите на домакинствата и НТООД достигат 57,901 млрд. €.";
  $("insight-npl").textContent="Делът на брутните необслужвани кредити се понижава до "+fmt(sys.npl_gross_ratio_pct,2)+"% от "+fmt(sys.npl_gross_ratio_june_pct,2)+"% в края на юни 2026 г. Нетният дял е "+fmt(sys.npl_net_ratio_pct,2)+"%.";
  $("housing-loans").textContent=fmtBn(house.housing_mio_eur);
  $("consumer-loans").textContent=fmtBn(house.consumer_mio_eur);
