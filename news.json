@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T03:51:01.469537+00:00",
-  "last_checked_at": "2026-12-31T03:51:01.469555+00:00",
+  "updated_at": "2026-12-31T04:10:43.036018+00:00",
+  "last_checked_at": "2026-12-31T04:10:43.036035+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T04:03:45+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Агенция „Пътна инфраструктура“ предупреждава за ограничена видимост заради мъгла по пътищата днес",
+      "summary": "Мъгли ще ограничават видимостта по пътищата в страната днес, както и на 1-ви и 2-ри януари, предупреждават от Агенция „Пътна инфраструктура“ (АПИ). В сутрешните часове видимостта ще бъде намалена по поречието на река Дунав, в равнините и котловините, а утре, 1",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275479-agentsiya-patna-infrastruktura-preduprezhdava-za-ogranichena-vidimost-zaradi-m",
+      "published": "2026-12-31T04:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Патриарх Даниил ще отслужи днес заупокойна света литургия и панихида за 40 дни от кончината на Ловчанския митрополит Гавриил",
+      "summary": "Днес, 31 декември, се навършват 40 дни от кончината на Ловчанския митрополит Гавриил и по този повод ще бъде отслужена заупокойна света литургия, възглавена от българския патриарх Даниил. Това съобщават от Ловчанската митрополия. Заупокойната литургия ще започ",
+      "url": "https://www.bta.bg/bg/news/lik/1275443-patriarh-daniil-shte-otsluzhi-dnes-zaupokoyna-sveta-liturgiya-i-panihida-za-40-d",
+      "published": "2026-12-31T04:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hit",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "published": "2026-12-31T03:56:28+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -96,25 +172,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the Ne",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-      "published": "2026-12-31T01:31:06+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -1257,13 +1314,13 @@
       "published": "2026-12-30T16:08:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1276,71 +1333,14 @@
       "published": "2026-12-30T16:04:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "„Уеб Финанс Холдинг“ получи зелена светлина да придобие „М Лизинг“",
-      "summary": "„Уеб Финанс Холдинг“ получи разрешение от КЗК да придобие 80% от капитала на „М Лизинг“. Останалите 20% ще бъдат купени от „МККар Инвест“, с което досегашният собственик „М Кар Груп“ ще продаде цялото си участие в дружеството. Холдингът, който вече присъства н",
-      "url": "https://www.economic.bg/bg/a/view/ueb-finans-holding-poluchi-zelena-svetlina-da-pridobie-m-lizing",
-      "published": "2026-12-30T15:59:48+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Общинският съвет в Кнежа въведе данъчно облекчение за млади семейства при покупка на единствено жилище",
-      "summary": "На извънредно дистанционно заседание Общинският съвет в Кнежа прие Наредба за изменение и допълнение на Наредба № 16 за определяне размера на местните данъци на територията на общината. Сред основните промени е въвеждането на данъчно облекчение от 23 процента",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275416-obshtinskiyat-savet-v-knezha-vavede-danachno-oblekchenie-za-mladi-semeystva-pri-",
-      "published": "2026-12-30T15:58:13+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "3D мапинг разказва историята на Народния театър",
-      "summary": "3D мапинг разказва историята на Народния театър за 120-годишнината на сградата му. На 3 януари от 18:00 ч. фасадата на културната институция оживява с визуален разказ, разказват от трупата. Същия ден се навършват 120 години от деня, в който трупата на Народния",
-      "url": "https://www.bta.bg/bg/news/lik/1275398-3d-maping-razkazva-istoriyata-na-narodniya-teatar",
-      "published": "2026-12-30T15:57:45+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
       }
     }
   ],
