@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T01:20:44.437420+00:00",
-  "last_checked_at": "2026-12-31T01:20:44.437434+00:00",
+  "updated_at": "2026-12-31T01:40:37.749099+00:00",
+  "last_checked_at": "2026-12-31T01:40:37.749115+00:00",
   "items": [
     {
       "section": "europe",
       "source": "BBC News – Свят",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T01:16:09+00:00",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T01:34:18+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -24,11 +24,49 @@
     },
     {
       "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in New So",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "published": "2026-12-31T01:31:06+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+      "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
+      "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T01:31:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "BBC News – Свят",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T01:09:09+00:00",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T01:16:09+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
       "priority_score": 23,
@@ -145,13 +183,13 @@
       "published": "2026-12-30T22:30:00+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -164,13 +202,13 @@
       "published": "2026-12-30T22:27:55+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1303,44 +1341,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Проф. Иван Газдов празнува имен ден с изложба от нови произведения и „рап лекции“",
-      "summary": "Изложбата „Дъжд 3“ на проф. Иван Газдов ще бъде открита на 7 януари в столичната галерия „Арте“. Експозицията е третата поредна, посветена на темата за дъжда, и включва 18 нови основни произведения, два цикъла с офорти и допълнителни пластични работи, каза худ",
-      "url": "https://www.bta.bg/bg/news/lik/1275384-prof-ivan-gazdov-praznuva-imen-den-s-izlozhba-ot-novi-proizvedeniya-i-rap-lekt",
-      "published": "2026-12-30T15:43:13+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Ще продължим да работим с нашите съюзници и партньори за една по-сигурна, по-свързана и по-просперираща Европа, заяви външният министър",
-      "summary": "Ще продължим да работим с нашите съюзници и партньори за една по-сигурна, по-свързана и по-просперираща Европа, написа в Екс министърът на външните работи Велислава Петрова. Тя отчете \"седем месеца на активна българска дипломация\". От поставянето на въпроса за",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275403-shte-prodalzhim-da-rabotim-s-nashite-sayuznitsi-i-partnyori-za-edna-po-sigurna-",
-      "published": "2026-12-30T15:42:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
       }
     }
   ],
