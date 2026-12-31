@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T20:50:51.021737+00:00",
-  "last_checked_at": "2026-12-31T20:50:51.021751+00:00",
+  "updated_at": "2026-12-31T21:10:32.466613+00:00",
+  "last_checked_at": "2026-12-31T21:10:32.466619+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T21:01:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Финанси",
+      "title": "Как Великолепната седморка се превърна в Изоставащата седморка през 2026 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/538-pazari/441680-kak-velikolepnata-sedmorka-se-prevarna-v-izostavashtata-sedmorka-prez-2026-g",
+      "published": "2026-12-31T20:52:47+00:00",
+      "feed_id": "investor-finance",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -82,7 +120,7 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Hong Kong welcomes 2027 with its largest-ever fireworks show",
+      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
       "summary": "Hong Kong welcomed 2027 with more than 50,000 fireworks over Victoria Harbour, in what organisers called the city's largest-ever New Year's Eve display.",
       "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
       "published": "2026-12-31T19:59:20+00:00",
@@ -259,13 +297,13 @@
       "published": "2026-12-31T17:59:33+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -278,13 +316,13 @@
       "published": "2026-12-31T17:53:40+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1294,62 +1332,12 @@
         "timeliness": 92,
         "source_reliability": 94
       }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Howard governme",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-      "published": "2026-12-31T13:05:50+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-      "published": "2026-12-31T13:05:50+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 17,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "investor-bg",
-        "error": "HTTP Error 500: Internal Server Error"
-      },
-      {
-        "feed": "investor-economy",
-        "error": "HTTP Error 500: Internal Server Error"
-      },
-      {
-        "feed": "investor-finance",
-        "error": "HTTP Error 500: Internal Server Error"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
