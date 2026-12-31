@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T04:50:29.342043+00:00",
-  "last_checked_at": "2026-12-31T04:50:29.342048+00:00",
+  "updated_at": "2026-12-31T05:01:17.447400+00:00",
+  "last_checked_at": "2026-12-31T05:01:17.447417+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "От днес до 3 януари се ограничава движението на камиони над 12 т. по автомагистралите „Тракия\", „Струма\", „Хемус“ и други пътни участъци",
+      "summary": "На 31 декември от 15:00 ч. до 20:00 ч., временно ще се ограничава движението на товарните автомобили над 12 тона по автомагистралите „Тракия“, „Струма“, „Хемус“ от София до пътната връзка към кръговото кръстовище с път I-4 при 87-ми км, както и по първокласния",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1274531-ot-dnes-do-3-yanuari-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-avtomagi",
+      "published": "2026-12-31T05:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 25,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -20,6 +39,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administ",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "published": "2026-12-31T04:49:39+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -221,13 +259,13 @@
       "published": "2026-12-31T01:52:39+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -670,25 +708,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administ",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "published": "2026-12-30T19:22:49+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
@@ -1057,13 +1076,13 @@
       "published": "2026-12-30T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1076,13 +1095,13 @@
       "published": "2026-12-30T16:57:08+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 90
       }
     },
@@ -1322,25 +1341,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Собственикът на Vivacom продава облачен бизнес с присъствие в България",
-      "summary": "United Group, собственик на Vivacom и Nova Broadcasting Group в България, се разделя с още един от бизнесите си със сръбски корени. Телекомуникационната и медийна група е договорила продажбата на мажоритарния си дял в Mainstream – регионален доставчик на облач",
-      "url": "https://www.economic.bg/bg/a/view/sobstvenikyt-na-vivacom-prodava-oblachen-biznes-s-prisystvie-v-bylgarija",
-      "published": "2026-12-30T16:15:42+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 85
       }
     }
   ],
