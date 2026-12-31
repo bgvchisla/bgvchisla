@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T20:40:24.231207+00:00",
-  "last_checked_at": "2026-12-31T20:40:24.231221+00:00",
+  "updated_at": "2026-12-31T20:50:51.021737+00:00",
+  "last_checked_at": "2026-12-31T20:50:51.021751+00:00",
   "items": [
     {
       "section": "europe",
@@ -64,7 +64,7 @@
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T20:15:31+00:00",
       "feed_id": "bbc-world",
@@ -82,7 +82,7 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+      "title": "Hong Kong welcomes 2027 with its largest-ever fireworks show",
       "summary": "Hong Kong welcomed 2027 with more than 50,000 fireworks over Victoria Harbour, in what organisers called the city's largest-ever New Year's Eve display.",
       "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
       "published": "2026-12-31T19:59:20+00:00",
@@ -1335,9 +1335,21 @@
     }
   ],
   "feed_status": {
-    "ok": 20,
+    "ok": 17,
     "total": 21,
     "failures": [
+      {
+        "feed": "investor-bg",
+        "error": "HTTP Error 500: Internal Server Error"
+      },
+      {
+        "feed": "investor-economy",
+        "error": "HTTP Error 500: Internal Server Error"
+      },
+      {
+        "feed": "investor-finance",
+        "error": "HTTP Error 500: Internal Server Error"
+      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
