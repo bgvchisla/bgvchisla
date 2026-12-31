@@ -362,6 +362,10 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected - {"banking.json"}))
         self.assertFalse(evaluate("push", "fix/biznes-klimat-banki-2026-12-31", expected))
         self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
+        evidence_gate = self.workflow.split("skip_editorial_evidence = (", 1)[1].split("\\n          )", 1)[0]
+        self.assertIn("pr1367_banking_business_climate_data_only", evidence_gate)
+        preflight_gate = self.workflow.split("skip_preflight = (", 1)[1].split("\\n          )", 1)[0]
+        self.assertIn("pr1367_banking_business_climate_data_only", preflight_gate)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
         self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
         self.assertIn("python scripts/test_banking_data.py", self.workflow)
