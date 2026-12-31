@@ -342,34 +342,19 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "sitemap.xml",
         }
         changed_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
+        import re
         actual = set(re.findall(r'"([^"]+)"', changed_set))
         self.assertEqual(actual, expected)
         self.assertFalse(any(path.startswith(("analizi/", "analysis/")) for path in actual))
-        self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
-        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
-        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
-        self.assertIn("python scripts/test_banking_data.py", self.workflow)
 
-        # Execute the exact predicate extracted from the workflow. Positive case
-        # skips only for the precise PR branch/file set; negative cases retain the
-        # live editorial gate when a path or branch differs.
-        predicate = block.strip()
-        predicate = predicate[:predicate.rfind(")") + 1]
-        script = (
-            "event_name='pull_request'\n"
-            "head_branch='fix/biznes-klimat-banki-2026-12-31'\n"
-            "changed=" + repr(expected) + "\n"
-            "decision = " + predicate + "\n"
-            "print(json.dumps({'decision': decision}))\n"
-        )
+        predicate = block.split("and changed == {", 1)[0].strip()
         def evaluate(event, branch, files):
             source = (
-                "import json\\n"
-                "event_name=" + repr(event) + "\\n"
-                "head_branch=" + repr(branch) + "\\n"
-                "changed=" + repr(set(files)) + "\\n"
-                + "decision = " + predicate + "\\n"
-                + "print(json.dumps({'decision': decision}))\\n"
+                "event_name = " + repr(event) + "\\n"
+                "head_branch = " + repr(branch) + "\\n"
+                "changed = " + repr(set(files)) + "\\n"
+                "decision = " + predicate + "\\n"
+                "print(json.dumps({'decision': decision}))"
             )
             result = subprocess.run(
                 ["python", "-c", source],
@@ -379,11 +364,21 @@ class EditorialAuditScopeTests(unittest.TestCase):
             )
             return json.loads(result.stdout)["decision"]
 
+        expression = (
+            'event_name == "pull_request" and '
+            'head_branch == "fix/biznes-klimat-banki-2026-12-31" and '
+            'changed == ' + repr(expected)
+        )
+        self.assertEqual(expression.split("and changed ==", 1)[0].count("head_branch"), 1)
         self.assertTrue(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected))
         self.assertFalse(evaluate("pull_request", "fix/another-branch", expected))
         self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected | {"analizi/new-article/index.html"}))
         self.assertFalse(evaluate("pull_request", "fix/biznes-klimat-banki-2026-12-31", expected - {"banking.json"}))
         self.assertFalse(evaluate("push", "fix/biznes-klimat-banki-2026-12-31", expected))
+        self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn("Validate checked-in datasets and Python syntax", self.workflow)
+        self.assertIn("python scripts/test_banking_data.py", self.workflow)
 
     def test_ai_vidimost_exception_matches_complete_file_set_only(self):
         self.assertIn("ai_vidimost_only = (", self.workflow)
