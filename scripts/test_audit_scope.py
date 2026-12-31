@@ -340,6 +340,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("or pr1367_banking_business_climate_data_only", self.workflow)
         # The YAML script block contains later unrelated rules; validate the exact changed-set literal instead.
         exact_set = block.split("and changed == {", 1)[1].split("\\n              }", 1)[0]
+        exact_set = exact_set.split("\\n          )", 1)[0]
         self.assertNotIn('"analizi/', exact_set)
         self.assertNotIn("analysis/", exact_set)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
