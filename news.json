@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T21:51:17.882466+00:00",
-  "last_checked_at": "2026-12-31T21:51:17.882481+00:00",
+  "updated_at": "2026-12-31T22:10:22.327408+00:00",
+  "last_checked_at": "2026-12-31T22:10:22.327425+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Ключова дума за 2027-а да бъде справедливост, а единственият съдник - българският народ, заяви президентът Йотова в новогодишното си обръщение",
+      "summary": "Ключова дума за 2027-а да бъде справедливост, независимо правосъдие, свобода на словото и доверие в институциите, заяви президентът Илияна Йотова в новогодишното си обръщение и добави, че единственият съдник е българският народ. Броени минути ни делят от дълго",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275753-klyuchova-duma-za-2027-a-da-bade-spravedlivost-a-edinstveniyat-sadnik-balgars",
+      "published": "2026-12-31T22:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T21:46:27+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Финанси",
@@ -259,13 +297,13 @@
       "published": "2026-12-31T19:04:51+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -278,13 +316,13 @@
       "published": "2026-12-31T18:59:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1294,54 +1332,12 @@
         "timeliness": 92,
         "source_reliability": 90
       }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Ограничението за тежкотоварни автомобили над 12 тона за днес отпада, съобщиха от Агенция „Пътна инфраструктура\"",
-      "summary": "Отпада ограничението за движение на тежкотоварни автомобили над 12 тона по основните направления на изход София за времето от 15:00 ч. до 20:00 ч., съобщиха от от Агенция „Пътна инфраструктура“ (АПИ). Възстановяването на тежкотоварния трафик се въвежда поради",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275823-ogranichenieto-za-tezhkotovarni-avtomobili-nad-12-tona-za-dnes-otpada-saobshtih",
-      "published": "2026-12-31T13:30:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 24,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Palestinian-American goes on hunger strike in Israeli detention",
-      "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detenti",
-      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-      "published": "2026-12-31T13:24:24+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "parliament-news",
-        "error": "<urlopen error timed out>"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
