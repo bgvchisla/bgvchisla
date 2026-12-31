@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T02:20:27.563880+00:00",
-  "last_checked_at": "2026-12-31T02:20:27.563896+00:00",
+  "updated_at": "2026-12-31T02:30:46.053710+00:00",
+  "last_checked_at": "2026-12-31T02:30:46.053727+00:00",
   "items": [
     {
       "section": "europe",
@@ -20,6 +20,25 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+      "summary": "Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths said its two recent cyber-attacks have cost the company",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "published": "2026-12-31T02:08:58+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 30,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
       }
     },
     {
@@ -1319,25 +1338,6 @@
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Бюрото по труда в Пловдив обяви 209 свободни работни места, 22 са за висшисти",
-      "summary": "Обявените свободни работни места в Бюрото по труда в Пловдив са 209, съобщи за БТА директорът Иванка Власева. От тях 22 са за специалисти с висше образование – учители, ветеринарен лекар, психолог, логопед, счетоводител, икономист, социален работник и търговск",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275380-byuroto-po-truda-v-plovdiv-obyavi-209-svobodni-rabotni-mesta-22-sa-za-visshisti",
-      "published": "2026-12-30T15:49:28+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 42,
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 90
