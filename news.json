@@ -1,8 +1,103 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T14:50:44.723847+00:00",
-  "last_checked_at": "2027-01-01T14:50:44.723863+00:00",
+  "updated_at": "2027-01-01T15:10:23.806353+00:00",
+  "last_checked_at": "2027-01-01T15:10:23.806370+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
+      "summary": "Thousands welcomed 2027 with a traditional icy dip at Scheveningen beach in The Hague, as the country’s largest New Year swim made its comeback.",
+      "url": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands",
+      "published": "2027-01-01T15:02:59+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Две предложения за брак бяха отправени по време на станчинарските игри „Сурва“ в Петрич",
+      "summary": "Две предложения за брак бяха отправени по време на традиционните станчинарски игри „Сурва“ в Петрич на 1 януари. Максим Димитров и Станислав Домовчиев избраха празничния ден, за да поискат ръцете на своите приятелки – Божанка Ангелова и Моника Гочева. Максим Д",
+      "url": "https://www.bta.bg/bg/news/lik/1276138-dve-predlozheniya-za-brak-byaha-otpraveni-po-vreme-na-stanchinarskite-igri-surv",
+      "published": "2027-01-01T15:02:55+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Шарка по овцете и козите в село Джинот налага ветеринарни мерки в Ямболско, Сливенско и Бургаско",
+      "summary": "Вторично възникнало огнище на шарка по овцете и козите е констатирано от ветеринарните власти в животновъден обект в село Джинот, община Стралджа, област Ямбол, съобщиха от Българската агенция по безопасност на храните (БАБХ). Преди четири месеца там беше уста",
+      "url": "https://www.bta.bg/bg/news/economy/1276143-sharka-po-ovtsete-i-kozite-v-selo-dzhinot-nalaga-veterinarni-merki-v-yambolsko-",
+      "published": "2027-01-01T15:02:43+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Israeli strikes in Gaza kill at least 14",
+      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza killed at least 14 Palestinians on Friday, one of the bloodiest single days since the new government of Gadi Eisenkot t",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "published": "2027-01-01T15:01:43+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Economic.bg",
+      "title": "Къде ще инвестират най-богатите през 2027 г.",
+      "summary": "Най-богатите инвеститори в света влизат в 2027 г. с една основна дилема – как да продължат да се възползват от бума на изкуствения интелект (AI), без технологията да завладее инвестиционните им портфейли. Някои вече охлаждат интереса си към акциите на AI компа",
+      "url": "https://www.economic.bg/bg/a/view/kyde-investirat-naj-bogatite-prez-2027-g",
+      "published": "2027-01-01T15:00:05+00:00",
+      "feed_id": "economic-bg",
+      "publisher": "Economic.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 85
+      }
+    },
     {
       "section": "europe",
       "source": "Съвет на Европейския съюз",
@@ -612,44 +707,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Новата година ще бъде наистина нова, ако позволим на Христос да обнови нас, каза Белоградчишкият епископ Поликарп",
-      "summary": "Новата година ще бъде наистина нова, ако позволим на Христос да обнови нас, ако враждуващите си подадат ръка, ако силният закриля слабия, ако имащият сподели със нуждаещите се, ако управляващият помни, че властта е служение, учителят, че му е поверена душа, ле",
-      "url": "https://www.bta.bg/bg/news/lik/1276089-novata-godina-shte-bade-naistina-nova-ako-pozvolim-na-hristos-da-obnovi-nas-ka",
-      "published": "2027-01-01T12:04:07+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Три бебета са се родили в новогодишната нощ в Стара Загора, в Казанлък няма новородено през 2027 г.",
-      "summary": "Три бебета са се родили в новогодишната нощ в Стара Загора, съобщиха от местните здравни заведения. Две от децата са родени в Клиниката по акушерство и гинекология на Университетската многопрофилна болница за активно лечение (УМБАЛ) „Проф. д-р Стоян Киркович“",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1276085-tri-bebeta-sa-se-rodili-v-novogodishnata-nosht-v-stara-zagora-v-kazanlak-nyama-",
-      "published": "2027-01-01T12:03:36+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Deutsche Welle",
       "title": "Can Japan break China's grip on rare earths?",
@@ -658,13 +715,13 @@
       "published": "2027-01-01T12:00:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -677,13 +734,13 @@
       "published": "2027-01-01T11:52:54+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
-      "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
-      "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-all-1573-rdf",
-      "published": "2027-01-01T06:00:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Trump, Cuba and a white dove: Peruvian shamans reveal their 2027 predictions",
-      "summary": "On a hilltop in Lima, Peruvian shamans greet 2027 with offerings, music and a white dove, seeking peace and foreseeing dialogue between the US and Cuba.",
-      "url": "https://www.euronews.com/video/2027/01/01/trump-cuba-and-a-white-dove-peruvian-shamans-reveal-their-2027-predictions",
-      "published": "2027-01-01T05:59:08+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-      "summary": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
-      "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
-      "published": "2027-01-01T05:57:02+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
