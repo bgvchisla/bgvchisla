@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T09:10:23.083099+00:00",
-  "last_checked_at": "2027-01-01T09:10:23.083114+00:00",
+  "updated_at": "2027-01-01T09:30:41.225868+00:00",
+  "last_checked_at": "2027-01-01T09:30:41.225887+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "В болницата в Разград през 2026 г. са родени 178 бебета, последното новородено е момченце",
+      "summary": "Общо 178 бебета са родени през 2026 г. в Многопрофилната болница за активно лечение (МБАЛ) „Св. Иван Рилски“ в Разград. От новородените 96 са момчета, а 82 – момичета. Броят им е по-голям в сравнение с предходната година, когато в отделението са проплакали 152",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276038-v-bolnitsata-v-razgrad-prez-2026-g-sa-rodeni-178-bebeta-poslednoto-novorodeno-",
+      "published": "2027-01-01T09:29:43+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+      "summary": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home.",
+      "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+      "published": "2027-01-01T09:27:06+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -631,25 +669,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "С празнични концерти и заря България посрещна 2027 г.",
-      "summary": "С празнични концерти и заря България посрещна 2027 г. София посрещна новата година с концерт на площад \"Княз Александър I Батенберг\". Първи на сцената излязоха изпълнителите от дует \"Молец\". В празничната вечер с изпълнения се включиха още Мона, Поли Генова и",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275993-s-praznichni-kontserti-i-zarya-balgariya-posreshtna-2027-g-",
-      "published": "2027-01-01T06:41:54+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -658,13 +677,13 @@
       "published": "2027-01-01T06:13:43+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1152,13 +1171,13 @@
       "published": "2026-12-31T21:12:28+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1309,25 +1328,6 @@
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Ръстът на кредитирането в България се забавя до 14,7% през ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441667-rastat-na-kreditiraneto-v-balgariya-se-zabavya-do-147-prez-noemvri",
-      "published": "2026-12-31T18:35:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 39,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 61,
-        "household_business_impact": 25,
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
