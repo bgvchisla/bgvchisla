@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T17:30:30.522031+00:00",
-  "last_checked_at": "2027-01-01T17:30:30.522047+00:00",
+  "updated_at": "2027-01-01T17:40:45.347076+00:00",
+  "last_checked_at": "2027-01-01T17:40:45.347092+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:37:50+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -430,13 +449,13 @@
       "published": "2027-01-01T14:39:55+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -449,13 +468,13 @@
       "published": "2027-01-01T14:37:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -685,25 +704,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T13:10:09+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     },
     {
