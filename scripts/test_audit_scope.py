@@ -401,6 +401,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "banking.json",
             "scripts/test_analysis_publication.py",
             "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
             "scripts/test_banking_data.py",
         }
         file_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
