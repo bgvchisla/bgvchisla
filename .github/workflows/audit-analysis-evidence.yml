@@ -395,6 +395,7 @@ jobs:
                   "banki/index.html",
                   "banking.json",
                   "scripts/test_analysis_publication.py",
+                  "scripts/test_audit_scope.py",
                   "scripts/test_banking_data.py",
               }
           )
