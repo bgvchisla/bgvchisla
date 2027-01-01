@@ -337,6 +337,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "official_business_climate.json",
             "scripts/test_analysis_publication.py",
             "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
             "scripts/test_banking_data.py",
             "scripts/test_responsive.mjs",
             "sitemap.xml",
