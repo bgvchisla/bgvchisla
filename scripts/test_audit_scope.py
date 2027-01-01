@@ -398,6 +398,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "banki/index.html",
             "banking.json",
             "scripts/test_analysis_publication.py",
+            "scripts/test_audit_scope.py",
             "scripts/test_banking_data.py",
         }
         actual = set(__import__("re").findall(r'"([^"]+)"', block.split("and changed == {", 1)[1]))
