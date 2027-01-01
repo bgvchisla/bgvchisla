@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T00:30:31.929299+00:00",
-  "last_checked_at": "2027-01-01T00:30:31.929315+00:00",
+  "updated_at": "2027-01-01T01:10:50.783340+00:00",
+  "last_checked_at": "2027-01-01T01:10:50.783354+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "published": "2027-01-01T01:02:27+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -278,13 +297,13 @@
       "published": "2026-12-31T22:01:34+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -297,13 +316,13 @@
       "published": "2026-12-31T22:00:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 29,
+      "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -316,13 +335,13 @@
       "published": "2026-12-31T21:46:27+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -341,7 +360,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -1308,25 +1327,6 @@
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Войната с Иран отново е на ръба на ескалация, петролът поскъпва с 6%",
-      "summary": "",
-      "url": "https://www.investor.bg/a/516-politika/441664-voynata-s-iran-otnovo-e-na-raba-na-eskalatsiya-petrolat-poskapva-s-6",
-      "published": "2026-12-31T13:45:33+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 92,
