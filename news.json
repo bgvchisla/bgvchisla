@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T20:57:33.322352+00:00",
-  "last_checked_at": "2027-01-01T20:57:33.322370+00:00",
+  "updated_at": "2027-01-01T21:40:47.241938+00:00",
+  "last_checked_at": "2027-01-01T21:40:47.241951+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
+      "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T21:40:07+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -278,13 +297,13 @@
       "published": "2027-01-01T18:28:40+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -297,13 +316,13 @@
       "published": "2027-01-01T18:28:11+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -316,13 +335,13 @@
       "published": "2027-01-01T18:20:39+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -335,13 +354,13 @@
       "published": "2027-01-01T18:18:02+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -354,13 +373,13 @@
       "published": "2027-01-01T18:06:34+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -373,13 +392,13 @@
       "published": "2027-01-01T18:02:05+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -499,25 +518,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T16:37:30+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Pope Leo calls for peace and salvation in New Year's message",
       "summary": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added that \"the thirst for peace and freedom is growing.\"",
@@ -596,7 +596,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the gove",
+      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the gov",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "published": "2027-01-01T15:56:35+00:00",
       "feed_id": "guardian-world",
