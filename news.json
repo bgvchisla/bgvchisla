@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T04:58:18.174386+00:00",
-  "last_checked_at": "2027-01-01T04:58:18.174404+00:00",
+  "updated_at": "2027-01-01T05:10:31.939355+00:00",
+  "last_checked_at": "2027-01-01T05:10:31.939367+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+      "summary": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+      "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+      "published": "2027-01-01T05:05:56+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "От началото на 2027 година влизат в сила данъчни и финансови промени, които засягат бизнеса и гражданите",
+      "summary": "От началото на годината влизат в сила промени в данъци и акцизи, които засягат както бизнеса, така и работещите и семействата. Сред тях са повишаване на прага за задължителна регистрация по ДДС, въвеждане на данък върху свръхпечалбата на компании от определени",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1272988-ot-nachaloto-na-2027-godina-vlizat-v-sila-danachni-i-finansovi-promeni-koito-za",
+      "published": "2027-01-01T05:00:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills i",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "published": "2027-01-01T04:55:18+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 cust",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "published": "2027-01-01T04:54:27+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -764,25 +840,6 @@
       }
     },
     {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "published": "2026-12-31T19:04:51+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
       "section": "bulgaria",
       "source": "Investor.bg – Финанси",
       "title": "Ръстът на кредитирането в България се забавя до 14,7% през ноември",
@@ -943,13 +1000,13 @@
       "published": "2026-12-31T17:09:13+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -962,13 +1019,13 @@
       "published": "2026-12-31T17:05:15+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 43,
+      "priority_score": 42,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 54,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -981,13 +1038,13 @@
       "published": "2026-12-31T17:00:26+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -1103,25 +1160,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Пазачът на фара край Шабла Евгени Колев ще посрещне за пети път Нова година на дежурство",
-      "summary": "За пети път Евгени Колев ще посрещне Нова година на дежурство на фара на нос Шабла. Той работи там от 15 години, а смяната му в новогодишната нощ започва в 8:00 часа на 31 декември и продължава до 8:00 часа на 1 януари. Към момента пазачите на фара са петима и",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275896-pazachat-na-fara-kray-shabla-evgeni-kolev-shte-posreshtne-za-peti-pat-nova-godin",
-      "published": "2026-12-31T15:47:29+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
       }
     },
     {
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-      "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the hea",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "published": "2026-12-31T14:46:28+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Финанси",
-      "title": "Лихвите по новите депозити продължават да растат и през ноември",
-      "summary": "",
-      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441658-lihvite-po-novite-depoziti-prodalzhavat-da-rastat-i-prez-noemvri",
-      "published": "2026-12-31T14:45:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 38,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
