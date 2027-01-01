@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T10:11:00.890120+00:00",
-  "last_checked_at": "2027-01-01T10:11:00.890138+00:00",
+  "updated_at": "2027-01-01T10:30:47.943955+00:00",
+  "last_checked_at": "2027-01-01T10:30:47.943970+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "ISW: Русия почти не е отбелязала напредък в Украйна през 2026 г.",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441685-isw-rusiya-pochti-ne-e-otbelyazala-napredak-v-ukrayna-prez-2026-g",
+      "published": "2027-01-01T10:22:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -658,13 +677,13 @@
       "published": "2027-01-01T07:13:41+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island n",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-      "published": "2026-12-31T20:27:00+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     }
   ],
