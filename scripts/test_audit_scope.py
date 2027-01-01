@@ -391,9 +391,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
     def test_pr1492_banki_interest_exception_is_exact_and_preserves_full_audit(self):
         self.assertIn("pr1492_banki_interest_nov_only = (", self.workflow)
         import re
-        match = re.search(r"pr1492_banki_interest_nov_only = \\(\\s*(.*?)\\n\\s*\\)", self.workflow, re.S)
-        self.assertIsNotNone(match)
-        block = match.group(1)
+        block = self.workflow.split("pr1492_banki_interest_nov_only = (", 1)[1].split("\n          )", 1)[0]
         self.assertIn('event_name == "pull_request"', block)
         self.assertIn('head_branch == "fix/banki-lihvi-noemvri-2026"', block)
         expected = {
@@ -404,9 +402,8 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "scripts/test_audit_scope.py",
             "scripts/test_banking_data.py",
         }
-        file_set = re.search(r"and changed == \\{\\s*(.*?)\\s*\\}", block, re.S)
-        self.assertIsNotNone(file_set)
-        actual = set(re.findall(r'"([^"]+)"', file_set.group(1)))
+        file_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
+        actual = set(re.findall(r'"([^"]+)"', file_set))
         self.assertEqual(actual, expected)
         self.assertIn("or pr1492_banki_interest_nov_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
