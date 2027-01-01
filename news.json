@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T23:30:42.218523+00:00",
-  "last_checked_at": "2027-01-01T23:30:42.218539+00:00",
+  "updated_at": "2027-01-01T23:40:54.949304+00:00",
+  "last_checked_at": "2027-01-01T23:40:54.949320+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email The US military conducted strikes on Iran “in a missile,",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-01T23:31:29+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media. Explosions were",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "published": "2027-01-01T23:28:45+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -44,25 +82,6 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Explosions reported in Iranian cities after Trump meets with security aides",
-      "summary": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions were not immediately clear. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "published": "2027-01-01T22:58:36+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
       "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
       "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal rep",
       "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
@@ -82,9 +101,9 @@
     {
       "section": "europe",
       "source": "Deutsche Welle",
-      "title": "Iran: Explosions hit Tehran, Mashhad — state media",
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
       "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
-      "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
       "published": "2027-01-01T22:46:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
@@ -202,13 +221,13 @@
       "published": "2027-01-01T20:38:39+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1304,33 +1323,14 @@
       "published": "2027-01-01T11:32:00+00:00",
       "feed_id": "investor-finance",
       "publisher": "investor.bg",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 61,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
-      "summary": "The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.",
-      "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
-      "published": "2027-01-01T11:11:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 82,
-        "source_reliability": 95
+        "source_reliability": 87
       }
     }
   ],
