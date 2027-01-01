@@ -1,8 +1,103 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T16:20:59.433451+00:00",
-  "last_checked_at": "2027-01-01T16:20:59.433466+00:00",
+  "updated_at": "2027-01-01T16:40:31.733912+00:00",
+  "last_checked_at": "2027-01-01T16:40:31.733933+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T16:37:30+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Pope Leo calls for peace and salvation in New Year's message",
+      "summary": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added that \"the thirst for peace and freedom is growing.\"",
+      "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T16:24:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Природният газ у нас поскъпва с 3,4% за януари – по-слабо от първото предложение",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441692-prirodniyat-gaz-u-nas-poskapva-s-34-za-yanuari-po-slabo-ot-parvoto-predlozhenie",
+      "published": "2027-01-01T16:23:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T16:22:45+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Трима сирийски граждани са задържани до село Капитан Андреево и обвинени за държане с цел разпространение на близо 23 кг марихуана",
+      "summary": "Окръжна прокуратура-Хасково привлече като обвиняеми трима сирийски граждани на 24, 26 и 31 години за държане с цел разпространение на 22,850 кг марихуана на стойност 233 755 евро. Тяхното задържане е станало вчера в землището на свиленградското село Капитан Ан",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276157-trima-siriyski-grazhdani-sa-zadarzhani-do-selo-kapitan-andreevo-i-obvineni-za-da",
+      "published": "2027-01-01T16:22:09+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -26,7 +121,7 @@
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since",
+      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the gove",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "published": "2027-01-01T15:56:35+00:00",
       "feed_id": "guardian-world",
@@ -96,25 +191,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T15:39:51+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -392,13 +468,13 @@
       "published": "2027-01-01T13:40:05+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -417,7 +493,7 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 87
       }
     },
@@ -430,13 +506,13 @@
       "published": "2027-01-01T13:26:36+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 28,
+      "priority_score": 27,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -449,13 +525,13 @@
       "published": "2027-01-01T13:25:24+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -468,13 +544,13 @@
       "published": "2027-01-01T13:24:26+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -487,13 +563,13 @@
       "published": "2027-01-01T13:24:19+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -751,25 +827,6 @@
       "summary": "„Новите плакати” е наречена новата изложба на художника Живко Тенев-Gissen. Включени са плакати от последните 24 изложби, показани в музея на Gissen през предходните две години. Плакатът е типично улично изкуство и той изисква много богата графична култура на",
       "url": "https://www.bta.bg/bg/news/lik/1276095-hudozhnikat-zhivko-tenev-gissen-pokazva-plakati-ot-poslednite-si-24-izlozhbi",
       "published": "2027-01-01T12:32:09+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Момче е първото бебе за 2027 г. в Плевен, родено в УМБАЛ \"Д-р Георги Странски\"",
-      "summary": "Момче е първото бебе за 2027 г. в Плевен, родено в Акушеро-гинекологичния комплекс на Университетската многопрофилна болница за активно лечение (УМБАЛ) \"Д-р Георги Странски\". Това съобщи за БТА експертът \"Връзки с обществеността\" в болницата Стоянка Вашкова. В",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1276093-momche-e-parvoto-bebe-za-2027-g-v-pleven-rodeno-v-umbal-d-r-georgi-stranski-",
-      "published": "2027-01-01T12:31:37+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
       "priority_score": 22,
@@ -1274,63 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Какво се променя в България от 1 януари 2027 г.",
-      "summary": "От 1 януари 2027 г. в България влизат в сила десетки промени, които засягат доходите на домакинствата и дейността на бизнеса. Минималната заплата става 660 евро, максималният осигурителен доход достига 2400 евро, а обезщетението за втората година майчинство се",
-      "url": "https://www.economic.bg/bg/a/view/kakvo-se-promenja-v-bylgarija-ot-1-januari-2027-g",
-      "published": "2027-01-01T07:00:31+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 53,
-      "priority_breakdown": {
-        "economic_significance": 68,
-        "national_impact": 61,
-        "household_business_impact": 42,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 cust",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-      "published": "2027-01-01T06:58:16+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T06:13:43+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 92,
-        "source_reliability": 95
       }
     }
   ],
