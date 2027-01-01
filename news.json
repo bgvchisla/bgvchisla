@@ -1,13 +1,70 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T05:10:31.939355+00:00",
-  "last_checked_at": "2027-01-01T05:10:31.939367+00:00",
+  "updated_at": "2027-01-01T05:30:44.762570+00:00",
+  "last_checked_at": "2027-01-01T05:30:44.762590+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Увеличение на минималната заплата, нови данъчни облекчения: Какво влиза в сила от 1 януари",
+      "summary": "",
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441675-uvelichenie-na-minimalnata-zaplata-novi-danachni-oblekcheniya-kakvo-vliza-v-sila-ot-1-yanuari",
+      "published": "2027-01-01T05:30:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 34,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Врачанският митрополит Григорий ще отслужи Василиева литургия в катедралния храм",
+      "summary": "Врачанският митрополит Григорий ще отслужи днес тържествена света Василиева литургия в катедралния храм „Св. дванадесет апостоли“ във Враца. Това съобщи за БТА секретарят на Врачанската митрополия отец Николай Костадинов. По думите му в 9:10 часа владиката ще",
+      "url": "https://www.bta.bg/bg/news/lik/1275326-vrachanskiyat-mitropolit-grigoriy-shte-otsluzhi-vasilieva-liturgiya-v-katedralni",
+      "published": "2027-01-01T05:30:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "India news: Race to find 34 people missing under snow in Kashmir",
+      "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
+      "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T05:22:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Euronews",
       "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-      "summary": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+      "summary": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027.",
       "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
       "published": "2027-01-01T05:05:56+00:00",
       "feed_id": "euronews",
@@ -183,13 +240,13 @@
       "published": "2027-01-01T02:26:31+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -202,13 +259,13 @@
       "published": "2027-01-01T02:11:14+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -981,13 +1038,13 @@
       "published": "2026-12-31T17:22:00+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 90
       }
     },
@@ -1063,25 +1120,6 @@
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "В последния ден на 2026 г. кметът на София Васил Терзиев отчете три години от мандата си с инвестиции в метрото, пътната инфраструктура и образованието",
-      "summary": "Три нови метростанции в район „Подуяне“ и седем в строеж, както и осигурено европейско финансиране от над 230 милиона евро за развитието на метрото отчете кметът на София Васил Терзиев във видеоизявление, публикувано в профила му в социалните мрежи. По думите",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1275928-v-posledniya-den-na-2026-g-kmetat-na-sofiya-vasil-terziev-otchete-tri-godini-ot",
-      "published": "2026-12-31T16:43:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 53,
-      "priority_breakdown": {
-        "economic_significance": 48,
-        "national_impact": 61,
-        "household_business_impact": 42,
-        "strategic_significance": 32,
         "timeliness": 82,
         "source_reliability": 90
       }
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "От голямото жп преселение до имотния обрат: 30-те най-четени статии в Economic.bg през 2026 г.",
-      "summary": "Предстоящото преминаване на над 800 служители на БДЖ към частния железопътен оператор „Ивкони Експрес“ оглави класацията на най-четените публикации в Economic.bg през 2026 г. Близо половината от стоте най-четени материала са посветени на транспорта и инфрастру",
-      "url": "https://www.economic.bg/bg/a/view/30-te-naj-cheteni-statii-v-economic-bg-prez-2026-g",
-      "published": "2026-12-31T15:00:05+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eas",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-      "published": "2026-12-31T14:49:08+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     }
   ],
