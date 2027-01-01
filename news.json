@@ -1,8 +1,122 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T08:30:31.296347+00:00",
-  "last_checked_at": "2027-01-01T08:30:31.296361+00:00",
+  "updated_at": "2027-01-01T08:50:53.437210+00:00",
+  "last_checked_at": "2027-01-01T08:50:53.437216+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Европа тества първата си планирана зима без резерви от газ и пазарът започва да свиква",
+      "summary": "",
+      "url": "https://www.investor.bg/a/518-energetika/441343-evropa-testva-parvata-si-planirana-zima-bez-rezervi-ot-gaz-i-pazarat-zapochva-da-svikva",
+      "published": "2027-01-01T08:48:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 27,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 87
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T08:37:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Лоши са условията за туризъм в планините, спасители оказват помощ на момче с диабетна криза в Родопите",
+      "summary": "Лоши са условията за туризъм в планините, съобщиха за БТА от Планинската спасителна служба (ПСС) на Българския Червен кръст (БЧК). Навсякъде има силен вятър, особено във високите части на планините. Температурите са между 0 и 4 градуса, а на връх Ботев е минус",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276030-loshi-sa-usloviyata-za-turizam-v-planinite-spasiteli-okazvat-pomosht-na-momche-",
+      "published": "2027-01-01T08:36:54+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Кметът на Петрич отчете реализирани и започнати проекти през 2026 г. и пожела здрава, перспективна и сплотена 2027 г.",
+      "summary": "Кметът на община Петрич Димитър Бръчков отправи тържествено обръщение към жителите на общината по повод настъпването на 2027 година, в което направи равносметка на реализираните и започнатите през изминалата година проекти. В обръщението си той акцентира върху",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276028-kmetat-na-petrich-otchete-realizirani-i-zapochnati-proekti-prez-2026-g-i-pozhel",
+      "published": "2027-01-01T08:34:45+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 35,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 34,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Euronews",
+      "title": "More than 2,400 swimmers brave icy North Sea in Denmark's New Year swim",
+      "summary": "More than 2,400 swimmers in colourful costumes plunged into Denmark’s icy North Sea at Søndervig for a festive New Year dip watched by 3,000 spectators.",
+      "url": "https://www.euronews.com/video/2027/01/01/more-than-2400-swimmers-brave-icy-north-sea-in-denmarks-new-year-swim",
+      "published": "2027-01-01T08:31:34+00:00",
+      "feed_id": "euronews",
+      "publisher": "Euronews",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 91
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Трима младежи от Украйна са загинали при катастрофа в Свети Влас",
+      "summary": "Трима младежи от Украйна са загинали при катастрофа в Свети Влас тази сутрин, съобщиха от Областната дирекция на МВР в Бургас. Те са се придвижвали с лек автомобил, управляван от неправоспособен водач, също украински гражданин на 17 години. В болница с нараняв",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276025-trima-mladezhi-ot-ukrayna-sa-zaginali-pri-katastrofa-v-sveti-vlas",
+      "published": "2027-01-01T08:31:11+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "bulgaria",
       "source": "БТА",
@@ -442,6 +556,25 @@
     },
     {
       "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T06:13:43+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
       "source": "Deutsche Welle",
       "title": "Trump revives anti-communist Cold War law to",
       "summary": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
@@ -574,25 +707,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "В началото на идната седмица започва работа новият състав на Висшия съдебен съвет",
-      "summary": "Новият състав на Висшия съдебен съвет ще встъпи в длъжност на 4 януари. Официалното събитие ще се проведе в тържествената зала на Съдебната палата в София. Така повече от четири години след изтеклия петгодишен мандат на предишните членове, нови магистрати ще з",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1273657-v-nachaloto-na-idnata-sedmitsa-zapochva-rabota-noviyat-sastav-na-visshiya-sadebe",
-      "published": "2027-01-01T06:00:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 20,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Euronews",
       "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
@@ -620,33 +734,14 @@
       "published": "2027-01-01T05:45:45+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Преди 20 години България стана част от шестата вълна на разширяване на ЕС: преимущества и задължения",
-      "summary": "Днес се навършват 20 години от присъединяването на България към ЕС. Заедно с нашата държава тогава еврочленка стана и северната ни съседка Румъния. От създаването си през 50-те години на 20-и век Евроблокът е преминал през 7 вълни на разширяване и едно напуска",
-      "url": "https://www.bta.bg/bg/news/world/1272307-predi-20-godini-balgariya-stana-chast-ot-shestata-valna-na-razshiryavane-na-es-",
-      "published": "2027-01-01T05:35:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 29,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 90
       }
     },
     {
@@ -658,13 +753,13 @@
       "published": "2027-01-01T05:35:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -685,25 +780,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 87
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Врачанският митрополит Григорий ще отслужи Василиева литургия в катедралния храм",
-      "summary": "Врачанският митрополит Григорий ще отслужи днес тържествена света Василиева литургия в катедралния храм „Св. дванадесет апостоли“ във Враца. Това съобщи за БТА секретарят на Врачанската митрополия отец Николай Костадинов. По думите му в 9:10 часа владиката ще",
-      "url": "https://www.bta.bg/bg/news/lik/1275326-vrachanskiyat-mitropolit-grigoriy-shte-otsluzhi-vasilieva-liturgiya-v-katedralni",
-      "published": "2027-01-01T05:30:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 90
       }
     },
     {
@@ -1095,13 +1171,13 @@
       "published": "2026-12-31T20:38:13+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1250,82 +1326,6 @@
       "priority_score": 28,
       "priority_breakdown": {
         "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Инвестиции в метрото, пътната инфраструктура и образованието: какво отчете кметът на София",
-      "summary": "",
-      "url": "https://www.investor.bg/a/523-transport-i-infrastruktura/441676-investitsii-v-metroto-patnata-infrastruktura-i-obrazovanieto-kakvo-otchete-kmetat-na-sofiya",
-      "published": "2026-12-31T18:10:53+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 35,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 22,
-        "household_business_impact": 25,
-        "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
-      "summary": "The spectacular show was witnessed by more than 400,000 people who watched on from both sides of Victoria Harbour.",
-      "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
-      "published": "2026-12-31T17:59:33+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:51:20+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:09:13+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
