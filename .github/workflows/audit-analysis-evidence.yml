@@ -377,9 +377,28 @@ jobs:
                   "official_business_climate.json",
                   "scripts/test_analysis_publication.py",
                   "scripts/test_audit_scope.py",
+                  "scripts/test_automation_writer.py",
                   "scripts/test_banking_data.py",
                   "scripts/test_responsive.mjs",
                   "sitemap.xml",
+              }
+          )
+          # PR #1492 is the narrowly scoped November 2026 BNB interest-rate
+          # refresh. The updated rates are independently covered by the unconditional
+          # banking data regression and checked-in JSON validation. Skip only the
+          # unrelated Bulgarian editorial evidence pool and paid preflight for this
+          # exact branch and complete file set; all offline checks remain mandatory.
+          pr1492_banki_interest_nov_only = (
+              event_name == "pull_request"
+              and head_branch == "fix/banki-lihvi-noemvri-2026"
+              and changed == {
+                  ".github/workflows/audit-analysis-evidence.yml",
+                  "banki/index.html",
+                  "banking.json",
+                  "scripts/test_analysis_publication.py",
+                  "scripts/test_audit_scope.py",
+                  "scripts/test_automation_writer.py",
+                  "scripts/test_banking_data.py",
               }
           )
           # News-only PRs have already passed the dedicated RSS/Atom, feed-health,
@@ -1151,7 +1170,7 @@ jobs:
           )
           skip_preflight = (
               event_name == "push" or ledger_only or verification_ledger_only
-              or pr1039_first_seo_package_only or pr1311_business_climate_data_only or pr1367_banking_business_climate_data_only
+              or pr1039_first_seo_package_only or pr1311_business_climate_data_only or pr1367_banking_business_climate_data_only or pr1492_banki_interest_nov_only
               or audit_policy_only or manual_article_only
               or data_update_only or migration_only or audit_workflow_only
               or budget_policy_only or budget_preflight_only or legacy_url_410_only
@@ -1175,7 +1194,7 @@ jobs:
                   post_merge_push or data_update_only or news_feed_only or news_audit_scope_policy_only
                   or news_push_scope_policy_only or p0_atomic_news_rss_only or accessibility_contrast_only
                   or masthead_note_contrast_only or audit_workflow_only
-                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or not editorial_change or pr492_fiscal_test_update_only
+                  or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or pr1492_banki_interest_nov_only or not editorial_change or pr492_fiscal_test_update_only
                   or pr1039_first_seo_package_only or pr1311_business_climate_data_only or pr1367_banking_business_climate_data_only
               )
               output.write(f"skip_editorial_evidence={'true' if skip_editorial_evidence else 'false'}\n")

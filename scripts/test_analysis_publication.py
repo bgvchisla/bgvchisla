@@ -103,7 +103,7 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertEqual(data["banking_system"]["assets_bn_eur"], 124.4)
         self.assertEqual(data["banking_system"]["npl_gross_ratio_pct"], 2.59)
         self.assertEqual(data["interest_rates"]["household"]["housing_loan_rate_pct"], 2.41)
-        self.assertEqual(data["interest_rates"]["household"]["consumer_loan_rate_pct"], 8.83)
+        self.assertEqual(data["interest_rates"]["household"]["consumer_loan_rate_pct"], 8.87)
         self.assertEqual(data["capital_adequacy"]["reference_date"], "2025-12-31")
         latest_bnb_period = bnb["latest_period"]
         for series_key in ("household_consumer_loans", "household_housing_loans", "household_other_loans"):
