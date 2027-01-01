@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T20:21:00.129072+00:00",
-  "last_checked_at": "2027-01-01T20:21:00.129089+00:00",
+  "updated_at": "2027-01-01T20:41:09.353381+00:00",
+  "last_checked_at": "2027-01-01T20:41:09.353396+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T20:38:39+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports tha",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "published": "2027-01-01T20:35:00+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -138,21 +176,21 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T19:12:43+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 23,
+      "source": "Investor.bg – Икономика и политика",
+      "title": "Зеленски забрави дипломацията: И ранена, Украйна е лъвица, а Русия - кокошка, представяща се за орел",
+      "summary": "",
+      "url": "https://www.investor.bg/a/516-politika/441694-zelenski-zabravi-diplomatsiyata-i-ranena-ukrayna-e-lavitsa-a-rusiya-kokoshka-predstavyashta-se-za-orel",
+      "published": "2027-01-01T19:22:00+00:00",
+      "feed_id": "investor-economy",
+      "publisher": "investor.bg",
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
         "timeliness": 100,
-        "source_reliability": 95
+        "source_reliability": 87
       }
     },
     {
@@ -354,13 +392,13 @@
       "published": "2027-01-01T17:37:50+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -373,13 +411,13 @@
       "published": "2027-01-01T17:28:17+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -392,13 +430,13 @@
       "published": "2027-01-01T17:26:09+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -1293,44 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 92,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Финанси",
-      "title": "Кристин Лагард започва 2027 година с инфлация все още далеч от целта на ЕЦБ",
-      "summary": "",
-      "url": "https://www.investor.bg/a/538-pazari/441684-kristin-lagard-zapochva-2027-godina-s-inflatsiya-vse-oshte-dalech-ot-tselta-na-etsb",
-      "published": "2027-01-01T09:30:00+00:00",
-      "feed_id": "investor-finance",
-      "publisher": "investor.bg",
-      "priority_score": 34,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 87
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Euronews",
-      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
-      "summary": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home.",
-      "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
-      "published": "2027-01-01T09:27:06+00:00",
-      "feed_id": "euronews",
-      "publisher": "Euronews",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 91
       }
     }
   ],
