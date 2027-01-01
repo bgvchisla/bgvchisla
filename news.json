@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T22:50:54.686168+00:00",
-  "last_checked_at": "2027-01-01T22:50:54.686185+00:00",
+  "updated_at": "2027-01-01T23:10:54.120006+00:00",
+  "last_checked_at": "2027-01-01T23:10:54.120021+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T23:06:33+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+      "summary": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions were not immediately clear. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "published": "2027-01-01T22:58:36+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal rep",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "published": "2027-01-01T22:48:52+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Iran: Explosions hit Tehran, Mashhad — state media",
+      "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+      "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T22:46:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "Deutsche Welle",
@@ -62,25 +138,6 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports tha",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "published": "2027-01-01T21:56:51+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "BBC News – Свят",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
@@ -94,25 +151,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T20:52:08+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 95
       }
@@ -164,13 +202,13 @@
       "published": "2027-01-01T20:04:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 35,
+      "priority_score": 34,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -183,13 +221,13 @@
       "published": "2027-01-01T20:03:00+00:00",
       "feed_id": "dw-world",
       "publisher": "Deutsche Welle",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -202,13 +240,13 @@
       "published": "2027-01-01T19:52:32+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 95
       }
     },
@@ -1285,52 +1323,14 @@
       "published": "2027-01-01T11:00:15+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 39,
+      "priority_score": 38,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "Economic.bg",
-      "title": "Пътищата през 2026-а: Нови трасета на хартия и стари проблеми на терен",
-      "summary": "2026-а бе годината, в която България начерта още много километри бъдещи пътища, но продължи да търси решения за проблемите по вече започнатите. Докато държавата подготвяше нови трасета между Дунав и Родопите, по Черноморието и през Стара планина, изграждането",
-      "url": "https://www.economic.bg/bg/a/view/pytishtata-prez-2026-a-novi-traseta-na-hartija-i-stari-problemi-na-teren",
-      "published": "2027-01-01T11:00:11+00:00",
-      "feed_id": "economic-bg",
-      "publisher": "Economic.bg",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 85
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and ano",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-      "published": "2027-01-01T10:56:01+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
