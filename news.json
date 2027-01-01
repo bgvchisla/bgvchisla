@@ -1,8 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T20:41:09.353381+00:00",
-  "last_checked_at": "2027-01-01T20:41:09.353396+00:00",
+  "updated_at": "2027-01-01T20:57:33.322352+00:00",
+  "last_checked_at": "2027-01-01T20:57:33.322370+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T20:52:08+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 28,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "summary": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T20:48:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
     {
       "section": "europe",
       "source": "BBC News – Свят",
@@ -195,25 +233,6 @@
     },
     {
       "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T19:10:11+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 28,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 32,
-        "timeliness": 100,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
       "source": "Deutsche Welle",
       "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
       "summary": "The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.",
@@ -373,13 +392,13 @@
       "published": "2027-01-01T17:57:20+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 20,
+      "priority_score": 19,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -1312,25 +1331,6 @@
         "strategic_significance": 32,
         "timeliness": 92,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-      "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-      "published": "2027-01-01T10:00:15+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 22,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 92,
-        "source_reliability": 94
       }
     }
   ],
