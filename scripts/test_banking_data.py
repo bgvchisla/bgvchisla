@@ -79,13 +79,13 @@ class BankingDataTests(unittest.TestCase):
 
     def test_interest_rates_distinguish_new_business_and_apr(self):
         r = self.data["interest_rates"]
-        self.assertEqual(r["period"], "2026-09")
+        self.assertEqual(r["period"], "2026-11")
         self.assertEqual(r["household"]["housing_loan_rate_pct"], 2.41)
-        self.assertEqual(r["household"]["housing_apr_pct"], 2.76)
-        self.assertEqual(r["household"]["consumer_loan_rate_pct"], 8.83)
-        self.assertEqual(r["household"]["consumer_apr_pct"], 9.11)
-        self.assertEqual(r["nonfinancial_enterprises"]["loan_rate_up_to_1m_eur_pct"], 4.25)
-        self.assertEqual(r["nonfinancial_enterprises"]["loan_rate_above_1m_eur_pct"], 4.66)
+        self.assertEqual(r["household"]["housing_apr_pct"], 2.79)
+        self.assertEqual(r["household"]["consumer_loan_rate_pct"], 8.87)
+        self.assertEqual(r["household"]["consumer_apr_pct"], 9.13)
+        self.assertEqual(r["nonfinancial_enterprises"]["loan_rate_up_to_1m_eur_pct"], 4.33)
+        self.assertEqual(r["nonfinancial_enterprises"]["loan_rate_above_1m_eur_pct"], 4.55)
         self.assertIn("ГПР включва", self.data["methodology"]["interest"])
 
     def test_capital_ratios_are_not_mislabeled_as_september_2026(self):

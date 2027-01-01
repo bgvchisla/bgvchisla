@@ -110,7 +110,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             '"sitemap.xml"',
         ):
             self.assertIn(required, self.workflow)
-        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or not editorial_change", self.workflow)
+        self.assertIn("or social_links_only or ci_policy_tests_only or pr497_data_page_only or pr505_technical_seo_only or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or pr1492_banki_interest_nov_only or not editorial_change", self.workflow)
         self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
 
@@ -145,7 +145,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
         self.assertIn("changed == ci_policy_files", self.workflow)
         self.assertIn("post_merge_push or data_update_only or news_feed_only", self.workflow)
         self.assertIn("or social_links_only or ci_policy_tests_only", self.workflow)
-        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or not editorial_change", self.workflow)
+        self.assertIn("or pr506_social_share_only or pr510_production_hotfix_only or pr515_seo_only or pr516_inflation_analysis_only or november_labels_only or ai_vidimost_only or pr1492_banki_interest_nov_only or not editorial_change", self.workflow)
         self.assertIn('force_full_audit = event_name == "schedule"', self.workflow)
         self.assertIn('and not os.environ.get("PR_NUMBER_INPUT", "")', self.workflow)
         self.assertIn("editorial_prefixes = (\"analizi/\", \"analysis/\")", self.workflow)
@@ -337,6 +337,7 @@ class EditorialAuditScopeTests(unittest.TestCase):
             "official_business_climate.json",
             "scripts/test_analysis_publication.py",
             "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
             "scripts/test_banking_data.py",
             "scripts/test_responsive.mjs",
             "sitemap.xml",
@@ -386,6 +387,30 @@ class EditorialAuditScopeTests(unittest.TestCase):
         ):
             self.assertIn(f'"{path}"', block)
         self.assertIn("or ai_vidimost_only", self.workflow)
+
+
+    def test_pr1492_banki_interest_exception_is_exact_and_preserves_full_audit(self):
+        self.assertIn("pr1492_banki_interest_nov_only = (", self.workflow)
+        import re
+        block = self.workflow.split("pr1492_banki_interest_nov_only = (", 1)[1].split("\n          )", 1)[0]
+        self.assertIn('event_name == "pull_request"', block)
+        self.assertIn('head_branch == "fix/banki-lihvi-noemvri-2026"', block)
+        expected = {
+            ".github/workflows/audit-analysis-evidence.yml",
+            "banki/index.html",
+            "banking.json",
+            "scripts/test_analysis_publication.py",
+            "scripts/test_audit_scope.py",
+            "scripts/test_automation_writer.py",
+            "scripts/test_banking_data.py",
+        }
+        file_set = block.split("and changed == {", 1)[1].split("}", 1)[0]
+        actual = set(re.findall(r'"([^"]+)"', file_set))
+        self.assertEqual(actual, expected)
+        self.assertIn("or pr1492_banki_interest_nov_only", self.workflow)
+        self.assertIn('force_full_audit = event_name == "schedule" or (', self.workflow)
+        self.assertIn("python scripts/test_banking_data.py", self.workflow)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
