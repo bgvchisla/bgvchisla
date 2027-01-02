@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T00:51:15.023208+00:00",
-  "last_checked_at": "2027-01-02T00:51:15.023227+00:00",
+  "updated_at": "2027-01-02T01:10:22.189530+00:00",
+  "last_checked_at": "2027-01-02T01:10:22.189548+00:00",
   "items": [
     {
       "section": "europe",
@@ -9,7 +9,7 @@
       "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
       "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has pos",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T00:30:33+00:00",
+      "published": "2027-01-02T00:57:57+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 23,
@@ -25,10 +25,10 @@
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
       "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social",
       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "published": "2027-01-01T23:53:12+00:00",
+      "published": "2027-01-02T00:48:25+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 28,
@@ -37,6 +37,25 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Don",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "published": "2027-01-02T00:30:16+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 94
       }
@@ -63,8 +82,8 @@
     {
       "section": "europe",
       "source": "Euronews",
-      "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
-      "summary": "Iranian state media and eyewitnesses report massive explosions across the country. Israel sounds sirens across country.",
+      "title": "US and Israel resume major combat operations against Iran with massive wave of airstrikes",
+      "summary": "Iranian state media and eyewitnesses report massive explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Israel sounds sirens across country and warns of incoming Iranian missiles. Brief air r",
       "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
       "published": "2027-01-01T23:43:42+00:00",
       "feed_id": "euronews",
@@ -202,13 +221,13 @@
       "published": "2027-01-01T21:59:00+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 23,
+      "priority_score": 22,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 94
       }
     },
@@ -1228,13 +1247,13 @@
       "published": "2027-01-01T13:00:25+00:00",
       "feed_id": "economic-bg",
       "publisher": "Economic.bg",
-      "priority_score": 34,
+      "priority_score": 33,
       "priority_breakdown": {
         "economic_significance": 28,
         "national_impact": 34,
         "household_business_impact": 25,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 85
       }
     },
@@ -1310,25 +1329,6 @@
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:47:07+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
       }
