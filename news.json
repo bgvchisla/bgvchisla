@@ -1,15 +1,34 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T08:50:23.929576+00:00",
-  "last_checked_at": "2027-01-02T08:50:23.929593+00:00",
+  "updated_at": "2027-01-02T09:00:50.368221+00:00",
+  "last_checked_at": "2027-01-02T09:00:50.368235+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "От януари Регионалните инспекции по околната среда и водите в страната вече са седем",
+      "summary": "От 1 януари 2027 г. влезе в сила преструктурирането на Регионалните инспекции по околната среда и водите (РИОСВ) в седем вместо досегашните 15. За промяната съобщава Министерството на околната среда и водите (МОСВ). Оттам уверяват, че промяната няма да огранич",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276266-ot-yanuari-regionalnite-inspektsii-po-okolnata-sreda-i-vodite-v-stranata-veche-s",
+      "published": "2027-01-02T08:55:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 74,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
       "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US S",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T08:39:59+00:00",
+      "published": "2027-01-02T08:54:15+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 28,
@@ -20,6 +39,25 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "summary": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-02T08:52:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -411,13 +449,13 @@
       "published": "2027-01-02T06:00:32+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 40,
+      "priority_score": 39,
       "priority_breakdown": {
         "economic_significance": 48,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 91
       }
     },
@@ -436,7 +474,7 @@
         "national_impact": 74,
         "household_business_impact": 25,
         "strategic_significance": 32,
-        "timeliness": 100,
+        "timeliness": 92,
         "source_reliability": 90
       }
     },
@@ -1068,25 +1106,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Шест станчинарски групи бяха отличени в тазгодишните игри „Сурва“ в Петрич",
-      "summary": "Шест станчинарски групи бяха отличени в тазгодишното издание на традиционните игри „Сурва“ в Петрич, обявиха от Община Петрич. В класирането на първо място се наредиха групите „Център“ с ръководител Манчо Трайков и „Казармите“ с ръководител Алеко Трайков. На в",
-      "url": "https://www.bta.bg/bg/news/lik/1276177-shest-stanchinarski-grupi-byaha-otlicheni-v-tazgodishnite-igri-surva-v-petrich",
-      "published": "2027-01-01T18:02:05+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "BBC News – Свят",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 99
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor,",
-      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "published": "2027-01-01T14:59:01+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 94
       }
     }
   ],
