@@ -1,15 +1,34 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T05:31:31.878130+00:00",
-  "last_checked_at": "2027-01-02T05:31:31.878147+00:00",
+  "updated_at": "2027-01-02T05:50:45.748566+00:00",
+  "last_checked_at": "2027-01-02T05:50:45.748583+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Четири станаха жертвите от катастрофата на 1 януари в Свети Влас",
+      "summary": "Украинският младеж, който беше настанен за лечение в отделението по реанимация на Университетската многопрофилна болница за активно лечение в Бургас след тежката катастрофа в Свети Влас от сутринта на 1 януари, е починал в 23:20 часа същия ден, съобщиха от Обл",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276211-chetiri-stanaha-zhertvite-ot-katastrofata-na-1-yanuari-v-sveti-vlas",
+      "published": "2027-01-02T05:47:39+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 20,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 22,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
       "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know s",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T05:15:45+00:00",
+      "published": "2027-01-02T05:35:38+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
       "priority_score": 31,
@@ -20,6 +39,25 @@
         "strategic_significance": 54,
         "timeliness": 100,
         "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "Deutsche Welle",
+      "title": "India news: US-Israel strikes on Iran raise concerns for India",
+      "summary": "A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
+      "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-02T05:35:00+00:00",
+      "feed_id": "dw-world",
+      "publisher": "Deutsche Welle",
+      "priority_score": 40,
+      "priority_breakdown": {
+        "economic_significance": 48,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 32,
+        "timeliness": 100,
+        "source_reliability": 95
       }
     },
     {
@@ -677,13 +715,13 @@
       "published": "2027-01-01T17:37:50+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1182,25 +1220,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Сурвакането, новогодишните балове и коледните тържества в Ески Джумая „оживяват“ по страниците на вестник от 1928 г.",
-      "summary": "Статия за обичая сурвакане, разказ за новогодишен бал и описание на коледно тържество за деца връщат читателите близо век назад към празничния живот в Ески Джумая (днешно Търговище). Публикациите са поместени в третия брой на вестник „Обществена трибуна“ от 13",
-      "url": "https://www.bta.bg/bg/news/lik/1276119-survakaneto-novogodishnite-balove-i-kolednite-tarzhestva-v-eski-dzhumaya-ozhiv",
-      "published": "2027-01-01T13:40:05+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "Investor.bg – Финанси",
       "title": "Гърция вече не е страната с най-висок държавен дълг в ЕС",
@@ -1313,35 +1332,12 @@
         "timeliness": 82,
         "source_reliability": 85
       }
-    },
-    {
-      "section": "europe",
-      "source": "Deutsche Welle",
-      "title": "Family killed as Israeli strikes on Gaza continue",
-      "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
-      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
-      "published": "2027-01-01T12:49:00+00:00",
-      "feed_id": "dw-world",
-      "publisher": "Deutsche Welle",
-      "priority_score": 21,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 95
-      }
     }
   ],
   "feed_status": {
-    "ok": 19,
+    "ok": 20,
     "total": 21,
     "failures": [
-      {
-        "feed": "euronews",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
       {
         "feed": "politico-europe",
         "error": "HTTP Error 403: Forbidden"
