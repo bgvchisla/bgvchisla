@@ -1,12 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T06:11:01.019247+00:00",
-  "last_checked_at": "2027-01-02T06:11:01.019262+00:00",
+  "updated_at": "2027-01-02T06:31:30.320317+00:00",
+  "last_checked_at": "2027-01-02T06:31:30.320333+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Общо 131 пожара са потушени в страната през изминалото денонощие",
+      "summary": "Общо 131 пожара са потушени през изминалото денонощие в страната, съобщи Главна дирекция „Пожарна безопасност и защита на населението“ (ГДПБЗН) на сайта си. Няма пострадали или загинали. Пожарникарите са реагирали на 155 сигнала за произшествия. Лъжливите пови",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276238-obshto-131-pozhara-sa-potusheni-v-stranata-prez-izminaloto-denonoshtie",
+      "published": "2027-01-02T06:25:42+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T06:21:36+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Трафикът на граничните пунктове и преходи със съседните страни е нормален, съобщи „Гранична полиция\"",
+      "summary": "Нормален е трафикът на всички гранични пунктове и преходи със съседните страни, съобщи Главна дирекция „Гранична полиция“ на МВР на сайта си по данни към 6:00 ч. Тази сутрин се очаква възстановяването на фериботната платформа „Свищов-Зимнич\". Трафикът е нормал",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276236-trafikat-na-granichnite-punktove-i-prehodi-sas-sasednite-strani-e-normalen-saob",
+      "published": "2027-01-02T06:19:47+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
-      "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know s",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T06:07:13+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
       "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Ye",
       "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
       "published": "2027-01-02T06:02:31+00:00",
@@ -39,25 +115,6 @@
         "strategic_significance": 32,
         "timeliness": 100,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know s",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T05:56:04+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -639,13 +696,13 @@
       "published": "2027-01-01T18:28:40+00:00",
       "feed_id": "guardian-world",
       "publisher": "The Guardian",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 94
       }
     },
@@ -658,13 +715,13 @@
       "published": "2027-01-01T18:28:11+00:00",
       "feed_id": "euronews",
       "publisher": "Euronews",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 91
       }
     },
@@ -677,13 +734,13 @@
       "published": "2027-01-01T18:20:39+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 19,
+      "priority_score": 18,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 22,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 90
       }
     },
@@ -696,13 +753,13 @@
       "published": "2027-01-01T18:18:02+00:00",
       "feed_id": "bbc-world",
       "publisher": "BBC",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 95
       }
     },
@@ -1069,25 +1126,6 @@
     },
     {
       "section": "bulgaria",
-      "source": "БТА",
-      "title": "Шарка по овцете и козите в село Джинот налага ветеринарни мерки в Ямболско, Сливенско и Бургаско",
-      "summary": "Вторично възникнало огнище на шарка по овцете и козите е констатирано от ветеринарните власти в животновъден обект в село Джинот, община Стралджа, област Ямбол, съобщиха от Българската агенция по безопасност на храните (БАБХ). Преди четири месеца там беше уста",
-      "url": "https://www.bta.bg/bg/news/economy/1276143-sharka-po-ovtsete-i-kozite-v-selo-dzhinot-nalaga-veterinarni-merki-v-yambolsko-",
-      "published": "2027-01-01T15:02:43+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 18,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
-      "section": "bulgaria",
       "source": "Economic.bg",
       "title": "Къде ще инвестират най-богатите през 2027 г.",
       "summary": "Най-богатите инвеститори в света влизат в 2027 г. с една основна дилема – как да продължат да се възползват от бума на изкуствения интелект (AI), без технологията да завладее инвестиционните им портфейли. Някои вече охлаждат интереса си към акциите на AI компа",
@@ -1141,25 +1179,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Арсен е първото бебе на Монтана за 2027 година, роден е в 00:45 часа",
-      "summary": "Първото бебе на Монтана за 2027 година е момче. Той е наречен Арсен и е роден в 00:45 часа тази нощ, съобщиха за БТА от родилното отделение на Многопрофилната болница за активно лечение (МБАЛ) „Д-р Стамен Илиев“ в Монтана. Арсен е трето дете на 28-годишната ма",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1276140-arsen-e-parvoto-bebe-na-montana-za-2027-godina-roden-e-v-00-45-chasa",
-      "published": "2027-01-01T14:43:50+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 18,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
       }
     },
     {
@@ -1312,25 +1331,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
-      "source": "Investor.bg – Икономика и политика",
-      "title": "Новата минимална заплата в Турция е под прага на глада за четиричленно семейство",
-      "summary": "",
-      "url": "https://www.investor.bg/a/517-pazar-na-truda/441687-novata-minimalna-zaplata-v-turtsiya-e-pod-praga-na-glada-za-chetirichlenno-semeystvo",
-      "published": "2027-01-01T13:12:00+00:00",
-      "feed_id": "investor-economy",
-      "publisher": "investor.bg",
-      "priority_score": 33,
-      "priority_breakdown": {
-        "economic_significance": 28,
-        "national_impact": 34,
-        "household_business_impact": 25,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 87
       }
     }
   ],
