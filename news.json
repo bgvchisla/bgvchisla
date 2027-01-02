@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T00:00:32.114587+00:00",
-  "last_checked_at": "2027-01-02T00:00:32.114600+00:00",
+  "updated_at": "2027-01-02T00:10:51.354915+00:00",
+  "last_checked_at": "2027-01-02T00:10:51.354929+00:00",
   "items": [
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email New York Democrat and the incoming House majority leader",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T00:03:45+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 23,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "The Guardian – World",
@@ -43,28 +62,9 @@
     },
     {
       "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email US lawmakers are beginning to weigh in as details emerge",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-01T23:49:25+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 23,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 100,
-        "source_reliability": 94
-      }
-    },
-    {
-      "section": "europe",
       "source": "Euronews",
       "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
-      "summary": "Iranian state media and eyewitnesses report massive explosions across the country. Israel sounds sirens across country and warns of Iran firing missiles.",
+      "summary": "Iranian state media and eyewitnesses report massive explosions across the country. Israel sounds sirens across country.",
       "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
       "published": "2027-01-01T23:43:42+00:00",
       "feed_id": "euronews",
