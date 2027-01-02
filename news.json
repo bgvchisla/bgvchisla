@@ -1,8 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T07:20:40.068958+00:00",
-  "last_checked_at": "2027-01-02T07:20:40.068973+00:00",
+  "updated_at": "2027-01-02T07:31:04.253587+00:00",
+  "last_checked_at": "2027-01-02T07:31:04.253603+00:00",
   "items": [
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Близо 1000 нови места са осигурени в детските градини в София през 2026 г., недостигът остава най-голям в яслите",
+      "summary": "Общо 986 нови места в детските градини в София са осигурени през 2026 г. чрез изграждането на нови сгради, пристройки и реконструкция на съществуващи обекти. През годината са извършени и основни ремонти на пет детски градини, а в 12 столични училища са реализи",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1275754-blizo-1000-novi-mesta-sa-osigureni-v-detskite-gradini-v-sofiya-prez-2026-g-ned",
+      "published": "2027-01-02T07:30:00+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 28,
+        "national_impact": 22,
+        "household_business_impact": 25,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "bulgaria",
+      "source": "БТА",
+      "title": "Времето в планините е ясно, но ветровито, съобщиха от Планинската спасителна служба на БЧК",
+      "summary": "Времето в планините е ясно, но ветровито. Това съобщиха за БТА от Планинската спасителна служба (ПСС) на Българския Червен кръст (БЧК). Оттам уточниха, че на места има силни пориви на вятъра и е заледено. През изминалото денонощие не е имало инциденти в планин",
+      "url": "https://www.bta.bg/bg/news/bulgaria/1276247-vremeto-v-planinite-e-yasno-no-vetrovito-saobshtiha-ot-planinskata-spasitelna-",
+      "published": "2027-01-02T07:23:03+00:00",
+      "feed_id": "bta-bulgaria",
+      "publisher": "БТА",
+      "priority_score": 29,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 61,
+        "household_business_impact": 0,
+        "strategic_significance": 0,
+        "timeliness": 100,
+        "source_reliability": 90
+      }
+    },
+    {
+      "section": "europe",
+      "source": "BBC News – Свят",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T07:20:17+00:00",
+      "feed_id": "bbc-world",
+      "publisher": "BBC",
+      "priority_score": 32,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 95
+      }
+    },
+    {
+      "section": "europe",
+      "source": "The Guardian – World",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know s",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T07:16:24+00:00",
+      "feed_id": "guardian-world",
+      "publisher": "The Guardian",
+      "priority_score": 31,
+      "priority_breakdown": {
+        "economic_significance": 0,
+        "national_impact": 34,
+        "household_business_impact": 0,
+        "strategic_significance": 54,
+        "timeliness": 100,
+        "source_reliability": 94
+      }
+    },
     {
       "section": "europe",
       "source": "Investor.bg – Икономика и политика",
@@ -39,25 +115,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 91
-      }
-    },
-    {
-      "section": "europe",
-      "source": "The Guardian – World",
-      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know s",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "published": "2027-01-02T07:02:06+00:00",
-      "feed_id": "guardian-world",
-      "publisher": "The Guardian",
-      "priority_score": 31,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 100,
-        "source_reliability": 94
       }
     },
     {
@@ -172,25 +229,6 @@
         "strategic_significance": 0,
         "timeliness": 100,
         "source_reliability": 90
-      }
-    },
-    {
-      "section": "europe",
-      "source": "BBC News – Свят",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T06:21:36+00:00",
-      "feed_id": "bbc-world",
-      "publisher": "BBC",
-      "priority_score": 32,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 34,
-        "household_business_impact": 0,
-        "strategic_significance": 54,
-        "timeliness": 100,
-        "source_reliability": 95
       }
     },
     {
@@ -753,13 +791,13 @@
       "published": "2027-01-01T19:29:46+00:00",
       "feed_id": "bta-bulgaria",
       "publisher": "БТА",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 90
       }
     },
@@ -772,13 +810,13 @@
       "published": "2027-01-01T19:22:00+00:00",
       "feed_id": "investor-economy",
       "publisher": "investor.bg",
-      "priority_score": 22,
+      "priority_score": 21,
       "priority_breakdown": {
         "economic_significance": 0,
         "national_impact": 34,
         "household_business_impact": 0,
         "strategic_significance": 0,
-        "timeliness": 92,
+        "timeliness": 82,
         "source_reliability": 87
       }
     },
@@ -1125,25 +1163,6 @@
       }
     },
     {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Първото за 2027 г. бебе, родено в шуменската болница, е момиченце",
-      "summary": "Първото за 2027 г. бебе, родено в Многопрофилната болница за активно лечение (МБАЛ) в Шумен, е момиченце. То е с тегло 3750 грама и дължина 51 сантиметра. Родено е в 15:00 часа на 1 януари, от втора бременност на майката, съобщи за БТА началникът на Неонатолог",
-      "url": "https://www.bta.bg/bg/news/bulgaria/1276147-parvoto-za-2027-g-bebe-rodeno-v-shumenskata-bolnitsa-e-momichentse",
-      "published": "2027-01-01T15:52:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 18,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 22,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
-      }
-    },
-    {
       "section": "europe",
       "source": "The Guardian – World",
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
@@ -1293,25 +1312,6 @@
         "strategic_significance": 0,
         "timeliness": 82,
         "source_reliability": 95
-      }
-    },
-    {
-      "section": "bulgaria",
-      "source": "БТА",
-      "title": "Българският патриарх и архиереи в страната отслужиха празнични литургии и отправиха послания за мир, вяра и духовно израстване в първия ден на 2027 г.",
-      "summary": "Българският патриарх Даниил и архиереи в страната отслужиха празнични литургии и отправиха послания за мир, вяра и духовно обновление в първия ден на 2027 г. На 1 януари Православната църква отбелязва Обрезание Господне и почита паметта на свети Василий Велики",
-      "url": "https://www.bta.bg/bg/news/lik/1276134-balgarskiyat-patriarh-i-arhierei-v-stranata-otsluzhiha-praznichni-liturgii-i-otp",
-      "published": "2027-01-01T14:37:00+00:00",
-      "feed_id": "bta-bulgaria",
-      "publisher": "БТА",
-      "priority_score": 27,
-      "priority_breakdown": {
-        "economic_significance": 0,
-        "national_impact": 61,
-        "household_business_impact": 0,
-        "strategic_significance": 0,
-        "timeliness": 82,
-        "source_reliability": 90
       }
     },
     {
